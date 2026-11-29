@@ -1,3 +1,4 @@
+import { realpathSync as __realpath } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 
 const UA = 'Mozilla/5.0 (sponsorpath personal job search)';
@@ -58,7 +59,7 @@ export async function agencyBridge({ hours = 72, log = () => {} } = {}) {
   return rows;
 }
 
-if (process.argv[1] === fileURLToPath(import.meta.url)) {
+if (process.argv[1] && __realpath(process.argv[1]) === fileURLToPath(import.meta.url)) {
   const i = process.argv.indexOf('--hours'); const rows = await agencyBridge({ hours: i > 0 ? Number(process.argv[i + 1]) : 72, log: s => console.error(s) });
   if (process.argv.includes('--print')) for (const r of rows) console.log(`${r.company} | ${r.title} | ${r.locations[0]} | ${r.employmentType} | ${r.payText || '-'} | ${r.postedAt.slice(0, 10)} | ${r.url}`);
   else console.log(JSON.stringify(rows));
