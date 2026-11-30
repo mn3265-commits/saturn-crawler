@@ -19,8 +19,9 @@ export const CENTER_KEYWORDS = [
   'personalization', 'personalization manager', 'personalization analyst', 'personalization strategy', 'data activation', 'decisioning', 'next best action', 'audience strategy', 'customer data platform', 'propensity',
   'pricing analyst', 'pricing strategy', 'pricing manager', 'marketing analytics', 'marketing measurement', 'marketing mix', 'marketing technology', 'martech',
   'revenue analytics', 'commercial analytics', 'sales analytics', 'AI enablement', 'revenue operations', 'sales strategy', 'commercial strategy', 'AI go-to-market', 'GTM operations', 'go-to-market strategy', 'sales operations'];
-export const BROAD_KEYWORDS = [...new Set([...CENTER_KEYWORDS, 'marketing analytics', 'marketing technology', 'marketing operations', 'marketing automation', 'CRM analyst', 'growth analyst', 'product manager', 'associate product manager', 'product marketing manager', 'brand manager',
-  'lifecycle marketing', 'CRM marketing', 'retention marketing', 'customer marketing', 'growth marketing manager', 'marketing manager',
+export const BROAD_KEYWORDS = [...new Set([...CENTER_KEYWORDS, 'marketing analytics', 'marketing technology', 'marketing operations', 'marketing automation', 'CRM analyst', 'growth analyst',
+  'lifecycle marketing', 'CRM marketing', 'retention marketing', 'AI product manager', 'product manager', 'associate product manager', 'product marketing manager', 'brand manager',
+  'customer marketing', 'growth marketing manager', 'marketing manager',
   'strategy and operations', 'business operations manager', 'chief of staff', 'program manager', 'project manager', 'strategy manager',
   'corporate strategy', 'management consultant', 'technology consultant', 'digital transformation', 'IT strategy', 'product operations',
   'technical program manager', 'innovation manager', 'AI strategy', 'AI product manager', 'AI product marketing', 'AI transformation',
