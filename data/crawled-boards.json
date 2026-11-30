@@ -1,15 +1,15 @@
 {
- "generated": "2026-11-30T09:10:59.578Z",
+ "generated": "2026-11-30T09:17:33.097Z",
  "companies": 22940,
  "status": {
-  "found": 3119,
-  "no-ats": 11556,
-  "site": 3480,
-  "down": 4785
+  "found": 3120,
+  "no-ats": 11553,
+  "site": 3481,
+  "down": 4786
  },
  "byType": {
   "dover": 7,
-  "ashby": 668,
+  "ashby": 669,
   "workday": 554,
   "gh": 866,
   "lever": 263,
@@ -4421,6 +4421,15 @@
    "label": "Fazeshift",
    "website": "fazeshift.com",
    "page": "https://www.fazeshift.com/careers",
+   "src": "yc"
+  },
+  {
+   "type": "ashby",
+   "token": "dmodel",
+   "url": "jobs.ashbyhq.com/dmodel",
+   "label": "d_model",
+   "website": "dmodel.ai",
+   "page": "https://dmodel.ai/",
    "src": "yc"
   },
   {
@@ -57544,6 +57553,34 @@
    "crawledAt": 1795943939667
   },
   {
+   "title": "Customer Success Engineer",
+   "url": "https://autumnlabs.io/careers/customer-success-engineer#customer-success-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Autumn Labs",
+   "website": "autumnlabs.io",
+   "src": "yc",
+   "page": "https://autumnlabs.io/careers",
+   "crawledAt": 1796029918048
+  },
+  {
+   "title": "Software Engineer",
+   "url": "https://autumnlabs.io/careers/software-engineer#software-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Autumn Labs",
+   "website": "autumnlabs.io",
+   "src": "yc",
+   "page": "https://autumnlabs.io/careers",
+   "crawledAt": 1796029918048
+  },
+  {
    "title": "Senior Software Engineer, Product",
    "url": "https://mineflow.ai/careers#senior-software-engineer-product",
    "datePosted": null,
@@ -90735,7 +90772,7 @@
    "website": "airtechintl.com",
    "src": "nyc",
    "page": "https://www.airtechjobs.com/",
-   "crawledAt": 1795939616350
+   "crawledAt": 1796029931066
   },
   {
    "title": "AWS Account Manager",
@@ -90749,7 +90786,7 @@
    "website": "allcloud.io",
    "src": "nyc",
    "page": "https://allcloud.io/careers/",
-   "crawledAt": 1795939623085
+   "crawledAt": 1796029934887
   },
   {
    "title": "AWS Cloud Presale Solution Architect",
@@ -90763,7 +90800,7 @@
    "website": "allcloud.io",
    "src": "nyc",
    "page": "https://allcloud.io/careers/",
-   "crawledAt": 1795939623085
+   "crawledAt": 1796029934887
   },
   {
    "title": "Backend Developer",
@@ -90777,7 +90814,7 @@
    "website": "allcloud.io",
    "src": "nyc",
    "page": "https://allcloud.io/careers/",
-   "crawledAt": 1795939623085
+   "crawledAt": 1796029934887
   },
   {
    "title": "Cloud DevOps Engineer",
@@ -90791,7 +90828,7 @@
    "website": "allcloud.io",
    "src": "nyc",
    "page": "https://allcloud.io/careers/",
-   "crawledAt": 1795939623085
+   "crawledAt": 1796029934887
   },
   {
    "title": "D&A - Senior Data Engineer",
@@ -90805,7 +90842,7 @@
    "website": "allcloud.io",
    "src": "nyc",
    "page": "https://allcloud.io/careers/",
-   "crawledAt": 1795939623085
+   "crawledAt": 1796029934887
   },
   {
    "title": "Data Architect",
@@ -90819,7 +90856,7 @@
    "website": "allcloud.io",
    "src": "nyc",
    "page": "https://allcloud.io/careers/",
-   "crawledAt": 1795939623085
+   "crawledAt": 1796029934887
   },
   {
    "title": "Data Presale Solution Architect",
@@ -90833,7 +90870,7 @@
    "website": "allcloud.io",
    "src": "nyc",
    "page": "https://allcloud.io/careers/",
-   "crawledAt": 1795939623085
+   "crawledAt": 1796029934887
   },
   {
    "title": "DevOps Engineer",
@@ -90847,7 +90884,7 @@
    "website": "allcloud.io",
    "src": "nyc",
    "page": "https://allcloud.io/careers/",
-   "crawledAt": 1795939623085
+   "crawledAt": 1796029934887
   },
   {
    "title": "G&A - IT Specialist",
@@ -90861,7 +90898,7 @@
    "website": "allcloud.io",
    "src": "nyc",
    "page": "https://allcloud.io/careers/",
-   "crawledAt": 1795939623085
+   "crawledAt": 1796029934887
   },
   {
    "title": "Marketing Cloud Consultant",
@@ -90875,21 +90912,7 @@
    "website": "allcloud.io",
    "src": "nyc",
    "page": "https://allcloud.io/careers/",
-   "crawledAt": 1795939623085
-  },
-  {
-   "title": "Sales - Account Executive - Enterprise Sector",
-   "url": "https://allcloud.io/careers/#sales-account-executive-enterprise-sector",
-   "datePosted": null,
-   "locations": [],
-   "employmentType": null,
-   "startDate": null,
-   "via": "text",
-   "company": "AllCloud",
-   "website": "allcloud.io",
-   "src": "nyc",
-   "page": "https://allcloud.io/careers/",
-   "crawledAt": 1795939623085
+   "crawledAt": 1796029934887
   },
   {
    "title": "Technical Project Manager",
@@ -90903,7 +90926,7 @@
    "website": "allcloud.io",
    "src": "nyc",
    "page": "https://allcloud.io/careers/",
-   "crawledAt": 1795939623085
+   "crawledAt": 1796029934887
   },
   {
    "title": "AWS Connect Engineer (VoIP)",
@@ -90917,7 +90940,7 @@
    "website": "allcloud.io",
    "src": "nyc",
    "page": "https://allcloud.io/careers/",
-   "crawledAt": 1795939623085
+   "crawledAt": 1796029934887
   },
   {
    "title": "BI Developer",
@@ -90931,7 +90954,7 @@
    "website": "allcloud.io",
    "src": "nyc",
    "page": "https://allcloud.io/careers/",
-   "crawledAt": 1795939623085
+   "crawledAt": 1796029934887
   },
   {
    "title": "Cloud Security Operations Specialist",
@@ -90945,7 +90968,7 @@
    "website": "allcloud.io",
    "src": "nyc",
    "page": "https://allcloud.io/careers/",
-   "crawledAt": 1795939623085
+   "crawledAt": 1796029934887
   },
   {
    "title": "CloudOps Technical Lead",
@@ -90959,7 +90982,7 @@
    "website": "allcloud.io",
    "src": "nyc",
    "page": "https://allcloud.io/careers/",
-   "crawledAt": 1795939623085
+   "crawledAt": 1796029934887
   },
   {
    "title": "D&A - Senior ML Engineer",
@@ -90973,7 +90996,7 @@
    "website": "allcloud.io",
    "src": "nyc",
    "page": "https://allcloud.io/careers/",
-   "crawledAt": 1795939623085
+   "crawledAt": 1796029934887
   },
   {
    "title": "Data Engineer (Hebrew Speaker)",
@@ -90987,7 +91010,7 @@
    "website": "allcloud.io",
    "src": "nyc",
    "page": "https://allcloud.io/careers/",
-   "crawledAt": 1795939623085
+   "crawledAt": 1796029934887
   },
   {
    "title": "DevOps Engineer (Hebrew Speaker)",
@@ -91001,7 +91024,7 @@
    "website": "allcloud.io",
    "src": "nyc",
    "page": "https://allcloud.io/careers/",
-   "crawledAt": 1795939623085
+   "crawledAt": 1796029934887
   },
   {
    "title": "Forward Deployed Engineer",
@@ -91015,7 +91038,7 @@
    "website": "allcloud.io",
    "src": "nyc",
    "page": "https://allcloud.io/careers/",
-   "crawledAt": 1795939623085
+   "crawledAt": 1796029934887
   },
   {
    "title": "Security Operations Specialist",
@@ -91029,7 +91052,7 @@
    "website": "allcloud.io",
    "src": "nyc",
    "page": "https://allcloud.io/careers/",
-   "crawledAt": 1795939623085
+   "crawledAt": 1796029934887
   },
   {
    "title": "Senior Finance Applications Administrator",
@@ -91043,7 +91066,7 @@
    "website": "allcloud.io",
    "src": "nyc",
    "page": "https://allcloud.io/careers/",
-   "crawledAt": 1795939623085
+   "crawledAt": 1796029934887
   },
   {
    "title": "PS -AWS Solutions Architect",
@@ -91057,7 +91080,7 @@
    "website": "allcloud.io",
    "src": "nyc",
    "page": "https://allcloud.io/careers/",
-   "crawledAt": 1795939623085
+   "crawledAt": 1796029934887
   },
   {
    "title": "Sales - AWS Account Executive - IL",
@@ -91071,7 +91094,7 @@
    "website": "allcloud.io",
    "src": "nyc",
    "page": "https://allcloud.io/careers/",
-   "crawledAt": 1795939623085
+   "crawledAt": 1796029934887
   },
   {
    "title": "Sales - Services Account Executive",
@@ -91085,7 +91108,7 @@
    "website": "allcloud.io",
    "src": "nyc",
    "page": "https://allcloud.io/careers/",
-   "crawledAt": 1795939623085
+   "crawledAt": 1796029934887
   },
   {
    "title": "Aire Serv Service Manager",
@@ -91113,7 +91136,7 @@
    "website": "allworthfinancial.com",
    "src": "nyc",
    "page": "https://allworthfinancial.com/why-people-work-with-us",
-   "crawledAt": 1795939630063
+   "crawledAt": 1796029945473
   },
   {
    "title": "Senior Wealth Planner",
@@ -91127,7 +91150,7 @@
    "website": "allworthfinancial.com",
    "src": "nyc",
    "page": "https://allworthfinancial.com/why-people-work-with-us",
-   "crawledAt": 1795939630063
+   "crawledAt": 1796029945473
   },
   {
    "title": "Financial Planning Intern",
@@ -91141,7 +91164,7 @@
    "website": "allworthfinancial.com",
    "src": "nyc",
    "page": "https://allworthfinancial.com/why-people-work-with-us",
-   "crawledAt": 1795939630063
+   "crawledAt": 1796029945473
   },
   {
    "title": "Branch Office Administrator",
@@ -91155,7 +91178,7 @@
    "website": "allworthfinancial.com",
    "src": "nyc",
    "page": "https://allworthfinancial.com/why-people-work-with-us",
-   "crawledAt": 1795939630063
+   "crawledAt": 1796029945473
   },
   {
    "title": "Service Administrator",
@@ -91169,7 +91192,7 @@
    "website": "allworthfinancial.com",
    "src": "nyc",
    "page": "https://allworthfinancial.com/why-people-work-with-us",
-   "crawledAt": 1795939630063
+   "crawledAt": 1796029945473
   },
   {
    "title": "Performance Marketing Manager",
@@ -91183,7 +91206,7 @@
    "website": "allworthfinancial.com",
    "src": "nyc",
    "page": "https://allworthfinancial.com/why-people-work-with-us",
-   "crawledAt": 1795939630063
+   "crawledAt": 1796029945473
   },
   {
    "title": "Regional Practice Growth Consultant",
@@ -91197,7 +91220,7 @@
    "website": "allworthfinancial.com",
    "src": "nyc",
    "page": "https://allworthfinancial.com/why-people-work-with-us",
-   "crawledAt": 1795939630063
+   "crawledAt": 1796029945473
   },
   {
    "title": "Future Client Specialist",
@@ -91211,7 +91234,7 @@
    "website": "allworthfinancial.com",
    "src": "nyc",
    "page": "https://allworthfinancial.com/why-people-work-with-us",
-   "crawledAt": 1795939630063
+   "crawledAt": 1796029945473
   },
   {
    "title": "Technical Business Analyst",
@@ -91225,7 +91248,7 @@
    "website": "allworthfinancial.com",
    "src": "nyc",
    "page": "https://allworthfinancial.com/why-people-work-with-us",
-   "crawledAt": 1795939630063
+   "crawledAt": 1796029945473
   },
   {
    "title": "Equity Trader and Research Analyst",
@@ -91239,7 +91262,7 @@
    "website": "allworthfinancial.com",
    "src": "nyc",
    "page": "https://allworthfinancial.com/why-people-work-with-us",
-   "crawledAt": 1795939630063
+   "crawledAt": 1796029945473
   },
   {
    "title": "Tax Client Service Representative",
@@ -91253,7 +91276,7 @@
    "website": "allworthfinancial.com",
    "src": "nyc",
    "page": "https://allworthfinancial.com/why-people-work-with-us",
-   "crawledAt": 1795939630063
+   "crawledAt": 1796029945473
   },
   {
    "title": "Tax Manager",
@@ -91267,7 +91290,7 @@
    "website": "allworthfinancial.com",
    "src": "nyc",
    "page": "https://allworthfinancial.com/why-people-work-with-us",
-   "crawledAt": 1795939630063
+   "crawledAt": 1796029945473
   },
   {
    "title": "Software Engineer",
@@ -91351,7 +91374,7 @@
    "website": "amenityanalytics.com",
    "src": "nyc",
    "page": "https://symphony.com/company/careers/",
-   "crawledAt": 1795939631621
+   "crawledAt": 1796029944829
   },
   {
    "title": "Professional Services Specialist",
@@ -91365,7 +91388,7 @@
    "website": "amenityanalytics.com",
    "src": "nyc",
    "page": "https://symphony.com/company/careers/",
-   "crawledAt": 1795939631621
+   "crawledAt": 1796029944829
   },
   {
    "title": "Client Communications and Operations Specialist",
@@ -91379,7 +91402,7 @@
    "website": "amenityanalytics.com",
    "src": "nyc",
    "page": "https://symphony.com/company/careers/",
-   "crawledAt": 1795939631621
+   "crawledAt": 1796029944829
   },
   {
    "title": "Associate Director, Business Development",
@@ -91393,7 +91416,7 @@
    "website": "amenityanalytics.com",
    "src": "nyc",
    "page": "https://symphony.com/company/careers/",
-   "crawledAt": 1795939631621
+   "crawledAt": 1796029944829
   },
   {
    "title": "Account Manager",
@@ -91407,7 +91430,7 @@
    "website": "amenityanalytics.com",
    "src": "nyc",
    "page": "https://symphony.com/company/careers/",
-   "crawledAt": 1795939631621
+   "crawledAt": 1796029944829
   },
   {
    "title": "Business Development Senior Specialist",
@@ -91421,7 +91444,7 @@
    "website": "amenityanalytics.com",
    "src": "nyc",
    "page": "https://symphony.com/company/careers/",
-   "crawledAt": 1795939631621
+   "crawledAt": 1796029944829
   },
   {
    "title": "AI Engineer",
@@ -91487,7 +91510,7 @@
    "website": "anyword.com",
    "src": "nyc",
    "page": "https://www.anyword.com/careers",
-   "crawledAt": 1795939639593
+   "crawledAt": 1796029955403
   },
   {
    "title": "Digital Advertising Analyst",
@@ -91501,7 +91524,7 @@
    "website": "anyword.com",
    "src": "nyc",
    "page": "https://www.anyword.com/careers",
-   "crawledAt": 1795939639593
+   "crawledAt": 1796029955403
   },
   {
    "title": "Senior Manager, Growth Marketing",
@@ -91515,7 +91538,7 @@
    "website": "anyword.com",
    "src": "nyc",
    "page": "https://www.anyword.com/careers",
-   "crawledAt": 1795939639593
+   "crawledAt": 1796029955403
   },
   {
    "title": "Demand Gen Manager",
@@ -91529,7 +91552,7 @@
    "website": "anyword.com",
    "src": "nyc",
    "page": "https://www.anyword.com/careers",
-   "crawledAt": 1795939639593
+   "crawledAt": 1796029955403
   },
   {
    "title": "Parva Bhayani, Network Engineer, Chicago, Illinois",
@@ -91543,7 +91566,7 @@
    "website": "anuvu.com",
    "src": "nyc",
    "page": "https://www.anuvu.com/our-company/careers",
-   "crawledAt": 1795939635474
+   "crawledAt": 1796029950228
   },
   {
    "title": "BUSINESS DEVELOPMENT MANAGER - CHINA",
@@ -91557,7 +91580,7 @@
    "website": "anzu.io",
    "src": "nyc",
    "page": "https://www.anzu.io/careers",
-   "crawledAt": 1795939642082
+   "crawledAt": 1796029958341
   },
   {
    "title": "TECHNICAL SPECIALIST",
@@ -91571,7 +91594,7 @@
    "website": "anzu.io",
    "src": "nyc",
    "page": "https://www.anzu.io/careers",
-   "crawledAt": 1795939642082
+   "crawledAt": 1796029958341
   },
   {
    "title": "JUNIOR TECHNICAL SPECIALIST",
@@ -91585,7 +91608,7 @@
    "website": "anzu.io",
    "src": "nyc",
    "page": "https://www.anzu.io/careers",
-   "crawledAt": 1795939642082
+   "crawledAt": 1796029958341
   },
   {
    "title": "AD OPERATIONS MANAGER",
@@ -91599,7 +91622,7 @@
    "website": "anzu.io",
    "src": "nyc",
    "page": "https://www.anzu.io/careers",
-   "crawledAt": 1795939642082
+   "crawledAt": 1796029958341
   },
   {
    "title": "JUNIOR AD OPERATIONS MANAGER",
@@ -91613,7 +91636,7 @@
    "website": "anzu.io",
    "src": "nyc",
    "page": "https://www.anzu.io/careers",
-   "crawledAt": 1795939642082
+   "crawledAt": 1796029958341
   },
   {
    "title": "SENIOR PROGRAMMATIC BUSINESS DEVELOPMENT MANAGER",
@@ -91627,7 +91650,7 @@
    "website": "anzu.io",
    "src": "nyc",
    "page": "https://www.anzu.io/careers",
-   "crawledAt": 1795939642082
+   "crawledAt": 1796029958341
   },
   {
    "title": "Creative Director",
@@ -91711,7 +91734,7 @@
    "website": "applova.io",
    "src": "nyc",
    "page": "https://applova.io/careers/",
-   "crawledAt": 1795939644195
+   "crawledAt": 1796029960761
   },
   {
    "title": "Business Analyst",
@@ -91725,7 +91748,7 @@
    "website": "applova.io",
    "src": "nyc",
    "page": "https://applova.io/careers/",
-   "crawledAt": 1795939644195
+   "crawledAt": 1796029960761
   },
   {
    "title": "Customer Success/Customer Support Engineer",
@@ -91739,7 +91762,7 @@
    "website": "applova.io",
    "src": "nyc",
    "page": "https://applova.io/careers/",
-   "crawledAt": 1795939644195
+   "crawledAt": 1796029960761
   },
   {
    "title": "Technical Lead",
@@ -91753,7 +91776,7 @@
    "website": "applova.io",
    "src": "nyc",
    "page": "https://applova.io/careers/",
-   "crawledAt": 1795939644195
+   "crawledAt": 1796029960761
   },
   {
    "title": "Project Manager",
@@ -91767,7 +91790,7 @@
    "website": "appliedlabs.io",
    "src": "nyc",
    "page": "https://www.appliedlabs.io/careers",
-   "crawledAt": 1795939646087
+   "crawledAt": 1796029962904
   },
   {
    "title": "Middle Shopify Developer",
@@ -91781,7 +91804,7 @@
    "website": "appliedlabs.io",
    "src": "nyc",
    "page": "https://www.appliedlabs.io/careers",
-   "crawledAt": 1795939646087
+   "crawledAt": 1796029962904
   },
   {
    "title": "Senior Full-Stack Developer (React/TypeScript)",
@@ -91795,7 +91818,7 @@
    "website": "appliedlabs.io",
    "src": "nyc",
    "page": "https://www.appliedlabs.io/careers",
-   "crawledAt": 1795939646087
+   "crawledAt": 1796029962904
   },
   {
    "title": "Shopify Developer - Frontend & UI Specialist (Mid-Sr)",
@@ -91809,7 +91832,7 @@
    "website": "appliedlabs.io",
    "src": "nyc",
    "page": "https://www.appliedlabs.io/careers",
-   "crawledAt": 1795939646087
+   "crawledAt": 1796029962904
   },
   {
    "title": "Sr Client Account Manager",
@@ -91823,7 +91846,7 @@
    "website": "amsive.com",
    "src": "nyc",
    "page": "https://www.amsive.com/careers/",
-   "crawledAt": 1795939649485
+   "crawledAt": 1796029968633
   },
   {
    "title": "Art Director",
@@ -91837,7 +91860,7 @@
    "website": "amsive.com",
    "src": "nyc",
    "page": "https://www.amsive.com/careers/",
-   "crawledAt": 1795939649485
+   "crawledAt": 1796029968633
   },
   {
    "title": "Associate Director, Social & Influencer Strategy",
@@ -91851,7 +91874,7 @@
    "website": "amsive.com",
    "src": "nyc",
    "page": "https://www.amsive.com/careers/",
-   "crawledAt": 1795939649485
+   "crawledAt": 1796029968633
   },
   {
    "title": "Client Account Manager",
@@ -91865,7 +91888,7 @@
    "website": "amsive.com",
    "src": "nyc",
    "page": "https://www.amsive.com/careers/",
-   "crawledAt": 1795939649485
+   "crawledAt": 1796029968633
   },
   {
    "title": "Client Account Director",
@@ -91879,7 +91902,7 @@
    "website": "amsive.com",
    "src": "nyc",
    "page": "https://www.amsive.com/careers/",
-   "crawledAt": 1795939649485
+   "crawledAt": 1796029968633
   },
   {
    "title": "Client Account Manager, Insurance",
@@ -91893,7 +91916,7 @@
    "website": "amsive.com",
    "src": "nyc",
    "page": "https://www.amsive.com/careers/",
-   "crawledAt": 1795939649485
+   "crawledAt": 1796029968633
   },
   {
    "title": "Client Account Director, Healthcare Accounts",
@@ -91907,7 +91930,7 @@
    "website": "amsive.com",
    "src": "nyc",
    "page": "https://www.amsive.com/careers/",
-   "crawledAt": 1795939649485
+   "crawledAt": 1796029968633
   },
   {
    "title": "SEO Strategist",
@@ -91921,7 +91944,7 @@
    "website": "amsive.com",
    "src": "nyc",
    "page": "https://www.amsive.com/careers/",
-   "crawledAt": 1795939649485
+   "crawledAt": 1796029968633
   },
   {
    "title": "Sr SEO Specialist",
@@ -91935,7 +91958,7 @@
    "website": "amsive.com",
    "src": "nyc",
    "page": "https://www.amsive.com/careers/",
-   "crawledAt": 1795939649485
+   "crawledAt": 1796029968633
   },
   {
    "title": "Senior Manager, Digital Media",
@@ -91949,7 +91972,7 @@
    "website": "amsive.com",
    "src": "nyc",
    "page": "https://www.amsive.com/careers/",
-   "crawledAt": 1795939649485
+   "crawledAt": 1796029968633
   },
   {
    "title": "Social & Influencer Intern",
@@ -91963,7 +91986,7 @@
    "website": "amsive.com",
    "src": "nyc",
    "page": "https://www.amsive.com/careers/",
-   "crawledAt": 1795939649485
+   "crawledAt": 1796029968633
   },
   {
    "title": "Plant Manager – Print & Mail Manufacturing",
@@ -91977,7 +92000,7 @@
    "website": "amsive.com",
    "src": "nyc",
    "page": "https://www.amsive.com/careers/",
-   "crawledAt": 1795939649485
+   "crawledAt": 1796029968633
   },
   {
    "title": "Senior Email Production Specialist",
@@ -91991,7 +92014,7 @@
    "website": "amsive.com",
    "src": "nyc",
    "page": "https://www.amsive.com/careers/",
-   "crawledAt": 1795939649485
+   "crawledAt": 1796029968633
   },
   {
    "title": "Plant Finance & Cost Accounting Manager",
@@ -92019,7 +92042,7 @@
    "website": "apploi.com",
    "src": "nyc",
    "page": "https://apploi.com/careers/",
-   "crawledAt": 1795939654552
+   "crawledAt": 1796029972690
   },
   {
    "title": "Graphic Designer",
@@ -92033,7 +92056,7 @@
    "website": "appinventiv.com",
    "src": "nyc",
    "page": "https://appinventiv.com/career/",
-   "crawledAt": 1795939653699
+   "crawledAt": 1796029973770
   },
   {
    "title": "AL/ML Engineer",
@@ -92047,7 +92070,7 @@
    "website": "appinventiv.com",
    "src": "nyc",
    "page": "https://appinventiv.com/career/",
-   "crawledAt": 1795939653699
+   "crawledAt": 1796029973770
   },
   {
    "title": "Outbound Sales Lead",
@@ -92061,7 +92084,7 @@
    "website": "appinventiv.com",
    "src": "nyc",
    "page": "https://appinventiv.com/career/",
-   "crawledAt": 1795939653699
+   "crawledAt": 1796029973770
   },
   {
    "title": "Social Media Executive",
@@ -92075,7 +92098,7 @@
    "website": "appinventiv.com",
    "src": "nyc",
    "page": "https://appinventiv.com/career/",
-   "crawledAt": 1795939653699
+   "crawledAt": 1796029973770
   },
   {
    "title": "On-Site Project / Product Manager",
@@ -92089,7 +92112,7 @@
    "website": "appinventiv.com",
    "src": "nyc",
    "page": "https://appinventiv.com/career/",
-   "crawledAt": 1795939653699
+   "crawledAt": 1796029973770
   },
   {
    "title": "Senior Content Writer",
@@ -92103,7 +92126,7 @@
    "website": "appinventiv.com",
    "src": "nyc",
    "page": "https://appinventiv.com/career/",
-   "crawledAt": 1795939653699
+   "crawledAt": 1796029973770
   },
   {
    "title": "Careers",
@@ -92201,7 +92224,7 @@
    "website": "artisantalent.com",
    "src": "nyc",
    "page": "https://artisantalent.com/jobs/houston/",
-   "crawledAt": 1795939659877
+   "crawledAt": 1796029979217
   },
   {
    "title": "Product Designer",
@@ -92215,7 +92238,7 @@
    "website": "artisantalent.com",
    "src": "nyc",
    "page": "https://artisantalent.com/jobs/houston/",
-   "crawledAt": 1795939659877
+   "crawledAt": 1796029979217
   },
   {
    "title": "Digital Designer, Social",
@@ -92229,7 +92252,7 @@
    "website": "artisantalent.com",
    "src": "nyc",
    "page": "https://artisantalent.com/jobs/houston/",
-   "crawledAt": 1795939659877
+   "crawledAt": 1796029979217
   },
   {
    "title": "Production Designer",
@@ -92243,7 +92266,7 @@
    "website": "artisantalent.com",
    "src": "nyc",
    "page": "https://artisantalent.com/jobs/houston/",
-   "crawledAt": 1795939659877
+   "crawledAt": 1796029979217
   },
   {
    "title": "Event & Experiential Visual Designer",
@@ -92257,7 +92280,7 @@
    "website": "artisantalent.com",
    "src": "nyc",
    "page": "https://artisantalent.com/jobs/houston/",
-   "crawledAt": 1795939659877
+   "crawledAt": 1796029979217
   },
   {
    "title": "Motion Designer",
@@ -92271,7 +92294,7 @@
    "website": "artisantalent.com",
    "src": "nyc",
    "page": "https://artisantalent.com/jobs/houston/",
-   "crawledAt": 1795939659877
+   "crawledAt": 1796029979217
   },
   {
    "title": "Product Marketing Manager, Home Services",
@@ -92285,7 +92308,7 @@
    "website": "artisantalent.com",
    "src": "nyc",
    "page": "https://artisantalent.com/jobs/houston/",
-   "crawledAt": 1795939659877
+   "crawledAt": 1796029979217
   },
   {
    "title": "Senior Presentation Designer (Executive & Events)",
@@ -92299,7 +92322,7 @@
    "website": "artisantalent.com",
    "src": "nyc",
    "page": "https://artisantalent.com/jobs/houston/",
-   "crawledAt": 1795939659877
+   "crawledAt": 1796029979217
   },
   {
    "title": "Senior Art Director (Agency)",
@@ -92313,7 +92336,7 @@
    "website": "artisantalent.com",
    "src": "nyc",
    "page": "https://artisantalent.com/jobs/houston/",
-   "crawledAt": 1795939659877
+   "crawledAt": 1796029979217
   },
   {
    "title": "Senior Project Manager",
@@ -92327,7 +92350,7 @@
    "website": "artisantalent.com",
    "src": "nyc",
    "page": "https://artisantalent.com/jobs/houston/",
-   "crawledAt": 1795939659877
+   "crawledAt": 1796029979217
   },
   {
    "title": "Marketing Designer",
@@ -92341,7 +92364,7 @@
    "website": "artisantalent.com",
    "src": "nyc",
    "page": "https://artisantalent.com/jobs/houston/",
-   "crawledAt": 1795939659877
+   "crawledAt": 1796029979217
   },
   {
    "title": "Construction Services Administrator",
@@ -92387,7 +92410,7 @@
    "website": "ampcontrolgroup.com",
    "src": "nyc",
    "page": "https://ampcontrolgroup.com/work-with-us/supporting-our-community",
-   "crawledAt": 1795939664576
+   "crawledAt": 1796029983804
   },
   {
    "title": "HVFS Estimator / Planner",
@@ -92401,7 +92424,7 @@
    "website": "ampcontrolgroup.com",
    "src": "nyc",
    "page": "https://ampcontrolgroup.com/work-with-us/supporting-our-community",
-   "crawledAt": 1795939664576
+   "crawledAt": 1796029983804
   },
   {
    "title": "Electrical Project Coordinator",
@@ -92415,7 +92438,7 @@
    "website": "ampcontrolgroup.com",
    "src": "nyc",
    "page": "https://ampcontrolgroup.com/work-with-us/supporting-our-community",
-   "crawledAt": 1795939664576
+   "crawledAt": 1796029983804
   },
   {
    "title": "People Administrator",
@@ -92429,7 +92452,7 @@
    "website": "ampcontrolgroup.com",
    "src": "nyc",
    "page": "https://ampcontrolgroup.com/work-with-us/supporting-our-community",
-   "crawledAt": 1795939664576
+   "crawledAt": 1796029983804
   },
   {
    "title": "Communications Specialist",
@@ -92443,7 +92466,7 @@
    "website": "ampcontrolgroup.com",
    "src": "nyc",
    "page": "https://ampcontrolgroup.com/work-with-us/supporting-our-community",
-   "crawledAt": 1795939664576
+   "crawledAt": 1796029983804
   },
   {
    "title": "Apprentice & Trainee Coordinator",
@@ -92457,7 +92480,7 @@
    "website": "ampcontrolgroup.com",
    "src": "nyc",
    "page": "https://ampcontrolgroup.com/work-with-us/supporting-our-community",
-   "crawledAt": 1795939664576
+   "crawledAt": 1796029983804
   },
   {
    "title": "Dayforce Functional Analyst",
@@ -92471,7 +92494,7 @@
    "website": "ampcontrolgroup.com",
    "src": "nyc",
    "page": "https://ampcontrolgroup.com/work-with-us/supporting-our-community",
-   "crawledAt": 1795939664576
+   "crawledAt": 1796029983804
   },
   {
    "title": "Test Manager",
@@ -92485,7 +92508,7 @@
    "website": "ampcontrolgroup.com",
    "src": "nyc",
    "page": "https://ampcontrolgroup.com/work-with-us/supporting-our-community",
-   "crawledAt": 1795939664576
+   "crawledAt": 1796029983804
   },
   {
    "title": "Payroll Officer",
@@ -92499,7 +92522,7 @@
    "website": "ampcontrolgroup.com",
    "src": "nyc",
    "page": "https://ampcontrolgroup.com/work-with-us/supporting-our-community",
-   "crawledAt": 1795939664576
+   "crawledAt": 1796029983804
   },
   {
    "title": "PMO Lead",
@@ -92513,7 +92536,7 @@
    "website": "ampcontrolgroup.com",
    "src": "nyc",
    "page": "https://ampcontrolgroup.com/work-with-us/supporting-our-community",
-   "crawledAt": 1795939664576
+   "crawledAt": 1796029983804
   },
   {
    "title": "Supply Chain Business Analyst",
@@ -92527,7 +92550,7 @@
    "website": "ampcontrolgroup.com",
    "src": "nyc",
    "page": "https://ampcontrolgroup.com/work-with-us/supporting-our-community",
-   "crawledAt": 1795939664576
+   "crawledAt": 1796029983804
   },
   {
    "title": "Strategy Lead",
@@ -92541,7 +92564,7 @@
    "website": "ampcontrolgroup.com",
    "src": "nyc",
    "page": "https://ampcontrolgroup.com/work-with-us/supporting-our-community",
-   "crawledAt": 1795939664576
+   "crawledAt": 1796029983804
   },
   {
    "title": "M&A Manager",
@@ -92555,7 +92578,7 @@
    "website": "ampcontrolgroup.com",
    "src": "nyc",
    "page": "https://ampcontrolgroup.com/work-with-us/supporting-our-community",
-   "crawledAt": 1795939664576
+   "crawledAt": 1796029983804
   },
   {
    "title": "Procurement Specialist",
@@ -92569,7 +92592,7 @@
    "website": "ampcontrolgroup.com",
    "src": "nyc",
    "page": "https://ampcontrolgroup.com/work-with-us/supporting-our-community",
-   "crawledAt": 1795939664576
+   "crawledAt": 1796029983804
   },
   {
    "title": "Inventory & Materials Planning Lead",
@@ -92583,7 +92606,7 @@
    "website": "ampcontrolgroup.com",
    "src": "nyc",
    "page": "https://ampcontrolgroup.com/work-with-us/supporting-our-community",
-   "crawledAt": 1795939664576
+   "crawledAt": 1796029983804
   },
   {
    "title": "Supply Chain Master Data Officer",
@@ -92597,7 +92620,7 @@
    "website": "ampcontrolgroup.com",
    "src": "nyc",
    "page": "https://ampcontrolgroup.com/work-with-us/supporting-our-community",
-   "crawledAt": 1795939664576
+   "crawledAt": 1796029983804
   },
   {
    "title": "Item & Vendor Master Data Officer",
@@ -92611,7 +92634,7 @@
    "website": "ampcontrolgroup.com",
    "src": "nyc",
    "page": "https://ampcontrolgroup.com/work-with-us/supporting-our-community",
-   "crawledAt": 1795939664576
+   "crawledAt": 1796029983804
   },
   {
    "title": "Project Manager",
@@ -92625,7 +92648,7 @@
    "website": "ampcontrolgroup.com",
    "src": "nyc",
    "page": "https://ampcontrolgroup.com/work-with-us/supporting-our-community",
-   "crawledAt": 1795939664576
+   "crawledAt": 1796029983804
   },
   {
    "title": "Junior Project Manager",
@@ -92639,7 +92662,7 @@
    "website": "ampcontrolgroup.com",
    "src": "nyc",
    "page": "https://ampcontrolgroup.com/work-with-us/supporting-our-community",
-   "crawledAt": 1795939664576
+   "crawledAt": 1796029983804
   },
   {
    "title": "Technology Integration Engineer",
@@ -92653,7 +92676,7 @@
    "website": "ampcontrolgroup.com",
    "src": "nyc",
    "page": "https://ampcontrolgroup.com/work-with-us/supporting-our-community",
-   "crawledAt": 1795939664576
+   "crawledAt": 1796029983804
   },
   {
    "title": "Electrical Engineer",
@@ -92667,7 +92690,7 @@
    "website": "ampcontrolgroup.com",
    "src": "nyc",
    "page": "https://ampcontrolgroup.com/work-with-us/supporting-our-community",
-   "crawledAt": 1795939664576
+   "crawledAt": 1796029983804
   },
   {
    "title": "Senior Electrical Engineer",
@@ -92681,7 +92704,7 @@
    "website": "ampcontrolgroup.com",
    "src": "nyc",
    "page": "https://ampcontrolgroup.com/work-with-us/supporting-our-community",
-   "crawledAt": 1795939664576
+   "crawledAt": 1796029983804
   },
   {
    "title": "Mechanical Engineer",
@@ -92695,7 +92718,7 @@
    "website": "ampcontrolgroup.com",
    "src": "nyc",
    "page": "https://ampcontrolgroup.com/work-with-us/supporting-our-community",
-   "crawledAt": 1795939664576
+   "crawledAt": 1796029983804
   },
   {
    "title": "Electrical Project Engineer",
@@ -92709,7 +92732,7 @@
    "website": "ampcontrolgroup.com",
    "src": "nyc",
    "page": "https://ampcontrolgroup.com/work-with-us/supporting-our-community",
-   "crawledAt": 1795939664576
+   "crawledAt": 1796029983804
   },
   {
    "title": "Systems Engineer",
@@ -92723,7 +92746,7 @@
    "website": "ampcontrolgroup.com",
    "src": "nyc",
    "page": "https://ampcontrolgroup.com/work-with-us/supporting-our-community",
-   "crawledAt": 1795939664576
+   "crawledAt": 1796029983804
   },
   {
    "title": "Project Administrator",
@@ -92737,7 +92760,7 @@
    "website": "ampcontrolgroup.com",
    "src": "nyc",
    "page": "https://ampcontrolgroup.com/work-with-us/supporting-our-community",
-   "crawledAt": 1795939664576
+   "crawledAt": 1796029983804
   },
   {
    "title": "Administration Coordinator",
@@ -92751,7 +92774,7 @@
    "website": "ampcontrolgroup.com",
    "src": "nyc",
    "page": "https://ampcontrolgroup.com/work-with-us/supporting-our-community",
-   "crawledAt": 1795939664576
+   "crawledAt": 1796029983804
   },
   {
    "title": "Quality Coordinator",
@@ -92765,7 +92788,7 @@
    "website": "ampcontrolgroup.com",
    "src": "nyc",
    "page": "https://ampcontrolgroup.com/work-with-us/supporting-our-community",
-   "crawledAt": 1795939664576
+   "crawledAt": 1796029983804
   },
   {
    "title": "Business Development Manager",
@@ -92779,7 +92802,7 @@
    "website": "ampcontrolgroup.com",
    "src": "nyc",
    "page": "https://ampcontrolgroup.com/work-with-us/supporting-our-community",
-   "crawledAt": 1795939664576
+   "crawledAt": 1796029983804
   },
   {
    "title": "Business Development Manager – Data Centres",
@@ -92793,7 +92816,7 @@
    "website": "ampcontrolgroup.com",
    "src": "nyc",
    "page": "https://ampcontrolgroup.com/work-with-us/supporting-our-community",
-   "crawledAt": 1795939664576
+   "crawledAt": 1796029983804
   },
   {
    "title": "Gareth O’Reilly appointed as CEO & Managing Director",
@@ -92807,7 +92830,7 @@
    "website": "ampcontrolgroup.com",
    "src": "nyc",
    "page": "https://ampcontrolgroup.com/work-with-us/supporting-our-community",
-   "crawledAt": 1795939664576
+   "crawledAt": 1796029983804
   },
   {
    "title": "Senior Analyst,",
@@ -92821,7 +92844,7 @@
    "website": "aspirion.com",
    "src": "nyc",
    "page": "https://www.aspirion.com/careers/",
-   "crawledAt": 1795939665274
+   "crawledAt": 1796029985033
   },
   {
    "title": "Senior Learning Experience Developer",
@@ -92835,7 +92858,7 @@
    "website": "ana.net",
    "src": "nyc",
    "page": "https://www.ana.net/content/show/id/ana-careers",
-   "crawledAt": 1795939679705
+   "crawledAt": 1796029999844
   },
   {
    "title": "Video Editor & Production Specialist",
@@ -92849,7 +92872,7 @@
    "website": "ana.net",
    "src": "nyc",
    "page": "https://www.ana.net/content/show/id/ana-careers",
-   "crawledAt": 1795939679705
+   "crawledAt": 1796029999844
   },
   {
    "title": "D365 Developer",
@@ -92863,7 +92886,7 @@
    "website": "asentechllc.com",
    "src": "nyc",
    "page": "https://www.asentechllc.com/careers/",
-   "crawledAt": 1795939672011
+   "crawledAt": 1796029991683
   },
   {
    "title": "Software Engineer – Iterable Platform",
@@ -92877,7 +92900,7 @@
    "website": "asentechllc.com",
    "src": "nyc",
    "page": "https://www.asentechllc.com/careers/",
-   "crawledAt": 1795939672011
+   "crawledAt": 1796029991683
   },
   {
    "title": "Junior Designer",
@@ -92891,7 +92914,7 @@
    "website": "asentechllc.com",
    "src": "nyc",
    "page": "https://www.asentechllc.com/careers/",
-   "crawledAt": 1795939672011
+   "crawledAt": 1796029991683
   },
   {
    "title": "DevOps Engineer(Azure DevOps / Mobile CI/CD)",
@@ -92905,7 +92928,7 @@
    "website": "asentechllc.com",
    "src": "nyc",
    "page": "https://www.asentechllc.com/careers/",
-   "crawledAt": 1795939672011
+   "crawledAt": 1796029991683
   },
   {
    "title": "Quality Assurance Manager",
@@ -92919,7 +92942,7 @@
    "website": "asentechllc.com",
    "src": "nyc",
    "page": "https://www.asentechllc.com/careers/",
-   "crawledAt": 1795939672011
+   "crawledAt": 1796029991683
   },
   {
    "title": "Laravel PHP Developer (eCommerce & Integrations)",
@@ -92933,7 +92956,7 @@
    "website": "asentechllc.com",
    "src": "nyc",
    "page": "https://www.asentechllc.com/careers/",
-   "crawledAt": 1795939672011
+   "crawledAt": 1796029991683
   },
   {
    "title": "Software Engineer (Dot Net)",
@@ -92947,7 +92970,7 @@
    "website": "asentechllc.com",
    "src": "nyc",
    "page": "https://www.asentechllc.com/careers/",
-   "crawledAt": 1795939672011
+   "crawledAt": 1796029991683
   },
   {
    "title": "Network Engineer",
@@ -92961,7 +92984,7 @@
    "website": "asentechllc.com",
    "src": "nyc",
    "page": "https://www.asentechllc.com/careers/",
-   "crawledAt": 1795939672011
+   "crawledAt": 1796029991683
   },
   {
    "title": "Visual Designer – Brand & Storytelling",
@@ -92975,7 +92998,7 @@
    "website": "atoms.com",
    "src": "nyc",
    "page": "https://join.collabs.shopify.com/community/apply/f_kC_iXSSQ0",
-   "crawledAt": 1795939682564
+   "crawledAt": 1796030002644
   },
   {
    "title": "Visual Designer (Email + Ads) — Contract",
@@ -92989,7 +93012,7 @@
    "website": "atoms.com",
    "src": "nyc",
    "page": "https://join.collabs.shopify.com/community/apply/f_kC_iXSSQ0",
-   "crawledAt": 1795939682564
+   "crawledAt": 1796030002644
   },
   {
    "title": "Sales Director",
@@ -93003,7 +93026,7 @@
    "website": "audiencex.com",
    "src": "nyc",
    "page": "https://audiencex.com/careers/",
-   "crawledAt": 1795939695057
+   "crawledAt": 1796030015352
   },
   {
    "title": "Platform Consultant",
@@ -93101,7 +93124,7 @@
    "website": "barrelny.com",
    "src": "nyc",
    "page": "https://www.barrelny.com/careers",
-   "crawledAt": 1795939686714
+   "crawledAt": 1796030006989
   },
   {
    "title": "Design Intern",
@@ -93115,7 +93138,7 @@
    "website": "barrelny.com",
    "src": "nyc",
    "page": "https://www.barrelny.com/careers",
-   "crawledAt": 1795939686714
+   "crawledAt": 1796030006989
   },
   {
    "title": "Technical Architect / Tech Lead",
@@ -93129,7 +93152,7 @@
    "website": "barrelny.com",
    "src": "nyc",
    "page": "https://www.barrelny.com/careers",
-   "crawledAt": 1795939686714
+   "crawledAt": 1796030006989
   },
   {
    "title": "Account Manager",
@@ -93143,7 +93166,7 @@
    "website": "barrelny.com",
    "src": "nyc",
    "page": "https://www.barrelny.com/careers",
-   "crawledAt": 1795939686714
+   "crawledAt": 1796030006989
   },
   {
    "title": "Freelance Senior Digital Designer (Shopify & E-commerce)",
@@ -93157,7 +93180,7 @@
    "website": "barrelny.com",
    "src": "nyc",
    "page": "https://www.barrelny.com/careers",
-   "crawledAt": 1795939686714
+   "crawledAt": 1796030006989
   },
   {
    "title": "Digital Project Manager",
@@ -93171,7 +93194,7 @@
    "website": "barrelny.com",
    "src": "nyc",
    "page": "https://www.barrelny.com/careers",
-   "crawledAt": 1795939686714
+   "crawledAt": 1796030006989
   },
   {
    "title": "QA / Data Entry Specialist",
@@ -93185,7 +93208,7 @@
    "website": "barrelny.com",
    "src": "nyc",
    "page": "https://www.barrelny.com/careers",
-   "crawledAt": 1795939686714
+   "crawledAt": 1796030006989
   },
   {
    "title": "AI Engineer / Shopify Developer",
@@ -93199,7 +93222,7 @@
    "website": "barrelny.com",
    "src": "nyc",
    "page": "https://www.barrelny.com/careers",
-   "crawledAt": 1795939686714
+   "crawledAt": 1796030006989
   },
   {
    "title": "Senior Project Manager",
@@ -93213,7 +93236,7 @@
    "website": "barrelny.com",
    "src": "nyc",
    "page": "https://www.barrelny.com/careers",
-   "crawledAt": 1795939686714
+   "crawledAt": 1796030006989
   },
   {
    "title": "Senior or Executive",
@@ -93227,7 +93250,7 @@
    "website": "barrelny.com",
    "src": "nyc",
    "page": "https://www.barrelny.com/careers",
-   "crawledAt": 1795939686714
+   "crawledAt": 1796030006989
   },
   {
    "title": "DevOps Engineer",
@@ -93519,7 +93542,7 @@
    "website": "biocatch.com",
    "src": "nyc",
    "page": "https://www.biocatch.com/careers/candidate-privacy-notice",
-   "crawledAt": 1795939695906
+   "crawledAt": 1796030019166
   },
   {
    "title": "Rule Manager",
@@ -93533,7 +93556,7 @@
    "website": "biocatch.com",
    "src": "nyc",
    "page": "https://www.biocatch.com/careers/candidate-privacy-notice",
-   "crawledAt": 1795939695906
+   "crawledAt": 1796030019166
   },
   {
    "title": "Associate Software Engineer",
@@ -93617,7 +93640,7 @@
    "website": "autismcarepartners.com",
    "src": "nyc",
    "page": "https://autismcarepartners.com/careers/",
-   "crawledAt": 1795939706327
+   "crawledAt": 1796030024808
   },
   {
    "title": "Analyst Programs",
@@ -93631,7 +93654,7 @@
    "website": "getbento.com",
    "src": "nyc",
    "page": "https://careers.fiserv.com/us/en",
-   "crawledAt": 1795939703082
+   "crawledAt": 1796030027297
   },
   {
    "title": "Senior DevOps Engineer - European Client Projects",
@@ -93645,7 +93668,7 @@
    "website": "wearebluecode.com",
    "src": "nyc",
    "page": "https://wearebluecode.com/",
-   "crawledAt": 1795939709986
+   "crawledAt": 1796030033344
   },
   {
    "title": "Account Executive",
@@ -93659,7 +93682,7 @@
    "website": "bizzabo.com",
    "src": "nyc",
    "page": "https://www.bizzabo.com/careers",
-   "crawledAt": 1795939715686
+   "crawledAt": 1796030035671
   },
   {
    "title": "Customer Success Manager",
@@ -93673,7 +93696,7 @@
    "website": "bizzabo.com",
    "src": "nyc",
    "page": "https://www.bizzabo.com/careers",
-   "crawledAt": 1795939715686
+   "crawledAt": 1796030035671
   },
   {
    "title": "Product Marketing Lead",
@@ -93687,7 +93710,7 @@
    "website": "bizzabo.com",
    "src": "nyc",
    "page": "https://www.bizzabo.com/careers",
-   "crawledAt": 1795939715686
+   "crawledAt": 1796030035671
   },
   {
    "title": "Strategic FP&A Manager",
@@ -93701,7 +93724,7 @@
    "website": "bizzabo.com",
    "src": "nyc",
    "page": "https://www.bizzabo.com/careers",
-   "crawledAt": 1795939715686
+   "crawledAt": 1796030035671
   },
   {
    "title": "Chief Financial Officer",
@@ -93732,7 +93755,7 @@
    "website": "bluestate.co",
    "src": "nyc",
    "page": "https://www.bluestate.co/careers/",
-   "crawledAt": 1795939715298
+   "crawledAt": 1796030039236
   },
   {
    "title": "Contract Project Manager (Evergreen)",
@@ -93746,7 +93769,7 @@
    "website": "bluestate.co",
    "src": "nyc",
    "page": "https://www.bluestate.co/careers/",
-   "crawledAt": 1795939715298
+   "crawledAt": 1796030039236
   },
   {
    "title": "Project Manager (Evergreen)",
@@ -93760,7 +93783,7 @@
    "website": "bluestate.co",
    "src": "nyc",
    "page": "https://www.bluestate.co/careers/",
-   "crawledAt": 1795939715298
+   "crawledAt": 1796030039236
   },
   {
    "title": "Program Manager (Digital, Websites) - Evergreen",
@@ -93774,7 +93797,7 @@
    "website": "bluestate.co",
    "src": "nyc",
    "page": "https://www.bluestate.co/careers/",
-   "crawledAt": 1795939715298
+   "crawledAt": 1796030039236
   },
   {
    "title": "Contract Program Manager (Digital, Websites) - Evergreen",
@@ -93788,7 +93811,7 @@
    "website": "bluestate.co",
    "src": "nyc",
    "page": "https://www.bluestate.co/careers/",
-   "crawledAt": 1795939715298
+   "crawledAt": 1796030039236
   },
   {
    "title": "Account Manager",
@@ -93802,7 +93825,7 @@
    "website": "bluestate.co",
    "src": "nyc",
    "page": "https://www.bluestate.co/careers/",
-   "crawledAt": 1795939715298
+   "crawledAt": 1796030039236
   },
   {
    "title": "Contract UX Designer (Evergreen)",
@@ -93816,7 +93839,7 @@
    "website": "bluestate.co",
    "src": "nyc",
    "page": "https://www.bluestate.co/careers/",
-   "crawledAt": 1795939715298
+   "crawledAt": 1796030039236
   },
   {
    "title": "Contract Media Planner (Evergreen)",
@@ -93830,7 +93853,7 @@
    "website": "bluestate.co",
    "src": "nyc",
    "page": "https://www.bluestate.co/careers/",
-   "crawledAt": 1795939715298
+   "crawledAt": 1796030039236
   },
   {
    "title": "Media Strategist, Buying",
@@ -93844,7 +93867,7 @@
    "website": "bluestate.co",
    "src": "nyc",
    "page": "https://www.bluestate.co/careers/",
-   "crawledAt": 1795939715298
+   "crawledAt": 1796030039236
   },
   {
    "title": "Senior Media Strategist",
@@ -93858,7 +93881,7 @@
    "website": "bluestate.co",
    "src": "nyc",
    "page": "https://www.bluestate.co/careers/",
-   "crawledAt": 1795939715298
+   "crawledAt": 1796030039236
   },
   {
    "title": "Contract Associate Director, Media Buying",
@@ -93872,7 +93895,7 @@
    "website": "bluestate.co",
    "src": "nyc",
    "page": "https://www.bluestate.co/careers/",
-   "crawledAt": 1795939715298
+   "crawledAt": 1796030039236
   },
   {
    "title": "Media Associate",
@@ -93886,7 +93909,7 @@
    "website": "bluestate.co",
    "src": "nyc",
    "page": "https://www.bluestate.co/careers/",
-   "crawledAt": 1795939715298
+   "crawledAt": 1796030039236
   },
   {
    "title": "Contract Product Manager (Evergreen)",
@@ -93900,7 +93923,7 @@
    "website": "bluestate.co",
    "src": "nyc",
    "page": "https://www.bluestate.co/careers/",
-   "crawledAt": 1795939715298
+   "crawledAt": 1796030039236
   },
   {
    "title": "Product Manager (Evergreen)",
@@ -93914,7 +93937,7 @@
    "website": "bluestate.co",
    "src": "nyc",
    "page": "https://www.bluestate.co/careers/",
-   "crawledAt": 1795939715298
+   "crawledAt": 1796030039236
   },
   {
    "title": "Contract Senior Analyst (Evergreen)",
@@ -93928,7 +93951,7 @@
    "website": "bluestate.co",
    "src": "nyc",
    "page": "https://www.bluestate.co/careers/",
-   "crawledAt": 1795939715298
+   "crawledAt": 1796030039236
   },
   {
    "title": "Marketing Manager (9-Month Maternity Leave Cover)",
@@ -95241,7 +95264,7 @@
    "website": "bioscriptgroup.com",
    "src": "nyc",
    "page": "https://bioscriptgroup.com/careers/",
-   "crawledAt": 1795939726577
+   "crawledAt": 1796030060717
   },
   {
    "title": "Medical Writer",
@@ -95255,7 +95278,7 @@
    "website": "bioscriptgroup.com",
    "src": "nyc",
    "page": "https://bioscriptgroup.com/careers/",
-   "crawledAt": 1795939726577
+   "crawledAt": 1796030060717
   },
   {
    "title": "Account Executive",
@@ -95269,7 +95292,7 @@
    "website": "bioscriptgroup.com",
    "src": "nyc",
    "page": "https://bioscriptgroup.com/careers/",
-   "crawledAt": 1795939726577
+   "crawledAt": 1796030060717
   },
   {
    "title": "Projects Manager",
@@ -95283,7 +95306,7 @@
    "website": "bluedotinsights.com",
    "src": "nyc",
    "page": "https://bluedotinsights.zohorecruit.com/jobs/Careers",
-   "crawledAt": 1795939718624
+   "crawledAt": 1796030047509
   },
   {
    "title": "Snr. Consumer Insights Analyst",
@@ -95297,7 +95320,7 @@
    "website": "bluedotinsights.com",
    "src": "nyc",
    "page": "https://bluedotinsights.zohorecruit.com/jobs/Careers",
-   "crawledAt": 1795939718624
+   "crawledAt": 1796030047509
   },
   {
    "title": "Consumer Insights Analyst",
@@ -95311,7 +95334,7 @@
    "website": "bluedotinsights.com",
    "src": "nyc",
    "page": "https://bluedotinsights.zohorecruit.com/jobs/Careers",
-   "crawledAt": 1795939718624
+   "crawledAt": 1796030047509
   },
   {
    "title": "Community Success Coordinator",
@@ -95325,7 +95348,7 @@
    "website": "bluedotinsights.com",
    "src": "nyc",
    "page": "https://bluedotinsights.zohorecruit.com/jobs/Careers",
-   "crawledAt": 1795939718624
+   "crawledAt": 1796030047509
   },
   {
    "title": "Research & Consumer Insights Manager",
@@ -95339,7 +95362,7 @@
    "website": "bluedotinsights.com",
    "src": "nyc",
    "page": "https://bluedotinsights.zohorecruit.com/jobs/Careers",
-   "crawledAt": 1795939718624
+   "crawledAt": 1796030047509
   },
   {
    "title": "Research Technology (ResTech) Product Manager",
@@ -95353,7 +95376,7 @@
    "website": "bluedotinsights.com",
    "src": "nyc",
    "page": "https://bluedotinsights.zohorecruit.com/jobs/Careers",
-   "crawledAt": 1795939718624
+   "crawledAt": 1796030047509
   },
   {
    "title": "Data Analyst",
@@ -95367,7 +95390,7 @@
    "website": "bluedotinsights.com",
    "src": "nyc",
    "page": "https://bluedotinsights.zohorecruit.com/jobs/Careers",
-   "crawledAt": 1795939718624
+   "crawledAt": 1796030047509
   },
   {
    "title": "Data Scientist",
@@ -95381,7 +95404,7 @@
    "website": "bluedotinsights.com",
    "src": "nyc",
    "page": "https://bluedotinsights.zohorecruit.com/jobs/Careers",
-   "crawledAt": 1795939718624
+   "crawledAt": 1796030047509
   },
   {
    "title": "Data Engineer",
@@ -95395,7 +95418,7 @@
    "website": "bluedotinsights.com",
    "src": "nyc",
    "page": "https://bluedotinsights.zohorecruit.com/jobs/Careers",
-   "crawledAt": 1795939718624
+   "crawledAt": 1796030047509
   },
   {
    "title": "Senior AI Engineer",
@@ -95409,7 +95432,7 @@
    "website": "bondsports.co",
    "src": "nyc",
    "page": "https://facilities.bondsports.co/careers",
-   "crawledAt": 1795939726756
+   "crawledAt": 1796030056182
   },
   {
    "title": "Senior Backend Engineer, Core Platform",
@@ -95423,7 +95446,7 @@
    "website": "bondsports.co",
    "src": "nyc",
    "page": "https://facilities.bondsports.co/careers",
-   "crawledAt": 1795939726756
+   "crawledAt": 1796030056182
   },
   {
    "title": "Delivery Manager",
@@ -95437,7 +95460,7 @@
    "website": "bradford-space.com",
    "src": "nyc",
    "page": "https://www.bradford-space.com/careers",
-   "crawledAt": 1795939738839
+   "crawledAt": 1796030069514
   },
   {
    "title": "Design & Production Engineer",
@@ -95451,7 +95474,7 @@
    "website": "bradford-space.com",
    "src": "nyc",
    "page": "https://www.bradford-space.com/careers",
-   "crawledAt": 1795939738839
+   "crawledAt": 1796030069514
   },
   {
    "title": "Product Assurance Engineer",
@@ -95465,7 +95488,7 @@
    "website": "bradford-space.com",
    "src": "nyc",
    "page": "https://www.bradford-space.com/careers",
-   "crawledAt": 1795939738839
+   "crawledAt": 1796030069514
   },
   {
    "title": "Test Engineer",
@@ -95479,7 +95502,7 @@
    "website": "bradford-space.com",
    "src": "nyc",
    "page": "https://www.bradford-space.com/careers",
-   "crawledAt": 1795939738839
+   "crawledAt": 1796030069514
   },
   {
    "title": "Program Manager",
@@ -95493,7 +95516,7 @@
    "website": "bradford-space.com",
    "src": "nyc",
    "page": "https://www.bradford-space.com/careers",
-   "crawledAt": 1795939738839
+   "crawledAt": 1796030069514
   },
   {
    "title": "System Engineer",
@@ -95507,7 +95530,7 @@
    "website": "bradford-space.com",
    "src": "nyc",
    "page": "https://www.bradford-space.com/careers",
-   "crawledAt": 1795939738839
+   "crawledAt": 1796030069514
   },
   {
    "title": "Senior System Engineer",
@@ -95521,7 +95544,7 @@
    "website": "bradford-space.com",
    "src": "nyc",
    "page": "https://www.bradford-space.com/careers",
-   "crawledAt": 1795939738839
+   "crawledAt": 1796030069514
   },
   {
    "title": "Propulsion Engineer",
@@ -95535,7 +95558,7 @@
    "website": "bradford-space.com",
    "src": "nyc",
    "page": "https://www.bradford-space.com/careers",
-   "crawledAt": 1795939738839
+   "crawledAt": 1796030069514
   },
   {
    "title": "Chief Technology Officer",
@@ -95549,7 +95572,7 @@
    "website": "braincheck.com",
    "src": "nyc",
    "page": "https://braincheck.com/about/careers/",
-   "crawledAt": 1795939731788
+   "crawledAt": 1796030066186
   },
   {
    "title": "People Operations & Events Manager",
@@ -95563,7 +95586,7 @@
    "website": "braincheck.com",
    "src": "nyc",
    "page": "https://braincheck.com/about/careers/",
-   "crawledAt": 1795939731788
+   "crawledAt": 1796030066186
   },
   {
    "title": "Customer Success Representative",
@@ -95577,7 +95600,7 @@
    "website": "braincheck.com",
    "src": "nyc",
    "page": "https://braincheck.com/about/careers/",
-   "crawledAt": 1795939731788
+   "crawledAt": 1796030066186
   },
   {
    "title": "Senior SEO Strategist",
@@ -95712,7 +95735,7 @@
    "website": "boweryfarming.com",
    "src": "nyc",
    "page": "https://boweryfarming.com/farm-careers/",
-   "crawledAt": 1795939740457
+   "crawledAt": 1796030076810
   },
   {
    "title": "Corporate Counsel",
@@ -95726,7 +95749,7 @@
    "website": "boweryfarming.com",
    "src": "nyc",
    "page": "https://boweryfarming.com/farm-careers/",
-   "crawledAt": 1795939740457
+   "crawledAt": 1796030076810
   },
   {
    "title": "Production Associate (Modern Farmer)",
@@ -95740,7 +95763,7 @@
    "website": "boweryfarming.com",
    "src": "nyc",
    "page": "https://boweryfarming.com/farm-careers/",
-   "crawledAt": 1795939740457
+   "crawledAt": 1796030076810
   },
   {
    "title": "R&D Experiment Coordinator",
@@ -95754,7 +95777,7 @@
    "website": "boweryfarming.com",
    "src": "nyc",
    "page": "https://boweryfarming.com/farm-careers/",
-   "crawledAt": 1795939740457
+   "crawledAt": 1796030076810
   },
   {
    "title": "R&D Specialist (Strawberries)",
@@ -95768,7 +95791,7 @@
    "website": "boweryfarming.com",
    "src": "nyc",
    "page": "https://boweryfarming.com/farm-careers/",
-   "crawledAt": 1795939740457
+   "crawledAt": 1796030076810
   },
   {
    "title": "R&D Team Lead",
@@ -95782,7 +95805,7 @@
    "website": "boweryfarming.com",
    "src": "nyc",
    "page": "https://boweryfarming.com/farm-careers/",
-   "crawledAt": 1795939740457
+   "crawledAt": 1796030076810
   },
   {
    "title": "Sales Analytics Manager",
@@ -95796,7 +95819,7 @@
    "website": "boweryfarming.com",
    "src": "nyc",
    "page": "https://boweryfarming.com/farm-careers/",
-   "crawledAt": 1795939740457
+   "crawledAt": 1796030076810
   },
   {
    "title": "Sanitation Associate (Night Shift)",
@@ -95810,7 +95833,7 @@
    "website": "boweryfarming.com",
    "src": "nyc",
    "page": "https://boweryfarming.com/farm-careers/",
-   "crawledAt": 1795939740457
+   "crawledAt": 1796030076810
   },
   {
    "title": "Senior Electrical Engineer",
@@ -95824,7 +95847,7 @@
    "website": "boweryfarming.com",
    "src": "nyc",
    "page": "https://boweryfarming.com/farm-careers/",
-   "crawledAt": 1795939740457
+   "crawledAt": 1796030076810
   },
   {
    "title": "Senior Software Engineer",
@@ -95838,7 +95861,7 @@
    "website": "boweryfarming.com",
    "src": "nyc",
    "page": "https://boweryfarming.com/farm-careers/",
-   "crawledAt": 1795939740457
+   "crawledAt": 1796030076810
   },
   {
    "title": "Senior Technical Program Manager",
@@ -95852,7 +95875,7 @@
    "website": "boweryfarming.com",
    "src": "nyc",
    "page": "https://boweryfarming.com/farm-careers/",
-   "crawledAt": 1795939740457
+   "crawledAt": 1796030076810
   },
   {
    "title": "Shipping & Receiving Associate (Night Shift)",
@@ -95866,7 +95889,7 @@
    "website": "boweryfarming.com",
    "src": "nyc",
    "page": "https://boweryfarming.com/farm-careers/",
-   "crawledAt": 1795939740457
+   "crawledAt": 1796030076810
   },
   {
    "title": "Warehouse Associate (Modern Farmer)",
@@ -95880,7 +95903,7 @@
    "website": "boweryfarming.com",
    "src": "nyc",
    "page": "https://boweryfarming.com/farm-careers/",
-   "crawledAt": 1795939740457
+   "crawledAt": 1796030076810
   },
   {
    "title": "Newton Kalengamaliro, Senior Ag Scientist",
@@ -95894,7 +95917,7 @@
    "website": "boweryfarming.com",
    "src": "nyc",
    "page": "https://boweryfarming.com/farm-careers/",
-   "crawledAt": 1795939740457
+   "crawledAt": 1796030076810
   },
   {
    "title": "Associate Editor",
@@ -96098,7 +96121,7 @@
    "website": "breadboard.com",
    "src": "nyc",
    "page": "https://www.breadboard.com/careers",
-   "crawledAt": 1795939746276
+   "crawledAt": 1796030077068
   },
   {
    "title": "Qualification Requirements for a Product Manager",
@@ -96112,7 +96135,7 @@
    "website": "brainstation.io",
    "src": "nyc",
    "page": "https://brainstation.io/career-guides/how-to-become-a-product-manager",
-   "crawledAt": 1795939748278
+   "crawledAt": 1796030083923
   },
   {
    "title": "Project Manager",
@@ -96126,7 +96149,7 @@
    "website": "brainstation.io",
    "src": "nyc",
    "page": "https://brainstation.io/career-guides/how-to-become-a-product-manager",
-   "crawledAt": 1795939748278
+   "crawledAt": 1796030083923
   },
   {
    "title": "Product Manager",
@@ -96140,11 +96163,11 @@
    "website": "brainstation.io",
    "src": "nyc",
    "page": "https://brainstation.io/career-guides/how-to-become-a-product-manager",
-   "crawledAt": 1795939748278
+   "crawledAt": 1796030083923
   },
   {
    "title": "Business Development Manager",
-   "url": "https://www.brandmuscle.com/careers/#business-development-manager",
+   "url": "https://www.brandmuscle.com/careers#business-development-manager",
    "datePosted": null,
    "locations": [],
    "employmentType": null,
@@ -96154,7 +96177,7 @@
    "website": "brandmuscle.com",
    "src": "nyc",
    "page": "https://www.brandmuscle.com/careers",
-   "crawledAt": 1795939754640
+   "crawledAt": 1796030082105
   },
   {
    "title": "Senior Designer",
@@ -96168,7 +96191,7 @@
    "website": "brandpie.com",
    "src": "nyc",
    "page": "https://brandpie.com/about/careers/",
-   "crawledAt": 1795939759386
+   "crawledAt": 1796030095019
   },
   {
    "title": "Junior Operations Associate",
@@ -96182,7 +96205,7 @@
    "website": "bubblegoods.com",
    "src": "nyc",
    "page": "https://bubblegoods.com/pages/careers",
-   "crawledAt": 1795939763071
+   "crawledAt": 1796030092930
   },
   {
    "title": "Design Engineer, Ecommerce",
@@ -96196,7 +96219,7 @@
    "website": "bubblegoods.com",
    "src": "nyc",
    "page": "https://bubblegoods.com/pages/careers",
-   "crawledAt": 1795939763071
+   "crawledAt": 1796030092930
   },
   {
    "title": "Staff / Principal Full Stack AI Engineer",
@@ -96210,7 +96233,7 @@
    "website": "brighthire.com",
    "src": "nyc",
    "page": "https://brighthire.com/solutions/faster-hiring/",
-   "crawledAt": 1795939770623
+   "crawledAt": 1796030106437
   },
   {
    "title": "Senior/Staff Full Stack AI Engineer",
@@ -96224,7 +96247,7 @@
    "website": "brighthire.com",
    "src": "nyc",
    "page": "https://brighthire.com/solutions/faster-hiring/",
-   "crawledAt": 1795939770623
+   "crawledAt": 1796030106437
   },
   {
    "title": "Staff/Principal Product Manager",
@@ -96238,7 +96261,7 @@
    "website": "brighthire.com",
    "src": "nyc",
    "page": "https://brighthire.com/solutions/faster-hiring/",
-   "crawledAt": 1795939770623
+   "crawledAt": 1796030106437
   },
   {
    "title": "Sales Development Representative",
@@ -96252,7 +96275,7 @@
    "website": "brighthire.com",
    "src": "nyc",
    "page": "https://brighthire.com/solutions/faster-hiring/",
-   "crawledAt": 1795939770623
+   "crawledAt": 1796030106437
   },
   {
    "title": "Corporate & Special Events Specialist",
@@ -96266,7 +96289,7 @@
    "website": "broadwaycares.org",
    "src": "nyc",
    "page": "https://broadwaycares.org/careers/",
-   "crawledAt": 1795939779223
+   "crawledAt": 1796030111132
   },
   {
    "title": "Individual Giving Officer",
@@ -96280,7 +96303,7 @@
    "website": "broadwaycares.org",
    "src": "nyc",
    "page": "https://broadwaycares.org/careers/",
-   "crawledAt": 1795939779223
+   "crawledAt": 1796030111132
   },
   {
    "title": "Junior Planner",
@@ -96406,7 +96429,7 @@
    "website": "burstdgtl.com",
    "src": "nyc",
    "page": "https://burstdgtl.com/career/",
-   "crawledAt": 1795939780603
+   "crawledAt": 1796030121109
   },
   {
    "title": "Digital Marketing Executive",
@@ -96420,7 +96443,7 @@
    "website": "burstdgtl.com",
    "src": "nyc",
    "page": "https://burstdgtl.com/career/",
-   "crawledAt": 1795939780603
+   "crawledAt": 1796030121109
   },
   {
    "title": "SEO Executive",
@@ -96434,7 +96457,7 @@
    "website": "burstdgtl.com",
    "src": "nyc",
    "page": "https://burstdgtl.com/career/",
-   "crawledAt": 1795939780603
+   "crawledAt": 1796030121109
   },
   {
    "title": "Sign up as a Creator or Talent Manager",
@@ -96448,7 +96471,7 @@
    "website": "captiv8.io",
    "src": "nyc",
    "page": "https://captiv8.io/",
-   "crawledAt": 1795939782734
+   "crawledAt": 1796030117204
   },
   {
    "title": "I am a Talent Manager",
@@ -96462,7 +96485,7 @@
    "website": "captiv8.io",
    "src": "nyc",
    "page": "https://captiv8.io/",
-   "crawledAt": 1795939782734
+   "crawledAt": 1796030117204
   },
   {
    "title": "CENTER MEDICAL DIRECTOR",
@@ -96560,7 +96583,7 @@
    "website": "casper.com",
    "src": "nyc",
    "page": "https://casper.com/pages/jobs",
-   "crawledAt": 1795939802241
+   "crawledAt": 1796030140178
   },
   {
    "title": "Marketing Partner Manager (Germany)",
@@ -96630,7 +96653,7 @@
    "website": "cellectar.com",
    "src": "nyc",
    "page": "https://www.cellectar.com/careers",
-   "crawledAt": 1795939787426
+   "crawledAt": 1796030126609
   },
   {
    "title": "Environmental Health & Safety Manager",
@@ -96922,7 +96945,7 @@
    "website": "chargeafter.com",
    "src": "nyc",
    "page": "https://chargeafter.com/careers/",
-   "crawledAt": 1795939792639
+   "crawledAt": 1796030132532
   },
   {
    "title": "Enterprise Sales Director, Home Improvement",
@@ -96936,7 +96959,7 @@
    "website": "chargeafter.com",
    "src": "nyc",
    "page": "https://chargeafter.com/careers/",
-   "crawledAt": 1795939792639
+   "crawledAt": 1796030132532
   },
   {
    "title": "Enterprise Sales Director, Retail",
@@ -96950,7 +96973,7 @@
    "website": "chargeafter.com",
    "src": "nyc",
    "page": "https://chargeafter.com/careers/",
-   "crawledAt": 1795939792639
+   "crawledAt": 1796030132532
   },
   {
    "title": "Enterprise Solution Architect",
@@ -96964,7 +96987,7 @@
    "website": "chargeafter.com",
    "src": "nyc",
    "page": "https://chargeafter.com/careers/",
-   "crawledAt": 1795939792639
+   "crawledAt": 1796030132532
   },
   {
    "title": "Program Manager",
@@ -96978,7 +97001,7 @@
    "website": "chargeafter.com",
    "src": "nyc",
    "page": "https://chargeafter.com/careers/",
-   "crawledAt": 1795939792639
+   "crawledAt": 1796030132532
   },
   {
    "title": "Technical Project Manager",
@@ -96992,7 +97015,7 @@
    "website": "chargeafter.com",
    "src": "nyc",
    "page": "https://chargeafter.com/careers/",
-   "crawledAt": 1795939792639
+   "crawledAt": 1796030132532
   },
   {
    "title": "Client Service Officer",
@@ -97006,7 +97029,7 @@
    "website": "chiltontrustcompany.com",
    "src": "nyc",
    "page": "https://chiltontrustcompany.com/about-us/culture-careers/",
-   "crawledAt": 1795939808795
+   "crawledAt": 1796030146906
   },
   {
    "title": "Interim-President, General Counsel & Chief Compliance Officer",
@@ -97020,7 +97043,7 @@
    "website": "chiltontrustcompany.com",
    "src": "nyc",
    "page": "https://chiltontrustcompany.com/about-us/culture-careers/",
-   "crawledAt": 1795939808795
+   "crawledAt": 1796030146906
   },
   {
    "title": "Hire AI Developer",
@@ -97034,7 +97057,7 @@
    "website": "clariontech.com",
    "src": "nyc",
    "page": "https://www.clariontech.com/careers",
-   "crawledAt": 1795939820564
+   "crawledAt": 1796030158840
   },
   {
    "title": "Hire Power BI Developer",
@@ -97048,7 +97071,7 @@
    "website": "clariontech.com",
    "src": "nyc",
    "page": "https://www.clariontech.com/careers",
-   "crawledAt": 1795939820564
+   "crawledAt": 1796030158840
   },
   {
    "title": "Hire Tableau Developer",
@@ -97062,7 +97085,7 @@
    "website": "clariontech.com",
    "src": "nyc",
    "page": "https://www.clariontech.com/careers",
-   "crawledAt": 1795939820564
+   "crawledAt": 1796030158840
   },
   {
    "title": "Hire Azure Developer",
@@ -97076,7 +97099,7 @@
    "website": "clariontech.com",
    "src": "nyc",
    "page": "https://www.clariontech.com/careers",
-   "crawledAt": 1795939820564
+   "crawledAt": 1796030158840
   },
   {
    "title": "Hire Full Stack Developer",
@@ -97090,7 +97113,7 @@
    "website": "clariontech.com",
    "src": "nyc",
    "page": "https://www.clariontech.com/careers",
-   "crawledAt": 1795939820564
+   "crawledAt": 1796030158840
   },
   {
    "title": "Hire Backend Developer",
@@ -97104,7 +97127,7 @@
    "website": "clariontech.com",
    "src": "nyc",
    "page": "https://www.clariontech.com/careers",
-   "crawledAt": 1795939820564
+   "crawledAt": 1796030158840
   },
   {
    "title": "Hire PHP Developer",
@@ -97118,7 +97141,7 @@
    "website": "clariontech.com",
    "src": "nyc",
    "page": "https://www.clariontech.com/careers",
-   "crawledAt": 1795939820564
+   "crawledAt": 1796030158840
   },
   {
    "title": "Hire Python Developer",
@@ -97132,7 +97155,7 @@
    "website": "clariontech.com",
    "src": "nyc",
    "page": "https://www.clariontech.com/careers",
-   "crawledAt": 1795939820564
+   "crawledAt": 1796030158840
   },
   {
    "title": "Hire Java Developer",
@@ -97146,7 +97169,7 @@
    "website": "clariontech.com",
    "src": "nyc",
    "page": "https://www.clariontech.com/careers",
-   "crawledAt": 1795939820564
+   "crawledAt": 1796030158840
   },
   {
    "title": "Hire NodeJS Developer",
@@ -97160,7 +97183,7 @@
    "website": "clariontech.com",
    "src": "nyc",
    "page": "https://www.clariontech.com/careers",
-   "crawledAt": 1795939820564
+   "crawledAt": 1796030158840
   },
   {
    "title": "Hire Laravel Developer",
@@ -97174,7 +97197,7 @@
    "website": "clariontech.com",
    "src": "nyc",
    "page": "https://www.clariontech.com/careers",
-   "crawledAt": 1795939820564
+   "crawledAt": 1796030158840
   },
   {
    "title": "Hire Frontend Developer",
@@ -97188,7 +97211,7 @@
    "website": "clariontech.com",
    "src": "nyc",
    "page": "https://www.clariontech.com/careers",
-   "crawledAt": 1795939820564
+   "crawledAt": 1796030158840
   },
   {
    "title": "Hire Angular Developer",
@@ -97202,7 +97225,7 @@
    "website": "clariontech.com",
    "src": "nyc",
    "page": "https://www.clariontech.com/careers",
-   "crawledAt": 1795939820564
+   "crawledAt": 1796030158840
   },
   {
    "title": "Hire ReactJS Developer",
@@ -97216,7 +97239,7 @@
    "website": "clariontech.com",
    "src": "nyc",
    "page": "https://www.clariontech.com/careers",
-   "crawledAt": 1795939820564
+   "crawledAt": 1796030158840
   },
   {
    "title": "Hire VueJS Developer",
@@ -97230,7 +97253,7 @@
    "website": "clariontech.com",
    "src": "nyc",
    "page": "https://www.clariontech.com/careers",
-   "crawledAt": 1795939820564
+   "crawledAt": 1796030158840
   },
   {
    "title": "Hire Mobile App Developer",
@@ -97244,7 +97267,7 @@
    "website": "clariontech.com",
    "src": "nyc",
    "page": "https://www.clariontech.com/careers",
-   "crawledAt": 1795939820564
+   "crawledAt": 1796030158840
   },
   {
    "title": "Hire iOS Developer",
@@ -97258,7 +97281,7 @@
    "website": "clariontech.com",
    "src": "nyc",
    "page": "https://www.clariontech.com/careers",
-   "crawledAt": 1795939820564
+   "crawledAt": 1796030158840
   },
   {
    "title": "Hire Android Developer",
@@ -97272,7 +97295,7 @@
    "website": "clariontech.com",
    "src": "nyc",
    "page": "https://www.clariontech.com/careers",
-   "crawledAt": 1795939820564
+   "crawledAt": 1796030158840
   },
   {
    "title": "Hire React Native Developer",
@@ -97286,7 +97309,7 @@
    "website": "clariontech.com",
    "src": "nyc",
    "page": "https://www.clariontech.com/careers",
-   "crawledAt": 1795939820564
+   "crawledAt": 1796030158840
   },
   {
    "title": "Hire Flutter Developer",
@@ -97300,7 +97323,7 @@
    "website": "clariontech.com",
    "src": "nyc",
    "page": "https://www.clariontech.com/careers",
-   "crawledAt": 1795939820564
+   "crawledAt": 1796030158840
   },
   {
    "title": "Hire Xamarin Developer",
@@ -97314,7 +97337,7 @@
    "website": "clariontech.com",
    "src": "nyc",
    "page": "https://www.clariontech.com/careers",
-   "crawledAt": 1795939820564
+   "crawledAt": 1796030158840
   },
   {
    "title": "Hire CMS Developer",
@@ -97328,7 +97351,7 @@
    "website": "clariontech.com",
    "src": "nyc",
    "page": "https://www.clariontech.com/careers",
-   "crawledAt": 1795939820564
+   "crawledAt": 1796030158840
   },
   {
    "title": "Hire WordPress Developer",
@@ -97342,7 +97365,7 @@
    "website": "clariontech.com",
    "src": "nyc",
    "page": "https://www.clariontech.com/careers",
-   "crawledAt": 1795939820564
+   "crawledAt": 1796030158840
   },
   {
    "title": "Hire Joomla Developer",
@@ -97356,7 +97379,7 @@
    "website": "clariontech.com",
    "src": "nyc",
    "page": "https://www.clariontech.com/careers",
-   "crawledAt": 1795939820564
+   "crawledAt": 1796030158840
   },
   {
    "title": "Hire Drupal Developer",
@@ -97370,7 +97393,7 @@
    "website": "clariontech.com",
    "src": "nyc",
    "page": "https://www.clariontech.com/careers",
-   "crawledAt": 1795939820564
+   "crawledAt": 1796030158840
   },
   {
    "title": "Hire eCommerce Developer",
@@ -97384,7 +97407,7 @@
    "website": "clariontech.com",
    "src": "nyc",
    "page": "https://www.clariontech.com/careers",
-   "crawledAt": 1795939820564
+   "crawledAt": 1796030158840
   },
   {
    "title": "Hire nopCommerce Developer",
@@ -97398,7 +97421,7 @@
    "website": "clariontech.com",
    "src": "nyc",
    "page": "https://www.clariontech.com/careers",
-   "crawledAt": 1795939820564
+   "crawledAt": 1796030158840
   },
   {
    "title": "Hire Shopify Developer",
@@ -97412,7 +97435,7 @@
    "website": "clariontech.com",
    "src": "nyc",
    "page": "https://www.clariontech.com/careers",
-   "crawledAt": 1795939820564
+   "crawledAt": 1796030158840
   },
   {
    "title": "QA Engineer",
@@ -97426,7 +97449,7 @@
    "website": "clariontech.com",
    "src": "nyc",
    "page": "https://www.clariontech.com/careers",
-   "crawledAt": 1795939820564
+   "crawledAt": 1796030158840
   },
   {
    "title": "Software Engineer - L2",
@@ -97440,7 +97463,7 @@
    "website": "clariontech.com",
    "src": "nyc",
    "page": "https://www.clariontech.com/careers",
-   "crawledAt": 1795939820564
+   "crawledAt": 1796030158840
   },
   {
    "title": "Potential Team Lead (.Net)",
@@ -97454,7 +97477,7 @@
    "website": "clariontech.com",
    "src": "nyc",
    "page": "https://www.clariontech.com/careers",
-   "crawledAt": 1795939820564
+   "crawledAt": 1796030158840
   },
   {
    "title": "Enablement Lead",
@@ -97510,7 +97533,7 @@
    "website": "classlink.com",
    "src": "nyc",
    "page": "https://www.classlink.com/company/careers",
-   "crawledAt": 1795939814686
+   "crawledAt": 1796030153703
   },
   {
    "title": "Partner Solutions Engineer",
@@ -97524,7 +97547,7 @@
    "website": "classlink.com",
    "src": "nyc",
    "page": "https://www.classlink.com/company/careers",
-   "crawledAt": 1795939814686
+   "crawledAt": 1796030153703
   },
   {
    "title": "UX Designer",
@@ -97538,7 +97561,7 @@
    "website": "citrusbits.com",
    "src": "nyc",
    "page": "https://citrusbits.com/career/",
-   "crawledAt": 1795939818368
+   "crawledAt": 1796030158141
   },
   {
    "title": "Project Manager",
@@ -97552,7 +97575,7 @@
    "website": "citrusbits.com",
    "src": "nyc",
    "page": "https://citrusbits.com/career/",
-   "crawledAt": 1795939818368
+   "crawledAt": 1796030158141
   },
   {
    "title": "Solution Architect",
@@ -97566,7 +97589,7 @@
    "website": "ciglobaltech.com",
    "src": "nyc",
    "page": "https://ciglobaltech.com/careers/",
-   "crawledAt": 1795939824265
+   "crawledAt": 1796030164768
   },
   {
    "title": "Release Engineer",
@@ -97580,7 +97603,7 @@
    "website": "ciglobaltech.com",
    "src": "nyc",
    "page": "https://ciglobaltech.com/careers/",
-   "crawledAt": 1795939824265
+   "crawledAt": 1796030164768
   },
   {
    "title": "Project Manager",
@@ -97594,7 +97617,7 @@
    "website": "ciglobaltech.com",
    "src": "nyc",
    "page": "https://ciglobaltech.com/careers/",
-   "crawledAt": 1795939824265
+   "crawledAt": 1796030164768
   },
   {
    "title": "Technical Architect",
@@ -97608,7 +97631,7 @@
    "website": "ciglobaltech.com",
    "src": "nyc",
    "page": "https://ciglobaltech.com/careers/",
-   "crawledAt": 1795939824265
+   "crawledAt": 1796030164768
   },
   {
    "title": "Senior Systems & Infrastructure Administrator",
@@ -97622,7 +97645,7 @@
    "website": "ciglobaltech.com",
    "src": "nyc",
    "page": "https://ciglobaltech.com/careers/",
-   "crawledAt": 1795939824265
+   "crawledAt": 1796030164768
   },
   {
    "title": "Sage X3 Developer",
@@ -97636,7 +97659,7 @@
    "website": "ciglobaltech.com",
    "src": "nyc",
    "page": "https://ciglobaltech.com/careers/",
-   "crawledAt": 1795939824265
+   "crawledAt": 1796030164768
   },
   {
    "title": "Forward Deployed Engineer",
@@ -97650,7 +97673,7 @@
    "website": "cogentinfo.com",
    "src": "nyc",
    "page": "https://cogentinfo.com/careers",
-   "crawledAt": 1795939826914
+   "crawledAt": 1796030165994
   },
   {
    "title": "Python AI/ML Developer",
@@ -97664,7 +97687,7 @@
    "website": "cogentinfo.com",
    "src": "nyc",
    "page": "https://cogentinfo.com/careers",
-   "crawledAt": 1795939826914
+   "crawledAt": 1796030165994
   },
   {
    "title": "Lead AI Engineer",
@@ -97678,7 +97701,7 @@
    "website": "cogentinfo.com",
    "src": "nyc",
    "page": "https://cogentinfo.com/careers",
-   "crawledAt": 1795939826914
+   "crawledAt": 1796030165994
   },
   {
    "title": "Java Software Engineer",
@@ -97692,7 +97715,7 @@
    "website": "cogentinfo.com",
    "src": "nyc",
    "page": "https://cogentinfo.com/careers",
-   "crawledAt": 1795939826914
+   "crawledAt": 1796030165994
   },
   {
    "title": "IAM Governance Engineer",
@@ -97706,7 +97729,7 @@
    "website": "cogentinfo.com",
    "src": "nyc",
    "page": "https://cogentinfo.com/careers",
-   "crawledAt": 1795939826914
+   "crawledAt": 1796030165994
   },
   {
    "title": "SCADA Process Control Specialist",
@@ -97720,7 +97743,7 @@
    "website": "cogentinfo.com",
    "src": "nyc",
    "page": "https://cogentinfo.com/careers",
-   "crawledAt": 1795939826914
+   "crawledAt": 1796030165994
   },
   {
    "title": "Nurse Case Manager",
@@ -97734,7 +97757,7 @@
    "website": "cogentinfo.com",
    "src": "nyc",
    "page": "https://cogentinfo.com/careers",
-   "crawledAt": 1795939826914
+   "crawledAt": 1796030165994
   },
   {
    "title": "Chief Operating Officer",
@@ -97748,7 +97771,7 @@
    "website": "commonenergy.us",
    "src": "nyc",
    "page": "https://www.commonenergy.us/careers",
-   "crawledAt": 1795939831766
+   "crawledAt": 1796030174300
   },
   {
    "title": "Middle Scraping Engineer",
@@ -97762,7 +97785,7 @@
    "website": "competera.net",
    "src": "nyc",
    "page": "https://competera.ai/company/careers",
-   "crawledAt": 1795939834076
+   "crawledAt": 1796030174335
   },
   {
    "title": "Data Scientist",
@@ -97776,7 +97799,7 @@
    "website": "competera.net",
    "src": "nyc",
    "page": "https://competera.ai/company/careers",
-   "crawledAt": 1795939834076
+   "crawledAt": 1796030174335
   },
   {
    "title": "Senior Solution Architect",
@@ -97790,7 +97813,7 @@
    "website": "conduktor.io",
    "src": "nyc",
    "page": "https://www.conduktor.io/careers",
-   "crawledAt": 1795939836305
+   "crawledAt": 1796030180755
   },
   {
    "title": "Engineering Manager",
@@ -97804,7 +97827,7 @@
    "website": "conduktor.io",
    "src": "nyc",
    "page": "https://www.conduktor.io/careers",
-   "crawledAt": 1795939836305
+   "crawledAt": 1796030180755
   },
   {
    "title": "Senior Technical Support Engineer",
@@ -97818,7 +97841,7 @@
    "website": "conduktor.io",
    "src": "nyc",
    "page": "https://www.conduktor.io/careers",
-   "crawledAt": 1795939836305
+   "crawledAt": 1796030180755
   },
   {
    "title": "Career Growth",
@@ -97845,7 +97868,7 @@
    "website": "corridorplatforms.com",
    "src": "nyc",
    "page": "https://corridorplatforms.com/careers",
-   "crawledAt": 1795939836430
+   "crawledAt": 1796030176818
   },
   {
    "title": "Senior Backend Engineer",
@@ -97859,7 +97882,7 @@
    "website": "corridorplatforms.com",
    "src": "nyc",
    "page": "https://corridorplatforms.com/careers",
-   "crawledAt": 1795939836430
+   "crawledAt": 1796030176818
   },
   {
    "title": "Integration Engineer",
@@ -97873,7 +97896,7 @@
    "website": "corridorplatforms.com",
    "src": "nyc",
    "page": "https://corridorplatforms.com/careers",
-   "crawledAt": 1795939836430
+   "crawledAt": 1796030176818
   },
   {
    "title": "Creative Director",
@@ -97887,7 +97910,7 @@
    "website": "convinceandconvert.com",
    "src": "nyc",
    "page": "https://www.lt.agency/about/careers",
-   "crawledAt": 1795939846782
+   "crawledAt": 1796030187910
   },
   {
    "title": "Public Relations Strategist",
@@ -97901,7 +97924,7 @@
    "website": "convinceandconvert.com",
    "src": "nyc",
    "page": "https://www.lt.agency/about/careers",
-   "crawledAt": 1795939846782
+   "crawledAt": 1796030187910
   },
   {
    "title": "Product Director, Coresignal",
@@ -97915,7 +97938,7 @@
    "website": "coresignal.com",
    "src": "nyc",
    "page": "https://coresignal.com/ai-entry-level-hiring/",
-   "crawledAt": 1795939843640
+   "crawledAt": 1796030188651
   },
   {
    "title": "Editor",
@@ -97942,7 +97965,7 @@
    "website": "crealytics.com",
    "src": "nyc",
    "page": "https://www.crealytics.com/careers",
-   "crawledAt": 1795939856977
+   "crawledAt": 1796030216533
   },
   {
    "title": "Mohamad Basel Zahid, Senior Operations Engineer",
@@ -97956,7 +97979,7 @@
    "website": "crealytics.com",
    "src": "nyc",
    "page": "https://www.crealytics.com/careers",
-   "crawledAt": 1795939856977
+   "crawledAt": 1796030216533
   },
   {
    "title": "Anti-Fraud Engineer (Spain)",
@@ -98127,7 +98150,7 @@
    "website": "counselinginschools.org",
    "src": "nyc",
    "page": "https://www.counselinginschools.org/about/career-opportunities/",
-   "crawledAt": 1795939858523
+   "crawledAt": 1796030200820
   },
   {
    "title": "DYCD After School Assistant Program Director",
@@ -98141,7 +98164,7 @@
    "website": "counselinginschools.org",
    "src": "nyc",
    "page": "https://www.counselinginschools.org/about/career-opportunities/",
-   "crawledAt": 1795939858523
+   "crawledAt": 1796030200820
   },
   {
    "title": "DYCD After School Program Director",
@@ -98155,7 +98178,7 @@
    "website": "counselinginschools.org",
    "src": "nyc",
    "page": "https://www.counselinginschools.org/about/career-opportunities/",
-   "crawledAt": 1795939858523
+   "crawledAt": 1796030200820
   },
   {
    "title": "Substitute After School Activity Specialist - DYCD",
@@ -98169,21 +98192,7 @@
    "website": "counselinginschools.org",
    "src": "nyc",
    "page": "https://www.counselinginschools.org/about/career-opportunities/",
-   "crawledAt": 1795939858523
-  },
-  {
-   "title": "School Wholeness Coordinator",
-   "url": "https://www.counselinginschools.org/about/career-opportunities/#school-wholeness-coordinator",
-   "datePosted": null,
-   "locations": [],
-   "employmentType": null,
-   "startDate": null,
-   "via": "text",
-   "company": "Counseling In Schools",
-   "website": "counselinginschools.org",
-   "src": "nyc",
-   "page": "https://www.counselinginschools.org/about/career-opportunities/",
-   "crawledAt": 1795939858523
+   "crawledAt": 1796030200820
   },
   {
    "title": "Senior Customer Success Manager",
@@ -98435,7 +98444,7 @@
    "website": "cyberriskalliance.com",
    "src": "nyc",
    "page": "https://cyberriskalliance.com/join-a-community",
-   "crawledAt": 1795939920814
+   "crawledAt": 1796030211003
   },
   {
    "title": "Operations",
@@ -98449,7 +98458,7 @@
    "website": "contourglobal.com",
    "src": "nyc",
    "page": "https://www.contourglobal.com/",
-   "crawledAt": 1795939941704
+   "crawledAt": 1796030252650
   },
   {
    "title": "Part-Time Customer Service Teller (Montgomery)",
