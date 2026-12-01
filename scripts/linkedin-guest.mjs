@@ -19,6 +19,15 @@ export const CENTER_KEYWORDS = [
   'personalization', 'personalization manager', 'personalization analyst', 'personalization strategy', 'data activation', 'decisioning', 'next best action', 'audience strategy', 'customer data platform', 'propensity',
   'pricing analyst', 'pricing strategy', 'pricing manager', 'marketing analytics', 'marketing measurement', 'marketing mix', 'marketing technology', 'martech',
   'revenue analytics', 'commercial analytics', 'sales analytics', 'AI enablement', 'revenue operations', 'sales strategy', 'commercial strategy', 'AI go-to-market', 'GTM operations', 'go-to-market strategy', 'sales operations'];
+export const WIN_KEYWORDS = ['personalization specialist', 'personalization product manager', 'recommendations analyst', 'customer analytics',
+  'customer insights analyst', 'consumer insights analyst', 'marketing insights analyst', 'marketing data analyst', 'marketing science',
+  'marketing analyst', 'growth analytics', 'CRM analytics', 'experimentation analyst', 'analytics associate', 'pricing specialist',
+  'pricing associate', 'pricing and revenue management', 'revenue management analyst', 'monetization analyst', 'campaign analytics'];
+export const PROGRAM_KEYWORDS = ['leadership development program', 'rotational program', 'development program', 'analyst program',
+  'associate program', 'graduate program', 'early career program', 'marketing rotational program', 'analytics development program',
+  'marketing analytics intern', 'pricing intern', 'analytics intern', 'data analytics intern', 'marketing intern', 'product marketing intern',
+  'CRM intern', 'personalization intern', 'growth intern', 'business analyst intern', 'strategy intern', 'product management intern',
+  'MBA intern', 'graduate intern', 'spring 2027 intern'];
 export const BROAD_KEYWORDS = [...new Set([...CENTER_KEYWORDS, 'marketing analytics', 'marketing technology', 'marketing operations', 'marketing automation', 'CRM analyst', 'growth analyst',
   'lifecycle marketing', 'CRM marketing', 'retention marketing', 'AI product manager', 'product manager', 'associate product manager', 'product marketing manager', 'brand manager',
   'customer marketing', 'growth marketing manager', 'marketing manager',

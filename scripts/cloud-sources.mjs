@@ -4,7 +4,7 @@ import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { gzipSync, gunzipSync } from 'node:zlib';
 import { freshWindowDays, CORE_DAYS, RECENT_DAYS } from './loop-public.mjs';
-import { searchAll, KEYWORDS, BROAD_KEYWORDS, US_GEO } from './linkedin-guest.mjs';
+import { searchAll, KEYWORDS, BROAD_KEYWORDS, CENTER_KEYWORDS, WIN_KEYWORDS, PROGRAM_KEYWORDS, US_GEO } from './linkedin-guest.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = join(ROOT, 'data', 'sources');
@@ -24,15 +24,22 @@ const SOURCES = {
   remote: { everyH: 20, keepEmpty: true, fn: async () => (await import('./src-remote.mjs')).remoteBoards({ hours: 48, log }) },
   linkedin: { fn: async () => {
     const dl = Date.now() + 12 * 60e3;
+    const slice = min => Date.now() + min * 60e3;
+    const merge = (...ms) => { const m = new Map(); for (const x of ms) for (const [k, v] of x) if (!m.has(k)) m.set(k, v); return m; };
+    const lane = [...new Set([...CENTER_KEYWORDS, ...WIN_KEYWORDS])], rest = BROAD_KEYWORDS.filter(k => !lane.includes(k));
     const [nyc, us] = await Promise.all([
-      searchAll([...new Set([...KEYWORDS, ...BROAD_KEYWORDS])], { extra: tpr, delay: 900, log, deadline: dl }),
-      (async () => ({
-        us: await searchAll(BROAD_KEYWORDS, { geo: US_GEO, extra: tpr, pages: [0, 10, 20, 30, 40, 50, 60, 70], delay: 900, log, deadline: dl }),
-        'remote-us': await searchAll(BROAD_KEYWORDS, { geo: US_GEO, extra: tpr + '&f_WT=2', pages: [0, 10, 20], delay: 900, log, deadline: dl }),
-        'us-ea10': await searchAll(BROAD_KEYWORDS, { geo: US_GEO, extra: 'f_TPR=r86400&f_JT=F%2CI%2CC%2CP%2CT&f_AL=true&f_EA=true', pages: [0], delay: 1000, log, deadline: dl + 120e3 }),
-      }))(),
+      searchAll([...new Set([...CENTER_KEYWORDS, ...WIN_KEYWORDS, ...KEYWORDS, ...BROAD_KEYWORDS])], { extra: tpr, delay: 900, log, deadline: dl }),
+      (async () => {
+        const o = {};
+        const center = await searchAll(CENTER_KEYWORDS, { geo: US_GEO, extra: tpr, pages: [0, 10, 20, 30, 40, 50, 60, 70], delay: 900, log, deadline: slice(7) });
+        o.us = merge(center, await searchAll(WIN_KEYWORDS.concat(rest), { geo: US_GEO, extra: tpr, pages: [0, 10, 20], delay: 900, log, deadline: slice(7) }));
+        o['remote-us'] = await searchAll([...lane, ...rest], { geo: US_GEO, extra: tpr + '&f_WT=2', pages: [0, 10, 20], delay: 900, log, deadline: slice(7) });
+        o['us-program'] = await searchAll(PROGRAM_KEYWORDS, { geo: US_GEO, extra: 'f_TPR=r172800&f_JT=F%2CI%2CC%2CT', pages: [0, 10], delay: 900, log, deadline: slice(4) });
+        o['us-ea10'] = await searchAll(BROAD_KEYWORDS, { geo: US_GEO, extra: 'f_TPR=r86400&f_JT=F%2CI%2CC%2CP%2CT&f_AL=true&f_EA=true', pages: [0], delay: 1000, log, deadline: slice(2) });
+        return o;
+      })(),
     ]);
-    return { nyc: cards(nyc), us: cards(us.us), 'remote-us': cards(us['remote-us']), 'us-ea10': cards(us['us-ea10']) };
+    return { nyc: cards(nyc), us: cards(us.us), 'remote-us': cards(us['remote-us']), 'us-program': cards(us['us-program']), 'us-ea10': cards(us['us-ea10']) };
   }, count: v => Object.values(v).reduce((s, a) => s + a.length, 0) },
 };
 

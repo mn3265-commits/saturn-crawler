@@ -4,9 +4,13 @@ const US_STATE_NAME = /\b(alabama|alaska|arizona|arkansas|california|colorado|co
 const US_WORD = /\b(united states|u\.s\.a?\.?|usa|us)\b|\bnationwide\b/i;
 const US_CITY = /\b(?:new york|\bnyc\b|manhattan|brooklyn|jersey city|hoboken|stamford|san francisco|bay area|silicon valley|oakland|san jose|palo alto|mountain view|menlo park|sunnyvale|los angeles|santa monica|seattle|bellevue|redmond|boston|cambridge, ma|chicago|philadelphia|pittsburgh|washington,? d\.?c|\bdc\b|arlington|bethesda|reston|mclean|tysons|baltimore|atlanta|austin|dallas|fort worth|houston|san antonio|miami|tampa|orlando|charlotte|raleigh|durham|nashville|denver|boulder|phoenix|scottsdale|salt lake|las vegas|portland|minneapolis|detroit|columbus|cleveland|cincinnati|indianapolis|st\.? louis|kansas city|milwaukee|san diego|irvine|sacramento|wilmington|richmond|newark|princeton|hartford|greenwich|providence|new orleans|madison|omaha|buffalo|rochester|albany|plano|irving|greater \w+ area)\b/i;
 export const FOREIGN_MARK = /\((?:m\/w\/d|m\/f\/d|w\/m\/d|d\/f\/m|h\/f|f\/h|m\/v|m\/f|f\/m)\)|praktikum|werkstudent|working student|stagiaire|alternance|chef de projet|vollzeit|teilzeit|deutschland|\bgmbh\b/i;
+const DASH_ST = /\s+-\s+(AL|AK|AZ|AR|CA|CO|CT|DE|FL|GA|HI|ID|IL|IN|IA|KS|KY|LA|ME|MD|MA|MI|MN|MS|MO|MT|NE|NV|NH|NJ|NM|NY|NC|ND|OH|OK|OR|PA|RI|SC|SD|TN|TX|UT|VT|VA|WA|WV|WI|WY|DC)\s*$/;
+const US_AREA = /^[A-Za-z .'\u00F1-]+ (?:Metropolitan )?Area$/;
 export function isUSLocation(loc) {
-  const l = String(loc || '').trim();
+  const l = String(loc || '').trim().replace(DASH_ST, ', $1');
   if (!l) return false;
+  if (!NON_US.test(l) && (US_AREA.test(l) || /^(?:NY|NJ)\b\s*[- ]\s*\w/.test(l))) return true;
+  if (!NON_US.test(l) && ((l.match(new RegExp(US_STATE_ABBR.source, 'g')) || []).length >= 2 || /\b(?:usa|united states(?: of america)?)\s*$/i.test(l))) return true;
   const parts = l.split(',').map(x => x.trim()).filter(Boolean);
   if (parts.length >= 4 && /\d/.test(parts[parts.length - 1]) && /^[A-Z]{2}$/.test(parts[parts.length - 2])) parts.pop();
   if (parts.length >= 3 && /^[A-Z]{2}$/.test(parts[parts.length - 1]) && !/^US$/.test(parts[parts.length - 1])) return false;
