@@ -35,4 +35,18 @@ jobs:
         timeout-minutes: 45
       - name: upload
         if: always()
-        run: ls -la data/sources && rm -f data/sources/sweep.json.gz && gh release upload sources data/sources/*.json.gz --clobber   # 2026-11-09: never re-upload the sweep asset it downloaded (sweep.yml owns it; this clobbered fresh sweeps with stale ones)
+        run: ls -la data/sources && rm -f data/sources/sweep.json.gz data/sources/linkedinExtra.json.gz && gh release upload sources data/sources/*.json.gz --clobber   # 2026-11-09: never re-upload the sweep asset it downloaded (sweep.yml owns it; this clobbered fresh sweeps with stale ones)
+  # 12-01: second LinkedIn job on its own VM (own 429 budget): remote US, winning-family terms, programs. Job 1 never re-uploads its asset.
+  linkedin-extra:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env: { GH_TOKEN: '${{ github.token }}' }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: mkdir -p data/sources && node scripts/cloud-sources.mjs linkedinExtra
+        timeout-minutes: 30
+      - name: upload
+        if: always()
+        run: ls -la data/sources && (gh release view sources >/dev/null 2>&1 || sleep 60) && gh release upload sources data/sources/linkedinExtra.json.gz --clobber
