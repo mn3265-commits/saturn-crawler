@@ -91,6 +91,7 @@ export async function searchAll(keywords = KEYWORDS, { pages = [0, 10, 20, 30], 
   let r429 = 0;
   for (const kw of keywords) {
     if (deadline && Date.now() > deadline) { log(`linkedin-guest: time budget reached, skipping the remaining keywords from "${kw}"`); break; }
+    if (r429 >= 3 && deadline && Date.now() + 90e3 < deadline) { log(`linkedin-guest: 3 rate limits in a row, cooling 45s before "${kw}"`); await sleep(45000); r429 = 0; }
     if (r429 >= 3) { log(`linkedin-guest: 3 rate limits in a row, skipping the remaining keywords from "${kw}"`); break; }
     for (const start of pages) {
       let got = [];
