@@ -36,7 +36,7 @@ async function robertHalf({ since, log, max = 150 }) {
   for (const c of cand) {
     try {
       const h = await get(c.url); let jp = null;
-      for (const b of h.matchAll(/<script[^>]*application\/ld\+json[^>]*>([\s\S]*?)<\/script>/gi)) { try { const d = JSON.parse(b[1].trim()); for (const x of [d, d.mainEntity, ...(Array.isArray(d) ? d : []), ...(d['@graph'] || [])]) if (x && x['@type'] === 'JobPosting') jp = x; } catch {} }
+      for (const b of h.matchAll(/<script[^>]*application\/ld(?:\+|&#x2[bB];|&#43;)json[^>]*>([\s\S]*?)<\/script>/gi)) { try { const d = JSON.parse(b[1].trim()); for (const x of [d, d.mainEntity, ...(Array.isArray(d) ? d : []), ...(d['@graph'] || [])]) if (x && x['@type'] === 'JobPosting') jp = x; } catch {} }
       if (!jp) continue;
       const et = [].concat(jp.employmentType || []).join(' '); if (!/temp|contract/i.test(et)) continue;
       const postedAt = new Date(jp.datePosted).toISOString(); if (Date.parse(postedAt) < since) continue;

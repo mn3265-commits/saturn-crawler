@@ -56,7 +56,7 @@ export const linkType = t => (/\b(intern(?:ship)?|co-?op)\b/i.test(t) ? 'INTERN'
 export function siteJobs(html, base) {
   const out = new Map(); let host; try { host = new URL(base).hostname.replace(/^www\./, ''); } catch { return []; }
   const same = u => { try { const h = new URL(u).hostname.replace(/^www\./, ''); return h === host || h.endsWith('.' + host) || host.endsWith('.' + h); } catch { return false; } };
-  for (const m of String(html).matchAll(/<script[^>]+application\/ld\+json[^>]*>([\s\S]*?)<\/script>/gi)) {
+  for (const m of String(html).matchAll(/<script[^>]+application\/ld(?:\+|&#x2[bB];|&#43;)json[^>]*>([\s\S]*?)<\/script>/gi)) {
     let j; try { j = JSON.parse(m[1].trim()); } catch { continue; }
     const items = [j].flat().flatMap(x => x?.['@graph'] ? x['@graph'] : [x]).flatMap(x => x?.['@type'] === 'ItemList' ? (x.itemListElement || []).map(e => e.item || e) : [x]);
     for (const x of items) if (/JobPosting/.test([x?.['@type']].flat().join(' ')) && x.title) {

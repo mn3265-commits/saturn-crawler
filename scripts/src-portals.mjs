@@ -33,7 +33,7 @@ const iso = v => { const t = Date.parse(v); return Number.isFinite(t) ? new Date
 const BIGTECH_Q = ['personalization', 'marketing', 'product manager', 'strategy', 'program manager', 'customer', 'growth', 'business operations', 'analytics', 'go-to-market', 'revenue operations'];
 
 const SEEN_F = join(ROOT, 'data', 'portal-seen.json'); let SEEN = null;
-const ldJob = html => { for (const m of String(html || '').matchAll(/<script[^>]*type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)) { try { const j = JSON.parse(m[1]); for (const x of [].concat(j['@graph'] || j)) if (x && x['@type'] === 'JobPosting') return x; } catch {} } return null; };
+const ldJob = html => { for (const m of String(html || '').matchAll(/<script[^>]*type="application\/ld(?:\+|&#x2[bB];|&#43;)json"[^>]*>([\s\S]*?)<\/script>/g)) { try { const j = JSON.parse(m[1]); for (const x of [].concat(j['@graph'] || j)) if (x && x['@type'] === 'JobPosting') return x; } catch {} } return null; };
 const icimsLoc = l => { const p = l.trim().split('-'); return /^[A-Z]{2}$/.test(p[0]) && p.length >= 2 ? [p.slice(2).join('-'), p[1], p[0] === 'US' ? 'United States' : p[0]].filter(Boolean).join(', ') : l.trim(); };
 
 export const ADAPTERS = {
