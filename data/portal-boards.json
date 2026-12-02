@@ -1,6 +1,6 @@
 {
  "_doc": "Enterprise career portals src-portals.mjs polls (built by scripts/discover-portals.mjs; types phenom, jibe, successfactors, avature, oracle, eightfold, tiktok, tencent). Companies here are NOT in chrome-only-sites.json.",
- "generated": "2026-12-01T06:06:23.887Z",
+ "generated": "2026-12-02T06:07:56.289Z",
  "counts": {
   "successfactors": 66,
   "phenom": 27,
@@ -15,7 +15,7 @@
   "apple": 1,
   "goldman": 1,
   "eightfold": 24,
-  "icims": 99,
+  "icims": 102,
   "radancy": 18,
   "ibm": 1
  },
@@ -4308,6 +4308,39 @@
    "base": "https://careers.amgen.com",
    "jobs": 100,
    "verified": "radancy portal answers (100 jobs)"
+  },
+  {
+   "_was": "Allspring",
+   "company": "Allspring",
+   "group": "crawl",
+   "tier": 2,
+   "industry": "crawl seed",
+   "type": "icims",
+   "base": "https://careers-allspringglobal.icims.com",
+   "jobs": 40,
+   "verified": "icims portal answers (40 jobs)"
+  },
+  {
+   "_was": "SDR ENGINEERING CONSULTANTS INC",
+   "company": "SDR ENGINEERING CONSULTANTS INC",
+   "group": "crawl",
+   "tier": 2,
+   "industry": "crawl h1b",
+   "type": "icims",
+   "base": "https://careers-wginc.icims.com",
+   "jobs": 20,
+   "verified": "icims portal answers (20 jobs)"
+  },
+  {
+   "_was": "LIBERTY MUTUAL GROUP INC",
+   "company": "LIBERTY MUTUAL GROUP INC",
+   "group": "crawl",
+   "tier": 2,
+   "industry": "crawl h1b",
+   "type": "icims",
+   "base": "https://internal-libertymutual.icims.com",
+   "jobs": 50,
+   "verified": "icims portal answers (50 jobs)"
   }
  ]
 }
