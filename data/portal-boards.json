@@ -1,6 +1,6 @@
 {
  "_doc": "Enterprise career portals src-portals.mjs polls (built by scripts/discover-portals.mjs; types phenom, jibe, successfactors, avature, oracle, eightfold, tiktok, tencent). Companies here are NOT in chrome-only-sites.json.",
- "generated": "2026-12-03T06:07:43.452Z",
+ "generated": "2026-12-05T06:05:38.520Z",
  "counts": {
   "successfactors": 66,
   "phenom": 27,
@@ -15,7 +15,7 @@
   "apple": 1,
   "goldman": 1,
   "eightfold": 24,
-  "icims": 102,
+  "icims": 103,
   "radancy": 18,
   "ibm": 1
  },
@@ -4341,6 +4341,17 @@
    "base": "https://internal-libertymutual.icims.com",
    "jobs": 50,
    "verified": "icims portal answers (50 jobs)"
+  },
+  {
+   "_was": "Belardi Wong",
+   "company": "Belardi Wong",
+   "group": "crawl",
+   "tier": 2,
+   "industry": "crawl nyc",
+   "type": "icims",
+   "base": "https://careers-belardiwong.icims.com",
+   "jobs": 1,
+   "verified": "icims portal answers (1 jobs)"
   }
  ]
 }
