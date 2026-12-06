@@ -18,7 +18,10 @@ export const US_GEO = 'geoId=103644278&location=United%20States';
 export const CENTER_KEYWORDS = [
   'personalization', 'personalization manager', 'personalization analyst', 'personalization strategy', 'data activation', 'decisioning', 'next best action', 'audience strategy', 'customer data platform', 'propensity',
   'pricing analyst', 'pricing strategy', 'pricing manager', 'marketing analytics', 'marketing measurement', 'marketing mix', 'marketing technology', 'martech',
-  'revenue analytics', 'commercial analytics', 'sales analytics', 'AI enablement', 'revenue operations', 'sales strategy', 'commercial strategy', 'AI go-to-market', 'GTM operations', 'go-to-market strategy', 'sales operations'];
+  'revenue analytics', 'commercial analytics', 'sales analytics', 'AI enablement',
+  'product owner', 'monetization', 'monetization strategy', 'pricing and monetization', 'payments product manager', 'data product manager', 'AI product manager',
+  'personalization product owner', 'AI strategy',
+  'AI go-to-market', 'revenue operations', 'sales strategy', 'commercial strategy', 'GTM operations', 'go-to-market strategy', 'sales operations'];
 export const WIN_KEYWORDS = ['personalization specialist', 'personalization product manager', 'recommendations analyst', 'customer analytics',
   'customer insights analyst', 'consumer insights analyst', 'marketing insights analyst', 'marketing data analyst', 'marketing science',
   'marketing analyst', 'growth analytics', 'CRM analytics', 'experimentation analyst', 'analytics associate', 'pricing specialist',
