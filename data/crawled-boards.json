@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-06T09:43:16.199Z",
+ "generated": "2026-12-06T09:45:58.717Z",
  "companies": 22940,
  "status": {
-  "down": 5120,
-  "found": 2992,
+  "down": 5121,
+  "found": 2984,
   "site": 3184,
-  "no-ats": 11644
+  "no-ats": 11651
  },
  "byType": {
   "dover": 5,
-  "ashby": 611,
+  "ashby": 610,
   "workday": 549,
-  "gh": 829,
+  "gh": 825,
   "lever": 258,
-  "gem": 63,
   "rippling": 129,
   "workable": 170,
   "bamboohr": 155,
-  "smartrecruiters": 56,
-  "eightfold": 38,
+  "gem": 62,
+  "eightfold": 37,
   "recruitee": 24,
+  "smartrecruiters": 55,
   "icims": 159,
   "oracle": 89,
   "successfactors": 14
@@ -96,15 +96,6 @@
    "website": "goatgroup.com",
    "page": "https://www.goatgroup.com/jobs",
    "src": "yc"
-  },
-  {
-   "type": "ashby",
-   "token": "Tremendous",
-   "url": "jobs.ashbyhq.com/Tremendous",
-   "label": "Tremendous",
-   "website": "tremendous.com",
-   "page": "https://www.tremendous.com/careers/",
-   "src": "nyc"
   },
   {
    "type": "gh",
@@ -197,15 +188,6 @@
    "src": "h1b"
   },
   {
-   "type": "gh",
-   "token": "fivetran",
-   "url": "boards-api.greenhouse.io/v1/boards/fivetran",
-   "label": "Fivetran",
-   "website": "fivetran.com",
-   "page": "https://www.fivetran.com/careers",
-   "src": "nyc"
-  },
-  {
    "type": "ashby",
    "token": "Influxdata",
    "url": "jobs.ashbyhq.com/Influxdata",
@@ -248,15 +230,6 @@
    "label": "Lob",
    "website": "lob.com",
    "page": "https://www.lob.com/careers",
-   "src": "nyc"
-  },
-  {
-   "type": "gem",
-   "token": "aptdeco",
-   "url": "jobs.gem.com/aptdeco",
-   "label": "AptDeco",
-   "website": "aptdeco.com",
-   "page": "https://www.aptdeco.com/jobs",
    "src": "nyc"
   },
   {
@@ -700,9 +673,9 @@
    "src": "yc"
   },
   {
-   "type": "gh",
-   "token": "apolloio",
-   "url": "boards-api.greenhouse.io/v1/boards/apolloio",
+   "type": "ashby",
+   "token": "apollo",
+   "url": "jobs.ashbyhq.com/apollo",
    "label": "Apollo",
    "website": "apollo.io",
    "page": "https://www.apollo.io/careers",
@@ -880,15 +853,6 @@
    "src": "yc"
   },
   {
-   "type": "ashby",
-   "token": "mednet",
-   "url": "jobs.ashbyhq.com/mednet",
-   "label": "Mednet",
-   "website": "themednet.org",
-   "page": "https://www.themednet.org/careers",
-   "src": "nyc"
-  },
-  {
    "type": "gem",
    "token": "token-transit",
    "url": "jobs.gem.com/token-transit",
@@ -1024,15 +988,6 @@
    "src": "yc"
   },
   {
-   "type": "gh",
-   "token": "aclu",
-   "url": "boards-api.greenhouse.io/v1/boards/aclu",
-   "label": "ACLU",
-   "website": "aclu.org",
-   "page": "https://act.aclu.org/a/join-aclu-people-power?ms=aclu_website",
-   "src": "nyc"
-  },
-  {
    "type": "ashby",
    "token": "Flock Safety",
    "url": "jobs.ashbyhq.com/Flock%20Safety",
@@ -1049,15 +1004,6 @@
    "website": "flocksafety.com",
    "page": "https://www.flocksafety.com/careers/positions",
    "src": "yc"
-  },
-  {
-   "type": "smartrecruiters",
-   "token": "CocuSocial",
-   "url": "careers.smartrecruiters.com/CocuSocial",
-   "label": "CocuSocial",
-   "website": "cocusocial.com",
-   "page": "https://www.cocusocial.com/",
-   "src": "nyc"
   },
   {
    "type": "lever",
@@ -1263,15 +1209,6 @@
    "label": "Verse Medical",
    "website": "versemedical.com",
    "page": "https://versemedical.com/careers",
-   "src": "nyc"
-  },
-  {
-   "type": "gh",
-   "token": "pelago",
-   "url": "boards-api.greenhouse.io/v1/boards/pelago",
-   "label": "Pelago",
-   "website": "pelagohealth.com",
-   "page": "https://www.pelagohealth.com/company/careers/",
    "src": "nyc"
   },
   {
@@ -16855,15 +16792,6 @@
    "label": "COTIVITI INC",
    "website": "cotiviti.com",
    "page": "https://www.cotiviti.com/",
-   "src": "h1b"
-  },
-  {
-   "type": "eightfold",
-   "token": "vs-errors",
-   "url": "vs-errors.eightfold.ai",
-   "label": "AMDOCS INC",
-   "website": "amdocs.com",
-   "page": "https://jobs.amdocs.com/careers",
    "src": "h1b"
   },
   {
@@ -63583,7 +63511,7 @@
    "website": "aspect.inc",
    "src": "yc",
    "page": "https://aspect.inc/",
-   "crawledAt": 1796465305956
+   "crawledAt": 1796550211685
   },
   {
    "title": "Founding Engineer",
@@ -63597,7 +63525,7 @@
    "website": "aspect.inc",
    "src": "yc",
    "page": "https://aspect.inc/",
-   "crawledAt": 1796465305956
+   "crawledAt": 1796550211685
   },
   {
    "title": "Founding Engineer @Koyal",
@@ -63611,7 +63539,7 @@
    "website": "koyal.ai",
    "src": "yc",
    "page": "https://koyal.ai/jobs",
-   "crawledAt": 1796465326398
+   "crawledAt": 1796550206823
   },
   {
    "title": "Founding Forward Deployed Engineer",
@@ -63625,7 +63553,7 @@
    "website": "soren-ai.com",
    "src": "yc",
    "page": "https://soren-ai.com/",
-   "crawledAt": 1796465331632
+   "crawledAt": 1796550211387
   },
   {
    "title": "Growth Intern",
@@ -63639,7 +63567,7 @@
    "website": "soren-ai.com",
    "src": "yc",
    "page": "https://soren-ai.com/",
-   "crawledAt": 1796465331632
+   "crawledAt": 1796550211387
   },
   {
    "title": "Founding Forward Deployed Engineer",
@@ -63653,7 +63581,7 @@
    "website": "hyperspell.com",
    "src": "yc",
    "page": "https://www.hyperspell.com/",
-   "crawledAt": 1796465387548
+   "crawledAt": 1796550216506
   },
   {
    "title": "Founding Platform Engineer",
@@ -63667,7 +63595,7 @@
    "website": "hyperspell.com",
    "src": "yc",
    "page": "https://www.hyperspell.com/",
-   "crawledAt": 1796465387548
+   "crawledAt": 1796550216506
   },
   {
    "title": "Founding AI Engineer",
@@ -63681,7 +63609,7 @@
    "website": "hyperspell.com",
    "src": "yc",
    "page": "https://www.hyperspell.com/",
-   "crawledAt": 1796465387548
+   "crawledAt": 1796550216506
   },
   {
    "title": "Founding Engineer",
@@ -63695,7 +63623,7 @@
    "website": "paywithlocus.com",
    "src": "yc",
    "page": "https://paywithlocus.com/careers",
-   "crawledAt": 1796465335690
+   "crawledAt": 1796550214516
   },
   {
    "title": "Forward Deployed Engineer",
@@ -63709,7 +63637,7 @@
    "website": "paywithlocus.com",
    "src": "yc",
    "page": "https://paywithlocus.com/careers",
-   "crawledAt": 1796465335690
+   "crawledAt": 1796550214516
   },
   {
    "title": "Event planner",
@@ -63723,7 +63651,7 @@
    "website": "realroots.com",
    "src": "yc",
    "page": "https://www.therealroots.com/join",
-   "crawledAt": 1796465396271
+   "crawledAt": 1796550224443
   },
   {
    "title": "Senior/Staff Frontend Engineer",
@@ -63737,7 +63665,7 @@
    "website": "flick.art",
    "src": "yc",
    "page": "https://flick.art/jobs",
-   "crawledAt": 1796465406397
+   "crawledAt": 1796550224570
   },
   {
    "title": "Senior Full-stack Engineer",
@@ -63751,7 +63679,35 @@
    "website": "flick.art",
    "src": "yc",
    "page": "https://flick.art/jobs",
-   "crawledAt": 1796465406397
+   "crawledAt": 1796550224570
+  },
+  {
+   "title": "Creator Community Lead",
+   "url": "https://flick.art/careers#creator-community-lead",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Flick",
+   "website": "flick.art",
+   "src": "yc",
+   "page": "https://flick.art/jobs",
+   "crawledAt": 1796550224570
+  },
+  {
+   "title": "Video Editor",
+   "url": "https://flick.art/careers#video-editor",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Flick",
+   "website": "flick.art",
+   "src": "yc",
+   "page": "https://flick.art/jobs",
+   "crawledAt": 1796550224570
   },
   {
    "title": "Video Editing Intern",
@@ -63765,7 +63721,7 @@
    "website": "flick.art",
    "src": "yc",
    "page": "https://flick.art/jobs",
-   "crawledAt": 1796465406397
+   "crawledAt": 1796550224570
   },
   {
    "title": "Brand & Motion Design Intern",
@@ -63779,7 +63735,7 @@
    "website": "flick.art",
    "src": "yc",
    "page": "https://flick.art/jobs",
-   "crawledAt": 1796465406397
+   "crawledAt": 1796550224570
   },
   {
    "title": "GTM Intern",
@@ -63793,21 +63749,7 @@
    "website": "flick.art",
    "src": "yc",
    "page": "https://flick.art/jobs",
-   "crawledAt": 1796465406397
-  },
-  {
-   "title": "Reddit Growth Intern",
-   "url": "https://flick.art/careers#reddit-growth-intern",
-   "datePosted": null,
-   "locations": [],
-   "employmentType": "INTERN",
-   "startDate": null,
-   "via": "text",
-   "company": "Flick",
-   "website": "flick.art",
-   "src": "yc",
-   "page": "https://flick.art/jobs",
-   "crawledAt": 1796465406397
+   "crawledAt": 1796550224570
   },
   {
    "title": "Social Media Intern",
@@ -63821,7 +63763,7 @@
    "website": "flick.art",
    "src": "yc",
    "page": "https://flick.art/jobs",
-   "crawledAt": 1796465406397
+   "crawledAt": 1796550224570
   },
   {
    "title": "Founding Algorithm Developer",
@@ -63835,7 +63777,7 @@
    "website": "fleetline.ai",
    "src": "yc",
    "page": "https://signin.fleetline.ai/?client_id=client_01KS35WJ3FSH799706YGDG6PEX&redirect_uri=https%3A%2F%2Ffleetline.ai%2Fapi%2Fauth%2Fcallback&state=Fe26.2*1*248f855499961ff08203d28f2fce8bd1d32dc63ca0f1b12609f82dd89bdb7ff3*AqXXnw8VwPW28_-fsGFVeQ*2215DdOim054N-fs40ml9-H9VHa9-9_tPHz6cMR2K-mO7XvSefikgMGyNR2VAX9E9Z3oHfA5dQ3x-qKKjGSqRmnfVTpkHaPEyyaEq-vNutd3WzJA0OMAUG_-DIxOkwxJNmduRIHEBED5CHeg220cBXuBcmIjKCI6NOV84tQunBjuJ7HgY4TEu5ksybmXJUYy*1793867535364*a0b7bcaefe02fe26567924b3aee51aa66935d30d24e7b27d6e8e80f4443e1801*4uyKB3xV-yKqekatdTtG_LuMvFghYavSa-liItffs7E%7E2&authorization_session_id=01M6NCTB4S1CH3BJ164VE1MP0T",
-   "crawledAt": 1796465405621
+   "crawledAt": 1796550234069
   },
   {
    "title": "Founding Engineer",
@@ -63849,7 +63791,7 @@
    "website": "fleetline.ai",
    "src": "yc",
    "page": "https://signin.fleetline.ai/?client_id=client_01KS35WJ3FSH799706YGDG6PEX&redirect_uri=https%3A%2F%2Ffleetline.ai%2Fapi%2Fauth%2Fcallback&state=Fe26.2*1*248f855499961ff08203d28f2fce8bd1d32dc63ca0f1b12609f82dd89bdb7ff3*AqXXnw8VwPW28_-fsGFVeQ*2215DdOim054N-fs40ml9-H9VHa9-9_tPHz6cMR2K-mO7XvSefikgMGyNR2VAX9E9Z3oHfA5dQ3x-qKKjGSqRmnfVTpkHaPEyyaEq-vNutd3WzJA0OMAUG_-DIxOkwxJNmduRIHEBED5CHeg220cBXuBcmIjKCI6NOV84tQunBjuJ7HgY4TEu5ksybmXJUYy*1793867535364*a0b7bcaefe02fe26567924b3aee51aa66935d30d24e7b27d6e8e80f4443e1801*4uyKB3xV-yKqekatdTtG_LuMvFghYavSa-liItffs7E%7E2&authorization_session_id=01M6NCTB4S1CH3BJ164VE1MP0T",
-   "crawledAt": 1796465405621
+   "crawledAt": 1796550234069
   },
   {
    "title": "Senior Software Architect",
@@ -63863,7 +63805,7 @@
    "website": "getstructured.ai",
    "src": "yc",
    "page": "https://getstructured.ai/careers/",
-   "crawledAt": 1796465414633
+   "crawledAt": 1796550232392
   },
   {
    "title": "Forward Deployed Engineer",
@@ -63877,7 +63819,7 @@
    "website": "getstructured.ai",
    "src": "yc",
    "page": "https://getstructured.ai/careers/",
-   "crawledAt": 1796465414633
+   "crawledAt": 1796550232392
   },
   {
    "title": "Founding Account Executive",
@@ -63891,7 +63833,7 @@
    "website": "getstructured.ai",
    "src": "yc",
    "page": "https://getstructured.ai/careers/",
-   "crawledAt": 1796465414633
+   "crawledAt": 1796550232392
   },
   {
    "title": "Technical GTM / Founders Office Intern",
@@ -63905,7 +63847,7 @@
    "website": "meetalder.com",
    "src": "yc",
    "page": "https://meetalder.com/",
-   "crawledAt": 1796465411989
+   "crawledAt": 1796550237077
   },
   {
    "title": "Founding AI Engineer",
@@ -63919,7 +63861,7 @@
    "website": "sembleai.com",
    "src": "yc",
    "page": "https://www.sembleai.com/",
-   "crawledAt": 1796465416666
+   "crawledAt": 1796550237703
   },
   {
    "title": "Growth Intern (Fall, Winter)",
@@ -63933,7 +63875,7 @@
    "website": "logical.io",
    "src": "yc",
    "page": "https://logical.io/jobs",
-   "crawledAt": 1796465418442
+   "crawledAt": 1796550240420
   },
   {
    "title": "Founding AI Agent Engineer",
@@ -63947,7 +63889,7 @@
    "website": "allus.ai",
    "src": "yc",
    "page": "https://www.allus.ai/",
-   "crawledAt": 1796465421511
+   "crawledAt": 1796550241158
   },
   {
    "title": "Software Engineering Intern",
@@ -63961,7 +63903,7 @@
    "website": "nessielabs.com",
    "src": "yc",
    "page": "https://www.ycombinator.com/companies/nessie/jobs",
-   "crawledAt": 1796465428441
+   "crawledAt": 1796550248488
   },
   {
    "title": "Founding Engineer",
@@ -63975,7 +63917,7 @@
    "website": "nessielabs.com",
    "src": "yc",
    "page": "https://www.ycombinator.com/companies/nessie/jobs",
-   "crawledAt": 1796465428441
+   "crawledAt": 1796550248488
   },
   {
    "title": "Chief of Staff",
@@ -63989,7 +63931,7 @@
    "website": "darwinrobotics.ai",
    "src": "yc",
    "page": "https://darwinrobotics.ai/careers",
-   "crawledAt": 1796465428539
+   "crawledAt": 1796550246910
   },
   {
    "title": "Founder's Associate: Sales & Trading",
@@ -64035,7 +63977,7 @@
    "website": "nucleoresearch.com",
    "src": "yc",
    "page": "https://nucleoresearch.com/",
-   "crawledAt": 1796465433949
+   "crawledAt": 1796550253663
   },
   {
    "title": "AI SEO Lead",
@@ -64049,7 +63991,7 @@
    "website": "sunflowerclinic.com",
    "src": "yc",
    "page": "https://app.sunflowerclinic.com/editorial/join",
-   "crawledAt": 1796465436865
+   "crawledAt": 1796550256808
   },
   {
    "title": "Robot Operator Manager",
@@ -64063,7 +64005,7 @@
    "website": "cortexrobot.ai",
    "src": "yc",
    "page": "https://cortexrobot.ai/careers/software-engineer-internal-tooling-and-infrastructure/",
-   "crawledAt": 1796465436091
+   "crawledAt": 1796550255674
   },
   {
    "title": "Robotics Hardware Engineer",
@@ -64077,7 +64019,7 @@
    "website": "cortexrobot.ai",
    "src": "yc",
    "page": "https://cortexrobot.ai/careers/software-engineer-internal-tooling-and-infrastructure/",
-   "crawledAt": 1796465436091
+   "crawledAt": 1796550255674
   },
   {
    "title": "Robot Operator cum Procurement Officer",
@@ -64091,7 +64033,7 @@
    "website": "cortexrobot.ai",
    "src": "yc",
    "page": "https://cortexrobot.ai/careers/software-engineer-internal-tooling-and-infrastructure/",
-   "crawledAt": 1796465436091
+   "crawledAt": 1796550255674
   },
   {
    "title": "Head of Growth",
@@ -64107,7 +64049,7 @@
    "website": "relaw.ai",
    "src": "yc",
    "page": "https://www.relaw.ai/careers",
-   "crawledAt": 1796465440743
+   "crawledAt": 1796550260158
   },
   {
    "title": "Design Engineer",
@@ -64121,7 +64063,7 @@
    "website": "tryscott.ai",
    "src": "yc",
    "page": "https://tryscott.ai/",
-   "crawledAt": 1796465439249
+   "crawledAt": 1796550259106
   },
   {
    "title": "Product Engineer",
@@ -64135,7 +64077,7 @@
    "website": "tryscott.ai",
    "src": "yc",
    "page": "https://tryscott.ai/",
-   "crawledAt": 1796465439249
+   "crawledAt": 1796550259106
   },
   {
    "title": "Founding Engineer",
@@ -64149,7 +64091,7 @@
    "website": "denki.ai",
    "src": "yc",
    "page": "https://denki.ai/careers",
-   "crawledAt": 1796465441828
+   "crawledAt": 1796550261755
   },
   {
    "title": "Product Designer",
@@ -64163,7 +64105,7 @@
    "website": "denki.ai",
    "src": "yc",
    "page": "https://denki.ai/careers",
-   "crawledAt": 1796465441828
+   "crawledAt": 1796550261755
   },
   {
    "title": "Chief of Staff",
@@ -64177,7 +64119,7 @@
    "website": "sourcebot.dev",
    "src": "yc",
    "page": "https://www.sourcebot.dev/",
-   "crawledAt": 1796465447116
+   "crawledAt": 1796550265406
   },
   {
    "title": "Founding Engineer",
@@ -64191,7 +64133,7 @@
    "website": "imagineai.me",
    "src": "yc",
    "page": "https://useimagine.ai/",
-   "crawledAt": 1796465446071
+   "crawledAt": 1796550265529
   },
   {
    "title": "Founding Scientist (Synthetic Genomics)",
@@ -64205,7 +64147,7 @@
    "website": "exonic.ai",
    "src": "yc",
    "page": "https://www.exonic.ai/jobs",
-   "crawledAt": 1796465452257
+   "crawledAt": 1796550270260
   },
   {
    "title": "Founding ML Infrastructure Engineer",
@@ -64219,7 +64161,7 @@
    "website": "kalpalabs.ai",
    "src": "yc",
    "page": "https://kalpalabs.ai/",
-   "crawledAt": 1796465450049
+   "crawledAt": 1796550268276
   },
   {
    "title": "Founding ML Research Engineer",
@@ -64233,7 +64175,7 @@
    "website": "kalpalabs.ai",
    "src": "yc",
    "page": "https://kalpalabs.ai/",
-   "crawledAt": 1796465450049
+   "crawledAt": 1796550268276
   },
   {
    "title": "Robotics Engineer San Francisco",
@@ -64247,7 +64189,7 @@
    "website": "lightberry.com",
    "src": "yc",
    "page": "https://lightberry.com/careers",
-   "crawledAt": 1796465454146
+   "crawledAt": 1796550271179
   },
   {
    "title": "Technical Field Deployed Engineer San Francisco",
@@ -64261,7 +64203,7 @@
    "website": "lightberry.com",
    "src": "yc",
    "page": "https://lightberry.com/careers",
-   "crawledAt": 1796465454146
+   "crawledAt": 1796550271179
   },
   {
    "title": "Full-stack Engineer San Francisco",
@@ -64275,7 +64217,7 @@
    "website": "lightberry.com",
    "src": "yc",
    "page": "https://lightberry.com/careers",
-   "crawledAt": 1796465454146
+   "crawledAt": 1796550271179
   },
   {
    "title": "Backend Engineer San Francisco",
@@ -64289,7 +64231,7 @@
    "website": "lightberry.com",
    "src": "yc",
    "page": "https://lightberry.com/careers",
-   "crawledAt": 1796465454146
+   "crawledAt": 1796550271179
   },
   {
    "title": "Design Engineer San Francisco",
@@ -64303,7 +64245,7 @@
    "website": "lightberry.com",
    "src": "yc",
    "page": "https://lightberry.com/careers",
-   "crawledAt": 1796465454146
+   "crawledAt": 1796550271179
   },
   {
    "title": "Media Director San Francisco",
@@ -64317,7 +64259,7 @@
    "website": "lightberry.com",
    "src": "yc",
    "page": "https://lightberry.com/careers",
-   "crawledAt": 1796465454146
+   "crawledAt": 1796550271179
   },
   {
    "title": "Product Marketer San Francisco",
@@ -64331,7 +64273,7 @@
    "website": "lightberry.com",
    "src": "yc",
    "page": "https://lightberry.com/careers",
-   "crawledAt": 1796465454146
+   "crawledAt": 1796550271179
   },
   {
    "title": "ML Researcher San Francisco",
@@ -64345,7 +64287,7 @@
    "website": "lightberry.com",
    "src": "yc",
    "page": "https://lightberry.com/careers",
-   "crawledAt": 1796465454146
+   "crawledAt": 1796550271179
   },
   {
    "title": "Robotics Engineer San Francisco",
@@ -64359,7 +64301,7 @@
    "website": "lightberry.com",
    "src": "yc",
    "page": "https://lightberry.com/careers",
-   "crawledAt": 1796465454146
+   "crawledAt": 1796550271179
   },
   {
    "title": "Technical Field Deployed Engineer San Francisco",
@@ -64373,7 +64315,7 @@
    "website": "lightberry.com",
    "src": "yc",
    "page": "https://lightberry.com/careers",
-   "crawledAt": 1796465454146
+   "crawledAt": 1796550271179
   },
   {
    "title": "Product Engineer",
@@ -64389,7 +64331,7 @@
    "website": "uselemma.ai",
    "src": "yc",
    "page": "https://www.uselemma.ai/careers",
-   "crawledAt": 1796465464327
+   "crawledAt": 1796550279483
   },
   {
    "title": "AI/ML Engineer",
@@ -64405,7 +64347,7 @@
    "website": "uselemma.ai",
    "src": "yc",
    "page": "https://www.uselemma.ai/careers",
-   "crawledAt": 1796465464327
+   "crawledAt": 1796550279483
   },
   {
    "title": "Social Producer",
@@ -64419,7 +64361,7 @@
    "website": "absurd.com",
    "src": "yc",
    "page": "https://absurd.com/studio/work-with-us",
-   "crawledAt": 1796465460949
+   "crawledAt": 1796550276840
   },
   {
    "title": "Founding Engineer",
@@ -64433,7 +64375,7 @@
    "website": "absurd.com",
    "src": "yc",
    "page": "https://absurd.com/studio/work-with-us",
-   "crawledAt": 1796465460949
+   "crawledAt": 1796550276840
   },
   {
    "title": "Video Editor",
@@ -64447,7 +64389,7 @@
    "website": "absurd.com",
    "src": "yc",
    "page": "https://absurd.com/studio/work-with-us",
-   "crawledAt": 1796465460949
+   "crawledAt": 1796550276840
   },
   {
    "title": "Founding Product Manager",
@@ -64461,7 +64403,7 @@
    "website": "savatrustcompany.com",
    "src": "yc",
    "page": "https://savatrustcompany.com/about",
-   "crawledAt": 1796465465629
+   "crawledAt": 1796550280963
   },
   {
    "title": "Founding Engineer",
@@ -64475,7 +64417,7 @@
    "website": "savatrustcompany.com",
    "src": "yc",
    "page": "https://savatrustcompany.com/about",
-   "crawledAt": 1796465465629
+   "crawledAt": 1796550280963
   },
   {
    "title": "Member of Technical Staff (Product) San Francisco →",
@@ -64489,7 +64431,7 @@
    "website": "jarmin.ai",
    "src": "yc",
    "page": "https://www.jarmin.ai/careers",
-   "crawledAt": 1796465469292
+   "crawledAt": 1796550284345
   },
   {
    "title": "Founding Account Executive San Francisco or Remote (US) →",
@@ -64503,7 +64445,7 @@
    "website": "jarmin.ai",
    "src": "yc",
    "page": "https://www.jarmin.ai/careers",
-   "crawledAt": 1796465469292
+   "crawledAt": 1796550284345
   },
   {
    "title": "Machine Learning Engineer",
@@ -64517,7 +64459,7 @@
    "website": "jarmin.ai",
    "src": "yc",
    "page": "https://www.jarmin.ai/careers",
-   "crawledAt": 1796465469292
+   "crawledAt": 1796550284345
   },
   {
    "title": "Compliance Analyst",
@@ -64531,7 +64473,7 @@
    "website": "jarmin.ai",
    "src": "yc",
    "page": "https://www.jarmin.ai/careers",
-   "crawledAt": 1796465469292
+   "crawledAt": 1796550284345
   },
   {
    "title": "Account Executive",
@@ -64545,7 +64487,7 @@
    "website": "jarmin.ai",
    "src": "yc",
    "page": "https://www.jarmin.ai/careers",
-   "crawledAt": 1796465469292
+   "crawledAt": 1796550284345
   },
   {
    "title": "Financial Analyst",
@@ -64559,7 +64501,7 @@
    "website": "jarmin.ai",
    "src": "yc",
    "page": "https://www.jarmin.ai/careers",
-   "crawledAt": 1796465469292
+   "crawledAt": 1796550284345
   },
   {
    "title": "Founding Engineer",
@@ -64573,7 +64515,7 @@
    "website": "layers.bio",
    "src": "yc",
    "page": "https://www.layers.bio/",
-   "crawledAt": 1796465473935
+   "crawledAt": 1796550287165
   },
   {
    "title": "Infrastructure/DevOps Engineer",
@@ -64587,7 +64529,7 @@
    "website": "metorial.com",
    "src": "yc",
    "page": "https://meteor.computer/careers",
-   "crawledAt": 1796465476242
+   "crawledAt": 1796550290251
   },
   {
    "title": "Backend Engineer",
@@ -64601,7 +64543,7 @@
    "website": "metorial.com",
    "src": "yc",
    "page": "https://meteor.computer/careers",
-   "crawledAt": 1796465476242
+   "crawledAt": 1796550290251
   },
   {
    "title": "Founding Engineer",
@@ -64615,7 +64557,7 @@
    "website": "metorial.com",
    "src": "yc",
    "page": "https://meteor.computer/careers",
-   "crawledAt": 1796465476242
+   "crawledAt": 1796550290251
   },
   {
    "title": "Founding Product Designer",
@@ -64629,7 +64571,7 @@
    "website": "madethis.com",
    "src": "yc",
    "page": "https://www.madethis.com/careers",
-   "crawledAt": 1796465479345
+   "crawledAt": 1796550293235
   },
   {
    "title": "Forward Deployed Engineer",
@@ -64643,7 +64585,7 @@
    "website": "madethis.com",
    "src": "yc",
    "page": "https://www.madethis.com/careers",
-   "crawledAt": 1796465479345
+   "crawledAt": 1796550293235
   },
   {
    "title": "Software Engineer",
@@ -64657,7 +64599,7 @@
    "website": "rivet.design",
    "src": "yc",
    "page": "https://rivet.design/jobs",
-   "crawledAt": 1796465480251
+   "crawledAt": 1796550292741
   },
   {
    "title": "Security Researcher",
@@ -64671,7 +64613,7 @@
    "website": "antigen.sh",
    "src": "yc",
    "page": "https://www.ycombinator.com/companies/antigen/jobs",
-   "crawledAt": 1796465487170
+   "crawledAt": 1796550299602
   },
   {
    "title": "AI Software Engineering Intern",
@@ -64685,7 +64627,7 @@
    "website": "zarnaai.com",
    "src": "yc",
    "page": "https://www.zarnaai.com/careers",
-   "crawledAt": 1796465486327
+   "crawledAt": 1796550298119
   },
   {
    "title": "Forward Deployed Engineer Intern",
@@ -64699,7 +64641,7 @@
    "website": "zarnaai.com",
    "src": "yc",
    "page": "https://www.zarnaai.com/careers",
-   "crawledAt": 1796465486327
+   "crawledAt": 1796550298119
   },
   {
    "title": "Product Intern",
@@ -64713,7 +64655,7 @@
    "website": "zarnaai.com",
    "src": "yc",
    "page": "https://www.zarnaai.com/careers",
-   "crawledAt": 1796465486327
+   "crawledAt": 1796550298119
   },
   {
    "title": "GTM Intern",
@@ -64727,7 +64669,7 @@
    "website": "zarnaai.com",
    "src": "yc",
    "page": "https://www.zarnaai.com/careers",
-   "crawledAt": 1796465486327
+   "crawledAt": 1796550298119
   },
   {
    "title": "Senior Software Engineer (Backend & Infrastructure)",
@@ -64741,7 +64683,7 @@
    "website": "ndea.com",
    "src": "yc",
    "page": "https://ndea.com/jobs/",
-   "crawledAt": 1796465490301
+   "crawledAt": 1796550302031
   },
   {
    "title": "Symbolic Researcher",
@@ -64755,7 +64697,7 @@
    "website": "ndea.com",
    "src": "yc",
    "page": "https://ndea.com/jobs/",
-   "crawledAt": 1796465490301
+   "crawledAt": 1796550302031
   },
   {
    "title": "Founding Engineer",
@@ -64771,7 +64713,7 @@
    "website": "vectorlegal.com",
    "src": "yc",
    "page": "https://www.vectorlegal.com/careers",
-   "crawledAt": 1796465492935
+   "crawledAt": 1796550304089
   },
   {
    "title": "Founding AI Engineer",
@@ -64787,7 +64729,7 @@
    "website": "vectorlegal.com",
    "src": "yc",
    "page": "https://www.vectorlegal.com/careers",
-   "crawledAt": 1796465492935
+   "crawledAt": 1796550304089
   },
   {
    "title": "Senior Corporate Counsel",
@@ -64803,7 +64745,7 @@
    "website": "vectorlegal.com",
    "src": "yc",
    "page": "https://www.vectorlegal.com/careers",
-   "crawledAt": 1796465492935
+   "crawledAt": 1796550304089
   },
   {
    "title": "ECVC Associate",
@@ -64819,7 +64761,7 @@
    "website": "vectorlegal.com",
    "src": "yc",
    "page": "https://www.vectorlegal.com/careers",
-   "crawledAt": 1796465492935
+   "crawledAt": 1796550304089
   },
   {
    "title": "Senior Commercial Counsel",
@@ -64836,7 +64778,7 @@
    "website": "vectorlegal.com",
    "src": "yc",
    "page": "https://www.vectorlegal.com/careers",
-   "crawledAt": 1796465492935
+   "crawledAt": 1796550304089
   },
   {
    "title": "Junior Commercial Counsel",
@@ -64854,7 +64796,7 @@
    "website": "vectorlegal.com",
    "src": "yc",
    "page": "https://www.vectorlegal.com/careers",
-   "crawledAt": 1796465492935
+   "crawledAt": 1796550304089
   },
   {
    "title": "Founding GTM Manager",
@@ -64870,7 +64812,7 @@
    "website": "vectorlegal.com",
    "src": "yc",
    "page": "https://www.vectorlegal.com/careers",
-   "crawledAt": 1796465492935
+   "crawledAt": 1796550304089
   },
   {
    "title": "Electrical Engineering Intern",
@@ -64884,7 +64826,7 @@
    "website": "voltairlabs.com",
    "src": "yc",
    "page": "https://www.ycombinator.com/companies/voltair/jobs",
-   "crawledAt": 1796465496923
+   "crawledAt": 1796550307576
   },
   {
    "title": "Flight Test Engineer",
@@ -64898,7 +64840,7 @@
    "website": "voltairlabs.com",
    "src": "yc",
    "page": "https://www.ycombinator.com/companies/voltair/jobs",
-   "crawledAt": 1796465496923
+   "crawledAt": 1796550307576
   },
   {
    "title": "Forward Deployed Engineer",
@@ -64912,7 +64854,7 @@
    "website": "goclicks.ai",
    "src": "yc",
    "page": "https://www.ycombinator.com/companies/clicks-health/jobs",
-   "crawledAt": 1796465501217
+   "crawledAt": 1796550310976
   },
   {
    "title": "Account Executive",
@@ -64926,7 +64868,7 @@
    "website": "goclicks.ai",
    "src": "yc",
    "page": "https://www.ycombinator.com/companies/clicks-health/jobs",
-   "crawledAt": 1796465501217
+   "crawledAt": 1796550310976
   },
   {
    "title": "Forward Deployed Strategist",
@@ -64940,7 +64882,7 @@
    "website": "goclicks.ai",
    "src": "yc",
    "page": "https://www.ycombinator.com/companies/clicks-health/jobs",
-   "crawledAt": 1796465501217
+   "crawledAt": 1796550310976
   },
   {
    "title": "Founding Field Sales Rep",
@@ -64954,7 +64896,7 @@
    "website": "goclicks.ai",
    "src": "yc",
    "page": "https://www.ycombinator.com/companies/clicks-health/jobs",
-   "crawledAt": 1796465501217
+   "crawledAt": 1796550310976
   },
   {
    "title": "Medical Sales Representative",
@@ -64968,7 +64910,7 @@
    "website": "mantisbiotech.com",
    "src": "yc",
    "page": "https://mantisbiotech.com/careers.html",
-   "crawledAt": 1796465501501
+   "crawledAt": 1796550311571
   },
   {
    "title": "Account Executive",
@@ -64982,7 +64924,7 @@
    "website": "mantisbiotech.com",
    "src": "yc",
    "page": "https://mantisbiotech.com/careers.html",
-   "crawledAt": 1796465501501
+   "crawledAt": 1796550311571
   },
   {
    "title": "Growth Lead",
@@ -64996,7 +64938,7 @@
    "website": "mantisbiotech.com",
    "src": "yc",
    "page": "https://mantisbiotech.com/careers.html",
-   "crawledAt": 1796465501501
+   "crawledAt": 1796550311571
   },
   {
    "title": "Founding Research Engineer",
@@ -65010,7 +64952,7 @@
    "website": "waddlelabs.ai",
    "src": "yc",
    "page": "https://www.waddlelabs.ai/",
-   "crawledAt": 1796465504959
+   "crawledAt": 1796550314409
   },
   {
    "title": "PCB Design Engineer",
@@ -65024,7 +64966,7 @@
    "website": "hlaboratories.com",
    "src": "yc",
    "page": "https://www.hlaboratories.com/jobs",
-   "crawledAt": 1796465504773
+   "crawledAt": 1796550314760
   },
   {
    "title": "Mechanical Engineer, Actuator Design",
@@ -65038,7 +64980,7 @@
    "website": "hlaboratories.com",
    "src": "yc",
    "page": "https://www.hlaboratories.com/jobs",
-   "crawledAt": 1796465504773
+   "crawledAt": 1796550314760
   },
   {
    "title": "Account Manager",
@@ -65052,7 +64994,7 @@
    "website": "hlaboratories.com",
    "src": "yc",
    "page": "https://www.hlaboratories.com/jobs",
-   "crawledAt": 1796465504773
+   "crawledAt": 1796550314760
   },
   {
    "title": "Senior Sales Engineer",
@@ -65066,7 +65008,7 @@
    "website": "hlaboratories.com",
    "src": "yc",
    "page": "https://www.hlaboratories.com/jobs",
-   "crawledAt": 1796465504773
+   "crawledAt": 1796550314760
   },
   {
    "title": "Robotics Engineer",
@@ -65080,7 +65022,7 @@
    "website": "hlaboratories.com",
    "src": "yc",
    "page": "https://www.hlaboratories.com/jobs",
-   "crawledAt": 1796465504773
+   "crawledAt": 1796550314760
   },
   {
    "title": "Full Stack Developer",
@@ -65094,7 +65036,7 @@
    "website": "catchbackcards.com",
    "src": "yc",
    "page": "https://catchbackcards.com/jobs",
-   "crawledAt": 1796465514705
+   "crawledAt": 1796550323379
   },
   {
    "title": "Product Manager",
@@ -65108,7 +65050,7 @@
    "website": "catchbackcards.com",
    "src": "yc",
    "page": "https://catchbackcards.com/jobs",
-   "crawledAt": 1796465514705
+   "crawledAt": 1796550323379
   },
   {
    "title": "Trading Card Specialist",
@@ -65122,7 +65064,7 @@
    "website": "catchbackcards.com",
    "src": "yc",
    "page": "https://catchbackcards.com/jobs",
-   "crawledAt": 1796465514705
+   "crawledAt": 1796550323379
   },
   {
    "title": "Marketing Manager",
@@ -65136,7 +65078,7 @@
    "website": "catchbackcards.com",
    "src": "yc",
    "page": "https://catchbackcards.com/jobs",
-   "crawledAt": 1796465514705
+   "crawledAt": 1796550323379
   },
   {
    "title": "ML Researcher",
@@ -65150,7 +65092,7 @@
    "website": "onetriangle.ai",
    "src": "yc",
    "page": "https://onetriangle.ai/careers",
-   "crawledAt": 1796465507962
+   "crawledAt": 1796550317344
   },
   {
    "title": "Product Engineer",
@@ -65164,7 +65106,7 @@
    "website": "item.app",
    "src": "yc",
    "page": "https://item.app/careers",
-   "crawledAt": 1796465511596
+   "crawledAt": 1796550320904
   },
   {
    "title": "Head of Data Partnerships",
@@ -65178,7 +65120,7 @@
    "website": "origin.bio",
    "src": "yc",
    "page": "https://origin.bio/",
-   "crawledAt": 1796465523003
+   "crawledAt": 1796550338101
   },
   {
    "title": "Founding Engineer",
@@ -65192,7 +65134,7 @@
    "website": "kita.ai",
    "src": "yc",
    "page": "https://www.kita.ai/careers",
-   "crawledAt": 1796465523596
+   "crawledAt": 1796550328071
   },
   {
    "title": "Software Engineer - Full Time",
@@ -65206,7 +65148,7 @@
    "website": "payna.com",
    "src": "yc",
    "page": "https://payna.com/",
-   "crawledAt": 1796465528237
+   "crawledAt": 1796550334298
   },
   {
    "title": "Founding full-stack growth Engineer",
@@ -65220,7 +65162,7 @@
    "website": "askclara.com",
    "src": "yc",
    "page": "https://askclara.com/",
-   "crawledAt": 1796465528058
+   "crawledAt": 1796550338663
   },
   {
    "title": "Founding AI Engineer (Healthcare)",
@@ -65234,7 +65176,7 @@
    "website": "askclara.com",
    "src": "yc",
    "page": "https://askclara.com/",
-   "crawledAt": 1796465528058
+   "crawledAt": 1796550338663
   },
   {
    "title": "Founding Engineer",
@@ -65248,7 +65190,7 @@
    "website": "docurahealth.com",
    "src": "yc",
    "page": "https://docurahealth.com/",
-   "crawledAt": 1796465532227
+   "crawledAt": 1796550341535
   },
   {
    "title": "Software Engineer, ML Research",
@@ -65262,7 +65204,7 @@
    "website": "axisanalysis.com",
    "src": "yc",
    "page": "https://axisanalysis.com/jobs",
-   "crawledAt": 1796465532751
+   "crawledAt": 1796550343300
   },
   {
    "title": "Quantitative Researcher",
@@ -65276,7 +65218,7 @@
    "website": "axisanalysis.com",
    "src": "yc",
    "page": "https://axisanalysis.com/jobs",
-   "crawledAt": 1796465532751
+   "crawledAt": 1796550343300
   },
   {
    "title": "Strategic Operations Intern",
@@ -65290,7 +65232,7 @@
    "website": "tryasimov.ai",
    "src": "yc",
    "page": "https://tryasimov.ai/",
-   "crawledAt": 1796465536054
+   "crawledAt": 1796550344612
   },
   {
    "title": "Data Collection Specialist",
@@ -65304,7 +65246,7 @@
    "website": "tryasimov.ai",
    "src": "yc",
    "page": "https://tryasimov.ai/",
-   "crawledAt": 1796465536054
+   "crawledAt": 1796550344612
   },
   {
    "title": "Chief of Staff",
@@ -65318,7 +65260,7 @@
    "website": "janeen.care",
    "src": "yc",
    "page": "https://www.janeen.care/",
-   "crawledAt": 1796465536322
+   "crawledAt": 1796550346097
   },
   {
    "title": "Product Engineer",
@@ -65332,7 +65274,7 @@
    "website": "janeen.care",
    "src": "yc",
    "page": "https://www.janeen.care/",
-   "crawledAt": 1796465536322
+   "crawledAt": 1796550346097
   },
   {
    "title": "Senior/Lead Photonics Scientist",
@@ -65346,7 +65288,7 @@
    "website": "pirislabs.io",
    "src": "yc",
    "page": "https://pirislabs.io/jobs",
-   "crawledAt": 1796465538893
+   "crawledAt": 1796550347030
   },
   {
    "title": "Photonics Scientist Intern",
@@ -65360,7 +65302,7 @@
    "website": "pirislabs.io",
    "src": "yc",
    "page": "https://pirislabs.io/jobs",
-   "crawledAt": 1796465538893
+   "crawledAt": 1796550347030
   },
   {
    "title": "Founding Engineer, AI Infrastructure",
@@ -65374,7 +65316,7 @@
    "website": "pirislabs.io",
    "src": "yc",
    "page": "https://pirislabs.io/jobs",
-   "crawledAt": 1796465538893
+   "crawledAt": 1796550347030
   },
   {
    "title": "Design Engineer",
@@ -65388,7 +65330,7 @@
    "website": "legalos.ai",
    "src": "yc",
    "page": "https://www.legalos.ai/career",
-   "crawledAt": 1796465541618
+   "crawledAt": 1796550351003
   },
   {
    "title": "Founding Engineer",
@@ -65402,7 +65344,7 @@
    "website": "legalos.ai",
    "src": "yc",
    "page": "https://www.legalos.ai/career",
-   "crawledAt": 1796465541618
+   "crawledAt": 1796550351003
   },
   {
    "title": "Founding Operations Lead, Implementation",
@@ -65416,7 +65358,7 @@
    "website": "getprescience.com",
    "src": "yc",
    "page": "https://careers.getprescience.com/",
-   "crawledAt": 1796465608765
+   "crawledAt": 1796550352802
   },
   {
    "title": "Full Stack Software Engineer",
@@ -65430,7 +65372,7 @@
    "website": "getprescience.com",
    "src": "yc",
    "page": "https://careers.getprescience.com/",
-   "crawledAt": 1796465608765
+   "crawledAt": 1796550352802
   },
   {
    "title": "Applied AI Engineer",
@@ -65444,7 +65386,7 @@
    "website": "getprescience.com",
    "src": "yc",
    "page": "https://careers.getprescience.com/",
-   "crawledAt": 1796465608765
+   "crawledAt": 1796550352802
   },
   {
    "title": "Research Engineer, Post-Training Model Evaluations",
@@ -65458,7 +65400,7 @@
    "website": "getprescience.com",
    "src": "yc",
    "page": "https://careers.getprescience.com/",
-   "crawledAt": 1796465608765
+   "crawledAt": 1796550352802
   },
   {
    "title": "Research Engineer, RL Engineering",
@@ -65472,7 +65414,7 @@
    "website": "getprescience.com",
    "src": "yc",
    "page": "https://careers.getprescience.com/",
-   "crawledAt": 1796465608765
+   "crawledAt": 1796550352802
   },
   {
    "title": "Research Engineer, Pretraining",
@@ -65486,7 +65428,7 @@
    "website": "getprescience.com",
    "src": "yc",
    "page": "https://careers.getprescience.com/",
-   "crawledAt": 1796465608765
+   "crawledAt": 1796550352802
   },
   {
    "title": "New York City Full-time Founding Research Scientist, Biological Foundation Models",
@@ -65500,7 +65442,7 @@
    "website": "celltype.com",
    "src": "yc",
    "page": "https://www.celltype.com/jobs",
-   "crawledAt": 1796465605341
+   "crawledAt": 1796550354739
   },
   {
    "title": "Founding Engineer",
@@ -65516,7 +65458,7 @@
    "website": "zatanna.ai",
    "src": "yc",
    "page": "https://www.zatanna.ai/careers",
-   "crawledAt": 1796465608664
+   "crawledAt": 1796550355725
   },
   {
    "title": "Founding Engineer — ML Platforms Engineer",
@@ -65530,7 +65472,7 @@
    "website": "cumuluslabs.io",
    "src": "yc",
    "page": "https://cumuluslabs.io/careers",
-   "crawledAt": 1796465613364
+   "crawledAt": 1796550358433
   },
   {
    "title": "Robotics Engineer",
