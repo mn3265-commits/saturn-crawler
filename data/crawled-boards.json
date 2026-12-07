@@ -1,26 +1,26 @@
 {
- "generated": "2026-12-07T09:16:33.150Z",
+ "generated": "2026-12-07T09:22:06.205Z",
  "companies": 22940,
  "status": {
-  "down": 5168,
-  "found": 2903,
-  "site": 3221,
-  "no-ats": 11648
+  "down": 5156,
+  "found": 2906,
+  "site": 3222,
+  "no-ats": 11656
  },
  "byType": {
   "dover": 5,
-  "ashby": 602,
-  "workday": 543,
+  "ashby": 604,
+  "workday": 544,
   "gh": 796,
   "lever": 247,
   "gem": 58,
-  "workable": 162,
-  "rippling": 122,
+  "workable": 163,
+  "rippling": 121,
   "bamboohr": 146,
   "smartrecruiters": 56,
   "eightfold": 39,
   "recruitee": 24,
-  "icims": 157,
+  "icims": 158,
   "successfactors": 14,
   "oracle": 88
  },
@@ -14314,6 +14314,16 @@
   },
   {
    "type": "workday",
+   "token": "synechron.wd1.myworkdayjobs.com",
+   "url": "synechron.wd1.myworkdayjobs.com/SynechronCareers",
+   "site": "SynechronCareers",
+   "label": "SYNECHRON INC",
+   "website": "synechron.com",
+   "page": "https://www.synechron.com/careers",
+   "src": "h1b"
+  },
+  {
+   "type": "workday",
    "token": "genpact.wd108.myworkdayjobs.com",
    "url": "genpact.wd108.myworkdayjobs.com/External_Careers",
    "site": "External_Careers",
@@ -14418,10 +14428,10 @@
   {
    "type": "bamboohr",
    "token": "atyeti",
-   "url": "atyeti.bamboohr.com/jobs",
+   "url": "atyeti.bamboohr.com/careers",
    "label": "ATYETI INC",
    "website": "atyeti.com",
-   "page": "https://www.atyeti.com/component---src-pages-careers-js-a3e670c64e5b831f7421.js",
+   "page": "https://www.atyeti.com/component---src-pages-careers-js-6dfc898998fc965aa094.js",
    "src": "h1b"
   },
   {
@@ -14449,7 +14459,7 @@
    "site": "MMC",
    "label": "OLIVER WYMAN INC",
    "website": "oliverwyman.com",
-   "page": "https://www.oliverwyman.com/middle-east/careers/recruiting-events.html",
+   "page": "https://careers.marsh.com/global/en/oliver-wyman-search",
    "src": "h1b"
   },
   {
@@ -14792,7 +14802,7 @@
    "url": "jobs.smartrecruiters.com/PAConsulting",
    "label": "PA CONSULTING GROUP INC",
    "website": "paconsulting.com",
-   "page": "https://www.paconsulting.com/jobs/defence-homeland-security-general-careers-744000162739984",
+   "page": "https://www.paconsulting.com/jobs/business-development-support-specialist-744000165336409",
    "src": "h1b"
   },
   {
@@ -14801,7 +14811,7 @@
    "url": "jobs.smartrecruiters.com/external-referrals",
    "label": "PA CONSULTING GROUP INC",
    "website": "paconsulting.com",
-   "page": "https://www.paconsulting.com/jobs/defence-homeland-security-general-careers-744000162739984",
+   "page": "https://www.paconsulting.com/jobs/business-development-support-specialist-744000165336409",
    "src": "h1b"
   },
   {
@@ -15065,8 +15075,8 @@
   },
   {
    "type": "ashby",
-   "token": "27cfd344-670f-4dcd-8b13-0e18005b0d65",
-   "url": "jobs.ashbyhq.com/27cfd344-670f-4dcd-8b13-0e18005b0d65",
+   "token": "verint",
+   "url": "jobs.ashbyhq.com/verint",
    "label": "VERINT AMERICAS INC",
    "website": "verint.com",
    "page": "https://www.verint.com/careers/",
@@ -15121,8 +15131,8 @@
   {
    "type": "workday",
    "token": "hklaw.wd1.myworkdayjobs.com",
-   "url": "hklaw.wd1.myworkdayjobs.com/Holland_Knight",
-   "site": "Holland_Knight",
+   "url": "hklaw.wd1.myworkdayjobs.com/en-US/Holland_Knight_Legal_External_Career_Site",
+   "site": "Holland_Knight_Legal_External_Career_Site",
    "label": "HOLLAND & KNIGHT LLP",
    "website": "hklaw.com",
    "page": "https://www.hklaw.com/en/careers",
@@ -15134,7 +15144,7 @@
    "url": "u002Fmiqdigital.wd3.myworkdayjobs.com",
    "label": "MIQ DIGITAL USA INC",
    "website": "miqdigital.org",
-   "page": "https://miqdigital.org/careers/_payload.json?_b=5e552107-64b1-437e-b8a9-e28df08677a0",
+   "page": "https://miqdigital.org/careers/_payload.json?_b=0188d302-cfac-4ef3-ac6d-ea5c99c1a60d",
    "src": "h1b"
   },
   {
@@ -15272,6 +15282,15 @@
    "label": "ICRAVE LLC",
    "website": "icrave.com",
    "page": "https://icrave.com/",
+   "src": "h1b"
+  },
+  {
+   "type": "workable",
+   "token": "dentons-europe",
+   "url": "apply.workable.com/dentons-europe",
+   "label": "DENTONS US LLP",
+   "website": "dentons.com",
+   "page": "https://www.dentons.com/en/careers",
    "src": "h1b"
   },
   {
@@ -15419,15 +15438,6 @@
    "label": "EISNERAMPER LLP",
    "website": "eisneramper.com",
    "page": "https://careers.eisneramper.com/",
-   "src": "h1b"
-  },
-  {
-   "type": "rippling",
-   "token": "gotenna-inc",
-   "url": "ats.rippling.com/gotenna-inc",
-   "label": "GOTENNA INC",
-   "website": "gotenna.com",
-   "page": "https://gotenna.com/pages/jobs",
    "src": "h1b"
   },
   {
@@ -15591,6 +15601,33 @@
    "label": "SILVERSKY",
    "website": "silversky.com",
    "page": "https://silversky.com/careers",
+   "src": "h1b"
+  },
+  {
+   "type": "ashby",
+   "token": "statista",
+   "url": "jobs.ashbyhq.com/statista",
+   "label": "STATISTA INC",
+   "website": "statista.com",
+   "page": "https://jobs.ashbyhq.com/statista",
+   "src": "h1b"
+  },
+  {
+   "type": "ashby",
+   "token": "statista",
+   "url": "jobs.ashbyhq.com/statista",
+   "label": "STATISTA INC",
+   "website": "statista.com",
+   "page": "https://jobs.ashbyhq.com/statista",
+   "src": "h1b"
+  },
+  {
+   "type": "icims",
+   "token": "tceusa",
+   "url": "careers-tceusa.icims.com",
+   "label": "TATA CONSULTING ENGINEERS LIMITED",
+   "website": "tce.co.in",
+   "page": "https://www.tataconsultingengineers.com/north-america/",
    "src": "h1b"
   },
   {
@@ -28087,7 +28124,7 @@
    "website": "onesignal.com",
    "src": "yc",
    "page": "https://onesignal.com/careers",
-   "crawledAt": 1796547037266
+   "crawledAt": 1796635311725
   },
   {
    "title": "Senior Software Engineer, Email Team",
@@ -28101,7 +28138,7 @@
    "website": "onesignal.com",
    "src": "yc",
    "page": "https://onesignal.com/careers",
-   "crawledAt": 1796547037266
+   "crawledAt": 1796635311725
   },
   {
    "title": "Staff Software Engineer, SMS Team (Fullstack)",
@@ -28115,7 +28152,7 @@
    "website": "onesignal.com",
    "src": "yc",
    "page": "https://onesignal.com/careers",
-   "crawledAt": 1796547037266
+   "crawledAt": 1796635311725
   },
   {
    "title": "Senior Software Engineer, Journeys Team (Fullstack)",
@@ -28129,7 +28166,7 @@
    "website": "onesignal.com",
    "src": "yc",
    "page": "https://onesignal.com/careers",
-   "crawledAt": 1796547037266
+   "crawledAt": 1796635311725
   },
   {
    "title": "Replace Face/Head",
@@ -28143,7 +28180,7 @@
    "website": "instapainting.com",
    "src": "yc",
    "page": "https://www.instapainting.com/",
-   "crawledAt": 1796547041432
+   "crawledAt": 1796635316863
   },
   {
    "title": "Senior Machine Learning Engineer",
@@ -28185,7 +28222,7 @@
    "website": "anylist.com",
    "src": "yc",
    "page": "https://www.anylist.com/jobs",
-   "crawledAt": 1796547041590
+   "crawledAt": 1796635317455
   },
   {
    "title": "Senior Software Engineer — Ruby on Rails/Unix",
@@ -28199,7 +28236,7 @@
    "website": "acunote.com",
    "src": "yc",
    "page": "https://www.acunote.com/jobs",
-   "crawledAt": 1796547045225
+   "crawledAt": 1796635320283
   },
   {
    "title": "QA Engineer — Ruby on Rails/Unix",
@@ -28213,7 +28250,7 @@
    "website": "acunote.com",
    "src": "yc",
    "page": "https://www.acunote.com/jobs",
-   "crawledAt": 1796547045225
+   "crawledAt": 1796635320283
   },
   {
    "title": "Game Developer",
@@ -28227,7 +28264,7 @@
    "website": "minomonsters.com",
    "src": "yc",
    "page": "https://minogamesonline.wordpress.com/jobs",
-   "crawledAt": 1796547043984
+   "crawledAt": 1796635319442
   },
   {
    "title": "Operations Logistics Associate",
@@ -28241,7 +28278,7 @@
    "website": "hireart.com",
    "src": "yc",
    "page": "https://app.hireart.com/browse",
-   "crawledAt": 1796547050777
+   "crawledAt": 1796635325181
   },
   {
    "title": "CAD Library & PLM Engineer",
@@ -28255,7 +28292,7 @@
    "website": "hireart.com",
    "src": "yc",
    "page": "https://app.hireart.com/browse",
-   "crawledAt": 1796547050777
+   "crawledAt": 1796635325181
   },
   {
    "title": "Logistics Inventory Planner - Test Support",
@@ -28269,7 +28306,7 @@
    "website": "hireart.com",
    "src": "yc",
    "page": "https://app.hireart.com/browse",
-   "crawledAt": 1796547050777
+   "crawledAt": 1796635325181
   },
   {
    "title": "Sr. Program Manager - Change Governance",
@@ -28283,7 +28320,7 @@
    "website": "hireart.com",
    "src": "yc",
    "page": "https://app.hireart.com/browse",
-   "crawledAt": 1796547050777
+   "crawledAt": 1796635325181
   },
   {
    "title": "UI/UX Designer",
@@ -28297,7 +28334,7 @@
    "website": "mixrank.com",
    "src": "yc",
    "page": "https://mixrank.com/careers/",
-   "crawledAt": 1796547048938
+   "crawledAt": 1796635325795
   },
   {
    "title": "Software Engineer / Rails Developer",
@@ -94406,7 +94443,7 @@
    "company": "Corgan",
    "website": "corgan.com",
    "src": "nyc",
-   "crawledAt": 1796546762600
+   "crawledAt": 1796635125894
   },
   {
    "title": "Senior GenAI Engineer",
@@ -94503,7 +94540,7 @@
    "company": "Crypto Briefing",
    "website": "cryptobriefing.com",
    "src": "nyc",
-   "crawledAt": 1796546764499
+   "crawledAt": 1796635125181
   },
   {
    "title": "Mariana Furquim, Data Scientist",
@@ -95423,19 +95460,6 @@
    "crawledAt": 1796631307791
   },
   {
-   "title": "FP&A Implementation Manager Tel Aviv-Yafo, Tel Aviv District, Israel",
-   "url": "https://www.datarails.com/company/careers/4272331009/",
-   "datePosted": null,
-   "locations": [],
-   "employmentType": null,
-   "startDate": null,
-   "via": "link",
-   "company": "Datarails",
-   "website": "datarails.com",
-   "src": "nyc",
-   "crawledAt": 1796546777023
-  },
-  {
    "title": "HR Director, North America & EOR United States",
    "url": "https://www.datarails.com/company/careers/4474049009/",
    "datePosted": null,
@@ -95446,7 +95470,7 @@
    "company": "Datarails",
    "website": "datarails.com",
    "src": "nyc",
-   "crawledAt": 1796546777023
+   "crawledAt": 1796635138802
   },
   {
    "title": "Solutions Consultant Canada; United States",
@@ -95459,7 +95483,20 @@
    "company": "Datarails",
    "website": "datarails.com",
    "src": "nyc",
-   "crawledAt": 1796546777023
+   "crawledAt": 1796635138802
+  },
+  {
+   "title": "Senior DevOps Engineer Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "url": "https://www.datarails.com/company/careers/4536691009/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Datarails",
+   "website": "datarails.com",
+   "src": "nyc",
+   "crawledAt": 1796635138802
   },
   {
    "title": "Senior Software Engineer, AI Builder (Python) Tel Aviv-Yafo, Tel Aviv District, Israel",
@@ -95472,7 +95509,7 @@
    "company": "Datarails",
    "website": "datarails.com",
    "src": "nyc",
-   "crawledAt": 1796546777023
+   "crawledAt": 1796635138802
   },
   {
    "title": "Senior Software Engineer, AI Infrastructure Tel Aviv-Yafo, Tel Aviv District, Israel",
@@ -95485,7 +95522,7 @@
    "company": "Datarails",
    "website": "datarails.com",
    "src": "nyc",
-   "crawledAt": 1796546777023
+   "crawledAt": 1796635138802
   },
   {
    "title": "Account Executive Canada; United States",
@@ -95498,7 +95535,7 @@
    "company": "Datarails",
    "website": "datarails.com",
    "src": "nyc",
-   "crawledAt": 1796546777023
+   "crawledAt": 1796635138802
   },
   {
    "title": "Account Executive UK",
@@ -95511,7 +95548,7 @@
    "company": "Datarails",
    "website": "datarails.com",
    "src": "nyc",
-   "crawledAt": 1796546777023
+   "crawledAt": 1796635138802
   },
   {
    "title": "Account Manager Canada; United States",
@@ -95524,7 +95561,7 @@
    "company": "Datarails",
    "website": "datarails.com",
    "src": "nyc",
-   "crawledAt": 1796546777023
+   "crawledAt": 1796635138802
   },
   {
    "title": "Sales Team Lead – Player/Coach UK",
@@ -95537,7 +95574,7 @@
    "company": "Datarails",
    "website": "datarails.com",
    "src": "nyc",
-   "crawledAt": 1796546777023
+   "crawledAt": 1796635138802
   },
   {
    "title": "Medical Director - San Jose",
@@ -96950,7 +96987,7 @@
    "company": "Elite Wiki Writers",
    "website": "elitewikiwriters.com",
    "src": "nyc",
-   "crawledAt": 1796546768935
+   "crawledAt": 1796635128612
   },
   {
    "title": "Strategic Account Manager",
@@ -96977,7 +97014,7 @@
    "company": "Exterior Point Home Remodeling",
    "website": "exteriorpoint.com",
    "src": "nyc",
-   "crawledAt": 1796546779447
+   "crawledAt": 1796635140019
   },
   {
    "title": "Entry-Level Sales Representative",
@@ -96990,7 +97027,7 @@
    "company": "Exterior Point Home Remodeling",
    "website": "exteriorpoint.com",
    "src": "nyc",
-   "crawledAt": 1796546779447
+   "crawledAt": 1796635140019
   },
   {
    "title": "Sales Representative (Exterior Remodeling)",
@@ -97003,7 +97040,7 @@
    "company": "Exterior Point Home Remodeling",
    "website": "exteriorpoint.com",
    "src": "nyc",
-   "crawledAt": 1796546779447
+   "crawledAt": 1796635140019
   },
   {
    "title": "Sales Representative",
@@ -97016,7 +97053,7 @@
    "company": "Exterior Point Home Remodeling",
    "website": "exteriorpoint.com",
    "src": "nyc",
-   "crawledAt": 1796546779447
+   "crawledAt": 1796635140019
   },
   {
    "title": "Central Operations Careers",
@@ -97211,7 +97248,7 @@
    "company": "FinMkt",
    "website": "finmkt.io",
    "src": "nyc",
-   "crawledAt": 1796546782673
+   "crawledAt": 1796635142440
   },
   {
    "title": "Product Manager Learn More ",
@@ -97224,7 +97261,7 @@
    "company": "FinMkt",
    "website": "finmkt.io",
    "src": "nyc",
-   "crawledAt": 1796546782673
+   "crawledAt": 1796635142440
   },
   {
    "title": "Technical Project Manager Learn More ",
@@ -97237,7 +97274,7 @@
    "company": "FinMkt",
    "website": "finmkt.io",
    "src": "nyc",
-   "crawledAt": 1796546782673
+   "crawledAt": 1796635142440
   },
   {
    "title": "Business Development Manager Learn More ",
@@ -97250,7 +97287,7 @@
    "company": "FinMkt",
    "website": "finmkt.io",
    "src": "nyc",
-   "crawledAt": 1796546782673
+   "crawledAt": 1796635142440
   },
   {
    "title": "Managing Director",
@@ -97431,7 +97468,7 @@
    "company": "Flexcar",
    "website": "flexcar.com",
    "src": "nyc",
-   "crawledAt": 1796546790188
+   "crawledAt": 1796635146261
   },
   {
    "title": "Environmental Programs Manager",
@@ -97444,7 +97481,7 @@
    "company": "Flexcar",
    "website": "flexcar.com",
    "src": "nyc",
-   "crawledAt": 1796546790188
+   "crawledAt": 1796635146261
   },
   {
    "title": "Environmental Programs Manager",
@@ -97457,7 +97494,7 @@
    "company": "Flexcar",
    "website": "flexcar.com",
    "src": "nyc",
-   "crawledAt": 1796546790188
+   "crawledAt": 1796635146261
   },
   {
    "title": "Fleet Support Specialist",
@@ -97470,7 +97507,7 @@
    "company": "Flexcar",
    "website": "flexcar.com",
    "src": "nyc",
-   "crawledAt": 1796546790188
+   "crawledAt": 1796635146261
   },
   {
    "title": "General Manager",
@@ -97483,7 +97520,7 @@
    "company": "Flexcar",
    "website": "flexcar.com",
    "src": "nyc",
-   "crawledAt": 1796546790188
+   "crawledAt": 1796635146261
   },
   {
    "title": "Inbound/Outbound Operations Coordinator",
@@ -97496,7 +97533,7 @@
    "company": "Flexcar",
    "website": "flexcar.com",
    "src": "nyc",
-   "crawledAt": 1796546790188
+   "crawledAt": 1796635146261
   },
   {
    "title": "Loss Prevention Specialist II",
@@ -97509,7 +97546,7 @@
    "company": "Flexcar",
    "website": "flexcar.com",
    "src": "nyc",
-   "crawledAt": 1796546790188
+   "crawledAt": 1796635146261
   },
   {
    "title": "Member Concierge ( Customer Associate)",
@@ -97522,7 +97559,7 @@
    "company": "Flexcar",
    "website": "flexcar.com",
    "src": "nyc",
-   "crawledAt": 1796546790188
+   "crawledAt": 1796635146261
   },
   {
    "title": "On-Flex Service Coordinator",
@@ -97535,7 +97572,7 @@
    "company": "Flexcar",
    "website": "flexcar.com",
    "src": "nyc",
-   "crawledAt": 1796546790188
+   "crawledAt": 1796635146261
   },
   {
    "title": "Operations Specialist",
@@ -97548,7 +97585,7 @@
    "company": "Flexcar",
    "website": "flexcar.com",
    "src": "nyc",
-   "crawledAt": 1796546790188
+   "crawledAt": 1796635146261
   },
   {
    "title": "Operations Specialist",
@@ -97561,7 +97598,7 @@
    "company": "Flexcar",
    "website": "flexcar.com",
    "src": "nyc",
-   "crawledAt": 1796546790188
+   "crawledAt": 1796635146261
   },
   {
    "title": "Operations Specialist",
@@ -97574,7 +97611,7 @@
    "company": "Flexcar",
    "website": "flexcar.com",
    "src": "nyc",
-   "crawledAt": 1796546790188
+   "crawledAt": 1796635146261
   },
   {
    "title": "Operations Specialist",
@@ -97587,7 +97624,7 @@
    "company": "Flexcar",
    "website": "flexcar.com",
    "src": "nyc",
-   "crawledAt": 1796546790188
+   "crawledAt": 1796635146261
   },
   {
    "title": "Operations Specialist",
@@ -97600,7 +97637,7 @@
    "company": "Flexcar",
    "website": "flexcar.com",
    "src": "nyc",
-   "crawledAt": 1796546790188
+   "crawledAt": 1796635146261
   },
   {
    "title": "Operations Specialist",
@@ -97613,7 +97650,7 @@
    "company": "Flexcar",
    "website": "flexcar.com",
    "src": "nyc",
-   "crawledAt": 1796546790188
+   "crawledAt": 1796635146261
   },
   {
    "title": "Operations Specialist",
@@ -97626,7 +97663,7 @@
    "company": "Flexcar",
    "website": "flexcar.com",
    "src": "nyc",
-   "crawledAt": 1796546790188
+   "crawledAt": 1796635146261
   },
   {
    "title": "Operator, Flexcar Global Security Operations Center",
@@ -97639,7 +97676,7 @@
    "company": "Flexcar",
    "website": "flexcar.com",
    "src": "nyc",
-   "crawledAt": 1796546790188
+   "crawledAt": 1796635146261
   },
   {
    "title": "Risk Data Scientist",
@@ -97652,7 +97689,7 @@
    "company": "Flexcar",
    "website": "flexcar.com",
    "src": "nyc",
-   "crawledAt": 1796546790188
+   "crawledAt": 1796635146261
   },
   {
    "title": "Senior Ruby on Rails Developer (SDEIII)",
@@ -97665,7 +97702,7 @@
    "company": "Flexcar",
    "website": "flexcar.com",
    "src": "nyc",
-   "crawledAt": 1796546790188
+   "crawledAt": 1796635146261
   },
   {
    "title": "Service Manager",
@@ -97678,7 +97715,7 @@
    "company": "Flexcar",
    "website": "flexcar.com",
    "src": "nyc",
-   "crawledAt": 1796546790188
+   "crawledAt": 1796635146261
   },
   {
    "title": "Site Lead",
@@ -97691,7 +97728,7 @@
    "company": "Flexcar",
    "website": "flexcar.com",
    "src": "nyc",
-   "crawledAt": 1796546790188
+   "crawledAt": 1796635146261
   },
   {
    "title": "Transportation Manager",
@@ -97704,7 +97741,7 @@
    "company": "Flexcar",
    "website": "flexcar.com",
    "src": "nyc",
-   "crawledAt": 1796546790188
+   "crawledAt": 1796635146261
   },
   {
    "title": "Implementation Manager",
@@ -98137,7 +98174,7 @@
    "company": "Fundraise Up",
    "website": "fundraiseup.com",
    "src": "nyc",
-   "crawledAt": 1796546793547
+   "crawledAt": 1796635147596
   },
   {
    "title": "Digital Marketing Manager",
@@ -98150,7 +98187,7 @@
    "company": "Fundraise Up",
    "website": "fundraiseup.com",
    "src": "nyc",
-   "crawledAt": 1796546793547
+   "crawledAt": 1796635147596
   },
   {
    "title": "Senior People Analytics & AI Automation Lead",
@@ -98163,7 +98200,7 @@
    "company": "Fundraise Up",
    "website": "fundraiseup.com",
    "src": "nyc",
-   "crawledAt": 1796546793547
+   "crawledAt": 1796635147596
   },
   {
    "title": "Senior Product Manager, Partnerships",
@@ -98176,7 +98213,7 @@
    "company": "Fundraise Up",
    "website": "fundraiseup.com",
    "src": "nyc",
-   "crawledAt": 1796546793547
+   "crawledAt": 1796635147596
   },
   {
    "title": "Business Development Representative, UK Market",
@@ -98189,7 +98226,7 @@
    "company": "Fundraise Up",
    "website": "fundraiseup.com",
    "src": "nyc",
-   "crawledAt": 1796546793547
+   "crawledAt": 1796635147596
   },
   {
    "title": "Lead Product Manager, Online Donations",
@@ -98202,7 +98239,7 @@
    "company": "Fundraise Up",
    "website": "fundraiseup.com",
    "src": "nyc",
-   "crawledAt": 1796546793547
+   "crawledAt": 1796635147596
   },
   {
    "title": "Lead Product Manager, Platform & Surfaces",
@@ -98215,7 +98252,7 @@
    "company": "Fundraise Up",
    "website": "fundraiseup.com",
    "src": "nyc",
-   "crawledAt": 1796546793547
+   "crawledAt": 1796635147596
   },
   {
    "title": "Compliance Officer",
@@ -99152,7 +99189,7 @@
    "company": "GrowNYC",
    "website": "grownyc.org",
    "src": "nyc",
-   "crawledAt": 1796546802704
+   "crawledAt": 1796635157175
   },
   {
    "title": "Human Resources Operations Manager",
@@ -99165,7 +99202,7 @@
    "company": "GrowNYC",
    "website": "grownyc.org",
    "src": "nyc",
-   "crawledAt": 1796546802704
+   "crawledAt": 1796635157175
   },
   {
    "title": "BTP AI Developer",
@@ -99192,7 +99229,7 @@
    "company": "GRM Information Management Services",
    "website": "grmdocumentmanagement.com",
    "src": "nyc",
-   "crawledAt": 1796546811306
+   "crawledAt": 1796635157430
   },
   {
    "title": "Sales Executive",
@@ -99205,7 +99242,7 @@
    "company": "GRM Information Management Services",
    "website": "grmdocumentmanagement.com",
    "src": "nyc",
-   "crawledAt": 1796546811306
+   "crawledAt": 1796635157430
   },
   {
    "title": "Account Executive",
@@ -99218,7 +99255,7 @@
    "company": "GRM Information Management Services",
    "website": "grmdocumentmanagement.com",
    "src": "nyc",
-   "crawledAt": 1796546811306
+   "crawledAt": 1796635157430
   },
   {
    "title": "Sales Executive – Digital ECM",
@@ -99231,7 +99268,7 @@
    "company": "GRM Information Management Services",
    "website": "grmdocumentmanagement.com",
    "src": "nyc",
-   "crawledAt": 1796546811306
+   "crawledAt": 1796635157430
   },
   {
    "title": "Digital Account Manager",
@@ -99244,7 +99281,7 @@
    "company": "GRM Information Management Services",
    "website": "grmdocumentmanagement.com",
    "src": "nyc",
-   "crawledAt": 1796546811306
+   "crawledAt": 1796635157430
   },
   {
    "title": "Copywriter (GRM Marketing)",
@@ -99257,7 +99294,7 @@
    "company": "GRM Information Management Services",
    "website": "grmdocumentmanagement.com",
    "src": "nyc",
-   "crawledAt": 1796546811306
+   "crawledAt": 1796635157430
   },
   {
    "title": "Founder and Director",
@@ -100642,7 +100679,7 @@
    "company": "Helping Hands Family",
    "website": "hhfamily.com",
    "src": "nyc",
-   "crawledAt": 1796546820609
+   "crawledAt": 1796635167799
   },
   {
    "title": "Lead Board-Certified Behavior Analyst (BCBA) – In Clinic",
@@ -100655,7 +100692,7 @@
    "company": "Helping Hands Family",
    "website": "hhfamily.com",
    "src": "nyc",
-   "crawledAt": 1796546820609
+   "crawledAt": 1796635167799
   },
   {
    "title": "Clinic Director (BCBA)",
@@ -100668,7 +100705,7 @@
    "company": "Helping Hands Family",
    "website": "hhfamily.com",
    "src": "nyc",
-   "crawledAt": 1796546820609
+   "crawledAt": 1796635167799
   },
   {
    "title": "Board-Certified Behavior Analyst (BCBA) – In Clinic",
@@ -100681,7 +100718,7 @@
    "company": "Helping Hands Family",
    "website": "hhfamily.com",
    "src": "nyc",
-   "crawledAt": 1796546820609
+   "crawledAt": 1796635167799
   },
   {
    "title": "Board Certified Behavior Analyst (BCBA) – Hummelstown PA",
@@ -100694,7 +100731,7 @@
    "company": "Helping Hands Family",
    "website": "hhfamily.com",
    "src": "nyc",
-   "crawledAt": 1796546820609
+   "crawledAt": 1796635167799
   },
   {
    "title": "BCBA – Board Certified Behavior Analyst – York",
@@ -100707,7 +100744,7 @@
    "company": "Helping Hands Family",
    "website": "hhfamily.com",
    "src": "nyc",
-   "crawledAt": 1796546820609
+   "crawledAt": 1796635167799
   },
   {
    "title": "BCBA – Board Certified Behavior Analyst – Mechanicsburg (Rossmoyne)",
@@ -100720,7 +100757,7 @@
    "company": "Helping Hands Family",
    "website": "hhfamily.com",
    "src": "nyc",
-   "crawledAt": 1796546820609
+   "crawledAt": 1796635167799
   },
   {
    "title": "BCBA – Board Certified Behavior Analyst – Drexel Hill, PA",
@@ -100733,7 +100770,7 @@
    "company": "Helping Hands Family",
    "website": "hhfamily.com",
    "src": "nyc",
-   "crawledAt": 1796546820609
+   "crawledAt": 1796635167799
   },
   {
    "title": "BCBA – Board Certified Behavior Analyst – Columbia, MD",
@@ -100746,7 +100783,7 @@
    "company": "Helping Hands Family",
    "website": "hhfamily.com",
    "src": "nyc",
-   "crawledAt": 1796546820609
+   "crawledAt": 1796635167799
   },
   {
    "title": "BCBA – Board Certified Behavior Analyst – Silver Spring, MD",
@@ -100759,7 +100796,7 @@
    "company": "Helping Hands Family",
    "website": "hhfamily.com",
    "src": "nyc",
-   "crawledAt": 1796546820609
+   "crawledAt": 1796635167799
   },
   {
    "title": "Revenue Cycle Specialist II",
@@ -100772,7 +100809,7 @@
    "company": "Helping Hands Family",
    "website": "hhfamily.com",
    "src": "nyc",
-   "crawledAt": 1796546820609
+   "crawledAt": 1796635167799
   },
   {
    "title": "Proposal Manager",
@@ -100799,7 +100836,7 @@
    "company": "Hyro",
    "website": "hyro.ai",
    "src": "nyc",
-   "crawledAt": 1796546823652
+   "crawledAt": 1796635161689
   },
   {
    "title": "Engagement Manager",
@@ -100812,7 +100849,7 @@
    "company": "Hyro",
    "website": "hyro.ai",
    "src": "nyc",
-   "crawledAt": 1796546823652
+   "crawledAt": 1796635161689
   },
   {
    "title": "Field Marketing Lead",
@@ -100825,7 +100862,7 @@
    "company": "Hyro",
    "website": "hyro.ai",
    "src": "nyc",
-   "crawledAt": 1796546823652
+   "crawledAt": 1796635161689
   },
   {
    "title": "Senior Sales Enablement Manager",
@@ -100838,7 +100875,7 @@
    "company": "Hyro",
    "website": "hyro.ai",
    "src": "nyc",
-   "crawledAt": 1796546823652
+   "crawledAt": 1796635161689
   },
   {
    "title": "Senior Software Engineer",
@@ -100851,7 +100888,7 @@
    "company": "Hyro",
    "website": "hyro.ai",
    "src": "nyc",
-   "crawledAt": 1796546823652
+   "crawledAt": 1796635161689
   },
   {
    "title": "Product Manager",
@@ -100864,7 +100901,7 @@
    "company": "Hyro",
    "website": "hyro.ai",
    "src": "nyc",
-   "crawledAt": 1796546823652
+   "crawledAt": 1796635161689
   },
   {
    "title": "Engagement Manager (NYC)",
@@ -100877,7 +100914,7 @@
    "company": "Hyro",
    "website": "hyro.ai",
    "src": "nyc",
-   "crawledAt": 1796546823652
+   "crawledAt": 1796635161689
   },
   {
    "title": "Forward Deployed Strategist (NYC)",
@@ -100890,7 +100927,7 @@
    "company": "Hyro",
    "website": "hyro.ai",
    "src": "nyc",
-   "crawledAt": 1796546823652
+   "crawledAt": 1796635161689
   },
   {
    "title": "Sales Engineer (NYC)",
@@ -100903,7 +100940,7 @@
    "company": "Hyro",
    "website": "hyro.ai",
    "src": "nyc",
-   "crawledAt": 1796546823652
+   "crawledAt": 1796635161689
   },
   {
    "title": "Senior Enterprise Account Manager",
@@ -100916,7 +100953,7 @@
    "company": "Hyro",
    "website": "hyro.ai",
    "src": "nyc",
-   "crawledAt": 1796546823652
+   "crawledAt": 1796635161689
   },
   {
    "title": "Senior Product Marketing Manager (NYC)",
@@ -100929,7 +100966,7 @@
    "company": "Hyro",
    "website": "hyro.ai",
    "src": "nyc",
-   "crawledAt": 1796546823652
+   "crawledAt": 1796635161689
   },
   {
    "title": "Software Architect",
@@ -100942,7 +100979,7 @@
    "company": "Hyro",
    "website": "hyro.ai",
    "src": "nyc",
-   "crawledAt": 1796546823652
+   "crawledAt": 1796635161689
   },
   {
    "title": "Solutions Architect (NYC)",
@@ -100955,7 +100992,7 @@
    "company": "Hyro",
    "website": "hyro.ai",
    "src": "nyc",
-   "crawledAt": 1796546823652
+   "crawledAt": 1796635161689
   },
   {
    "title": "Data Analyst",
@@ -101110,7 +101147,7 @@
    "company": "Imagination",
    "website": "imagination.com",
    "src": "nyc",
-   "crawledAt": 1796546828034
+   "crawledAt": 1796635166020
   },
   {
    "title": "Senior 3D Designer",
@@ -101123,7 +101160,7 @@
    "company": "Imagination",
    "website": "imagination.com",
    "src": "nyc",
-   "crawledAt": 1796546828034
+   "crawledAt": 1796635166020
   },
   {
    "title": "Senior Production Lead",
@@ -101136,7 +101173,7 @@
    "company": "Imagination",
    "website": "imagination.com",
    "src": "nyc",
-   "crawledAt": 1796546828034
+   "crawledAt": 1796635166020
   },
   {
    "title": "Lead UI/UX Designer",
@@ -101219,7 +101256,7 @@
    "company": "incident.io",
    "website": "incident.io",
    "src": "nyc",
-   "crawledAt": 1796546832896
+   "crawledAt": 1796635171714
   },
   {
    "title": "BDR Manager",
@@ -101232,7 +101269,7 @@
    "company": "incident.io",
    "website": "incident.io",
    "src": "nyc",
-   "crawledAt": 1796546832896
+   "crawledAt": 1796635171714
   },
   {
    "title": "Business Development Representative",
@@ -101245,7 +101282,7 @@
    "company": "incident.io",
    "website": "incident.io",
    "src": "nyc",
-   "crawledAt": 1796546832896
+   "crawledAt": 1796635171714
   },
   {
    "title": "Enterprise Account Executive",
@@ -101258,7 +101295,7 @@
    "company": "incident.io",
    "website": "incident.io",
    "src": "nyc",
-   "crawledAt": 1796546832896
+   "crawledAt": 1796635171714
   },
   {
    "title": "Enterprise Business Development Representative",
@@ -101271,7 +101308,7 @@
    "company": "incident.io",
    "website": "incident.io",
    "src": "nyc",
-   "crawledAt": 1796546832896
+   "crawledAt": 1796635171714
   },
   {
    "title": "Expansion Account Manager",
@@ -101284,7 +101321,7 @@
    "company": "incident.io",
    "website": "incident.io",
    "src": "nyc",
-   "crawledAt": 1796546832896
+   "crawledAt": 1796635171714
   },
   {
    "title": "Senior Solutions Engineer",
@@ -101297,7 +101334,7 @@
    "company": "incident.io",
    "website": "incident.io",
    "src": "nyc",
-   "crawledAt": 1796546832896
+   "crawledAt": 1796635171714
   },
   {
    "title": "Solutions Engineer",
@@ -101310,7 +101347,7 @@
    "company": "incident.io",
    "website": "incident.io",
    "src": "nyc",
-   "crawledAt": 1796546832896
+   "crawledAt": 1796635171714
   },
   {
    "title": "Commercial Customer Success Manager",
@@ -101323,7 +101360,7 @@
    "company": "incident.io",
    "website": "incident.io",
    "src": "nyc",
-   "crawledAt": 1796546832896
+   "crawledAt": 1796635171714
   },
   {
    "title": "Enterprise Customer Success Manager",
@@ -101336,7 +101373,7 @@
    "company": "incident.io",
    "website": "incident.io",
    "src": "nyc",
-   "crawledAt": 1796546832896
+   "crawledAt": 1796635171714
   },
   {
    "title": "Strategic Customer Success Manager",
@@ -101349,7 +101386,7 @@
    "company": "incident.io",
    "website": "incident.io",
    "src": "nyc",
-   "crawledAt": 1796546832896
+   "crawledAt": 1796635171714
   },
   {
    "title": "Commercial Legal Counsel",
@@ -101362,7 +101399,7 @@
    "company": "incident.io",
    "website": "incident.io",
    "src": "nyc",
-   "crawledAt": 1796546832896
+   "crawledAt": 1796635171714
   },
   {
    "title": "Corporate Security Engineer",
@@ -101375,7 +101412,7 @@
    "company": "incident.io",
    "website": "incident.io",
    "src": "nyc",
-   "crawledAt": 1796546832896
+   "crawledAt": 1796635171714
   },
   {
    "title": "Engineering Manager",
@@ -101388,7 +101425,7 @@
    "company": "incident.io",
    "website": "incident.io",
    "src": "nyc",
-   "crawledAt": 1796546832896
+   "crawledAt": 1796635171714
   },
   {
    "title": "Founders Associate (Product)",
@@ -101401,7 +101438,7 @@
    "company": "incident.io",
    "website": "incident.io",
    "src": "nyc",
-   "crawledAt": 1796546832896
+   "crawledAt": 1796635171714
   },
   {
    "title": "GRC Engineer",
@@ -101414,7 +101451,7 @@
    "company": "incident.io",
    "website": "incident.io",
    "src": "nyc",
-   "crawledAt": 1796546832896
+   "crawledAt": 1796635171714
   },
   {
    "title": "Platform Engineer",
@@ -101427,7 +101464,7 @@
    "company": "incident.io",
    "website": "incident.io",
    "src": "nyc",
-   "crawledAt": 1796546832896
+   "crawledAt": 1796635171714
   },
   {
    "title": "Product Engineer",
@@ -101440,7 +101477,7 @@
    "company": "incident.io",
    "website": "incident.io",
    "src": "nyc",
-   "crawledAt": 1796546832896
+   "crawledAt": 1796635171714
   },
   {
    "title": "Technical Support Engineer",
@@ -101453,7 +101490,7 @@
    "company": "incident.io",
    "website": "incident.io",
    "src": "nyc",
-   "crawledAt": 1796546832896
+   "crawledAt": 1796635171714
   },
   {
    "title": "Field Marketing Manager",
@@ -101466,7 +101503,7 @@
    "company": "incident.io",
    "website": "incident.io",
    "src": "nyc",
-   "crawledAt": 1796546832896
+   "crawledAt": 1796635171714
   },
   {
    "title": "Travel Operations Assistant Remote, US",
@@ -101479,7 +101516,7 @@
    "company": "Indagare",
    "website": "indagare.com",
    "src": "nyc",
-   "crawledAt": 1796546841019
+   "crawledAt": 1796635176356
   },
   {
    "title": "Creative Director (Part-time) Remote, US",
@@ -101492,7 +101529,7 @@
    "company": "Indagare",
    "website": "indagare.com",
    "src": "nyc",
-   "crawledAt": 1796546841019
+   "crawledAt": 1796635176356
   },
   {
    "title": "Finance Associate - Collections Specialist Remote, US",
@@ -101505,7 +101542,7 @@
    "company": "Indagare",
    "website": "indagare.com",
    "src": "nyc",
-   "crawledAt": 1796546841019
+   "crawledAt": 1796635176356
   },
   {
    "title": "Operations Assistant, Journeys Remote, US",
@@ -101518,7 +101555,7 @@
    "company": "Indagare",
    "website": "indagare.com",
    "src": "nyc",
-   "crawledAt": 1796546841019
+   "crawledAt": 1796635176356
   },
   {
    "title": "Director, Ambassador Program and Events Remote, US",
@@ -101531,7 +101568,7 @@
    "company": "Indagare",
    "website": "indagare.com",
    "src": "nyc",
-   "crawledAt": 1796546841019
+   "crawledAt": 1796635176356
   },
   {
    "title": "Product Manager (AI) Remote, US",
@@ -101544,7 +101581,7 @@
    "company": "Indagare",
    "website": "indagare.com",
    "src": "nyc",
-   "crawledAt": 1796546841019
+   "crawledAt": 1796635176356
   },
   {
    "title": "Farm Marketing Group Leader/Consultant",
@@ -101557,7 +101594,7 @@
    "company": "Hurley & Associates",
    "website": "hurleyandassociates.com",
    "src": "nyc",
-   "crawledAt": 1796546845329
+   "crawledAt": 1796635178181
   },
   {
    "title": "Hog Sales Manager",
@@ -101570,7 +101607,7 @@
    "company": "Hurley & Associates",
    "website": "hurleyandassociates.com",
    "src": "nyc",
-   "crawledAt": 1796546845329
+   "crawledAt": 1796635178181
   },
   {
    "title": "Farm Marketing Consultant",
@@ -101583,7 +101620,7 @@
    "company": "Hurley & Associates",
    "website": "hurleyandassociates.com",
    "src": "nyc",
-   "crawledAt": 1796546845329
+   "crawledAt": 1796635178181
   },
   {
    "title": "Client Services Associate",
@@ -101596,7 +101633,7 @@
    "company": "Hurley & Associates",
    "website": "hurleyandassociates.com",
    "src": "nyc",
-   "crawledAt": 1796546845329
+   "crawledAt": 1796635178181
   },
   {
    "title": "Marketing Associate",
@@ -101609,7 +101646,7 @@
    "company": "Hurley & Associates",
    "website": "hurleyandassociates.com",
    "src": "nyc",
-   "crawledAt": 1796546845329
+   "crawledAt": 1796635178181
   },
   {
    "title": "Talent Acquisition Specialist",
@@ -101622,7 +101659,7 @@
    "company": "Hurley & Associates",
    "website": "hurleyandassociates.com",
    "src": "nyc",
-   "crawledAt": 1796546845329
+   "crawledAt": 1796635178181
   },
   {
    "title": "proactive recruiter",
@@ -101635,7 +101672,7 @@
    "company": "Hurley & Associates",
    "website": "hurleyandassociates.com",
    "src": "nyc",
-   "crawledAt": 1796546845329
+   "crawledAt": 1796635178181
   },
   {
    "title": "Digital Growth Manager",
@@ -102178,7 +102215,7 @@
    "company": "Invonto",
    "website": "invonto.com",
    "src": "nyc",
-   "crawledAt": 1796546845884
+   "crawledAt": 1796635182171
   },
   {
    "title": "Sales Associate with B2B Sales Experience (Hybrid or Remote)",
@@ -102191,7 +102228,7 @@
    "company": "Invonto",
    "website": "invonto.com",
    "src": "nyc",
-   "crawledAt": 1796546845884
+   "crawledAt": 1796635182171
   },
   {
    "title": "B2B Digital Marketer (Hybrid)",
@@ -102204,7 +102241,7 @@
    "company": "Invonto",
    "website": "invonto.com",
    "src": "nyc",
-   "crawledAt": 1796546845884
+   "crawledAt": 1796635182171
   },
   {
    "title": "Generative AI Engineer (Hybrid)",
@@ -102217,7 +102254,7 @@
    "company": "Invonto",
    "website": "invonto.com",
    "src": "nyc",
-   "crawledAt": 1796546845884
+   "crawledAt": 1796635182171
   },
   {
    "title": "Senior writer",
@@ -102412,7 +102449,7 @@
    "company": "Jackpocket",
    "website": "jackpocket.com",
    "src": "nyc",
-   "crawledAt": 1796546857066
+   "crawledAt": 1796635192041
   },
   {
    "title": "Product",
@@ -102425,7 +102462,7 @@
    "company": "Jackpocket",
    "website": "jackpocket.com",
    "src": "nyc",
-   "crawledAt": 1796546857066
+   "crawledAt": 1796635192041
   },
   {
    "title": "Product Operations",
@@ -102438,7 +102475,7 @@
    "company": "Jackpocket",
    "website": "jackpocket.com",
    "src": "nyc",
-   "crawledAt": 1796546857066
+   "crawledAt": 1796635192041
   },
   {
    "title": "Internships & Co-Ops",
@@ -102451,7 +102488,7 @@
    "company": "Jackpocket",
    "website": "jackpocket.com",
    "src": "nyc",
-   "crawledAt": 1796546857066
+   "crawledAt": 1796635192041
   },
   {
    "title": "Growth Marketing Senior Associate",
@@ -102464,7 +102501,7 @@
    "company": "Jackpocket",
    "website": "jackpocket.com",
    "src": "nyc",
-   "crawledAt": 1796546857066
+   "crawledAt": 1796635192041
   },
   {
    "title": "Senior Lead Software Engineer, Backend",
@@ -102477,7 +102514,7 @@
    "company": "Jackpocket",
    "website": "jackpocket.com",
    "src": "nyc",
-   "crawledAt": 1796546857066
+   "crawledAt": 1796635192041
   },
   {
    "title": "Senior Software Engineer, Backend",
@@ -102490,7 +102527,7 @@
    "company": "Jackpocket",
    "website": "jackpocket.com",
    "src": "nyc",
-   "crawledAt": 1796546857066
+   "crawledAt": 1796635192041
   },
   {
    "title": "Senior Partnership Activation Associate",
@@ -102503,7 +102540,7 @@
    "company": "Jackpocket",
    "website": "jackpocket.com",
    "src": "nyc",
-   "crawledAt": 1796546857066
+   "crawledAt": 1796635192041
   },
   {
    "title": "Business Development Executive",
@@ -103202,7 +103239,7 @@
    "company": "LexShares",
    "website": "lexshares.com",
    "src": "nyc",
-   "crawledAt": 1796546851248
+   "crawledAt": 1796635192207
   },
   {
    "title": "Full-Stack Product & Field Engineer – AI Systems",
@@ -103551,7 +103588,7 @@
    "company": "Luminary Labs",
    "website": "luminary-labs.com",
    "src": "nyc",
-   "crawledAt": 1796546860601
+   "crawledAt": 1796635197587
   },
   {
    "title": "Senior Communications Associate",
@@ -103564,7 +103601,7 @@
    "company": "Luminary Labs",
    "website": "luminary-labs.com",
    "src": "nyc",
-   "crawledAt": 1796546860601
+   "crawledAt": 1796635197587
   },
   {
    "title": "Senior Associate",
@@ -103577,7 +103614,7 @@
    "company": "Luminary Labs",
    "website": "luminary-labs.com",
    "src": "nyc",
-   "crawledAt": 1796546860601
+   "crawledAt": 1796635197587
   },
   {
    "title": "Associate",
@@ -103590,7 +103627,7 @@
    "company": "Luminary Labs",
    "website": "luminary-labs.com",
    "src": "nyc",
-   "crawledAt": 1796546860601
+   "crawledAt": 1796635197587
   },
   {
    "title": "Technical Project Manager",
@@ -103855,7 +103892,7 @@
    "company": "MightyHive",
    "website": "mightyhive.com",
    "src": "nyc",
-   "crawledAt": 1796546868187
+   "crawledAt": 1796635202454
   },
   {
    "title": "Content Strategist, Amazon & Marketplace",
@@ -103868,7 +103905,7 @@
    "company": "MightyHive",
    "website": "mightyhive.com",
    "src": "nyc",
-   "crawledAt": 1796546868187
+   "crawledAt": 1796635202454
   },
   {
    "title": "Senior Event Manager",
@@ -103881,7 +103918,7 @@
    "company": "MightyHive",
    "website": "mightyhive.com",
    "src": "nyc",
-   "crawledAt": 1796546868187
+   "crawledAt": 1796635202454
   },
   {
    "title": "Motion Designer (Temporary)",
@@ -103894,7 +103931,7 @@
    "company": "MightyHive",
    "website": "mightyhive.com",
    "src": "nyc",
-   "crawledAt": 1796546868187
+   "crawledAt": 1796635202454
   },
   {
    "title": "Senior Designer (Temporary)",
@@ -103907,7 +103944,7 @@
    "company": "MightyHive",
    "website": "mightyhive.com",
    "src": "nyc",
-   "crawledAt": 1796546868187
+   "crawledAt": 1796635202454
   },
   {
    "title": "Content Strategist, Amazon & Marketplace",
@@ -103920,7 +103957,7 @@
    "company": "MightyHive",
    "website": "mightyhive.com",
    "src": "nyc",
-   "crawledAt": 1796546868187
+   "crawledAt": 1796635202454
   },
   {
    "title": "AI Transformation Consultant",
@@ -103933,7 +103970,7 @@
    "company": "MightyHive",
    "website": "mightyhive.com",
    "src": "nyc",
-   "crawledAt": 1796546868187
+   "crawledAt": 1796635202454
   },
   {
    "title": "Senior Event Manager",
@@ -103946,7 +103983,7 @@
    "company": "MightyHive",
    "website": "mightyhive.com",
    "src": "nyc",
-   "crawledAt": 1796546868187
+   "crawledAt": 1796635202454
   },
   {
    "title": "[Contractual] Senior Influencer Manager (India - Remote)",
@@ -103959,7 +103996,7 @@
    "company": "MightyHive",
    "website": "mightyhive.com",
    "src": "nyc",
-   "crawledAt": 1796546868187
+   "crawledAt": 1796635202454
   },
   {
    "title": "Senior Video Editor (Temporary)",
@@ -103972,7 +104009,7 @@
    "company": "MightyHive",
    "website": "mightyhive.com",
    "src": "nyc",
-   "crawledAt": 1796546868187
+   "crawledAt": 1796635202454
   },
   {
    "title": "Project Manager (Temporary)",
@@ -103985,7 +104022,7 @@
    "company": "MightyHive",
    "website": "mightyhive.com",
    "src": "nyc",
-   "crawledAt": 1796546868187
+   "crawledAt": 1796635202454
   },
   {
    "title": "Content Strategist, Amazon & Marketplace",
@@ -103998,7 +104035,7 @@
    "company": "MightyHive",
    "website": "mightyhive.com",
    "src": "nyc",
-   "crawledAt": 1796546868187
+   "crawledAt": 1796635202454
   },
   {
    "title": "Sr. Technical Writer",
@@ -104011,7 +104048,7 @@
    "company": "MightyHive",
    "website": "mightyhive.com",
    "src": "nyc",
-   "crawledAt": 1796546868187
+   "crawledAt": 1796635202454
   },
   {
    "title": "Shopify Technical Project Lead",
@@ -104024,7 +104061,7 @@
    "company": "MightyHive",
    "website": "mightyhive.com",
    "src": "nyc",
-   "crawledAt": 1796546868187
+   "crawledAt": 1796635202454
   },
   {
    "title": "Battery Test Engineer",
@@ -104037,7 +104074,7 @@
    "company": "MightyHive",
    "website": "mightyhive.com",
    "src": "nyc",
-   "crawledAt": 1796546868187
+   "crawledAt": 1796635202454
   },
   {
    "title": "DevOps Engineer",
@@ -104050,7 +104087,7 @@
    "company": "MightyHive",
    "website": "mightyhive.com",
    "src": "nyc",
-   "crawledAt": 1796546868187
+   "crawledAt": 1796635202454
   },
   {
    "title": "Backend Engineer",
@@ -104063,7 +104100,7 @@
    "company": "MightyHive",
    "website": "mightyhive.com",
    "src": "nyc",
-   "crawledAt": 1796546868187
+   "crawledAt": 1796635202454
   },
   {
    "title": "Senior Site Reliability Engineer",
@@ -104076,7 +104113,7 @@
    "company": "MightyHive",
    "website": "mightyhive.com",
    "src": "nyc",
-   "crawledAt": 1796546868187
+   "crawledAt": 1796635202454
   },
   {
    "title": "Senior Full Stack Software Engineer",
@@ -104089,7 +104126,7 @@
    "company": "MightyHive",
    "website": "mightyhive.com",
    "src": "nyc",
-   "crawledAt": 1796546868187
+   "crawledAt": 1796635202454
   },
   {
    "title": "Senior Product Manager",
@@ -104102,7 +104139,7 @@
    "company": "MightyHive",
    "website": "mightyhive.com",
    "src": "nyc",
-   "crawledAt": 1796546868187
+   "crawledAt": 1796635202454
   },
   {
    "title": "Unisys OS 2200 Infrastructure Support Specialist",
@@ -104115,7 +104152,7 @@
    "company": "MightyHive",
    "website": "mightyhive.com",
    "src": "nyc",
-   "crawledAt": 1796546868187
+   "crawledAt": 1796635202454
   },
   {
    "title": "Unisys OS 2200 Application Support Specialist",
@@ -104128,7 +104165,7 @@
    "company": "MightyHive",
    "website": "mightyhive.com",
    "src": "nyc",
-   "crawledAt": 1796546868187
+   "crawledAt": 1796635202454
   },
   {
    "title": "Product Designer",
@@ -104141,7 +104178,7 @@
    "company": "MightyHive",
    "website": "mightyhive.com",
    "src": "nyc",
-   "crawledAt": 1796546868187
+   "crawledAt": 1796635202454
   },
   {
    "title": "SDET Testing Engineer Lead - (Talent Pool / Future Opportunities)",
@@ -104154,7 +104191,7 @@
    "company": "MightyHive",
    "website": "mightyhive.com",
    "src": "nyc",
-   "crawledAt": 1796546868187
+   "crawledAt": 1796635202454
   },
   {
    "title": "Senior Data Engineer - (Talent Pool / Future Opportunities)",
@@ -104167,7 +104204,7 @@
    "company": "MightyHive",
    "website": "mightyhive.com",
    "src": "nyc",
-   "crawledAt": 1796546868187
+   "crawledAt": 1796635202454
   },
   {
    "title": "Amazon Channel Operations Lead (Freelance)",
@@ -104236,7 +104273,7 @@
    "company": "Memfault",
    "website": "memfault.com",
    "src": "nyc",
-   "crawledAt": 1796546868671
+   "crawledAt": 1796635204662
   },
   {
    "title": "Product Marketing Manager, nRF Cloud Boston, MA",
@@ -104249,7 +104286,7 @@
    "company": "Memfault",
    "website": "memfault.com",
    "src": "nyc",
-   "crawledAt": 1796546868671
+   "crawledAt": 1796635204662
   },
   {
    "title": "Technical Program Manager Oslo, Norway",
@@ -104262,7 +104299,7 @@
    "company": "Memfault",
    "website": "memfault.com",
    "src": "nyc",
-   "crawledAt": 1796546868671
+   "crawledAt": 1796635204662
   },
   {
    "title": "Cloud Backend Platform Engineer, nRF Cloud - Boston, MA",
@@ -104275,7 +104312,7 @@
    "company": "Memfault",
    "website": "memfault.com",
    "src": "nyc",
-   "crawledAt": 1796546868671
+   "crawledAt": 1796635204662
   },
   {
    "title": "Business Development Manager, nRF Cloud Shenzhen, China",
@@ -104288,7 +104325,7 @@
    "company": "Memfault",
    "website": "memfault.com",
    "src": "nyc",
-   "crawledAt": 1796546868671
+   "crawledAt": 1796635204662
   },
   {
    "title": "Business Development Manager, nRF Cloud Taipei, Taiwan",
@@ -104301,7 +104338,7 @@
    "company": "Memfault",
    "website": "memfault.com",
    "src": "nyc",
-   "crawledAt": 1796546868671
+   "crawledAt": 1796635204662
   },
   {
    "title": "Senior Full Stack Engineer - TypeScript/Python Oslo, Norway",
@@ -104314,7 +104351,7 @@
    "company": "Memfault",
    "website": "memfault.com",
    "src": "nyc",
-   "crawledAt": 1796546868671
+   "crawledAt": 1796635204662
   },
   {
    "title": "Full Stack Engineer - TypeScript/Python Boston, MA",
@@ -104327,7 +104364,7 @@
    "company": "Memfault",
    "website": "memfault.com",
    "src": "nyc",
-   "crawledAt": 1796546868671
+   "crawledAt": 1796635204662
   },
   {
    "title": "Principal Full Stack Engineer, TypeScript/Python Boston, MA",
@@ -104340,7 +104377,7 @@
    "company": "Memfault",
    "website": "memfault.com",
    "src": "nyc",
-   "crawledAt": 1796546868671
+   "crawledAt": 1796635204662
   },
   {
    "title": "Principal Full Stack Engineer, TypeScript/Python Oslo, Norway",
@@ -104353,7 +104390,7 @@
    "company": "Memfault",
    "website": "memfault.com",
    "src": "nyc",
-   "crawledAt": 1796546868671
+   "crawledAt": 1796635204662
   },
   {
    "title": "Engineering Manager, Cloud Platform – nRF Cloud Boston, MA",
@@ -104366,7 +104403,7 @@
    "company": "Memfault",
    "website": "memfault.com",
    "src": "nyc",
-   "crawledAt": 1796546868671
+   "crawledAt": 1796635204662
   },
   {
    "title": "Embedded OS Field Engineer",
@@ -104379,7 +104416,7 @@
    "company": "Memfault",
    "website": "memfault.com",
    "src": "nyc",
-   "crawledAt": 1796546868671
+   "crawledAt": 1796635204662
   },
   {
    "title": "Senior Embedded OS Field Engineer",
@@ -104392,7 +104429,7 @@
    "company": "Memfault",
    "website": "memfault.com",
    "src": "nyc",
-   "crawledAt": 1796546868671
+   "crawledAt": 1796635204662
   },
   {
    "title": "Embedded OS Field Engineer",
@@ -104405,7 +104442,7 @@
    "company": "Memfault",
    "website": "memfault.com",
    "src": "nyc",
-   "crawledAt": 1796546868671
+   "crawledAt": 1796635204662
   },
   {
    "title": "Founding ML Infrastructure Engineer",
@@ -104814,7 +104851,7 @@
    "company": "MoversTech CRM",
    "website": "moverstech.com",
    "src": "nyc",
-   "crawledAt": 1796546872516
+   "crawledAt": 1796635207345
   },
   {
    "title": "David Turbeville, Regional Sales Manager",
@@ -105037,7 +105074,7 @@
    "company": "Noble Desktop",
    "website": "nobledesktop.com",
    "src": "nyc",
-   "crawledAt": 1796546871623
+   "crawledAt": 1796635206595
   },
   {
    "title": "Designer",
@@ -105050,7 +105087,7 @@
    "company": "Noble Desktop",
    "website": "nobledesktop.com",
    "src": "nyc",
-   "crawledAt": 1796546871623
+   "crawledAt": 1796635206595
   },
   {
    "title": "Web Designer",
@@ -105063,7 +105100,7 @@
    "company": "Noble Desktop",
    "website": "nobledesktop.com",
    "src": "nyc",
-   "crawledAt": 1796546871623
+   "crawledAt": 1796635206595
   },
   {
    "title": "Visual Designer",
@@ -105076,7 +105113,7 @@
    "company": "Noble Desktop",
    "website": "nobledesktop.com",
    "src": "nyc",
-   "crawledAt": 1796546871623
+   "crawledAt": 1796635206595
   },
   {
    "title": "Digital Designer",
@@ -105089,7 +105126,7 @@
    "company": "Noble Desktop",
    "website": "nobledesktop.com",
    "src": "nyc",
-   "crawledAt": 1796546871623
+   "crawledAt": 1796635206595
   },
   {
    "title": "Design Director",
@@ -105102,7 +105139,7 @@
    "company": "Noble Desktop",
    "website": "nobledesktop.com",
    "src": "nyc",
-   "crawledAt": 1796546871623
+   "crawledAt": 1796635206595
   },
   {
    "title": "CAD Designer",
@@ -105115,7 +105152,7 @@
    "company": "Noble Desktop",
    "website": "nobledesktop.com",
    "src": "nyc",
-   "crawledAt": 1796546871623
+   "crawledAt": 1796635206595
   },
   {
    "title": "Web Developer",
@@ -105128,7 +105165,7 @@
    "company": "Noble Desktop",
    "website": "nobledesktop.com",
    "src": "nyc",
-   "crawledAt": 1796546871623
+   "crawledAt": 1796635206595
   },
   {
    "title": "Mobile Developer",
@@ -105141,7 +105178,7 @@
    "company": "Noble Desktop",
    "website": "nobledesktop.com",
    "src": "nyc",
-   "crawledAt": 1796546871623
+   "crawledAt": 1796635206595
   },
   {
    "title": "Software Engineer",
@@ -105154,7 +105191,7 @@
    "company": "Noble Desktop",
    "website": "nobledesktop.com",
    "src": "nyc",
-   "crawledAt": 1796546871623
+   "crawledAt": 1796635206595
   },
   {
    "title": ".NET Developer",
@@ -105167,7 +105204,7 @@
    "company": "Noble Desktop",
    "website": "nobledesktop.com",
    "src": "nyc",
-   "crawledAt": 1796546871623
+   "crawledAt": 1796635206595
   },
   {
    "title": "Back End Developer",
@@ -105180,7 +105217,7 @@
    "company": "Noble Desktop",
    "website": "nobledesktop.com",
    "src": "nyc",
-   "crawledAt": 1796546871623
+   "crawledAt": 1796635206595
   },
   {
    "title": "Python Developer",
@@ -105193,7 +105230,7 @@
    "company": "Noble Desktop",
    "website": "nobledesktop.com",
    "src": "nyc",
-   "crawledAt": 1796546871623
+   "crawledAt": 1796635206595
   },
   {
    "title": "Full Stack Developer",
@@ -105206,7 +105243,7 @@
    "company": "Noble Desktop",
    "website": "nobledesktop.com",
    "src": "nyc",
-   "crawledAt": 1796546871623
+   "crawledAt": 1796635206595
   },
   {
    "title": "Java Developer",
@@ -105219,7 +105256,7 @@
    "company": "Noble Desktop",
    "website": "nobledesktop.com",
    "src": "nyc",
-   "crawledAt": 1796546871623
+   "crawledAt": 1796635206595
   },
   {
    "title": "JavaScript Developer",
@@ -105232,7 +105269,7 @@
    "company": "Noble Desktop",
    "website": "nobledesktop.com",
    "src": "nyc",
-   "crawledAt": 1796546871623
+   "crawledAt": 1796635206595
   },
   {
    "title": "Ruby Developer",
@@ -105245,7 +105282,7 @@
    "company": "Noble Desktop",
    "website": "nobledesktop.com",
    "src": "nyc",
-   "crawledAt": 1796546871623
+   "crawledAt": 1796635206595
   },
   {
    "title": "SQL Developer",
@@ -105258,7 +105295,7 @@
    "company": "Noble Desktop",
    "website": "nobledesktop.com",
    "src": "nyc",
-   "crawledAt": 1796546871623
+   "crawledAt": 1796635206595
   },
   {
    "title": "Computer Scientist",
@@ -105271,7 +105308,7 @@
    "company": "Noble Desktop",
    "website": "nobledesktop.com",
    "src": "nyc",
-   "crawledAt": 1796546871623
+   "crawledAt": 1796635206595
   },
   {
    "title": "Front End Developer",
@@ -105284,7 +105321,7 @@
    "company": "Noble Desktop",
    "website": "nobledesktop.com",
    "src": "nyc",
-   "crawledAt": 1796546871623
+   "crawledAt": 1796635206595
   },
   {
    "title": "Data Scientist",
@@ -105297,7 +105334,7 @@
    "company": "Noble Desktop",
    "website": "nobledesktop.com",
    "src": "nyc",
-   "crawledAt": 1796546871623
+   "crawledAt": 1796635206595
   },
   {
    "title": "Data Analyst",
@@ -105310,7 +105347,7 @@
    "company": "Noble Desktop",
    "website": "nobledesktop.com",
    "src": "nyc",
-   "crawledAt": 1796546871623
+   "crawledAt": 1796635206595
   },
   {
    "title": "Business Analyst",
@@ -105323,7 +105360,7 @@
    "company": "Noble Desktop",
    "website": "nobledesktop.com",
    "src": "nyc",
-   "crawledAt": 1796546871623
+   "crawledAt": 1796635206595
   },
   {
    "title": "Machine Learning Engineer",
@@ -105336,7 +105373,7 @@
    "company": "Noble Desktop",
    "website": "nobledesktop.com",
    "src": "nyc",
-   "crawledAt": 1796546871623
+   "crawledAt": 1796635206595
   },
   {
    "title": "Data Engineer",
@@ -105349,7 +105386,7 @@
    "company": "Noble Desktop",
    "website": "nobledesktop.com",
    "src": "nyc",
-   "crawledAt": 1796546871623
+   "crawledAt": 1796635206595
   },
   {
    "title": "Database Administrator",
@@ -105362,7 +105399,7 @@
    "company": "Noble Desktop",
    "website": "nobledesktop.com",
    "src": "nyc",
-   "crawledAt": 1796546871623
+   "crawledAt": 1796635206595
   },
   {
    "title": "User Experience Designer",
@@ -105375,7 +105412,7 @@
    "company": "Noble Desktop",
    "website": "nobledesktop.com",
    "src": "nyc",
-   "crawledAt": 1796546871623
+   "crawledAt": 1796635206595
   },
   {
    "title": "UI Designer",
@@ -105388,7 +105425,7 @@
    "company": "Noble Desktop",
    "website": "nobledesktop.com",
    "src": "nyc",
-   "crawledAt": 1796546871623
+   "crawledAt": 1796635206595
   },
   {
    "title": "UX Researcher",
@@ -105401,7 +105438,7 @@
    "company": "Noble Desktop",
    "website": "nobledesktop.com",
    "src": "nyc",
-   "crawledAt": 1796546871623
+   "crawledAt": 1796635206595
   },
   {
    "title": "Product Designer",
@@ -105414,7 +105451,7 @@
    "company": "Noble Desktop",
    "website": "nobledesktop.com",
    "src": "nyc",
-   "crawledAt": 1796546871623
+   "crawledAt": 1796635206595
   },
   {
    "title": "Video Editor",
@@ -105427,7 +105464,7 @@
    "company": "Noble Desktop",
    "website": "nobledesktop.com",
    "src": "nyc",
-   "crawledAt": 1796546871623
+   "crawledAt": 1796635206595
   },
   {
    "title": "Video Manager",
@@ -105440,7 +105477,7 @@
    "company": "Noble Desktop",
    "website": "nobledesktop.com",
    "src": "nyc",
-   "crawledAt": 1796546871623
+   "crawledAt": 1796635206595
   },
   {
    "title": "Motion Graphics Designer",
@@ -105453,7 +105490,7 @@
    "company": "Noble Desktop",
    "website": "nobledesktop.com",
    "src": "nyc",
-   "crawledAt": 1796546871623
+   "crawledAt": 1796635206595
   },
   {
    "title": "Digital Marketer",
@@ -105466,7 +105503,7 @@
    "company": "Noble Desktop",
    "website": "nobledesktop.com",
    "src": "nyc",
-   "crawledAt": 1796546871623
+   "crawledAt": 1796635206595
   },
   {
    "title": "Search Manager",
@@ -105479,7 +105516,7 @@
    "company": "Noble Desktop",
    "website": "nobledesktop.com",
    "src": "nyc",
-   "crawledAt": 1796546871623
+   "crawledAt": 1796635206595
   },
   {
    "title": "Web Optimization Specialist",
@@ -105492,7 +105529,7 @@
    "company": "Noble Desktop",
    "website": "nobledesktop.com",
    "src": "nyc",
-   "crawledAt": 1796546871623
+   "crawledAt": 1796635206595
   },
   {
    "title": "Digital Analyst",
@@ -105505,7 +105542,7 @@
    "company": "Noble Desktop",
    "website": "nobledesktop.com",
    "src": "nyc",
-   "crawledAt": 1796546871623
+   "crawledAt": 1796635206595
   },
   {
    "title": "Paid Search Manager",
@@ -105518,7 +105555,7 @@
    "company": "Noble Desktop",
    "website": "nobledesktop.com",
    "src": "nyc",
-   "crawledAt": 1796546871623
+   "crawledAt": 1796635206595
   },
   {
    "title": "Marketing Analyst",
@@ -105531,7 +105568,7 @@
    "company": "Noble Desktop",
    "website": "nobledesktop.com",
    "src": "nyc",
-   "crawledAt": 1796546871623
+   "crawledAt": 1796635206595
   },
   {
    "title": "Digital Strategist",
@@ -105544,7 +105581,7 @@
    "company": "Noble Desktop",
    "website": "nobledesktop.com",
    "src": "nyc",
-   "crawledAt": 1796546871623
+   "crawledAt": 1796635206595
   },
   {
    "title": "Social Media Strategist",
@@ -105557,7 +105594,7 @@
    "company": "Noble Desktop",
    "website": "nobledesktop.com",
    "src": "nyc",
-   "crawledAt": 1796546871623
+   "crawledAt": 1796635206595
   },
   {
    "title": "Marketing Manager",
@@ -105570,7 +105607,7 @@
    "company": "Noble Desktop",
    "website": "nobledesktop.com",
    "src": "nyc",
-   "crawledAt": 1796546871623
+   "crawledAt": 1796635206595
   },
   {
    "title": "Social Media Manager",
@@ -105583,7 +105620,7 @@
    "company": "Noble Desktop",
    "website": "nobledesktop.com",
    "src": "nyc",
-   "crawledAt": 1796546871623
+   "crawledAt": 1796635206595
   },
   {
    "title": "Financial Analyst",
@@ -105596,7 +105633,7 @@
    "company": "Noble Desktop",
    "website": "nobledesktop.com",
    "src": "nyc",
-   "crawledAt": 1796546871623
+   "crawledAt": 1796635206595
   },
   {
    "title": "Investment Analyst",
@@ -105609,7 +105646,7 @@
    "company": "Noble Desktop",
    "website": "nobledesktop.com",
    "src": "nyc",
-   "crawledAt": 1796546871623
+   "crawledAt": 1796635206595
   },
   {
    "title": "Private Equity Associate",
@@ -105622,7 +105659,7 @@
    "company": "Noble Desktop",
    "website": "nobledesktop.com",
    "src": "nyc",
-   "crawledAt": 1796546871623
+   "crawledAt": 1796635206595
   },
   {
    "title": "Research Analyst",
@@ -105635,7 +105672,7 @@
    "company": "Noble Desktop",
    "website": "nobledesktop.com",
    "src": "nyc",
-   "crawledAt": 1796546871623
+   "crawledAt": 1796635206595
   },
   {
    "title": "Product Manager",
@@ -105648,7 +105685,7 @@
    "company": "Noble Desktop",
    "website": "nobledesktop.com",
    "src": "nyc",
-   "crawledAt": 1796546871623
+   "crawledAt": 1796635206595
   },
   {
    "title": "Project Manager",
@@ -105661,7 +105698,7 @@
    "company": "Noble Desktop",
    "website": "nobledesktop.com",
    "src": "nyc",
-   "crawledAt": 1796546871623
+   "crawledAt": 1796635206595
   },
   {
    "title": "Software Project Manager",
@@ -105674,7 +105711,7 @@
    "company": "Noble Desktop",
    "website": "nobledesktop.com",
    "src": "nyc",
-   "crawledAt": 1796546871623
+   "crawledAt": 1796635206595
   },
   {
    "title": "Construction Project Manager",
@@ -105687,7 +105724,7 @@
    "company": "Noble Desktop",
    "website": "nobledesktop.com",
    "src": "nyc",
-   "crawledAt": 1796546871623
+   "crawledAt": 1796635206595
   },
   {
    "title": "IT Project Manager",
@@ -105700,7 +105737,7 @@
    "company": "Noble Desktop",
    "website": "nobledesktop.com",
    "src": "nyc",
-   "crawledAt": 1796546871623
+   "crawledAt": 1796635206595
   },
   {
    "title": "Business Manager",
@@ -105713,7 +105750,7 @@
    "company": "Noble Desktop",
    "website": "nobledesktop.com",
    "src": "nyc",
-   "crawledAt": 1796546871623
+   "crawledAt": 1796635206595
   },
   {
    "title": "Business Consultant",
@@ -105726,7 +105763,7 @@
    "company": "Noble Desktop",
    "website": "nobledesktop.com",
    "src": "nyc",
-   "crawledAt": 1796546871623
+   "crawledAt": 1796635206595
   },
   {
    "title": "Business Administrator",
@@ -105739,7 +105776,7 @@
    "company": "Noble Desktop",
    "website": "nobledesktop.com",
    "src": "nyc",
-   "crawledAt": 1796546871623
+   "crawledAt": 1796635206595
   },
   {
    "title": "Interior Designer",
@@ -105752,7 +105789,7 @@
    "company": "Noble Desktop",
    "website": "nobledesktop.com",
    "src": "nyc",
-   "crawledAt": 1796546871623
+   "crawledAt": 1796635206595
   },
   {
    "title": "BIM Manager",
@@ -105765,7 +105802,7 @@
    "company": "Noble Desktop",
    "website": "nobledesktop.com",
    "src": "nyc",
-   "crawledAt": 1796546871623
+   "crawledAt": 1796635206595
   },
   {
    "title": "BIM Coordinator",
@@ -105778,7 +105815,7 @@
    "company": "Noble Desktop",
    "website": "nobledesktop.com",
    "src": "nyc",
-   "crawledAt": 1796546871623
+   "crawledAt": 1796635206595
   },
   {
    "title": "CAD Coordinator",
@@ -105791,7 +105828,7 @@
    "company": "Noble Desktop",
    "website": "nobledesktop.com",
    "src": "nyc",
-   "crawledAt": 1796546871623
+   "crawledAt": 1796635206595
   },
   {
    "title": "CAD Manager",
@@ -105804,7 +105841,7 @@
    "company": "Noble Desktop",
    "website": "nobledesktop.com",
    "src": "nyc",
-   "crawledAt": 1796546871623
+   "crawledAt": 1796635206595
   },
   {
    "title": "Architect",
@@ -105817,7 +105854,7 @@
    "company": "Noble Desktop",
    "website": "nobledesktop.com",
    "src": "nyc",
-   "crawledAt": 1796546871623
+   "crawledAt": 1796635206595
   },
   {
    "title": "Architectural Designer",
@@ -105830,7 +105867,7 @@
    "company": "Noble Desktop",
    "website": "nobledesktop.com",
    "src": "nyc",
-   "crawledAt": 1796546871623
+   "crawledAt": 1796635206595
   },
   {
    "title": "Civil 3D Coordinator",
@@ -105843,7 +105880,7 @@
    "company": "Noble Desktop",
    "website": "nobledesktop.com",
    "src": "nyc",
-   "crawledAt": 1796546871623
+   "crawledAt": 1796635206595
   },
   {
    "title": "Security Engineer",
@@ -105856,7 +105893,7 @@
    "company": "Noble Desktop",
    "website": "nobledesktop.com",
    "src": "nyc",
-   "crawledAt": 1796546871623
+   "crawledAt": 1796635206595
   },
   {
    "title": "Security Analyst",
@@ -105869,7 +105906,7 @@
    "company": "Noble Desktop",
    "website": "nobledesktop.com",
    "src": "nyc",
-   "crawledAt": 1796546871623
+   "crawledAt": 1796635206595
   },
   {
    "title": "IT Security Specialist",
@@ -105882,7 +105919,7 @@
    "company": "Noble Desktop",
    "website": "nobledesktop.com",
    "src": "nyc",
-   "crawledAt": 1796546871623
+   "crawledAt": 1796635206595
   },
   {
    "title": "Senior Python Developer",
@@ -107491,7 +107528,7 @@
    "company": "Nuvalence",
    "website": "nuvalence.io",
    "src": "nyc",
-   "crawledAt": 1796546881384
+   "crawledAt": 1796635213561
   },
   {
    "title": "M&A CONSULTANT",
@@ -107896,7 +107933,7 @@
    "company": "Papier",
    "website": "papier.com",
    "src": "nyc",
-   "crawledAt": 1796546882026
+   "crawledAt": 1796635215462
   },
   {
    "title": "Eve, Business Intelligence Executive",
@@ -107909,7 +107946,7 @@
    "company": "Papier",
    "website": "papier.com",
    "src": "nyc",
-   "crawledAt": 1796546882026
+   "crawledAt": 1796635215462
   },
   {
    "title": "Sarah, Project Delivery Manager",
@@ -107922,7 +107959,7 @@
    "company": "Papier",
    "website": "papier.com",
    "src": "nyc",
-   "crawledAt": 1796546882026
+   "crawledAt": 1796635215462
   },
   {
    "title": "Nicole - Influencer Account Coordinator",
@@ -107977,7 +108014,7 @@
    "company": "Per Scholas",
    "website": "perscholas.org",
    "src": "nyc",
-   "crawledAt": 1796546886911
+   "crawledAt": 1796635226938
   },
   {
    "title": "Senior Marketing Manager",
@@ -108018,7 +108055,7 @@
    "company": "Playbill",
    "website": "playbill.com",
    "src": "nyc",
-   "crawledAt": 1796546892253
+   "crawledAt": 1796635227169
   },
   {
    "title": "Technical Support Engineer Manchester, UK",
@@ -108185,7 +108222,7 @@
    "company": "Pro Bono Net",
    "website": "probono.net",
    "src": "nyc",
-   "crawledAt": 1796546890632
+   "crawledAt": 1796635230621
   },
   {
    "title": "Senior Full Stack Developer",
@@ -108198,7 +108235,7 @@
    "company": "Pro Bono Net",
    "website": "probono.net",
    "src": "nyc",
-   "crawledAt": 1796546890632
+   "crawledAt": 1796635230621
   },
   {
    "title": "MERN Stack Developer (1 Position) – Full-Time",
@@ -109275,7 +109312,7 @@
    "company": "Razor Rank",
    "website": "razorrank.com",
    "src": "nyc",
-   "crawledAt": 1796546896888
+   "crawledAt": 1796635232362
   },
   {
    "title": "Paid Media Manager",
@@ -109288,7 +109325,7 @@
    "company": "Razor Rank",
    "website": "razorrank.com",
    "src": "nyc",
-   "crawledAt": 1796546896888
+   "crawledAt": 1796635232362
   },
   {
    "title": "Paid Search Coordinator",
@@ -109301,7 +109338,7 @@
    "company": "Razor Rank",
    "website": "razorrank.com",
    "src": "nyc",
-   "crawledAt": 1796546896888
+   "crawledAt": 1796635232362
   },
   {
    "title": "Paid Search Specialist",
@@ -109314,7 +109351,7 @@
    "company": "Razor Rank",
    "website": "razorrank.com",
    "src": "nyc",
-   "crawledAt": 1796546896888
+   "crawledAt": 1796635232362
   },
   {
    "title": "Ryan Jeffrey, Digital Marketing Manager, Maui Jim",
@@ -109327,7 +109364,7 @@
    "company": "Razor Rank",
    "website": "razorrank.com",
    "src": "nyc",
-   "crawledAt": 1796546896888
+   "crawledAt": 1796635232362
   },
   {
    "title": "Data Engineer",
@@ -109340,7 +109377,7 @@
    "company": "RDAlabs",
    "website": "rdalabs.com",
    "src": "nyc",
-   "crawledAt": 1796546903767
+   "crawledAt": 1796635242009
   },
   {
    "title": "Data Engineer",
@@ -109353,7 +109390,7 @@
    "company": "RDAlabs",
    "website": "rdalabs.com",
    "src": "nyc",
-   "crawledAt": 1796546903767
+   "crawledAt": 1796635242009
   },
   {
    "title": "Senior Django/React Developer",
@@ -109492,7 +109529,7 @@
    "company": "Revelio Labs",
    "website": "reveliolabs.com",
    "src": "nyc",
-   "crawledAt": 1796546905382
+   "crawledAt": 1796635242190
   },
   {
    "title": "Account Executive Sales Remote Apply now",
@@ -109505,7 +109542,7 @@
    "company": "Revelio Labs",
    "website": "reveliolabs.com",
    "src": "nyc",
-   "crawledAt": 1796546905382
+   "crawledAt": 1796635242190
   },
   {
    "title": "Community Lead",
@@ -109546,7 +109583,7 @@
    "company": "RoundTable Technology",
    "website": "roundtabletechnology.com",
    "src": "nyc",
-   "crawledAt": 1796546908754
+   "crawledAt": 1796635246897
   },
   {
    "title": "Relocation Sales Representative",
@@ -109559,7 +109596,7 @@
    "company": "Roadway Moving",
    "website": "roadwaymoving.com",
    "src": "nyc",
-   "crawledAt": 1796546911291
+   "crawledAt": 1796635249874
   },
   {
    "title": "Payroll Manager",
@@ -109572,7 +109609,7 @@
    "company": "Roadway Moving",
    "website": "roadwaymoving.com",
    "src": "nyc",
-   "crawledAt": 1796546911291
+   "crawledAt": 1796635249874
   },
   {
    "title": "Director of Sales",
@@ -109585,7 +109622,7 @@
    "company": "Roadway Moving",
    "website": "roadwaymoving.com",
    "src": "nyc",
-   "crawledAt": 1796546911291
+   "crawledAt": 1796635249874
   },
   {
    "title": "Human Resources Manager",
@@ -109598,7 +109635,7 @@
    "company": "Roadway Moving",
    "website": "roadwaymoving.com",
    "src": "nyc",
-   "crawledAt": 1796546911291
+   "crawledAt": 1796635249874
   },
   {
    "title": "Warehouse Associate",
@@ -109611,7 +109648,7 @@
    "company": "Roadway Moving",
    "website": "roadwaymoving.com",
    "src": "nyc",
-   "crawledAt": 1796546911291
+   "crawledAt": 1796635249874
   },
   {
    "title": "Graphic Designer",
@@ -109624,7 +109661,7 @@
    "company": "SBG Funding",
    "website": "sbgfunding.com",
    "src": "nyc",
-   "crawledAt": 1796546913134
+   "crawledAt": 1796635251551
   },
   {
    "title": "Account Executive",
@@ -109637,7 +109674,7 @@
    "company": "SBG Funding",
    "website": "sbgfunding.com",
    "src": "nyc",
-   "crawledAt": 1796546913134
+   "crawledAt": 1796635251551
   },
   {
    "title": "Business Strategy Analyst",
@@ -109790,7 +109827,7 @@
    "company": "RTTS",
    "website": "rttsweb.com",
    "src": "nyc",
-   "crawledAt": 1796546916208
+   "crawledAt": 1796635254748
   },
   {
    "title": "Visual Designer",
@@ -110223,7 +110260,7 @@
    "company": "Settle",
    "website": "settle.com",
    "src": "nyc",
-   "crawledAt": 1796546922317
+   "crawledAt": 1796635261300
   },
   {
    "title": "Account Executive",
@@ -110236,7 +110273,7 @@
    "company": "Settle",
    "website": "settle.com",
    "src": "nyc",
-   "crawledAt": 1796546922317
+   "crawledAt": 1796635261300
   },
   {
    "title": "Capital Markets Director",
@@ -110249,7 +110286,7 @@
    "company": "Settle",
    "website": "settle.com",
    "src": "nyc",
-   "crawledAt": 1796546922317
+   "crawledAt": 1796635261300
   },
   {
    "title": "Founding Account Executive, Vendor Network",
@@ -110262,7 +110299,7 @@
    "company": "Settle",
    "website": "settle.com",
    "src": "nyc",
-   "crawledAt": 1796546922317
+   "crawledAt": 1796635261300
   },
   {
    "title": "Country Director - Philippines",
@@ -110527,7 +110564,7 @@
    "company": "Simply360Search",
    "website": "simply-360.co.uk",
    "src": "nyc",
-   "crawledAt": 1796546928417
+   "crawledAt": 1796635265195
   },
   {
    "title": "Finance Manager",
@@ -110540,7 +110577,7 @@
    "company": "Simply360Search",
    "website": "simply-360.co.uk",
    "src": "nyc",
-   "crawledAt": 1796546928417
+   "crawledAt": 1796635265195
   },
   {
    "title": "Client Success Specialist New York, USA Full Time",
@@ -110553,7 +110590,7 @@
    "company": "Site Ascend",
    "website": "siteascend.com",
    "src": "nyc",
-   "crawledAt": 1796546927262
+   "crawledAt": 1796635265421
   },
   {
    "title": "DATABASE DEVELOPER",
@@ -110580,7 +110617,7 @@
    "company": "SimpliField",
    "website": "simplifield.com",
    "src": "nyc",
-   "crawledAt": 1796546932775
+   "crawledAt": 1796635270822
   },
   {
    "title": "Content Writer",
@@ -110919,7 +110956,7 @@
    "company": "Spaulding Ridge",
    "website": "spauldingridge.com",
    "src": "nyc",
-   "crawledAt": 1796546932103
+   "crawledAt": 1796635268808
   },
   {
    "title": "Human Resources Associate | Spaulding Ridge",
@@ -110932,7 +110969,7 @@
    "company": "Spaulding Ridge",
    "website": "spauldingridge.com",
    "src": "nyc",
-   "crawledAt": 1796546932103
+   "crawledAt": 1796635268808
   },
   {
    "title": "Freelance Media Relations Consultant",
@@ -113241,7 +113278,7 @@
    "company": "TandemAI",
    "website": "tandemai.com",
    "src": "nyc",
-   "crawledAt": 1796546937293
+   "crawledAt": 1796635273199
   },
   {
    "title": "Data Scientist, AI Drug Discovery & Applications (China)",
@@ -113254,7 +113291,7 @@
    "company": "TandemAI",
    "website": "tandemai.com",
    "src": "nyc",
-   "crawledAt": 1796546937293
+   "crawledAt": 1796635273199
   },
   {
    "title": "Senior Account Manager, Paid Ads",
@@ -113309,7 +113346,7 @@
    "company": "TextQL",
    "website": "textql.com",
    "src": "nyc",
-   "crawledAt": 1796546936508
+   "crawledAt": 1796635274355
   },
   {
    "title": "Design Engineering Intern NYC Intern",
@@ -113322,7 +113359,7 @@
    "company": "TextQL",
    "website": "textql.com",
    "src": "nyc",
-   "crawledAt": 1796546936508
+   "crawledAt": 1796635274355
   },
   {
    "title": "People Operations Lead NYC Mid-Senior",
@@ -113335,7 +113372,7 @@
    "company": "TextQL",
    "website": "textql.com",
    "src": "nyc",
-   "crawledAt": 1796546936508
+   "crawledAt": 1796635274355
   },
   {
    "title": "Office Coordinator NYC Mid-Level",
@@ -113348,7 +113385,7 @@
    "company": "TextQL",
    "website": "textql.com",
    "src": "nyc",
-   "crawledAt": 1796546936508
+   "crawledAt": 1796635274355
   },
   {
    "title": "Machine Learning Engineer",
@@ -113375,7 +113412,7 @@
    "company": "The Bancroft",
    "website": "the-bancroft.com",
    "src": "nyc",
-   "crawledAt": 1796546944351
+   "crawledAt": 1796635279498
   },
   {
    "title": "Lead Host/Event Admin",
@@ -113388,7 +113425,7 @@
    "company": "The Bancroft",
    "website": "the-bancroft.com",
    "src": "nyc",
-   "crawledAt": 1796546944351
+   "crawledAt": 1796635279498
   },
   {
    "title": "Senior Test Engineer - Salesforce",
@@ -113497,7 +113534,7 @@
    "company": "Tenna",
    "website": "tenna.com",
    "src": "nyc",
-   "crawledAt": 1796546947055
+   "crawledAt": 1796635285076
   },
   {
    "title": "Loop Business Development Manager – Reuse",
@@ -113762,7 +113799,7 @@
    "company": "TG Therapeutics",
    "website": "tgtherapeutics.com",
    "src": "nyc",
-   "crawledAt": 1796546953753
+   "crawledAt": 1796635288497
   },
   {
    "title": "Assoc. Director, Key Accounts – Boston",
@@ -113775,7 +113812,7 @@
    "company": "TG Therapeutics",
    "website": "tgtherapeutics.com",
    "src": "nyc",
-   "crawledAt": 1796546953753
+   "crawledAt": 1796635288497
   },
   {
    "title": "Assoc. Director, Key Accounts – Alabama",
@@ -113788,7 +113825,7 @@
    "company": "TG Therapeutics",
    "website": "tgtherapeutics.com",
    "src": "nyc",
-   "crawledAt": 1796546953753
+   "crawledAt": 1796635288497
   },
   {
    "title": "Sr. Manager, Quality Systems",
@@ -113801,7 +113838,7 @@
    "company": "TG Therapeutics",
    "website": "tgtherapeutics.com",
    "src": "nyc",
-   "crawledAt": 1796546953753
+   "crawledAt": 1796635288497
   },
   {
    "title": "Accounting Manager – Tax & Compliance",
@@ -113814,7 +113851,7 @@
    "company": "TG Therapeutics",
    "website": "tgtherapeutics.com",
    "src": "nyc",
-   "crawledAt": 1796546953753
+   "crawledAt": 1796635288497
   },
   {
    "title": "Sr. or Principal Statistical Analyst – Contractor",
@@ -113827,7 +113864,7 @@
    "company": "TG Therapeutics",
    "website": "tgtherapeutics.com",
    "src": "nyc",
-   "crawledAt": 1796546953753
+   "crawledAt": 1796635288497
   },
   {
    "title": "Dir./Sr. Director, Analytical Services (Bioassay & External Laboratories)",
@@ -113840,7 +113877,7 @@
    "company": "TG Therapeutics",
    "website": "tgtherapeutics.com",
    "src": "nyc",
-   "crawledAt": 1796546953753
+   "crawledAt": 1796635288497
   },
   {
    "title": "Assoc. Dir./Director, Commercial AI & Innovation",
@@ -113853,7 +113890,7 @@
    "company": "TG Therapeutics",
    "website": "tgtherapeutics.com",
    "src": "nyc",
-   "crawledAt": 1796546953753
+   "crawledAt": 1796635288497
   },
   {
    "title": "Manager, Media Analytics & Reporting",
@@ -113866,7 +113903,7 @@
    "company": "TG Therapeutics",
    "website": "tgtherapeutics.com",
    "src": "nyc",
-   "crawledAt": 1796546953753
+   "crawledAt": 1796635288497
   },
   {
    "title": "Senior Manager, Technical Operations Finance",
@@ -113879,7 +113916,7 @@
    "company": "TG Therapeutics",
    "website": "tgtherapeutics.com",
    "src": "nyc",
-   "crawledAt": 1796546953753
+   "crawledAt": 1796635288497
   },
   {
    "title": "Clinical Research Associate",
@@ -113892,7 +113929,7 @@
    "company": "TG Therapeutics",
    "website": "tgtherapeutics.com",
    "src": "nyc",
-   "crawledAt": 1796546953753
+   "crawledAt": 1796635288497
   },
   {
    "title": "Assoc. Director, DTP Content & Digital",
@@ -113905,7 +113942,7 @@
    "company": "TG Therapeutics",
    "website": "tgtherapeutics.com",
    "src": "nyc",
-   "crawledAt": 1796546953753
+   "crawledAt": 1796635288497
   },
   {
    "title": "Marketing Creative Strategy Manager",
@@ -113960,7 +113997,7 @@
    "company": "The Tustin Group",
    "website": "thetustingroup.com",
    "src": "nyc",
-   "crawledAt": 1796546956280
+   "crawledAt": 1796635293017
   },
   {
    "title": "USA Mechanical - Construction Sales Representative",
@@ -113973,7 +114010,7 @@
    "company": "The Tustin Group",
    "website": "thetustingroup.com",
    "src": "nyc",
-   "crawledAt": 1796546956280
+   "crawledAt": 1796635293017
   },
   {
    "title": "USA Mechanical - Controls Sales Representative",
@@ -113986,7 +114023,7 @@
    "company": "The Tustin Group",
    "website": "thetustingroup.com",
    "src": "nyc",
-   "crawledAt": 1796546956280
+   "crawledAt": 1796635293017
   },
   {
    "title": "HVAC Project Manager",
@@ -113999,7 +114036,7 @@
    "company": "The Tustin Group",
    "website": "thetustingroup.com",
    "src": "nyc",
-   "crawledAt": 1796546956280
+   "crawledAt": 1796635293017
   },
   {
    "title": "Controls General Manager - Energy",
@@ -114012,7 +114049,7 @@
    "company": "The Tustin Group",
    "website": "thetustingroup.com",
    "src": "nyc",
-   "crawledAt": 1796546956280
+   "crawledAt": 1796635293017
   },
   {
    "title": "Project Manager",
@@ -114025,7 +114062,7 @@
    "company": "The Tustin Group",
    "website": "thetustingroup.com",
    "src": "nyc",
-   "crawledAt": 1796546956280
+   "crawledAt": 1796635293017
   },
   {
    "title": "Call Center Representative",
@@ -114038,7 +114075,7 @@
    "company": "The Tustin Group",
    "website": "thetustingroup.com",
    "src": "nyc",
-   "crawledAt": 1796546956280
+   "crawledAt": 1796635293017
   },
   {
    "title": "Service Coordinator",
@@ -114051,7 +114088,7 @@
    "company": "The Tustin Group",
    "website": "thetustingroup.com",
    "src": "nyc",
-   "crawledAt": 1796546956280
+   "crawledAt": 1796635293017
   },
   {
    "title": "Customer Care Manager",
@@ -114064,7 +114101,7 @@
    "company": "The Tustin Group",
    "website": "thetustingroup.com",
    "src": "nyc",
-   "crawledAt": 1796546956280
+   "crawledAt": 1796635293017
   },
   {
    "title": "Technician, specialist, or coordinator",
@@ -114077,7 +114114,7 @@
    "company": "The Tustin Group",
    "website": "thetustingroup.com",
    "src": "nyc",
-   "crawledAt": 1796546956280
+   "crawledAt": 1796635293017
   },
   {
    "title": "Senior, lead, or foreman",
@@ -114090,7 +114127,7 @@
    "company": "The Tustin Group",
    "website": "thetustingroup.com",
    "src": "nyc",
-   "crawledAt": 1796546956280
+   "crawledAt": 1796635293017
   },
   {
    "title": "Full-time in-house training manager",
@@ -114103,7 +114140,7 @@
    "company": "The Tustin Group",
    "website": "thetustingroup.com",
    "src": "nyc",
-   "crawledAt": 1796546956280
+   "crawledAt": 1796635293017
   },
   {
    "title": "Sales Engineer vs Solutions Engineer",
@@ -114130,7 +114167,7 @@
    "company": "Think Future Technologies",
    "website": "tftus.com",
    "src": "nyc",
-   "crawledAt": 1796546964051
+   "crawledAt": 1796635297914
   },
   {
    "title": "Daniel, General Manager - Israel",
@@ -114143,7 +114180,7 @@
    "company": "Think Future Technologies",
    "website": "tftus.com",
    "src": "nyc",
-   "crawledAt": 1796546964051
+   "crawledAt": 1796635297914
   },
   {
    "title": "AI/ML Engineer",
@@ -114156,7 +114193,7 @@
    "company": "Think Future Technologies",
    "website": "tftus.com",
    "src": "nyc",
-   "crawledAt": 1796546964051
+   "crawledAt": 1796635297914
   },
   {
    "title": "QA Automation Engineer",
@@ -114169,7 +114206,7 @@
    "company": "Think Future Technologies",
    "website": "tftus.com",
    "src": "nyc",
-   "crawledAt": 1796546964051
+   "crawledAt": 1796635297914
   },
   {
    "title": "DevOps Engineer",
@@ -114182,7 +114219,7 @@
    "company": "Think Future Technologies",
    "website": "tftus.com",
    "src": "nyc",
-   "crawledAt": 1796546964051
+   "crawledAt": 1796635297914
   },
   {
    "title": "GCP Data Engineer",
@@ -114195,7 +114232,7 @@
    "company": "Think Future Technologies",
    "website": "tftus.com",
    "src": "nyc",
-   "crawledAt": 1796546964051
+   "crawledAt": 1796635297914
   },
   {
    "title": "Project Safety Manager",
@@ -114894,7 +114931,7 @@
    "company": "Three Pillars Recruiting",
    "website": "threepillars.com",
    "src": "nyc",
-   "crawledAt": 1796546959258
+   "crawledAt": 1796635295919
   },
   {
    "title": "Business Development Associate, ETFs",
@@ -114907,7 +114944,7 @@
    "company": "Trading Central",
    "website": "tradingcentral.com",
    "src": "nyc",
-   "crawledAt": 1796546963962
+   "crawledAt": 1796635300145
   },
   {
    "title": "Michael Beckman, Managing Director",
@@ -115172,7 +115209,7 @@
    "company": "Trustpair",
    "website": "trustpair.fr",
    "src": "nyc",
-   "crawledAt": 1796546973061
+   "crawledAt": 1796635304860
   },
   {
    "title": "Senior Account Manager North America M/F/Mx",
@@ -115185,7 +115222,7 @@
    "company": "Trustpair",
    "website": "trustpair.fr",
    "src": "nyc",
-   "crawledAt": 1796546973061
+   "crawledAt": 1796635304860
   },
   {
    "title": "Partnerships Manager EMEA M/F/Mx",
@@ -115198,7 +115235,7 @@
    "company": "Trustpair",
    "website": "trustpair.fr",
    "src": "nyc",
-   "crawledAt": 1796546973061
+   "crawledAt": 1796635304860
   },
   {
    "title": "Head of Product M/F/Mx",
@@ -115211,7 +115248,7 @@
    "company": "Trustpair",
    "website": "trustpair.fr",
    "src": "nyc",
-   "crawledAt": 1796546973061
+   "crawledAt": 1796635304860
   },
   {
    "title": "Engineering Manager M/F/Mx",
@@ -115224,7 +115261,7 @@
    "company": "Trustpair",
    "website": "trustpair.fr",
    "src": "nyc",
-   "crawledAt": 1796546973061
+   "crawledAt": 1796635304860
   },
   {
    "title": "Account Manager",
@@ -116105,7 +116142,7 @@
    "company": "Thrive Internet Marketing Agency",
    "website": "thriveagency.com",
    "src": "nyc",
-   "crawledAt": 1796547030949
+   "crawledAt": 1796635304687
   },
   {
    "title": "SEO Strategist",
@@ -116118,7 +116155,7 @@
    "company": "Thrive Internet Marketing Agency",
    "website": "thriveagency.com",
    "src": "nyc",
-   "crawledAt": 1796547030949
+   "crawledAt": 1796635304687
   },
   {
    "title": "Paid Media Strategist",
@@ -116131,7 +116168,7 @@
    "company": "Thrive Internet Marketing Agency",
    "website": "thriveagency.com",
    "src": "nyc",
-   "crawledAt": 1796547030949
+   "crawledAt": 1796635304687
   },
   {
    "title": "Marketing Consultant",
@@ -116144,7 +116181,7 @@
    "company": "Thrive Internet Marketing Agency",
    "website": "thriveagency.com",
    "src": "nyc",
-   "crawledAt": 1796547030949
+   "crawledAt": 1796635304687
   },
   {
    "title": "Become a map editor",
@@ -116451,7 +116488,7 @@
    "company": "Work & Co",
    "website": "work.co",
    "src": "nyc",
-   "crawledAt": 1796547037706
+   "crawledAt": 1796635314730
   },
   {
    "title": "Senior Product Management Lead Lisbon, PT",
@@ -116464,7 +116501,7 @@
    "company": "Work & Co",
    "website": "work.co",
    "src": "nyc",
-   "crawledAt": 1796547037706
+   "crawledAt": 1796635314730
   },
   {
    "title": "Design Senior Director (Inglês Avançado) São Paulo, BR",
@@ -116477,7 +116514,7 @@
    "company": "Work & Co",
    "website": "work.co",
    "src": "nyc",
-   "crawledAt": 1796547037706
+   "crawledAt": 1796635314730
   },
   {
    "title": "Senior Designer São Paulo, BR",
@@ -116490,7 +116527,7 @@
    "company": "Work & Co",
    "website": "work.co",
    "src": "nyc",
-   "crawledAt": 1796547037706
+   "crawledAt": 1796635314730
   },
   {
    "title": "Product Design Director Lisbon, PT",
@@ -116503,7 +116540,7 @@
    "company": "Work & Co",
    "website": "work.co",
    "src": "nyc",
-   "crawledAt": 1796547037706
+   "crawledAt": 1796635314730
   },
   {
    "title": "Design Director São Paulo, BR",
@@ -116516,7 +116553,7 @@
    "company": "Work & Co",
    "website": "work.co",
    "src": "nyc",
-   "crawledAt": 1796547037706
+   "crawledAt": 1796635314730
   },
   {
    "title": "Product Design Lead Lisbon, PT",
@@ -116529,7 +116566,7 @@
    "company": "Work & Co",
    "website": "work.co",
    "src": "nyc",
-   "crawledAt": 1796547037706
+   "crawledAt": 1796635314730
   },
   {
    "title": "Senior Product Design Lead Lisbon, PT",
@@ -116542,7 +116579,7 @@
    "company": "Work & Co",
    "website": "work.co",
    "src": "nyc",
-   "crawledAt": 1796547037706
+   "crawledAt": 1796635314730
   },
   {
    "title": "Senior Design Lead Multiple (BR)",
@@ -116555,7 +116592,7 @@
    "company": "Work & Co",
    "website": "work.co",
    "src": "nyc",
-   "crawledAt": 1796547037706
+   "crawledAt": 1796635314730
   },
   {
    "title": "Senior Design Lead Multiple (US)",
@@ -116568,7 +116605,7 @@
    "company": "Work & Co",
    "website": "work.co",
    "src": "nyc",
-   "crawledAt": 1796547037706
+   "crawledAt": 1796635314730
   },
   {
    "title": "Design Lead Multiple (US)",
@@ -116581,7 +116618,7 @@
    "company": "Work & Co",
    "website": "work.co",
    "src": "nyc",
-   "crawledAt": 1796547037706
+   "crawledAt": 1796635314730
   },
   {
    "title": "Managing Director and Chief Executive Officer",
@@ -139858,6 +139895,34 @@
    "src": "h1b",
    "page": "https://www.allen.ac.in/career.asp",
    "crawledAt": 1796631748052
+  },
+  {
+   "title": "MISSION OPS LEAD",
+   "url": "https://www.forterra.com/careers#mission-ops-lead",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "GOTENNA INC",
+   "website": "gotenna.com",
+   "src": "h1b",
+   "page": "https://www.forterra.com/careers",
+   "crawledAt": 1796635080291
+  },
+  {
+   "title": "ELECTRICAL ENGINEER",
+   "url": "https://www.forterra.com/careers#electrical-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "GOTENNA INC",
+   "website": "gotenna.com",
+   "src": "h1b",
+   "page": "https://www.forterra.com/careers",
+   "crawledAt": 1796635080291
   },
   {
    "title": "Chief Legal Recruitment Officer",
