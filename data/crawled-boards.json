@@ -1,22 +1,22 @@
 {
- "generated": "2026-12-07T08:28:13.269Z",
+ "generated": "2026-12-07T08:33:55.301Z",
  "companies": 22940,
  "status": {
-  "down": 5173,
+  "down": 5195,
   "found": 2904,
-  "site": 3217,
-  "no-ats": 11646
+  "site": 3220,
+  "no-ats": 11621
  },
  "byType": {
   "dover": 5,
   "ashby": 602,
-  "workday": 542,
+  "workday": 543,
   "gh": 797,
   "lever": 247,
   "gem": 58,
   "workable": 162,
   "rippling": 122,
-  "bamboohr": 147,
+  "bamboohr": 146,
   "smartrecruiters": 56,
   "eightfold": 39,
   "recruitee": 24,
@@ -4117,7 +4117,16 @@
    "url": "jobs.ashbyhq.com/Verne",
    "label": "Verne Robotics",
    "website": "vernerobotics.com",
-   "page": "https://vernerobotics.com/",
+   "page": "https://jobs.ashbyhq.com/Verne",
+   "src": "yc"
+  },
+  {
+   "type": "ashby",
+   "token": "Verne",
+   "url": "jobs.ashbyhq.com/Verne",
+   "label": "Verne Robotics",
+   "website": "vernerobotics.com",
+   "page": "https://jobs.ashbyhq.com/Verne",
    "src": "yc"
   },
   {
@@ -11124,15 +11133,6 @@
    "src": "nyc"
   },
   {
-   "type": "bamboohr",
-   "token": "nelp",
-   "url": "nelp.bamboohr.com/careers",
-   "label": "National Employment Law Project",
-   "website": "nelp.org",
-   "page": "https://www.nelp.org/about-us/work-at-nelp/",
-   "src": "nyc"
-  },
-  {
    "type": "ashby",
    "token": "New-Story-Schools-OH",
    "url": "jobs.ashbyhq.com/New-Story-Schools-OH",
@@ -13797,6 +13797,15 @@
   },
   {
    "type": "workday",
+   "token": "verizon.wd12.myworkdayjobs.com",
+   "url": "verizon.wd12.myworkdayjobs.com/verizon-careers",
+   "site": "verizon-careers",
+   "label": "Verizon",
+   "website": "verizon.com/about/careers/students-and-recent-graduates",
+   "src": "program"
+  },
+  {
+   "type": "workday",
    "token": "unilever.wd3.myworkdayjobs.com",
    "url": "unilever.wd3.myworkdayjobs.com/Unilever_Experienced_Professionals",
    "site": "Unilever_Experienced_Professionals",
@@ -14292,16 +14301,7 @@
    "url": "jobs.ashbyhq.com/ideogram",
    "label": "Ideogram",
    "website": "ideogram.ai",
-   "page": "https://jobs.ashbyhq.com/ideogram",
-   "src": "seed"
-  },
-  {
-   "type": "ashby",
-   "token": "Ideogram",
-   "url": "jobs.ashbyhq.com/Ideogram",
-   "label": "Ideogram",
-   "website": "ideogram.ai",
-   "page": "https://jobs.ashbyhq.com/ideogram",
+   "page": "https://ideogram.ai/",
    "src": "seed"
   },
   {
@@ -69949,7 +69949,7 @@
    "website": "pumpgtm.com",
    "src": "yc",
    "page": "https://pumpgtm.com/solutions/hiring-signals",
-   "crawledAt": 1796549101556
+   "crawledAt": 1796632115657
   },
   {
    "title": "GTM Intern (Founding Team)",
@@ -117487,7 +117487,7 @@
    "company": "Wells Fargo",
    "website": "wellsfargojobs.com/en/early-careers",
    "src": "program",
-   "crawledAt": 1796544181124
+   "crawledAt": 1796632188665
   },
   {
    "title": "2027 Investment Banking Summer Associate Program (CA) - Early Careers",
@@ -117500,7 +117500,7 @@
    "company": "Wells Fargo",
    "website": "wellsfargojobs.com/en/early-careers",
    "src": "program",
-   "crawledAt": 1796544181124
+   "crawledAt": 1796632188665
   },
   {
    "title": "My Account",
@@ -117513,7 +117513,7 @@
    "company": "PwC",
    "website": "pwc.com/us/en/careers/university-relations.html",
    "src": "program",
-   "crawledAt": 1796544183718
+   "crawledAt": 1796632193860
   },
   {
    "title": "Shared success benefits",
@@ -117526,7 +117526,7 @@
    "company": "PwC",
    "website": "pwc.com/us/en/careers/university-relations.html",
    "src": "program",
-   "crawledAt": 1796544183718
+   "crawledAt": 1796632193860
   },
   {
    "title": "Managing Director",
@@ -117540,7 +117540,7 @@
    "website": "goldmansachs.com/careers/students/programs-and-internships",
    "src": "program",
    "page": "https://www.goldmansachs.com/careers/life-at-goldman-sachs",
-   "crawledAt": 1796544145009
+   "crawledAt": 1796632158526
   },
   {
    "title": "Pathways Operations Leadership Development Program",
@@ -117554,7 +117554,7 @@
    "website": "amazon.jobs/content/en/career-programs/university",
    "src": "program",
    "page": "https://amazon.jobs/content/en/career-programs/university/jobs-for-grads",
-   "crawledAt": 1796544140962
+   "crawledAt": 1796632158775
   },
   {
    "title": "Operations",
@@ -117568,7 +117568,7 @@
    "website": "amazon.jobs/content/en/career-programs/university",
    "src": "program",
    "page": "https://amazon.jobs/content/en/career-programs/university/jobs-for-grads",
-   "crawledAt": 1796544140962
+   "crawledAt": 1796632158775
   },
   {
    "title": "Software Development Engineer",
@@ -117582,7 +117582,7 @@
    "website": "amazon.jobs/content/en/career-programs/university",
    "src": "program",
    "page": "https://amazon.jobs/content/en/career-programs/university/jobs-for-grads",
-   "crawledAt": 1796544140962
+   "crawledAt": 1796632158775
   },
   {
    "title": "Growth",
@@ -117921,6 +117921,48 @@
    "crawledAt": 1796631250765
   },
   {
+   "title": "Inspire - Your Journey of Growth",
+   "url": "https://group.mercedes-benz.com/careers/graduates/inspire-journey/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Mercedes-Benz",
+   "website": "mercedes-benz.com",
+   "src": "chrome-only",
+   "page": "https://group.mercedes-benz.com/careers/",
+   "crawledAt": 1796632103624
+  },
+  {
+   "title": "Beijing Mercedes-Benz Sales Service Co., Ltd. Location info",
+   "url": "https://group.mercedes-benz.com/careers/about-us/locations/location-detail-page-5164.html",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Mercedes-Benz",
+   "website": "mercedes-benz.com",
+   "src": "chrome-only",
+   "page": "https://group.mercedes-benz.com/careers/",
+   "crawledAt": 1796632103624
+  },
+  {
+   "title": "Berlin Mercedes-Benz Sales Germany Location info",
+   "url": "https://group.mercedes-benz.com/careers/about-us/locations/location-detail-page-409408.html",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Mercedes-Benz",
+   "website": "mercedes-benz.com",
+   "src": "chrome-only",
+   "page": "https://group.mercedes-benz.com/careers/",
+   "crawledAt": 1796632103624
+  },
+  {
    "title": "Gross to Net Program-Managing Director",
    "url": "https://www.danone.com/careers.html#gross-to-net-program-managing-director",
    "datePosted": null,
@@ -118089,6 +118131,62 @@
    "crawledAt": 1796631265512
   },
   {
+   "title": "Building Technology Integration Manager",
+   "url": "https://phe.tbe.taleo.net/phe03/ats/careers/v2/searchResults?org=ALEXANDRIARE&cws=40#building-technology-integration-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Alexandria Real Estate Equities",
+   "website": "are.com",
+   "src": "chrome-only",
+   "page": "https://www.are.com/join-us",
+   "crawledAt": 1796632100880
+  },
+  {
+   "title": "Executive Director - Facilities Services",
+   "url": "https://phe.tbe.taleo.net/phe03/ats/careers/v2/searchResults?org=ALEXANDRIARE&cws=40#executive-director-facilities-services",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Alexandria Real Estate Equities",
+   "website": "are.com",
+   "src": "chrome-only",
+   "page": "https://www.are.com/join-us",
+   "crawledAt": 1796632100880
+  },
+  {
+   "title": "Executive Director - Head of LaunchLabs, NYC",
+   "url": "https://phe.tbe.taleo.net/phe03/ats/careers/v2/searchResults?org=ALEXANDRIARE&cws=40#executive-director-head-of-launchlabs-nyc",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Alexandria Real Estate Equities",
+   "website": "are.com",
+   "src": "chrome-only",
+   "page": "https://www.are.com/join-us",
+   "crawledAt": 1796632100880
+  },
+  {
+   "title": "Facilities Coordinator",
+   "url": "https://phe.tbe.taleo.net/phe03/ats/careers/v2/searchResults?org=ALEXANDRIARE&cws=40#facilities-coordinator",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Alexandria Real Estate Equities",
+   "website": "are.com",
+   "src": "chrome-only",
+   "page": "https://www.are.com/join-us",
+   "crawledAt": 1796632100880
+  },
+  {
    "title": "Branch Office Administrator",
    "url": "https://careers.edwardjones.com/career-areas/branch-office/",
    "datePosted": null,
@@ -118168,7 +118266,7 @@
    "company": "CBRE Group",
    "website": "cbre.com",
    "src": "chrome-only",
-   "crawledAt": 1796544191667
+   "crawledAt": 1796632204454
   },
   {
    "title": "Building Operations & Management",
@@ -118181,11 +118279,11 @@
    "company": "CBRE Group",
    "website": "cbre.com",
    "src": "chrome-only",
-   "crawledAt": 1796544191667
+   "crawledAt": 1796632204454
   },
   {
-   "title": "Full Stack Engineer",
-   "url": "https://careers.cognizant.com/us-en/jobs/00069910421/full-stack-engineer/",
+   "title": "Telecom Network Domain Lead - Associate Director",
+   "url": "https://careers.cognizant.com/us-en/jobs/00071514951/telecom-network-domain-lead-associate-director/",
    "datePosted": null,
    "locations": [],
    "employmentType": null,
@@ -118195,11 +118293,11 @@
    "website": "cognizant.com",
    "src": "chrome-only",
    "page": "https://www.cognizant.com/us/en",
-   "crawledAt": 1796544147204
+   "crawledAt": 1796632163194
   },
   {
-   "title": "ServiceNow Solutions Sales Specialist",
-   "url": "https://careers.cognizant.com/us-en/jobs/00070933991/servicenow-solutions-sales-specialist/",
+   "title": "Google ADK Architect",
+   "url": "https://careers.cognizant.com/us-en/jobs/00070975851/google-adk-architect/",
    "datePosted": null,
    "locations": [],
    "employmentType": null,
@@ -118209,11 +118307,11 @@
    "website": "cognizant.com",
    "src": "chrome-only",
    "page": "https://www.cognizant.com/us/en",
-   "crawledAt": 1796544147204
+   "crawledAt": 1796632163194
   },
   {
-   "title": "Technical Support Specialist - OpenText Exstream & Quadient Inspire",
-   "url": "https://careers.cognizant.com/us-en/jobs/00071198771/technical-support-specialist-opentext-exstream-quadient-inspire/",
+   "title": "Senior AI Engineer (Python, LLM, LangGraph)",
+   "url": "https://careers.cognizant.com/us-en/jobs/00071393831/senior-ai-engineer-python-llm-langgraph/",
    "datePosted": null,
    "locations": [],
    "employmentType": null,
@@ -118223,11 +118321,11 @@
    "website": "cognizant.com",
    "src": "chrome-only",
    "page": "https://www.cognizant.com/us/en",
-   "crawledAt": 1796544147204
+   "crawledAt": 1796632163194
   },
   {
-   "title": "Senior Manager – Consulting (Operations Transformation, Generative AI and Agentic AI)",
-   "url": "https://careers.cognizant.com/us-en/jobs/00071437561/senior-manager-consulting-operations-transformation-generative-ai-and-agentic-ai/",
+   "title": "Digital Quality Engineering Program Manager (Retail eCommerce)",
+   "url": "https://careers.cognizant.com/us-en/jobs/00070704351/digital-quality-engineering-program-manager-retail-ecommerce/",
    "datePosted": null,
    "locations": [],
    "employmentType": null,
@@ -118237,7 +118335,7 @@
    "website": "cognizant.com",
    "src": "chrome-only",
    "page": "https://www.cognizant.com/us/en",
-   "crawledAt": 1796544147204
+   "crawledAt": 1796632163194
   },
   {
    "title": "IT CRM Solutions Engineer",
@@ -118573,7 +118671,7 @@
    "website": "vinted.com",
    "src": "chrome-only",
    "page": "https://www.vinted.com/",
-   "crawledAt": 1796544159326
+   "crawledAt": 1796632171768
   },
   {
    "title": "Intern with Us",
@@ -118657,7 +118755,7 @@
    "website": "goldmansachs.com",
    "src": "chrome-only",
    "page": "https://www.goldmansachs.com/careers/benefits",
-   "crawledAt": 1796544163042
+   "crawledAt": 1796632179769
   },
   {
    "title": "Stephanie, Managing Director, Global Compliance, Hong Kong",
@@ -118671,7 +118769,7 @@
    "website": "goldmansachs.com",
    "src": "chrome-only",
    "page": "https://www.goldmansachs.com/careers/benefits",
-   "crawledAt": 1796544163042
+   "crawledAt": 1796632179769
   },
   {
    "title": "Joanna, Associate, Wealth Management, Shenzhen",
@@ -118685,7 +118783,35 @@
    "website": "goldmansachs.com",
    "src": "chrome-only",
    "page": "https://www.goldmansachs.com/careers/benefits",
-   "crawledAt": 1796544163042
+   "crawledAt": 1796632179769
+  },
+  {
+   "title": "Create Account",
+   "url": "https://careers.eogresources.com/membership.asp",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "EOG Resources",
+   "website": "eogresources.com",
+   "src": "chrome-only",
+   "page": "https://www.eogresources.com/careers/",
+   "crawledAt": 1796632117948
+  },
+  {
+   "title": "Sales & Use Tax Accountant III",
+   "url": "https://careers.eogresources.com/jobdetails.asp",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "EOG Resources",
+   "website": "eogresources.com",
+   "src": "chrome-only",
+   "page": "https://www.eogresources.com/careers/",
+   "crawledAt": 1796632117948
   },
   {
    "title": "Associate Director, KYC/AML, Compliance & Data Solutions Specialist",
@@ -118810,7 +118936,7 @@
    "company": "TE Connectivity",
    "website": "te.com",
    "src": "chrome-only",
-   "crawledAt": 1796544198745
+   "crawledAt": 1796632205828
   },
   {
    "title": "Staff Engineer, Research",
@@ -119076,7 +119202,7 @@
    "website": "progressive.com",
    "src": "chrome-only",
    "page": "https://www.progressive.com/",
-   "crawledAt": 1796544173057
+   "crawledAt": 1796632185428
   },
   {
    "title": "Internships & Co-ops",
@@ -119089,7 +119215,7 @@
    "company": "Intuit",
    "website": "intuit.com",
    "src": "chrome-only",
-   "crawledAt": 1796544204198
+   "crawledAt": 1796632216610
   },
   {
    "title": "Operations",
@@ -119397,7 +119523,7 @@
    "website": "tylertech.com",
    "src": "chrome-only",
    "page": "https://www.tylertech.com/careers/job-openings",
-   "crawledAt": 1796544178673
+   "crawledAt": 1796632195443
   },
   {
    "title": "Benefits Enrollment Specialist",
@@ -119411,7 +119537,7 @@
    "website": "tylertech.com",
    "src": "chrome-only",
    "page": "https://www.tylertech.com/careers/job-openings",
-   "crawledAt": 1796544178673
+   "crawledAt": 1796632195443
   },
   {
    "title": "Solution Consultant",
@@ -119425,7 +119551,7 @@
    "website": "tylertech.com",
    "src": "chrome-only",
    "page": "https://www.tylertech.com/careers/job-openings",
-   "crawledAt": 1796544178673
+   "crawledAt": 1796632195443
   },
   {
    "title": "Software Support Specialist - Data & Insights Solutions",
@@ -119439,7 +119565,7 @@
    "website": "tylertech.com",
    "src": "chrome-only",
    "page": "https://www.tylertech.com/careers/job-openings",
-   "crawledAt": 1796544178673
+   "crawledAt": 1796632195443
   },
   {
    "title": "Director, Client Success, Enterprise Corrections",
@@ -119453,7 +119579,7 @@
    "website": "tylertech.com",
    "src": "chrome-only",
    "page": "https://www.tylertech.com/careers/job-openings",
-   "crawledAt": 1796544178673
+   "crawledAt": 1796632195443
   },
   {
    "title": "Support Representative",
@@ -119467,7 +119593,7 @@
    "website": "tylertech.com",
    "src": "chrome-only",
    "page": "https://www.tylertech.com/careers/job-openings",
-   "crawledAt": 1796544178673
+   "crawledAt": 1796632195443
   },
   {
    "title": "Project Manager, Enterprise Assessment and Tax",
@@ -119481,7 +119607,7 @@
    "website": "tylertech.com",
    "src": "chrome-only",
    "page": "https://www.tylertech.com/careers/job-openings",
-   "crawledAt": 1796544178673
+   "crawledAt": 1796632195443
   },
   {
    "title": "Senior Project Manager, Enterprise Assessment and Tax",
@@ -119495,7 +119621,7 @@
    "website": "tylertech.com",
    "src": "chrome-only",
    "page": "https://www.tylertech.com/careers/job-openings",
-   "crawledAt": 1796544178673
+   "crawledAt": 1796632195443
   },
   {
    "title": "QA Engineer",
@@ -119509,7 +119635,7 @@
    "website": "tylertech.com",
    "src": "chrome-only",
    "page": "https://www.tylertech.com/careers/job-openings",
-   "crawledAt": 1796544178673
+   "crawledAt": 1796632195443
   },
   {
    "title": "Vice President, Account Management",
@@ -119523,7 +119649,7 @@
    "website": "tylertech.com",
    "src": "chrome-only",
    "page": "https://www.tylertech.com/careers/job-openings",
-   "crawledAt": 1796544178673
+   "crawledAt": 1796632195443
   },
   {
    "title": "→ Finance Manager",
@@ -273024,7 +273150,7 @@
    "company": "NXP Semiconductors",
    "website": "nxp.com",
    "src": "chrome-only",
-   "crawledAt": 1796544209293
+   "crawledAt": 1796632215760
   },
   {
    "title": "Dan, Vice President & General Manager, Clorox Professional",
