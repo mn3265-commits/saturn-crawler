@@ -1,11 +1,11 @@
 {
  "_doc": "Enterprise career portals src-portals.mjs polls (built by scripts/discover-portals.mjs; types phenom, jibe, successfactors, avature, oracle, eightfold, tiktok, tencent). Companies here are NOT in chrome-only-sites.json.",
- "generated": "2026-12-06T06:06:19.957Z",
+ "generated": "2026-12-07T06:05:36.851Z",
  "counts": {
   "successfactors": 66,
   "phenom": 27,
   "jibe": 52,
-  "oracle": 112,
+  "oracle": 113,
   "avature": 3,
   "tiktok": 1,
   "tencent": 1,
@@ -14,7 +14,7 @@
   "google": 1,
   "apple": 1,
   "goldman": 1,
-  "eightfold": 24,
+  "eightfold": 25,
   "icims": 103,
   "radancy": 18,
   "ibm": 1
@@ -4352,6 +4352,31 @@
    "base": "https://careers-belardiwong.icims.com",
    "jobs": 1,
    "verified": "icims portal answers (1 jobs)"
+  },
+  {
+   "_was": "CURRICULUM ASSOCIATES LLC",
+   "company": "CURRICULUM ASSOCIATES LLC",
+   "group": "crawl",
+   "tier": 2,
+   "industry": "crawl h1b",
+   "type": "eightfold",
+   "base": "https://careers.curriculumassociates.com",
+   "domain": "curriculumassociates.com",
+   "pcsx": true,
+   "jobs": 50,
+   "verified": "eightfold portal answers (50 jobs)"
+  },
+  {
+   "_was": "INTELYCARE INC",
+   "company": "INTELYCARE INC",
+   "group": "crawl",
+   "tier": 2,
+   "industry": "crawl h1b",
+   "type": "oracle",
+   "host": "ibpcjb.fa.ocs.oraclecloud.com",
+   "site": "default",
+   "jobs": 4439,
+   "verified": "oracle portal answers (4439 jobs)"
   }
  ]
 }
