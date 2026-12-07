@@ -22,7 +22,7 @@
   "recruitee": 24,
   "icims": 158,
   "successfactors": 14,
-  "oracle": 88
+  "oracle": 89
  },
  "boards": [
   {
@@ -15129,15 +15129,6 @@
    "src": "h1b"
   },
   {
-   "type": "bamboohr",
-   "token": "oxya",
-   "url": "oxya.bamboohr.com/jobs",
-   "label": "OXYA CORPORATION",
-   "website": "oxya.com",
-   "page": "https://www.oxya.com/careers/",
-   "src": "h1b"
-  },
-  {
    "type": "workday",
    "token": "hklaw.wd1.myworkdayjobs.com",
    "url": "hklaw.wd1.myworkdayjobs.com/en-US/Holland_Knight_Legal_External_Career_Site",
@@ -15310,15 +15301,6 @@
    "label": "SRIJAN TECHNOLOGIES USA INC",
    "website": "srijan.net",
    "page": "https://www.materialgrowth.com/careers",
-   "src": "h1b"
-  },
-  {
-   "type": "gh",
-   "token": "vaynermedia",
-   "url": "boards.greenhouse.io/vaynermedia",
-   "label": "VAYNERMEDIA LLC",
-   "website": "vaynerdigital.net",
-   "page": "https://vaynerdigital.net/",
    "src": "h1b"
   },
   {
@@ -15519,15 +15501,6 @@
    "label": "APPVIEWX INC",
    "website": "appviewx.com",
    "page": "https://www.appviewx.com/company/careers/",
-   "src": "h1b"
-  },
-  {
-   "type": "ashby",
-   "token": "oden-technologies",
-   "url": "jobs.ashbyhq.com/oden-technologies",
-   "label": "ODEN TECHNOLOGIES INC",
-   "website": "oden.io",
-   "page": "https://oden.io/careers/",
    "src": "h1b"
   },
   {
@@ -28061,6 +28034,24 @@
    "website": "citigroup.com",
    "page": "https://jobs.citi.com/",
    "src": "chrome-only"
+  },
+  {
+   "type": "gh",
+   "token": "standishmanagement",
+   "url": "job-boards.greenhouse.io/standishmanagement",
+   "label": "STANDISH MANAGEMENT LLC",
+   "website": "standishmanagement.com",
+   "page": "https://www.standishmanagement.com/",
+   "src": "h1b"
+  },
+  {
+   "type": "oracle",
+   "token": "fa-ewur-saasfaprod1.fa.ocs.oraclecloud.com",
+   "url": "fa-ewur-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3",
+   "label": "ST OLAF COLLEGE",
+   "website": "stolaf.edu",
+   "page": "https://wp.stolaf.edu/hr/careers/",
+   "src": "h1b"
   },
   {
    "type": "gh",
@@ -57598,8 +57589,8 @@
    "crawledAt": 1796633524670
   },
   {
-   "title": "Wedding Sales Manager",
-   "url": "https://tryelip.ai/jobs/jaipur/wedding-sales-manager/meragi-00547510966e2d60",
+   "title": "QA Automation Engineer",
+   "url": "https://tryelip.ai/jobs/bengaluru/qa-automation-engineer/netgear-20a8669fc5ed679b",
    "datePosted": null,
    "locations": [],
    "employmentType": null,
@@ -57612,8 +57603,8 @@
    "crawledAt": 1796633524670
   },
   {
-   "title": "Client Relationship Manager",
-   "url": "https://tryelip.ai/jobs/jaipur/client-relationship-manager/meragi-c7f79b464b1c1c2a",
+   "title": "Assistant Manager - Quality Control",
+   "url": "https://tryelip.ai/jobs/bengaluru/assistant-manager-quality-control/dozee-5193b3a9191dc211",
    "datePosted": null,
    "locations": [],
    "employmentType": null,
@@ -57626,8 +57617,8 @@
    "crawledAt": 1796633524670
   },
   {
-   "title": "Lead - Partnerships & Affiliates",
-   "url": "https://tryelip.ai/jobs/gurgaon/lead-partnerships-affiliates/nutrabay-27ad469de6ddc915",
+   "title": "Assistant Manager - Production Engineering",
+   "url": "https://tryelip.ai/jobs/bengaluru/assistant-manager-production-engineering/dozee-14188337d7ad282e",
    "datePosted": null,
    "locations": [],
    "employmentType": null,
@@ -57640,8 +57631,8 @@
    "crawledAt": 1796633524670
   },
   {
-   "title": "Assistant Manager - Paid Media",
-   "url": "https://tryelip.ai/jobs/gurgaon/assistant-manager-paid-media/nutrabay-3d3da97d601c0345",
+   "title": "Senior Associate - Stores",
+   "url": "https://tryelip.ai/jobs/bengaluru/senior-associate-stores/dozee-a2afbafccbf9aa69",
    "datePosted": null,
    "locations": [],
    "employmentType": null,
@@ -103203,6 +103194,90 @@
    "crawledAt": 1796633964453
   },
   {
+   "title": "Corporate Management Analyst",
+   "url": "https://landa.app/careers/#corporate-management-analyst",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Landa",
+   "website": "landa.app",
+   "src": "nyc",
+   "page": "https://landa.app/jobs",
+   "crawledAt": 1796641411154
+  },
+  {
+   "title": "Full Stack Engineer",
+   "url": "https://landa.app/careers/#full-stack-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Landa",
+   "website": "landa.app",
+   "src": "nyc",
+   "page": "https://landa.app/jobs",
+   "crawledAt": 1796641411154
+  },
+  {
+   "title": "Customer Service Specialist",
+   "url": "https://landa.app/careers/#customer-service-specialist",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Landa",
+   "website": "landa.app",
+   "src": "nyc",
+   "page": "https://landa.app/jobs",
+   "crawledAt": 1796641411154
+  },
+  {
+   "title": "Corporate Management Analyst",
+   "url": "https://landa.app/jobs/corporate-management-analyst/#corporate-management-analyst",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Landa",
+   "website": "landa.app",
+   "src": "nyc",
+   "page": "https://landa.app/jobs",
+   "crawledAt": 1796641411154
+  },
+  {
+   "title": "Full Stack Engineer",
+   "url": "https://landa.app/jobs/full-stack-engineer/#full-stack-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Landa",
+   "website": "landa.app",
+   "src": "nyc",
+   "page": "https://landa.app/jobs",
+   "crawledAt": 1796641411154
+  },
+  {
+   "title": "Experience using state manager (Redux / MobX etc.)",
+   "url": "https://landa.app/jobs/full-stack-engineer/#experience-using-state-manager-redux-mobx-etc-",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Landa",
+   "website": "landa.app",
+   "src": "nyc",
+   "page": "https://landa.app/jobs",
+   "crawledAt": 1796641411154
+  },
+  {
    "title": "In-House Counsel",
    "url": "https://www.lexshares.com/careers#in-house-counsel",
    "datePosted": null,
@@ -104910,6 +104985,90 @@
    "src": "nyc",
    "page": "https://www.millwoodinc.com/careers/current-openings/",
    "crawledAt": 1796633969859
+  },
+  {
+   "title": "David Turbeville, Regional Sales Manager",
+   "url": "https://www.millwoodinc.com/careers/#david-turbeville-regional-sales-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Millwood, Inc.",
+   "website": "millwoodinc.com",
+   "src": "nyc",
+   "page": "https://www.millwoodinc.com/careers/current-openings/",
+   "crawledAt": 1796641417009
+  },
+  {
+   "title": "Amy O’Connell, National Account Manager",
+   "url": "https://www.millwoodinc.com/careers/#amy-o-connell-national-account-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Millwood, Inc.",
+   "website": "millwoodinc.com",
+   "src": "nyc",
+   "page": "https://www.millwoodinc.com/careers/current-openings/",
+   "crawledAt": 1796641417009
+  },
+  {
+   "title": "Tyler Ritter, Regional Sales Manager",
+   "url": "https://www.millwoodinc.com/careers/#tyler-ritter-regional-sales-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Millwood, Inc.",
+   "website": "millwoodinc.com",
+   "src": "nyc",
+   "page": "https://www.millwoodinc.com/careers/current-openings/",
+   "crawledAt": 1796641417009
+  },
+  {
+   "title": "Traci Westrem, Strategic Sourcing Manager",
+   "url": "https://www.millwoodinc.com/careers/#traci-westrem-strategic-sourcing-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Millwood, Inc.",
+   "website": "millwoodinc.com",
+   "src": "nyc",
+   "page": "https://www.millwoodinc.com/careers/current-openings/",
+   "crawledAt": 1796641417009
+  },
+  {
+   "title": "Zach Lopez, Regional Sales Manager",
+   "url": "https://www.millwoodinc.com/careers/#zach-lopez-regional-sales-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Millwood, Inc.",
+   "website": "millwoodinc.com",
+   "src": "nyc",
+   "page": "https://www.millwoodinc.com/careers/current-openings/",
+   "crawledAt": 1796641417009
+  },
+  {
+   "title": "Ian Wingard, Sourcing Manager",
+   "url": "https://www.millwoodinc.com/careers/#ian-wingard-sourcing-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Millwood, Inc.",
+   "website": "millwoodinc.com",
+   "src": "nyc",
+   "page": "https://www.millwoodinc.com/careers/current-openings/",
+   "crawledAt": 1796641417009
   },
   {
    "title": "Branch Manager",
@@ -141287,6 +141446,76 @@
    "src": "h1b",
    "page": "https://www.d-box.com/en/about-us/careers",
    "crawledAt": 1796631744543
+  },
+  {
+   "title": "Assistant or Associate Professor in the Division of Pulmonary Diseases and Critical Care Medicine",
+   "url": "https://www.healthecareers.com/ats/job/assistant-or-associate-professor-in-the-division-of-pulmonary-diseases-and-critical-care-medicine/13643970",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "AMERICAN THORACIC SOCIETY INC",
+   "website": "thoracic.org",
+   "src": "h1b",
+   "page": "https://site.thoracic.org/conference/program/early-career-professionals",
+   "crawledAt": 1796641493034
+  },
+  {
+   "title": "Associate Medical Director - Lung Transplant Pulmonologist",
+   "url": "https://www.healthecareers.com/ats/job/associate-medical-director-lung-transplant-pulmonologist/13664041",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "AMERICAN THORACIC SOCIETY INC",
+   "website": "thoracic.org",
+   "src": "h1b",
+   "page": "https://site.thoracic.org/conference/program/early-career-professionals",
+   "crawledAt": 1796641493034
+  },
+  {
+   "title": "Critical Care Physician, Assistant/Associate Professor, Internal Medicine, Pulmonary & Critical Care Medicine",
+   "url": "https://www.healthecareers.com/ats/job/critical-care-physician-assistant-associate-professor-internal-medicine-pulmonary-critical-care-medicine/13667975",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "AMERICAN THORACIC SOCIETY INC",
+   "website": "thoracic.org",
+   "src": "h1b",
+   "page": "https://site.thoracic.org/conference/program/early-career-professionals",
+   "crawledAt": 1796641493034
+  },
+  {
+   "title": "Florida Director of the Chronic Thromboembolic Pulmonary Hypertension Opening",
+   "url": "https://www.healthecareers.com/ats/job/florida-director-of-the-chronic-thromboembolic-pulmonary-hypertension-opening/13650055",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "AMERICAN THORACIC SOCIETY INC",
+   "website": "thoracic.org",
+   "src": "h1b",
+   "page": "https://site.thoracic.org/conference/program/early-career-professionals",
+   "crawledAt": 1796641493034
+  },
+  {
+   "title": "CF Director | Over 400k | APPs Take Call | Peds Pulmonology | Southeast Metro",
+   "url": "https://www.healthecareers.com/ats/job/cf-director-over-400k-apps-take-call-peds-pulmonology-southeast-metro/13664589",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "AMERICAN THORACIC SOCIETY INC",
+   "website": "thoracic.org",
+   "src": "h1b",
+   "page": "https://site.thoracic.org/conference/program/early-career-professionals",
+   "crawledAt": 1796641493034
   },
   {
    "title": "Pavement Engineering Technical Lead/Project Manager",
@@ -182213,6 +182442,48 @@
    "src": "h1b",
    "page": "https://simarn.com/job-openings/",
    "crawledAt": 1796634733128
+  },
+  {
+   "title": "Software Engineer",
+   "url": "https://simarn.com/jobs/#software-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "SIMARN LLC",
+   "website": "simarn.com",
+   "src": "h1b",
+   "page": "https://simarn.com/job-openings/",
+   "crawledAt": 1796641466856
+  },
+  {
+   "title": "Mechanical Engineer",
+   "url": "https://simarn.com/jobs/#mechanical-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "SIMARN LLC",
+   "website": "simarn.com",
+   "src": "h1b",
+   "page": "https://simarn.com/job-openings/",
+   "crawledAt": 1796641466856
+  },
+  {
+   "title": "Software Engineer",
+   "url": "https://simarn.com/jobs/feed/#software-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "SIMARN LLC",
+   "website": "simarn.com",
+   "src": "h1b",
+   "page": "https://simarn.com/job-openings/",
+   "crawledAt": 1796641466856
   },
   {
    "title": "Software Engineer",
@@ -272674,7 +272945,7 @@
    "website": "clorox.com",
    "src": "h1b",
    "page": "https://www.thecloroxcompany.com/careers/",
-   "crawledAt": 1795246333919
+   "crawledAt": 1796641437148
   },
   {
    "title": "Account",
@@ -272688,7 +272959,7 @@
    "website": "utahtech.edu",
    "src": "h1b",
    "page": "https://www.schooljobs.com/careers/utahtech",
-   "crawledAt": 1795246336708
+   "crawledAt": 1796641444325
   },
   {
    "title": "Account",
@@ -272702,7 +272973,7 @@
    "website": "utahtech.edu",
    "src": "h1b",
    "page": "https://www.schooljobs.com/careers/utahtech",
-   "crawledAt": 1795246336708
+   "crawledAt": 1796641444325
   },
   {
    "title": "Experiential Learning Coordinator",
@@ -272716,35 +272987,35 @@
    "website": "worcester.edu",
    "src": "h1b",
    "page": "https://www.worcester.edu/campus-life/student-services/career-development-center/",
-   "crawledAt": 1795246338735
+   "crawledAt": 1796641442380
   },
   {
-   "title": "Claims Intern",
-   "url": "https://www.thig.com/about-tower-hill/careers/#claims-intern",
+   "title": "Chief Underwriting Officer, Personal Lines",
+   "url": "https://www.thig.com/about-us/careers/#chief-underwriting-officer-personal-lines",
    "datePosted": null,
    "locations": [],
-   "employmentType": "INTERN",
+   "employmentType": null,
    "startDate": null,
    "via": "text",
    "company": "TOWER HILL INSURANCE GROUP LLC",
    "website": "thig.com",
    "src": "h1b",
-   "page": "https://www.thig.com/about-tower-hill/careers/",
-   "crawledAt": 1795246342748
+   "page": "https://www.thig.com/about-us/careers/",
+   "crawledAt": 1796641441248
   },
   {
-   "title": "Digital Design Intern",
-   "url": "https://www.thig.com/about-tower-hill/careers/#digital-design-intern",
+   "title": "Personal Lines Underwriting Manager",
+   "url": "https://www.thig.com/about-us/careers/#personal-lines-underwriting-manager",
    "datePosted": null,
    "locations": [],
-   "employmentType": "INTERN",
+   "employmentType": null,
    "startDate": null,
    "via": "text",
    "company": "TOWER HILL INSURANCE GROUP LLC",
    "website": "thig.com",
    "src": "h1b",
-   "page": "https://www.thig.com/about-tower-hill/careers/",
-   "crawledAt": 1795246342748
+   "page": "https://www.thig.com/about-us/careers/",
+   "crawledAt": 1796641441248
   }
  ]
 }
