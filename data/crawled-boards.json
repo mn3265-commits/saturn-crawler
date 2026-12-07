@@ -1,24 +1,24 @@
 {
- "generated": "2026-12-07T08:33:55.301Z",
+ "generated": "2026-12-07T08:39:46.123Z",
  "companies": 22940,
  "status": {
-  "down": 5195,
+  "down": 5170,
   "found": 2904,
   "site": 3220,
-  "no-ats": 11621
+  "no-ats": 11646
  },
  "byType": {
   "dover": 5,
   "ashby": 602,
   "workday": 543,
-  "gh": 797,
+  "gh": 796,
   "lever": 247,
   "gem": 58,
   "workable": 162,
   "rippling": 122,
   "bamboohr": 146,
   "smartrecruiters": 56,
-  "eightfold": 39,
+  "eightfold": 40,
   "recruitee": 24,
   "icims": 157,
   "successfactors": 14,
@@ -11567,15 +11567,6 @@
    "src": "nyc"
   },
   {
-   "type": "gh",
-   "token": "vercel",
-   "url": "job-boards.greenhouse.io/vercel",
-   "label": "Pario Ventures",
-   "website": "parioventures.com",
-   "page": "https://vercel.com/careers",
-   "src": "nyc"
-  },
-  {
    "type": "ashby",
    "token": "passthrough",
    "url": "jobs.ashbyhq.com/passthrough",
@@ -14201,6 +14192,14 @@
    "label": "Western Digital",
    "website": "westerndigital.com",
    "page": "https://www.westerndigital.com/careers",
+   "src": "chrome-only"
+  },
+  {
+   "type": "eightfold",
+   "token": "jhu",
+   "url": "jhu.eightfold.ai",
+   "label": "Johns Hopkins University",
+   "website": "jhu.edu",
    "src": "chrome-only"
   },
   {
@@ -72859,7 +72858,7 @@
    "website": "harvey.ai",
    "src": "nyc-startups",
    "page": "https://www.harvey.ai/careers",
-   "crawledAt": 1796544218445
+   "crawledAt": 1796632588963
   },
   {
    "title": "Mid-Market Account Executive",
@@ -72873,7 +72872,7 @@
    "website": "harvey.ai",
    "src": "nyc-startups",
    "page": "https://www.harvey.ai/careers",
-   "crawledAt": 1796544218445
+   "crawledAt": 1796632588963
   },
   {
    "title": "Enterprise Account Executive",
@@ -72887,7 +72886,7 @@
    "website": "harvey.ai",
    "src": "nyc-startups",
    "page": "https://www.harvey.ai/careers",
-   "crawledAt": 1796544218445
+   "crawledAt": 1796632588963
   },
   {
    "title": "Account Executive - Enterprise",
@@ -72901,7 +72900,7 @@
    "website": "harvey.ai",
    "src": "nyc-startups",
    "page": "https://www.harvey.ai/careers",
-   "crawledAt": 1796544218445
+   "crawledAt": 1796632588963
   },
   {
    "title": "Account Executive, Enterprise, Asset Management",
@@ -72915,7 +72914,7 @@
    "website": "harvey.ai",
    "src": "nyc-startups",
    "page": "https://www.harvey.ai/careers",
-   "crawledAt": 1796544218445
+   "crawledAt": 1796632588963
   },
   {
    "title": "Account Executive, Enterprise, EMEA",
@@ -72929,7 +72928,7 @@
    "website": "harvey.ai",
    "src": "nyc-startups",
    "page": "https://www.harvey.ai/careers",
-   "crawledAt": 1796544218445
+   "crawledAt": 1796632588963
   },
   {
    "title": "Account Executive, Mid Market - Munich",
@@ -72943,7 +72942,7 @@
    "website": "harvey.ai",
    "src": "nyc-startups",
    "page": "https://www.harvey.ai/careers",
-   "crawledAt": 1796544218445
+   "crawledAt": 1796632588963
   },
   {
    "title": "Account Executive, Mid Market (French Speaking)",
@@ -72957,7 +72956,7 @@
    "website": "harvey.ai",
    "src": "nyc-startups",
    "page": "https://www.harvey.ai/careers",
-   "crawledAt": 1796544218445
+   "crawledAt": 1796632588963
   },
   {
    "title": "Account Executive, Mid Market (Italian Speaking)",
@@ -72971,7 +72970,7 @@
    "website": "harvey.ai",
    "src": "nyc-startups",
    "page": "https://www.harvey.ai/careers",
-   "crawledAt": 1796544218445
+   "crawledAt": 1796632588963
   },
   {
    "title": "Account Executive, Mid Market, EMEA",
@@ -72985,7 +72984,7 @@
    "website": "harvey.ai",
    "src": "nyc-startups",
    "page": "https://www.harvey.ai/careers",
-   "crawledAt": 1796544218445
+   "crawledAt": 1796632588963
   },
   {
    "title": "Account Executive, Mid-Market",
@@ -72999,7 +72998,21 @@
    "website": "harvey.ai",
    "src": "nyc-startups",
    "page": "https://www.harvey.ai/careers",
-   "crawledAt": 1796544218445
+   "crawledAt": 1796632588963
+  },
+  {
+   "title": "Account Executive, Mid-Market - ANZ",
+   "url": "https://www.harvey.ai/careers#account-executive-mid-market-anz",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Harvey",
+   "website": "harvey.ai",
+   "src": "nyc-startups",
+   "page": "https://www.harvey.ai/careers",
+   "crawledAt": 1796632588963
   },
   {
    "title": "Account Executive, Mid-Market - Mexico",
@@ -73013,7 +73026,7 @@
    "website": "harvey.ai",
    "src": "nyc-startups",
    "page": "https://www.harvey.ai/careers",
-   "crawledAt": 1796544218445
+   "crawledAt": 1796632588963
   },
   {
    "title": "Account Executive, SMB (German Speaking)",
@@ -73027,7 +73040,7 @@
    "website": "harvey.ai",
    "src": "nyc-startups",
    "page": "https://www.harvey.ai/careers",
-   "crawledAt": 1796544218445
+   "crawledAt": 1796632588963
   },
   {
    "title": "Account Executive, SMB, EMEA",
@@ -73041,7 +73054,7 @@
    "website": "harvey.ai",
    "src": "nyc-startups",
    "page": "https://www.harvey.ai/careers",
-   "crawledAt": 1796544218445
+   "crawledAt": 1796632588963
   },
   {
    "title": "Accounts Payable Lead",
@@ -73055,7 +73068,7 @@
    "website": "harvey.ai",
    "src": "nyc-startups",
    "page": "https://www.harvey.ai/careers",
-   "crawledAt": 1796544218445
+   "crawledAt": 1796632588963
   },
   {
    "title": "Accounts Receivable Manager",
@@ -73069,7 +73082,7 @@
    "website": "harvey.ai",
    "src": "nyc-startups",
    "page": "https://www.harvey.ai/careers",
-   "crawledAt": 1796544218445
+   "crawledAt": 1796632588963
   },
   {
    "title": "API Product Lead",
@@ -73083,7 +73096,7 @@
    "website": "harvey.ai",
    "src": "nyc-startups",
    "page": "https://www.harvey.ai/careers",
-   "crawledAt": 1796544218445
+   "crawledAt": 1796632588963
   },
   {
    "title": "Associate Commercial Counsel",
@@ -73097,7 +73110,7 @@
    "website": "harvey.ai",
    "src": "nyc-startups",
    "page": "https://www.harvey.ai/careers",
-   "crawledAt": 1796544218445
+   "crawledAt": 1796632588963
   },
   {
    "title": "Associate Legal Engineer",
@@ -73111,7 +73124,7 @@
    "website": "harvey.ai",
    "src": "nyc-startups",
    "page": "https://www.harvey.ai/careers",
-   "crawledAt": 1796544218445
+   "crawledAt": 1796632588963
   },
   {
    "title": "Business Development Manager, Cloud & AI",
@@ -73125,7 +73138,7 @@
    "website": "harvey.ai",
    "src": "nyc-startups",
    "page": "https://www.harvey.ai/careers",
-   "crawledAt": 1796544218445
+   "crawledAt": 1796632588963
   },
   {
    "title": "Business Recruiter",
@@ -73139,7 +73152,7 @@
    "website": "harvey.ai",
    "src": "nyc-startups",
    "page": "https://www.harvey.ai/careers",
-   "crawledAt": 1796544218445
+   "crawledAt": 1796632588963
   },
   {
    "title": "Compliance Analyst",
@@ -73153,7 +73166,7 @@
    "website": "harvey.ai",
    "src": "nyc-startups",
    "page": "https://www.harvey.ai/careers",
-   "crawledAt": 1796544218445
+   "crawledAt": 1796632588963
   },
   {
    "title": "Compliance Engineer",
@@ -73167,7 +73180,7 @@
    "website": "harvey.ai",
    "src": "nyc-startups",
    "page": "https://www.harvey.ai/careers",
-   "crawledAt": 1796544218445
+   "crawledAt": 1796632588963
   },
   {
    "title": "Content & Programming Senior Manager, Global Events",
@@ -73181,7 +73194,7 @@
    "website": "harvey.ai",
    "src": "nyc-startups",
    "page": "https://www.harvey.ai/careers",
-   "crawledAt": 1796544218445
+   "crawledAt": 1796632588963
   },
   {
    "title": "Corporate Business Development Manager",
@@ -73195,7 +73208,7 @@
    "website": "harvey.ai",
    "src": "nyc-startups",
    "page": "https://www.harvey.ai/careers",
-   "crawledAt": 1796544218445
+   "crawledAt": 1796632588963
   },
   {
    "title": "Corporate Business Development Manager, Legal Data",
@@ -73209,7 +73222,7 @@
    "website": "harvey.ai",
    "src": "nyc-startups",
    "page": "https://www.harvey.ai/careers",
-   "crawledAt": 1796544218445
+   "crawledAt": 1796632588963
   },
   {
    "title": "Corporate Business Development Manager, Product",
@@ -73223,7 +73236,7 @@
    "website": "harvey.ai",
    "src": "nyc-startups",
    "page": "https://www.harvey.ai/careers",
-   "crawledAt": 1796544218445
+   "crawledAt": 1796632588963
   },
   {
    "title": "Creative AI Engineer",
@@ -73237,7 +73250,7 @@
    "website": "harvey.ai",
    "src": "nyc-startups",
    "page": "https://www.harvey.ai/careers",
-   "crawledAt": 1796544218445
+   "crawledAt": 1796632588963
   },
   {
    "title": "Creative Director, Social Video",
@@ -73251,7 +73264,7 @@
    "website": "harvey.ai",
    "src": "nyc-startups",
    "page": "https://www.harvey.ai/careers",
-   "crawledAt": 1796544218445
+   "crawledAt": 1796632588963
   },
   {
    "title": "Customer Success Manager, Enterprise",
@@ -73265,7 +73278,7 @@
    "website": "harvey.ai",
    "src": "nyc-startups",
    "page": "https://www.harvey.ai/careers",
-   "crawledAt": 1796544218445
+   "crawledAt": 1796632588963
   },
   {
    "title": "Customer Success Manager, Enterprise, Dusseldorf",
@@ -73279,7 +73292,7 @@
    "website": "harvey.ai",
    "src": "nyc-startups",
    "page": "https://www.harvey.ai/careers",
-   "crawledAt": 1796544218445
+   "crawledAt": 1796632588963
   },
   {
    "title": "Customer Success Manager, Enterprise, EMEA",
@@ -73293,7 +73306,7 @@
    "website": "harvey.ai",
    "src": "nyc-startups",
    "page": "https://www.harvey.ai/careers",
-   "crawledAt": 1796544218445
+   "crawledAt": 1796632588963
   },
   {
    "title": "Customer Success Manager, Enterprise, Frankfurt",
@@ -73307,7 +73320,7 @@
    "website": "harvey.ai",
    "src": "nyc-startups",
    "page": "https://www.harvey.ai/careers",
-   "crawledAt": 1796544218445
+   "crawledAt": 1796632588963
   },
   {
    "title": "Customer Success Manager, Enterprise, Law Firms, EMEA",
@@ -73321,7 +73334,7 @@
    "website": "harvey.ai",
    "src": "nyc-startups",
    "page": "https://www.harvey.ai/careers",
-   "crawledAt": 1796544218445
+   "crawledAt": 1796632588963
   },
   {
    "title": "Customer Success Manager, Mid Market",
@@ -73335,7 +73348,7 @@
    "website": "harvey.ai",
    "src": "nyc-startups",
    "page": "https://www.harvey.ai/careers",
-   "crawledAt": 1796544218445
+   "crawledAt": 1796632588963
   },
   {
    "title": "Customer Success Manager, Mid Market, EMEA",
@@ -73349,7 +73362,7 @@
    "website": "harvey.ai",
    "src": "nyc-startups",
    "page": "https://www.harvey.ai/careers",
-   "crawledAt": 1796544218445
+   "crawledAt": 1796632588963
   },
   {
    "title": "CX Data Analyst",
@@ -73363,7 +73376,7 @@
    "website": "harvey.ai",
    "src": "nyc-startups",
    "page": "https://www.harvey.ai/careers",
-   "crawledAt": 1796544218445
+   "crawledAt": 1796632588963
   },
   {
    "title": "Data Scientist, Product",
@@ -73377,7 +73390,7 @@
    "website": "harvey.ai",
    "src": "nyc-startups",
    "page": "https://www.harvey.ai/careers",
-   "crawledAt": 1796544218445
+   "crawledAt": 1796632588963
   },
   {
    "title": "Deal Operations Analyst",
@@ -73391,7 +73404,7 @@
    "website": "harvey.ai",
    "src": "nyc-startups",
    "page": "https://www.harvey.ai/careers",
-   "crawledAt": 1796544218445
+   "crawledAt": 1796632588963
   },
   {
    "title": "Engineering Manager",
@@ -73405,7 +73418,7 @@
    "website": "harvey.ai",
    "src": "nyc-startups",
    "page": "https://www.harvey.ai/careers",
-   "crawledAt": 1796544218445
+   "crawledAt": 1796632588963
   },
   {
    "title": "Engineering Manager, Agents — SF",
@@ -73419,7 +73432,7 @@
    "website": "harvey.ai",
    "src": "nyc-startups",
    "page": "https://www.harvey.ai/careers",
-   "crawledAt": 1796544218445
+   "crawledAt": 1796632588963
   },
   {
    "title": "Engineering Manager, AI Platform",
@@ -73433,7 +73446,7 @@
    "website": "harvey.ai",
    "src": "nyc-startups",
    "page": "https://www.harvey.ai/careers",
-   "crawledAt": 1796544218445
+   "crawledAt": 1796632588963
   },
   {
    "title": "Engineering Manager, Applied AI — NYC",
@@ -73447,7 +73460,7 @@
    "website": "harvey.ai",
    "src": "nyc-startups",
    "page": "https://www.harvey.ai/careers",
-   "crawledAt": 1796544218445
+   "crawledAt": 1796632588963
   },
   {
    "title": "Engineering Manager, Enterprise",
@@ -73461,7 +73474,7 @@
    "website": "harvey.ai",
    "src": "nyc-startups",
    "page": "https://www.harvey.ai/careers",
-   "crawledAt": 1796544218445
+   "crawledAt": 1796632588963
   },
   {
    "title": "Engineering Manager, Model Infrastructure",
@@ -73475,7 +73488,7 @@
    "website": "harvey.ai",
    "src": "nyc-startups",
    "page": "https://www.harvey.ai/careers",
-   "crawledAt": 1796544218445
+   "crawledAt": 1796632588963
   },
   {
    "title": "Engineering Manager, Product",
@@ -73489,7 +73502,7 @@
    "website": "harvey.ai",
    "src": "nyc-startups",
    "page": "https://www.harvey.ai/careers",
-   "crawledAt": 1796544218445
+   "crawledAt": 1796632588963
   },
   {
    "title": "Engineering Manager, Production Engineering",
@@ -73503,7 +73516,7 @@
    "website": "harvey.ai",
    "src": "nyc-startups",
    "page": "https://www.harvey.ai/careers",
-   "crawledAt": 1796544218445
+   "crawledAt": 1796632588963
   },
   {
    "title": "Enterprise Account Executive, ANZ",
@@ -73517,7 +73530,7 @@
    "website": "harvey.ai",
    "src": "nyc-startups",
    "page": "https://www.harvey.ai/careers",
-   "crawledAt": 1796544218445
+   "crawledAt": 1796632588963
   },
   {
    "title": "Enterprise Account Executive, Public Sector",
@@ -73531,7 +73544,7 @@
    "website": "harvey.ai",
    "src": "nyc-startups",
    "page": "https://www.harvey.ai/careers",
-   "crawledAt": 1796544218445
+   "crawledAt": 1796632588963
   },
   {
    "title": "Enterprise Customer Success Manager",
@@ -73545,7 +73558,7 @@
    "website": "harvey.ai",
    "src": "nyc-startups",
    "page": "https://www.harvey.ai/careers",
-   "crawledAt": 1796544218445
+   "crawledAt": 1796632588963
   },
   {
    "title": "Enterprise Customer Success Manager (Asset Management)",
@@ -73559,7 +73572,7 @@
    "website": "harvey.ai",
    "src": "nyc-startups",
    "page": "https://www.harvey.ai/careers",
-   "crawledAt": 1796544218445
+   "crawledAt": 1796632588963
   },
   {
    "title": "Enterprise Customer Success Manager, EMEA (Arabic Speaking)",
@@ -73573,7 +73586,7 @@
    "website": "harvey.ai",
    "src": "nyc-startups",
    "page": "https://www.harvey.ai/careers",
-   "crawledAt": 1796544218445
+   "crawledAt": 1796632588963
   },
   {
    "title": "Enterprise Customer Success Manager, Korea",
@@ -73587,7 +73600,7 @@
    "website": "harvey.ai",
    "src": "nyc-startups",
    "page": "https://www.harvey.ai/careers",
-   "crawledAt": 1796544218445
+   "crawledAt": 1796632588963
   },
   {
    "title": "Enterprise Customer Success Manager, Tokyo",
@@ -73601,7 +73614,7 @@
    "website": "harvey.ai",
    "src": "nyc-startups",
    "page": "https://www.harvey.ai/careers",
-   "crawledAt": 1796544218445
+   "crawledAt": 1796632588963
   },
   {
    "title": "Executive Recruiter",
@@ -73615,7 +73628,7 @@
    "website": "harvey.ai",
    "src": "nyc-startups",
    "page": "https://www.harvey.ai/careers",
-   "crawledAt": 1796544218445
+   "crawledAt": 1796632588963
   },
   {
    "title": "Field Marketing Coordinator",
@@ -73629,7 +73642,7 @@
    "website": "harvey.ai",
    "src": "nyc-startups",
    "page": "https://www.harvey.ai/careers",
-   "crawledAt": 1796544218445
+   "crawledAt": 1796632588963
   },
   {
    "title": "Field Marketing Manager",
@@ -73643,7 +73656,7 @@
    "website": "harvey.ai",
    "src": "nyc-startups",
    "page": "https://www.harvey.ai/careers",
-   "crawledAt": 1796544218445
+   "crawledAt": 1796632588963
   },
   {
    "title": "Forward Deployed Finance Engineer, Buyout",
@@ -73657,7 +73670,7 @@
    "website": "harvey.ai",
    "src": "nyc-startups",
    "page": "https://www.harvey.ai/careers",
-   "crawledAt": 1796544218445
+   "crawledAt": 1796632588963
   },
   {
    "title": "Forward Deployed Finance Engineer, Private Credit",
@@ -73671,7 +73684,7 @@
    "website": "harvey.ai",
    "src": "nyc-startups",
    "page": "https://www.harvey.ai/careers",
-   "crawledAt": 1796544218445
+   "crawledAt": 1796632588963
   },
   {
    "title": "Forward Deployed Finance Engineer, Real Estate",
@@ -73685,7 +73698,7 @@
    "website": "harvey.ai",
    "src": "nyc-startups",
    "page": "https://www.harvey.ai/careers",
-   "crawledAt": 1796544218445
+   "crawledAt": 1796632588963
   },
   {
    "title": "Global CX Workforce Manager",
@@ -73699,7 +73712,7 @@
    "website": "harvey.ai",
    "src": "nyc-startups",
    "page": "https://www.harvey.ai/careers",
-   "crawledAt": 1796544218445
+   "crawledAt": 1796632588963
   },
   {
    "title": "GTM Enablement Manager, APAC",
@@ -73713,7 +73726,7 @@
    "website": "harvey.ai",
    "src": "nyc-startups",
    "page": "https://www.harvey.ai/careers",
-   "crawledAt": 1796544218445
+   "crawledAt": 1796632588963
   },
   {
    "title": "GTM Onboarding Lead",
@@ -73727,7 +73740,7 @@
    "website": "harvey.ai",
    "src": "nyc-startups",
    "page": "https://www.harvey.ai/careers",
-   "crawledAt": 1796544218445
+   "crawledAt": 1796632588963
   },
   {
    "title": "GTM Product Enablement Manager",
@@ -73741,7 +73754,7 @@
    "website": "harvey.ai",
    "src": "nyc-startups",
    "page": "https://www.harvey.ai/careers",
-   "crawledAt": 1796544218445
+   "crawledAt": 1796632588963
   },
   {
    "title": "GTM Systems Administrator, EMEA",
@@ -73755,7 +73768,7 @@
    "website": "harvey.ai",
    "src": "nyc-startups",
    "page": "https://www.harvey.ai/careers",
-   "crawledAt": 1796544218445
+   "crawledAt": 1796632588963
   },
   {
    "title": "Innovation Product Manager",
@@ -73769,7 +73782,7 @@
    "website": "harvey.ai",
    "src": "nyc-startups",
    "page": "https://www.harvey.ai/careers",
-   "crawledAt": 1796544218445
+   "crawledAt": 1796632588963
   },
   {
    "title": "Integrated Campaigns Lead",
@@ -73783,7 +73796,7 @@
    "website": "harvey.ai",
    "src": "nyc-startups",
    "page": "https://www.harvey.ai/careers",
-   "crawledAt": 1796544218445
+   "crawledAt": 1796632588963
   },
   {
    "title": "Lead Research Engineer / Scientist, Data & Evals",
@@ -73797,7 +73810,7 @@
    "website": "harvey.ai",
    "src": "nyc-startups",
    "page": "https://www.harvey.ai/careers",
-   "crawledAt": 1796544218445
+   "crawledAt": 1796632588963
   },
   {
    "title": "Lead Research Engineer / Scientist, Reinforcement Learning",
@@ -73811,7 +73824,7 @@
    "website": "harvey.ai",
    "src": "nyc-startups",
    "page": "https://www.harvey.ai/careers",
-   "crawledAt": 1796544218445
+   "crawledAt": 1796632588963
   },
   {
    "title": "Lead Research Engineer, Infrastructure",
@@ -73825,7 +73838,7 @@
    "website": "harvey.ai",
    "src": "nyc-startups",
    "page": "https://www.harvey.ai/careers",
-   "crawledAt": 1796544218445
+   "crawledAt": 1796632588963
   },
   {
    "title": "Legal Engineer (Asset Management)",
@@ -73839,7 +73852,7 @@
    "website": "harvey.ai",
    "src": "nyc-startups",
    "page": "https://www.harvey.ai/careers",
-   "crawledAt": 1796544218445
+   "crawledAt": 1796632588963
   },
   {
    "title": "Legal Engineer (In-House)",
@@ -73853,7 +73866,7 @@
    "website": "harvey.ai",
    "src": "nyc-startups",
    "page": "https://www.harvey.ai/careers",
-   "crawledAt": 1796544218445
+   "crawledAt": 1796632588963
   },
   {
    "title": "Legal Engineer (Law Firm, Corporate)",
@@ -73867,7 +73880,7 @@
    "website": "harvey.ai",
    "src": "nyc-startups",
    "page": "https://www.harvey.ai/careers",
-   "crawledAt": 1796544218445
+   "crawledAt": 1796632588963
   },
   {
    "title": "Legal Engineer (Transactional or In-house)",
@@ -73881,7 +73894,7 @@
    "website": "harvey.ai",
    "src": "nyc-startups",
    "page": "https://www.harvey.ai/careers",
-   "crawledAt": 1796544218445
+   "crawledAt": 1796632588963
   },
   {
    "title": "Legal Engineer Manager",
@@ -73895,7 +73908,7 @@
    "website": "harvey.ai",
    "src": "nyc-startups",
    "page": "https://www.harvey.ai/careers",
-   "crawledAt": 1796544218445
+   "crawledAt": 1796632588963
   },
   {
    "title": "Legal Engineer Manager, Germany",
@@ -73909,7 +73922,7 @@
    "website": "harvey.ai",
    "src": "nyc-startups",
    "page": "https://www.harvey.ai/careers",
-   "crawledAt": 1796544218445
+   "crawledAt": 1796632588963
   },
   {
    "title": "Legal Engineer Manager, Munich",
@@ -73923,7 +73936,7 @@
    "website": "harvey.ai",
    "src": "nyc-startups",
    "page": "https://www.harvey.ai/careers",
-   "crawledAt": 1796544218445
+   "crawledAt": 1796632588963
   },
   {
    "title": "Legal Engineer Manager, Product Specialist",
@@ -73937,7 +73950,7 @@
    "website": "harvey.ai",
    "src": "nyc-startups",
    "page": "https://www.harvey.ai/careers",
-   "crawledAt": 1796544218445
+   "crawledAt": 1796632588963
   },
   {
    "title": "Legal Engineer Manager, Product Specialist, Germany",
@@ -73951,21 +73964,7 @@
    "website": "harvey.ai",
    "src": "nyc-startups",
    "page": "https://www.harvey.ai/careers",
-   "crawledAt": 1796544218445
-  },
-  {
-   "title": "Legal Engineer Manager, Product Specialist, Paris",
-   "url": "https://www.harvey.ai/careers#legal-engineer-manager-product-specialist-paris",
-   "datePosted": null,
-   "locations": [],
-   "employmentType": null,
-   "startDate": null,
-   "via": "text",
-   "company": "Harvey",
-   "website": "harvey.ai",
-   "src": "nyc-startups",
-   "page": "https://www.harvey.ai/careers",
-   "crawledAt": 1796544218445
+   "crawledAt": 1796632588963
   },
   {
    "title": "Money Manager",
@@ -74021,7 +74020,7 @@
    "website": "abnormalsecurity.com",
    "src": "nyc-startups",
    "page": "https://abnormal.ai/careers",
-   "crawledAt": 1796544225434
+   "crawledAt": 1796632604861
   },
   {
    "title": "AI Product Manager",
@@ -74035,7 +74034,7 @@
    "website": "abnormalsecurity.com",
    "src": "nyc-startups",
    "page": "https://abnormal.ai/careers",
-   "crawledAt": 1796544225434
+   "crawledAt": 1796632604861
   },
   {
    "title": "Mid-Market Sales Engineer",
@@ -74049,7 +74048,7 @@
    "website": "abnormalsecurity.com",
    "src": "nyc-startups",
    "page": "https://abnormal.ai/careers",
-   "crawledAt": 1796544225434
+   "crawledAt": 1796632604861
   },
   {
    "title": "AI Native Product Manager",
@@ -74063,7 +74062,7 @@
    "website": "abnormalsecurity.com",
    "src": "nyc-startups",
    "page": "https://abnormal.ai/careers",
-   "crawledAt": 1796544225434
+   "crawledAt": 1796632604861
   },
   {
    "title": "Data Operations Manager",
@@ -74077,7 +74076,7 @@
    "website": "abnormalsecurity.com",
    "src": "nyc-startups",
    "page": "https://abnormal.ai/careers",
-   "crawledAt": 1796544225434
+   "crawledAt": 1796632604861
   },
   {
    "title": "Product Manager",
@@ -74091,7 +74090,7 @@
    "website": "abnormalsecurity.com",
    "src": "nyc-startups",
    "page": "https://abnormal.ai/careers",
-   "crawledAt": 1796544225434
+   "crawledAt": 1796632604861
   },
   {
    "title": "Senior Technical Program Manager",
@@ -74105,7 +74104,7 @@
    "website": "abnormalsecurity.com",
    "src": "nyc-startups",
    "page": "https://abnormal.ai/careers",
-   "crawledAt": 1796544225434
+   "crawledAt": 1796632604861
   },
   {
    "title": "Senior FedRAMP Program Manager",
@@ -74119,7 +74118,7 @@
    "website": "abnormalsecurity.com",
    "src": "nyc-startups",
    "page": "https://abnormal.ai/careers",
-   "crawledAt": 1796544225434
+   "crawledAt": 1796632604861
   },
   {
    "title": "Software Engineer",
@@ -74133,7 +74132,7 @@
    "website": "abnormalsecurity.com",
    "src": "nyc-startups",
    "page": "https://abnormal.ai/careers",
-   "crawledAt": 1796544225434
+   "crawledAt": 1796632604861
   },
   {
    "title": "Travel & Expense (T&E) Manager",
@@ -74147,7 +74146,7 @@
    "website": "brex.com",
    "src": "nyc-startups",
    "page": "https://www.brex.com/careers",
-   "crawledAt": 1796544233519
+   "crawledAt": 1796632619406
   },
   {
    "title": "Enterprise Account Executive, Embedded Finance",
@@ -74161,7 +74160,7 @@
    "website": "brex.com",
    "src": "nyc-startups",
    "page": "https://www.brex.com/careers",
-   "crawledAt": 1796544233519
+   "crawledAt": 1796632619406
   },
   {
    "title": "Senior Customer Success Manager",
@@ -74175,7 +74174,7 @@
    "website": "greenhouse.io",
    "src": "nyc-startups",
    "page": "https://www.greenhouse.com/blog/introducing-the-orchestrated-hiring-ecosystem",
-   "crawledAt": 1796544239179
+   "crawledAt": 1796632627506
   },
   {
    "title": "Revenue Operations Manager",
@@ -74189,7 +74188,7 @@
    "website": "greenhouse.io",
    "src": "nyc-startups",
    "page": "https://www.greenhouse.com/blog/introducing-the-orchestrated-hiring-ecosystem",
-   "crawledAt": 1796544239179
+   "crawledAt": 1796632627506
   },
   {
    "title": "Quantitative Analyst",
@@ -74273,7 +74272,7 @@
    "website": "gemini.com",
    "src": "nyc-startups",
    "page": "https://www.gemini.com/careers",
-   "crawledAt": 1796544243385
+   "crawledAt": 1796632629140
   },
   {
    "title": "Software Engineering Intern (Winter 2027)",
@@ -74287,7 +74286,7 @@
    "website": "gemini.com",
    "src": "nyc-startups",
    "page": "https://www.gemini.com/careers",
-   "crawledAt": 1796544243385
+   "crawledAt": 1796632629140
   },
   {
    "title": "Senior Associate, Fraud Operations",
@@ -74301,7 +74300,7 @@
    "website": "gemini.com",
    "src": "nyc-startups",
    "page": "https://www.gemini.com/careers",
-   "crawledAt": 1796544243385
+   "crawledAt": 1796632629140
   },
   {
    "title": "Senior Fraud Data Scientist (Credit Card)",
@@ -74315,7 +74314,7 @@
    "website": "gemini.com",
    "src": "nyc-startups",
    "page": "https://www.gemini.com/careers",
-   "crawledAt": 1796544243385
+   "crawledAt": 1796632629140
   },
   {
    "title": "Senior Associate, Corporate Security",
@@ -74329,7 +74328,7 @@
    "website": "gemini.com",
    "src": "nyc-startups",
    "page": "https://www.gemini.com/careers",
-   "crawledAt": 1796544243385
+   "crawledAt": 1796632629140
   },
   {
    "title": "Senior Manager, Platform Security",
@@ -74343,7 +74342,7 @@
    "website": "gemini.com",
    "src": "nyc-startups",
    "page": "https://www.gemini.com/careers",
-   "crawledAt": 1796544243385
+   "crawledAt": 1796632629140
   },
   {
    "title": "Staff Platform Security Engineer",
@@ -74357,7 +74356,7 @@
    "website": "gemini.com",
    "src": "nyc-startups",
    "page": "https://www.gemini.com/careers",
-   "crawledAt": 1796544243385
+   "crawledAt": 1796632629140
   },
   {
    "title": "with team lead",
@@ -74371,7 +74370,7 @@
    "website": "gemini.com",
    "src": "nyc-startups",
    "page": "https://www.gemini.com/careers",
-   "crawledAt": 1796544243385
+   "crawledAt": 1796632629140
   },
   {
    "title": "Account Executive (French and English)",
@@ -74385,21 +74384,7 @@
    "website": "sevenrooms.com",
    "src": "nyc-startups",
    "page": "https://sevenrooms.com/",
-   "crawledAt": 1796544249567
-  },
-  {
-   "title": "Strategic Account Executive",
-   "url": "https://careersatdoordash.com/jobs/strategic-account-executive/8359484",
-   "datePosted": null,
-   "locations": [],
-   "employmentType": null,
-   "startDate": null,
-   "via": "link",
-   "company": "SevenRooms",
-   "website": "sevenrooms.com",
-   "src": "nyc-startups",
-   "page": "https://sevenrooms.com/",
-   "crawledAt": 1796544249567
+   "crawledAt": 1796632640317
   },
   {
    "title": "Software Engineer, Backend",
@@ -74413,7 +74398,7 @@
    "website": "sevenrooms.com",
    "src": "nyc-startups",
    "page": "https://sevenrooms.com/",
-   "crawledAt": 1796544249567
+   "crawledAt": 1796632640317
   },
   {
    "title": "Associate Manager, Customer Success",
@@ -74427,7 +74412,7 @@
    "website": "sevenrooms.com",
    "src": "nyc-startups",
    "page": "https://sevenrooms.com/",
-   "crawledAt": 1796544249567
+   "crawledAt": 1796632640317
   },
   {
    "title": "Senior Customer Success Manager",
@@ -74441,35 +74426,7 @@
    "website": "sevenrooms.com",
    "src": "nyc-startups",
    "page": "https://sevenrooms.com/",
-   "crawledAt": 1796544249567
-  },
-  {
-   "title": "SMB Sales Manager – SaaS",
-   "url": "https://careersatdoordash.com/jobs/smb-sales-manager---saas/7791630",
-   "datePosted": null,
-   "locations": [],
-   "employmentType": null,
-   "startDate": null,
-   "via": "link",
-   "company": "SevenRooms",
-   "website": "sevenrooms.com",
-   "src": "nyc-startups",
-   "page": "https://sevenrooms.com/",
-   "crawledAt": 1796544249567
-  },
-  {
-   "title": "Account Executive with German",
-   "url": "https://careersatdoordash.com/jobs/account-executive-with-german/8243887",
-   "datePosted": null,
-   "locations": [],
-   "employmentType": null,
-   "startDate": null,
-   "via": "link",
-   "company": "SevenRooms",
-   "website": "sevenrooms.com",
-   "src": "nyc-startups",
-   "page": "https://sevenrooms.com/",
-   "crawledAt": 1796544249567
+   "crawledAt": 1796632640317
   },
   {
    "title": "Customer Success Manager",
@@ -74483,35 +74440,7 @@
    "website": "sevenrooms.com",
    "src": "nyc-startups",
    "page": "https://sevenrooms.com/",
-   "crawledAt": 1796544249567
-  },
-  {
-   "title": "Senior Customer Success Manager with Italian",
-   "url": "https://careersatdoordash.com/jobs/senior-customer-success-manager-with-italian/8186924",
-   "datePosted": null,
-   "locations": [],
-   "employmentType": null,
-   "startDate": null,
-   "via": "link",
-   "company": "SevenRooms",
-   "website": "sevenrooms.com",
-   "src": "nyc-startups",
-   "page": "https://sevenrooms.com/",
-   "crawledAt": 1796544249567
-  },
-  {
-   "title": "Account Executive with French",
-   "url": "https://careersatdoordash.com/jobs/account-executive-with-french/8166727",
-   "datePosted": null,
-   "locations": [],
-   "employmentType": null,
-   "startDate": null,
-   "via": "link",
-   "company": "SevenRooms",
-   "website": "sevenrooms.com",
-   "src": "nyc-startups",
-   "page": "https://sevenrooms.com/",
-   "crawledAt": 1796544249567
+   "crawledAt": 1796632640317
   },
   {
    "title": "Senior Associate, GTM Systems – SevenRooms powered by DoorDash",
@@ -74525,21 +74454,7 @@
    "website": "sevenrooms.com",
    "src": "nyc-startups",
    "page": "https://sevenrooms.com/",
-   "crawledAt": 1796544249567
-  },
-  {
-   "title": "Associate Manager, Product Marketing",
-   "url": "https://careersatdoordash.com/jobs/associate-manager-product-marketing/8091749",
-   "datePosted": null,
-   "locations": [],
-   "employmentType": null,
-   "startDate": null,
-   "via": "link",
-   "company": "SevenRooms",
-   "website": "sevenrooms.com",
-   "src": "nyc-startups",
-   "page": "https://sevenrooms.com/",
-   "crawledAt": 1796544249567
+   "crawledAt": 1796632640317
   },
   {
    "title": "Technical Support Representative, In-Store",
@@ -74553,7 +74468,7 @@
    "website": "sevenrooms.com",
    "src": "nyc-startups",
    "page": "https://sevenrooms.com/",
-   "crawledAt": 1796544249567
+   "crawledAt": 1796632640317
   },
   {
    "title": "Account Executive, SevenRooms powered by DoorDash",
@@ -74567,7 +74482,7 @@
    "website": "sevenrooms.com",
    "src": "nyc-startups",
    "page": "https://sevenrooms.com/",
-   "crawledAt": 1796544249567
+   "crawledAt": 1796632640317
   },
   {
    "title": "Account Executive, SevenRooms powered by DoorDash",
@@ -74581,7 +74496,7 @@
    "website": "sevenrooms.com",
    "src": "nyc-startups",
    "page": "https://sevenrooms.com/",
-   "crawledAt": 1796544249567
+   "crawledAt": 1796632640317
   },
   {
    "title": "Technical Support Representative, In-Store",
@@ -74595,7 +74510,7 @@
    "website": "sevenrooms.com",
    "src": "nyc-startups",
    "page": "https://sevenrooms.com/",
-   "crawledAt": 1796544249567
+   "crawledAt": 1796632640317
   },
   {
    "title": "Account Executive, SevenRooms powered by DoorDash",
@@ -74609,7 +74524,7 @@
    "website": "sevenrooms.com",
    "src": "nyc-startups",
    "page": "https://sevenrooms.com/",
-   "crawledAt": 1796544249567
+   "crawledAt": 1796632640317
   },
   {
    "title": "AI-Native Pod Leader — Payoneer R&D",
@@ -74625,7 +74540,7 @@
    "website": "payoneer.com",
    "src": "nyc-startups",
    "page": "https://careers.payoneer.com/",
-   "crawledAt": 1796544259164
+   "crawledAt": 1796632646564
   },
   {
    "title": "AI Platform Engineer, VibeOps",
@@ -74641,7 +74556,7 @@
    "website": "payoneer.com",
    "src": "nyc-startups",
    "page": "https://careers.payoneer.com/",
-   "crawledAt": 1796544259164
+   "crawledAt": 1796632646564
   },
   {
    "title": "AML Manager",
@@ -74657,7 +74572,7 @@
    "website": "payoneer.com",
    "src": "nyc-startups",
    "page": "https://careers.payoneer.com/",
-   "crawledAt": 1796544259164
+   "crawledAt": 1796632646564
   },
   {
    "title": "AML Monitoring Analyst",
@@ -74673,7 +74588,7 @@
    "website": "payoneer.com",
    "src": "nyc-startups",
    "page": "https://careers.payoneer.com/",
-   "crawledAt": 1796544259164
+   "crawledAt": 1796632646564
   },
   {
    "title": "Application Security Engineer",
@@ -74689,7 +74604,7 @@
    "website": "payoneer.com",
    "src": "nyc-startups",
    "page": "https://careers.payoneer.com/",
-   "crawledAt": 1796544259164
+   "crawledAt": 1796632646564
   },
   {
    "title": "Automation Engineer",
@@ -74705,7 +74620,7 @@
    "website": "payoneer.com",
    "src": "nyc-startups",
    "page": "https://careers.payoneer.com/",
-   "crawledAt": 1796544259164
+   "crawledAt": 1796632646564
   },
   {
    "title": "Backend Engineer, Commercial Foundations",
@@ -74721,7 +74636,7 @@
    "website": "payoneer.com",
    "src": "nyc-startups",
    "page": "https://careers.payoneer.com/",
-   "crawledAt": 1796544259164
+   "crawledAt": 1796632646564
   },
   {
    "title": "Business Development Manager",
@@ -74737,23 +74652,7 @@
    "website": "payoneer.com",
    "src": "nyc-startups",
    "page": "https://careers.payoneer.com/",
-   "crawledAt": 1796544259164
-  },
-  {
-   "title": "Business Development Manager, APAC",
-   "url": "https://www.payoneer.com/careers/position/8427392/?gh_jid=8427392",
-   "datePosted": "2026-12-01T10:27:13.000Z",
-   "locations": [
-    "Hong Kong, Hong Kong"
-   ],
-   "employmentType": "",
-   "startDate": null,
-   "via": "jsonld",
-   "company": "Payoneer",
-   "website": "payoneer.com",
-   "src": "nyc-startups",
-   "page": "https://careers.payoneer.com/",
-   "crawledAt": 1796544259164
+   "crawledAt": 1796632646564
   },
   {
    "title": "Business Development Manager, APAC",
@@ -74769,7 +74668,7 @@
    "website": "payoneer.com",
    "src": "nyc-startups",
    "page": "https://careers.payoneer.com/",
-   "crawledAt": 1796544259164
+   "crawledAt": 1796632646564
   },
   {
    "title": "Business Development Manager, APAC",
@@ -74785,7 +74684,23 @@
    "website": "payoneer.com",
    "src": "nyc-startups",
    "page": "https://careers.payoneer.com/",
-   "crawledAt": 1796544259164
+   "crawledAt": 1796632646564
+  },
+  {
+   "title": "Business Development Manager, APAC",
+   "url": "https://www.payoneer.com/careers/position/8427392/?gh_jid=8427392",
+   "datePosted": "2026-12-01T10:27:13.000Z",
+   "locations": [
+    "Hong Kong, Hong Kong"
+   ],
+   "employmentType": "",
+   "startDate": null,
+   "via": "jsonld",
+   "company": "Payoneer",
+   "website": "payoneer.com",
+   "src": "nyc-startups",
+   "page": "https://careers.payoneer.com/",
+   "crawledAt": 1796632646564
   },
   {
    "title": "Commercial Program Manager",
@@ -74801,7 +74716,7 @@
    "website": "payoneer.com",
    "src": "nyc-startups",
    "page": "https://careers.payoneer.com/",
-   "crawledAt": 1796544259164
+   "crawledAt": 1796632646564
   },
   {
    "title": "Compliance Officer",
@@ -74817,7 +74732,7 @@
    "website": "payoneer.com",
    "src": "nyc-startups",
    "page": "https://careers.payoneer.com/",
-   "crawledAt": 1796544259164
+   "crawledAt": 1796632646564
   },
   {
    "title": "Compliance Training Senior Analyst",
@@ -74833,7 +74748,7 @@
    "website": "payoneer.com",
    "src": "nyc-startups",
    "page": "https://careers.payoneer.com/",
-   "crawledAt": 1796544259164
+   "crawledAt": 1796632646564
   },
   {
    "title": "Corporate Secretary India",
@@ -74849,7 +74764,7 @@
    "website": "payoneer.com",
    "src": "nyc-startups",
    "page": "https://careers.payoneer.com/",
-   "crawledAt": 1796544259164
+   "crawledAt": 1796632646564
   },
   {
    "title": "Customer Experience Manager, Contractor Management",
@@ -74865,7 +74780,7 @@
    "website": "payoneer.com",
    "src": "nyc-startups",
    "page": "https://careers.payoneer.com/",
-   "crawledAt": 1796544259164
+   "crawledAt": 1796632646564
   },
   {
    "title": "Customer Lifecycle Program Manager",
@@ -74881,7 +74796,7 @@
    "website": "payoneer.com",
    "src": "nyc-startups",
    "page": "https://careers.payoneer.com/",
-   "crawledAt": 1796544259164
+   "crawledAt": 1796632646564
   },
   {
    "title": "Customer Success Associate",
@@ -74897,7 +74812,7 @@
    "website": "payoneer.com",
    "src": "nyc-startups",
    "page": "https://careers.payoneer.com/",
-   "crawledAt": 1796544259164
+   "crawledAt": 1796632646564
   },
   {
    "title": "Customer Success Manager - Enterprise",
@@ -74913,7 +74828,7 @@
    "website": "payoneer.com",
    "src": "nyc-startups",
    "page": "https://careers.payoneer.com/",
-   "crawledAt": 1796544259164
+   "crawledAt": 1796632646564
   },
   {
    "title": "Customer Success & Sales Specialist",
@@ -74929,7 +74844,7 @@
    "website": "payoneer.com",
    "src": "nyc-startups",
    "page": "https://careers.payoneer.com/",
-   "crawledAt": 1796544259164
+   "crawledAt": 1796632646564
   },
   {
    "title": "Customer Success & Sales Specialist - Fluent in Ukrainian",
@@ -74945,7 +74860,7 @@
    "website": "payoneer.com",
    "src": "nyc-startups",
    "page": "https://careers.payoneer.com/",
-   "crawledAt": 1796544259164
+   "crawledAt": 1796632646564
   },
   {
    "title": "Director, AI Governance & Responsible AI",
@@ -74961,7 +74876,7 @@
    "website": "payoneer.com",
    "src": "nyc-startups",
    "page": "https://careers.payoneer.com/",
-   "crawledAt": 1796544259164
+   "crawledAt": 1796632646564
   },
   {
    "title": "Director of Product Management - MIS",
@@ -74977,7 +74892,7 @@
    "website": "payoneer.com",
    "src": "nyc-startups",
    "page": "https://careers.payoneer.com/",
-   "crawledAt": 1796544259164
+   "crawledAt": 1796632646564
   },
   {
    "title": "Escalation Fastlane Specialist",
@@ -74993,12 +74908,12 @@
    "website": "payoneer.com",
    "src": "nyc-startups",
    "page": "https://careers.payoneer.com/",
-   "crawledAt": 1796544259164
+   "crawledAt": 1796632646564
   },
   {
-   "title": "Finance Operations Associate",
-   "url": "https://www.payoneer.com/careers/position/8208204/?gh_jid=8208204",
-   "datePosted": "2026-12-02T08:29:12.000Z",
+   "title": "Financial Data Analyst",
+   "url": "https://www.payoneer.com/careers/position/8429123/?gh_jid=8429123",
+   "datePosted": "2026-12-06T14:46:39.000Z",
    "locations": [
     "Herzliya, Tel Aviv District, Israel"
    ],
@@ -75009,7 +74924,7 @@
    "website": "payoneer.com",
    "src": "nyc-startups",
    "page": "https://careers.payoneer.com/",
-   "crawledAt": 1796544259164
+   "crawledAt": 1796632646564
   },
   {
    "title": "Global Director, Total Rewards",
@@ -75025,7 +74940,7 @@
    "website": "payoneer.com",
    "src": "nyc-startups",
    "page": "https://careers.payoneer.com/",
-   "crawledAt": 1796544259164
+   "crawledAt": 1796632646564
   },
   {
    "title": "Global HR Operations Specialist",
@@ -75041,7 +74956,7 @@
    "website": "payoneer.com",
    "src": "nyc-startups",
    "page": "https://careers.payoneer.com/",
-   "crawledAt": 1796544259164
+   "crawledAt": 1796632646564
   },
   {
    "title": "Global HR Operations Specialist - Europe",
@@ -75057,7 +74972,7 @@
    "website": "payoneer.com",
    "src": "nyc-startups",
    "page": "https://careers.payoneer.com/",
-   "crawledAt": 1796544259164
+   "crawledAt": 1796632646564
   },
   {
    "title": "Global HR Operations Specialist - India/APAC [Contract]",
@@ -75073,7 +74988,7 @@
    "website": "payoneer.com",
    "src": "nyc-startups",
    "page": "https://careers.payoneer.com/",
-   "crawledAt": 1796544259164
+   "crawledAt": 1796632646564
   },
   {
    "title": "Global Payments Process Manager",
@@ -75089,7 +75004,7 @@
    "website": "payoneer.com",
    "src": "nyc-startups",
    "page": "https://careers.payoneer.com/",
-   "crawledAt": 1796544259164
+   "crawledAt": 1796632646564
   },
   {
    "title": "Global Program Manager, Commercial Cross-Sell",
@@ -75105,7 +75020,7 @@
    "website": "payoneer.com",
    "src": "nyc-startups",
    "page": "https://careers.payoneer.com/",
-   "crawledAt": 1796544259164
+   "crawledAt": 1796632646564
   },
   {
    "title": "Global Program Manager, Commercial Cross-Sell",
@@ -75121,7 +75036,7 @@
    "website": "payoneer.com",
    "src": "nyc-startups",
    "page": "https://careers.payoneer.com/",
-   "crawledAt": 1796544259164
+   "crawledAt": 1796632646564
   },
   {
    "title": "Green Channel Operations Intern",
@@ -75137,7 +75052,7 @@
    "website": "payoneer.com",
    "src": "nyc-startups",
    "page": "https://careers.payoneer.com/",
-   "crawledAt": 1796544259164
+   "crawledAt": 1796632646564
   },
   {
    "title": "Head of Product, PAYO Digital Bank - Stablecoin",
@@ -75153,7 +75068,7 @@
    "website": "payoneer.com",
    "src": "nyc-startups",
    "page": "https://careers.payoneer.com/",
-   "crawledAt": 1796544259164
+   "crawledAt": 1796632646564
   },
   {
    "title": "Integration Engineer",
@@ -75169,7 +75084,7 @@
    "website": "payoneer.com",
    "src": "nyc-startups",
    "page": "https://careers.payoneer.com/",
-   "crawledAt": 1796544259164
+   "crawledAt": 1796632646564
   },
   {
    "title": "KYC Representative (APAC)",
@@ -75185,7 +75100,7 @@
    "website": "payoneer.com",
    "src": "nyc-startups",
    "page": "https://careers.payoneer.com/",
-   "crawledAt": 1796544259164
+   "crawledAt": 1796632646564
   },
   {
    "title": "Lead, Data & AI Solutions – Enterprise Risk",
@@ -75201,7 +75116,7 @@
    "website": "payoneer.com",
    "src": "nyc-startups",
    "page": "https://careers.payoneer.com/",
-   "crawledAt": 1796544259164
+   "crawledAt": 1796632646564
   },
   {
    "title": "Legal Counsel - Employment (APAC & MEA)",
@@ -75217,7 +75132,7 @@
    "website": "payoneer.com",
    "src": "nyc-startups",
    "page": "https://careers.payoneer.com/",
-   "crawledAt": 1796544259164
+   "crawledAt": 1796632646564
   },
   {
    "title": "Manager, Sales Development",
@@ -75233,7 +75148,7 @@
    "website": "payoneer.com",
    "src": "nyc-startups",
    "page": "https://careers.payoneer.com/",
-   "crawledAt": 1796544259164
+   "crawledAt": 1796632646564
   },
   {
    "title": "Manager, Sales Development",
@@ -75249,7 +75164,7 @@
    "website": "payoneer.com",
    "src": "nyc-startups",
    "page": "https://careers.payoneer.com/",
-   "crawledAt": 1796544259164
+   "crawledAt": 1796632646564
   },
   {
    "title": "MarTech & AI Enablement Manager, Greater China",
@@ -75265,7 +75180,7 @@
    "website": "payoneer.com",
    "src": "nyc-startups",
    "page": "https://careers.payoneer.com/",
-   "crawledAt": 1796544259164
+   "crawledAt": 1796632646564
   },
   {
    "title": "Operations Analyst",
@@ -75281,7 +75196,7 @@
    "website": "payoneer.com",
    "src": "nyc-startups",
    "page": "https://careers.payoneer.com/",
-   "crawledAt": 1796544259164
+   "crawledAt": 1796632646564
   },
   {
    "title": "Operations Business Partner",
@@ -75297,7 +75212,7 @@
    "website": "payoneer.com",
    "src": "nyc-startups",
    "page": "https://careers.payoneer.com/",
-   "crawledAt": 1796544259164
+   "crawledAt": 1796632646564
   },
   {
    "title": "Operations Director, PPG",
@@ -75313,7 +75228,7 @@
    "website": "payoneer.com",
    "src": "nyc-startups",
    "page": "https://careers.payoneer.com/",
-   "crawledAt": 1796544259164
+   "crawledAt": 1796632646564
   },
   {
    "title": "Ops Program Manager",
@@ -75329,7 +75244,7 @@
    "website": "payoneer.com",
    "src": "nyc-startups",
    "page": "https://careers.payoneer.com/",
-   "crawledAt": 1796544259164
+   "crawledAt": 1796632646564
   },
   {
    "title": "Partnerships & Business Development Manager - German/French/Italian/Spanish Speaker",
@@ -75345,7 +75260,7 @@
    "website": "payoneer.com",
    "src": "nyc-startups",
    "page": "https://careers.payoneer.com/",
-   "crawledAt": 1796544259164
+   "crawledAt": 1796632646564
   },
   {
    "title": "Payroll Analyst - Americas",
@@ -75361,7 +75276,7 @@
    "website": "payoneer.com",
    "src": "nyc-startups",
    "page": "https://careers.payoneer.com/",
-   "crawledAt": 1796544259164
+   "crawledAt": 1796632646564
   },
   {
    "title": "Payroll Analyst - APAC",
@@ -75377,7 +75292,7 @@
    "website": "payoneer.com",
    "src": "nyc-startups",
    "page": "https://careers.payoneer.com/",
-   "crawledAt": 1796544259164
+   "crawledAt": 1796632646564
   },
   {
    "title": "Premium Service Specialist",
@@ -75393,7 +75308,7 @@
    "website": "payoneer.com",
    "src": "nyc-startups",
    "page": "https://careers.payoneer.com/",
-   "crawledAt": 1796544259164
+   "crawledAt": 1796632646564
   },
   {
    "title": "Principal Engineer",
@@ -75409,7 +75324,7 @@
    "website": "payoneer.com",
    "src": "nyc-startups",
    "page": "https://careers.payoneer.com/",
-   "crawledAt": 1796544259164
+   "crawledAt": 1796632646564
   },
   {
    "title": "Principal Product Manager - AI Agent Platform",
@@ -75425,7 +75340,7 @@
    "website": "payoneer.com",
    "src": "nyc-startups",
    "page": "https://careers.payoneer.com/",
-   "crawledAt": 1796544259164
+   "crawledAt": 1796632646564
   },
   {
    "title": "Principal Product Strategy & Operations Manager",
@@ -75441,7 +75356,23 @@
    "website": "payoneer.com",
    "src": "nyc-startups",
    "page": "https://careers.payoneer.com/",
-   "crawledAt": 1796544259164
+   "crawledAt": 1796632646564
+  },
+  {
+   "title": "Principal Software Engineer",
+   "url": "https://www.payoneer.com/careers/position/8438298/?gh_jid=8438298",
+   "datePosted": "2026-12-06T09:59:19.000Z",
+   "locations": [
+    "Herzliya, Tel Aviv District, Israel"
+   ],
+   "employmentType": "",
+   "startDate": null,
+   "via": "jsonld",
+   "company": "Payoneer",
+   "website": "payoneer.com",
+   "src": "nyc-startups",
+   "page": "https://careers.payoneer.com/",
+   "crawledAt": 1796632646564
   },
   {
    "title": "Principal Software Engineer — Customer Lifecycle Management (CLM)",
@@ -75457,7 +75388,7 @@
    "website": "payoneer.com",
    "src": "nyc-startups",
    "page": "https://careers.payoneer.com/",
-   "crawledAt": 1796544259164
+   "crawledAt": 1796632646564
   },
   {
    "title": "Product Analyst",
@@ -75473,7 +75404,7 @@
    "website": "payoneer.com",
    "src": "nyc-startups",
    "page": "https://careers.payoneer.com/",
-   "crawledAt": 1796544259164
+   "crawledAt": 1796632646564
   },
   {
    "title": "QA Lead",
@@ -75489,7 +75420,7 @@
    "website": "payoneer.com",
    "src": "nyc-startups",
    "page": "https://careers.payoneer.com/",
-   "crawledAt": 1796544259164
+   "crawledAt": 1796632646564
   },
   {
    "title": "R&D Team Lead",
@@ -75505,23 +75436,7 @@
    "website": "payoneer.com",
    "src": "nyc-startups",
    "page": "https://careers.payoneer.com/",
-   "crawledAt": 1796544259164
-  },
-  {
-   "title": "Reconciliation Infrastructure Associate",
-   "url": "https://www.payoneer.com/careers/position/8208199/?gh_jid=8208199",
-   "datePosted": "2026-12-01T10:27:13.000Z",
-   "locations": [
-    "Herzliya, Tel Aviv District, Israel"
-   ],
-   "employmentType": "",
-   "startDate": null,
-   "via": "jsonld",
-   "company": "Payoneer",
-   "website": "payoneer.com",
-   "src": "nyc-startups",
-   "page": "https://careers.payoneer.com/",
-   "crawledAt": 1796544259164
+   "crawledAt": 1796632646564
   },
   {
    "title": "RFP & Solutions Manager",
@@ -75537,7 +75452,7 @@
    "website": "payoneer.com",
    "src": "nyc-startups",
    "page": "https://careers.payoneer.com/",
-   "crawledAt": 1796544259164
+   "crawledAt": 1796632646564
   },
   {
    "title": "Risk Management Manager",
@@ -75553,7 +75468,7 @@
    "website": "payoneer.com",
    "src": "nyc-startups",
    "page": "https://careers.payoneer.com/",
-   "crawledAt": 1796544259164
+   "crawledAt": 1796632646564
   },
   {
    "title": "Risk Screening Analyst",
@@ -75569,7 +75484,7 @@
    "website": "payoneer.com",
    "src": "nyc-startups",
    "page": "https://careers.payoneer.com/",
-   "crawledAt": 1796544259164
+   "crawledAt": 1796632646564
   },
   {
    "title": "Salesforce Engineer",
@@ -75585,7 +75500,7 @@
    "website": "payoneer.com",
    "src": "nyc-startups",
    "page": "https://careers.payoneer.com/",
-   "crawledAt": 1796544259164
+   "crawledAt": 1796632646564
   },
   {
    "title": "Salesforce Engineer",
@@ -75601,7 +75516,7 @@
    "website": "payoneer.com",
    "src": "nyc-startups",
    "page": "https://careers.payoneer.com/",
-   "crawledAt": 1796544259164
+   "crawledAt": 1796632646564
   },
   {
    "title": "Salesforce Team Lead",
@@ -75617,7 +75532,7 @@
    "website": "payoneer.com",
    "src": "nyc-startups",
    "page": "https://careers.payoneer.com/",
-   "crawledAt": 1796544259164
+   "crawledAt": 1796632646564
   },
   {
    "title": "Sales Intern - Business Development Team",
@@ -75633,7 +75548,7 @@
    "website": "payoneer.com",
    "src": "nyc-startups",
    "page": "https://careers.payoneer.com/",
-   "crawledAt": 1796544259164
+   "crawledAt": 1796632646564
   },
   {
    "title": "Sales Specialist, B2B Payments & Cards",
@@ -75649,7 +75564,7 @@
    "website": "payoneer.com",
    "src": "nyc-startups",
    "page": "https://careers.payoneer.com/",
-   "crawledAt": 1796544259164
+   "crawledAt": 1796632646564
   },
   {
    "title": "Senior Account Executive",
@@ -75665,7 +75580,7 @@
    "website": "payoneer.com",
    "src": "nyc-startups",
    "page": "https://careers.payoneer.com/",
-   "crawledAt": 1796544259164
+   "crawledAt": 1796632646564
   },
   {
    "title": "Senior AI-Native Engineer",
@@ -75681,7 +75596,7 @@
    "website": "payoneer.com",
    "src": "nyc-startups",
    "page": "https://careers.payoneer.com/",
-   "crawledAt": 1796544259164
+   "crawledAt": 1796632646564
   },
   {
    "title": "Senior Backend Developer (C# or Java)",
@@ -75697,7 +75612,7 @@
    "website": "payoneer.com",
    "src": "nyc-startups",
    "page": "https://careers.payoneer.com/",
-   "crawledAt": 1796544259164
+   "crawledAt": 1796632646564
   },
   {
    "title": "Senior Backend Engineer",
@@ -75713,7 +75628,7 @@
    "website": "payoneer.com",
    "src": "nyc-startups",
    "page": "https://careers.payoneer.com/",
-   "crawledAt": 1796544259164
+   "crawledAt": 1796632646564
   },
   {
    "title": "Senior Backend Engineer",
@@ -75729,7 +75644,7 @@
    "website": "payoneer.com",
    "src": "nyc-startups",
    "page": "https://careers.payoneer.com/",
-   "crawledAt": 1796544259164
+   "crawledAt": 1796632646564
   },
   {
    "title": "Senior Business Development Manager",
@@ -75745,7 +75660,7 @@
    "website": "payoneer.com",
    "src": "nyc-startups",
    "page": "https://careers.payoneer.com/",
-   "crawledAt": 1796544259164
+   "crawledAt": 1796632646564
   },
   {
    "title": "Senior Business Operation Manager",
@@ -75761,7 +75676,7 @@
    "website": "payoneer.com",
    "src": "nyc-startups",
    "page": "https://careers.payoneer.com/",
-   "crawledAt": 1796544259164
+   "crawledAt": 1796632646564
   },
   {
    "title": "Senior Corporate FP&A",
@@ -75777,7 +75692,7 @@
    "website": "payoneer.com",
    "src": "nyc-startups",
    "page": "https://careers.payoneer.com/",
-   "crawledAt": 1796544259164
+   "crawledAt": 1796632646564
   },
   {
    "title": "Senior Customer Success Manager - Enterprise",
@@ -75793,7 +75708,7 @@
    "website": "payoneer.com",
    "src": "nyc-startups",
    "page": "https://careers.payoneer.com/",
-   "crawledAt": 1796544259164
+   "crawledAt": 1796632646564
   },
   {
    "title": "Senior Customer Success Manager - Zhejiang",
@@ -75809,7 +75724,7 @@
    "website": "payoneer.com",
    "src": "nyc-startups",
    "page": "https://careers.payoneer.com/",
-   "crawledAt": 1796544259164
+   "crawledAt": 1796632646564
   },
   {
    "title": "Senior Data Product Manager",
@@ -75825,7 +75740,7 @@
    "website": "payoneer.com",
    "src": "nyc-startups",
    "page": "https://careers.payoneer.com/",
-   "crawledAt": 1796544259164
+   "crawledAt": 1796632646564
   },
   {
    "title": "Senior Data Scientist",
@@ -75841,23 +75756,7 @@
    "website": "payoneer.com",
    "src": "nyc-startups",
    "page": "https://careers.payoneer.com/",
-   "crawledAt": 1796544259164
-  },
-  {
-   "title": "Senior Director, Customer Success – LATAM",
-   "url": "https://www.payoneer.com/careers/position/8013204/?gh_jid=8013204",
-   "datePosted": "2026-12-01T10:27:13.000Z",
-   "locations": [
-    "Buenos Aires, Argentina"
-   ],
-   "employmentType": "",
-   "startDate": null,
-   "via": "jsonld",
-   "company": "Payoneer",
-   "website": "payoneer.com",
-   "src": "nyc-startups",
-   "page": "https://careers.payoneer.com/",
-   "crawledAt": 1796544259164
+   "crawledAt": 1796632646564
   },
   {
    "title": "Senior Director, Customer Success – LATAM",
@@ -75873,7 +75772,23 @@
    "website": "payoneer.com",
    "src": "nyc-startups",
    "page": "https://careers.payoneer.com/",
-   "crawledAt": 1796544259164
+   "crawledAt": 1796632646564
+  },
+  {
+   "title": "Senior Director, Customer Success – LATAM",
+   "url": "https://www.payoneer.com/careers/position/8013204/?gh_jid=8013204",
+   "datePosted": "2026-12-01T10:27:13.000Z",
+   "locations": [
+    "Buenos Aires, Argentina"
+   ],
+   "employmentType": "",
+   "startDate": null,
+   "via": "jsonld",
+   "company": "Payoneer",
+   "website": "payoneer.com",
+   "src": "nyc-startups",
+   "page": "https://careers.payoneer.com/",
+   "crawledAt": 1796632646564
   },
   {
    "title": "Senior Fullstack Engineer (AI Fluent)",
@@ -75889,7 +75804,7 @@
    "website": "payoneer.com",
    "src": "nyc-startups",
    "page": "https://careers.payoneer.com/",
-   "crawledAt": 1796544259164
+   "crawledAt": 1796632646564
   },
   {
    "title": "Product & Tech",
@@ -75903,7 +75818,7 @@
    "website": "onepeloton.com",
    "src": "nyc",
    "page": "https://www.onepeloton.com/",
-   "crawledAt": 1796544260013
+   "crawledAt": 1796632656838
   },
   {
    "title": "Customer Engagement Account Consultant, UK",
@@ -76084,7 +75999,7 @@
    "website": "squarespace.com",
    "src": "nyc-startups",
    "page": "https://www.squarespace.com/about/careers",
-   "crawledAt": 1796544275506
+   "crawledAt": 1796632663817
   },
   {
    "title": "Product & Product Design Learn More",
@@ -76098,7 +76013,7 @@
    "website": "squarespace.com",
    "src": "nyc-startups",
    "page": "https://www.squarespace.com/about/careers",
-   "crawledAt": 1796544275506
+   "crawledAt": 1796632663817
   },
   {
    "title": "Artificial Intelligence Data Science Manager",
@@ -76112,7 +76027,7 @@
    "website": "mirakl.com",
    "src": "nyc-startups",
    "page": "https://www.mirakl.com/company/careers/",
-   "crawledAt": 1796544269613
+   "crawledAt": 1796632666864
   },
   {
    "title": "Operations",
@@ -76126,11 +76041,11 @@
    "website": "equinox.com",
    "src": "nyc-startups",
    "page": "https://careers.equinox.com/?icmp=bottomnav-careers",
-   "crawledAt": 1796544286193
+   "crawledAt": 1796632677119
   },
   {
-   "title": "Assistant General Manager, Los Angeles",
-   "url": "https://careers.equinox.com/job/los-angeles/assistant-general-manager-los-angeles/433/58977129600",
+   "title": "Assistant Personal Training Manager, Tysons Corner",
+   "url": "https://careers.equinox.com/job/vienna/assistant-personal-training-manager-tysons-corner/433/104131152656",
    "datePosted": null,
    "locations": [],
    "employmentType": null,
@@ -76140,7 +76055,7 @@
    "website": "equinox.com",
    "src": "nyc-startups",
    "page": "https://careers.equinox.com/?icmp=bottomnav-careers",
-   "crawledAt": 1796544286193
+   "crawledAt": 1796632677119
   },
   {
    "title": "Senior Content Marketing Manager",
@@ -76308,7 +76223,7 @@
    "website": "compass.com",
    "src": "nyc-startups",
    "page": "https://www.compass.com/careers/",
-   "crawledAt": 1796544288794
+   "crawledAt": 1796632681259
   },
   {
    "title": "Customer Growth 0 open roles",
@@ -76322,7 +76237,7 @@
    "website": "compass.com",
    "src": "nyc-startups",
    "page": "https://www.compass.com/careers/",
-   "crawledAt": 1796544288794
+   "crawledAt": 1796632681259
   },
   {
    "title": "Customer Operations 19 open roles",
@@ -76336,7 +76251,7 @@
    "website": "compass.com",
    "src": "nyc-startups",
    "page": "https://www.compass.com/careers/",
-   "crawledAt": 1796544288794
+   "crawledAt": 1796632681259
   },
   {
    "title": "Customer Success Team 0 open roles",
@@ -76350,7 +76265,7 @@
    "website": "compass.com",
    "src": "nyc-startups",
    "page": "https://www.compass.com/careers/",
-   "crawledAt": 1796544288794
+   "crawledAt": 1796632681259
   },
   {
    "title": "Executive 0 open roles",
@@ -76364,7 +76279,7 @@
    "website": "compass.com",
    "src": "nyc-startups",
    "page": "https://www.compass.com/careers/",
-   "crawledAt": 1796544288794
+   "crawledAt": 1796632681259
   },
   {
    "title": "Facilities And Office Operations 4 open roles",
@@ -76378,7 +76293,7 @@
    "website": "compass.com",
    "src": "nyc-startups",
    "page": "https://www.compass.com/careers/",
-   "crawledAt": 1796544288794
+   "crawledAt": 1796632681259
   },
   {
    "title": "Luxury Marketing 0 open roles",
@@ -76392,7 +76307,7 @@
    "website": "compass.com",
    "src": "nyc-startups",
    "page": "https://www.compass.com/careers/",
-   "crawledAt": 1796544288794
+   "crawledAt": 1796632681259
   },
   {
    "title": "Marketing & Creative 8 open roles",
@@ -76406,7 +76321,7 @@
    "website": "compass.com",
    "src": "nyc-startups",
    "page": "https://www.compass.com/careers/",
-   "crawledAt": 1796544288794
+   "crawledAt": 1796632681259
   },
   {
    "title": "Operations 6 open roles",
@@ -76420,7 +76335,7 @@
    "website": "compass.com",
    "src": "nyc-startups",
    "page": "https://www.compass.com/careers/",
-   "crawledAt": 1796544288794
+   "crawledAt": 1796632681259
   },
   {
    "title": "Product & User Experience 7 open roles",
@@ -76434,7 +76349,7 @@
    "website": "compass.com",
    "src": "nyc-startups",
    "page": "https://www.compass.com/careers/",
-   "crawledAt": 1796544288794
+   "crawledAt": 1796632681259
   },
   {
    "title": "Strategic Growth 50 open roles",
@@ -76448,7 +76363,7 @@
    "website": "compass.com",
    "src": "nyc-startups",
    "page": "https://www.compass.com/careers/",
-   "crawledAt": 1796544288794
+   "crawledAt": 1796632681259
   },
   {
    "title": "Strategic Partnerships 0 open roles",
@@ -76462,7 +76377,7 @@
    "website": "compass.com",
    "src": "nyc-startups",
    "page": "https://www.compass.com/careers/",
-   "crawledAt": 1796544288794
+   "crawledAt": 1796632681259
   },
   {
    "title": "Transaction Operations 2 open roles",
@@ -76476,7 +76391,7 @@
    "website": "compass.com",
    "src": "nyc-startups",
    "page": "https://www.compass.com/careers/",
-   "crawledAt": 1796544288794
+   "crawledAt": 1796632681259
   },
   {
    "title": "Accounts Receivable Specialist I Chennai, Tamil Nadu, India",
@@ -77335,7 +77250,7 @@
    "website": "vimeo.com",
    "src": "nyc-startups",
    "page": "https://vimeo.com/careers/culture",
-   "crawledAt": 1796544292539
+   "crawledAt": 1796632684543
   },
   {
    "title": "Onboarding Manager",
@@ -77349,7 +77264,7 @@
    "website": "dashhudson.com",
    "src": "nyc-startups",
    "page": "https://www.dashsocial.com/careers",
-   "crawledAt": 1796544302521
+   "crawledAt": 1796632695391
   },
   {
    "title": "Sales Engineer",
@@ -77363,7 +77278,7 @@
    "website": "dashhudson.com",
    "src": "nyc-startups",
    "page": "https://www.dashsocial.com/careers",
-   "crawledAt": 1796544302521
+   "crawledAt": 1796632695391
   },
   {
    "title": "Senior Technical Account Manager",
@@ -77377,7 +77292,7 @@
    "website": "dashhudson.com",
    "src": "nyc-startups",
    "page": "https://www.dashsocial.com/careers",
-   "crawledAt": 1796544302521
+   "crawledAt": 1796632695391
   },
   {
    "title": "Principal Account Executive",
@@ -77433,7 +77348,7 @@
    "website": "sproutsocial.com",
    "src": "nyc-startups",
    "page": "https://sproutsocial.com/careers/",
-   "crawledAt": 1796544301810
+   "crawledAt": 1796632694574
   },
   {
    "title": "Staff Software Engineer, Platform (Java)",
@@ -77447,7 +77362,7 @@
    "website": "sproutsocial.com",
    "src": "nyc-startups",
    "page": "https://sproutsocial.com/careers/",
-   "crawledAt": 1796544301810
+   "crawledAt": 1796632694574
   },
   {
    "title": "Senior Software Engineer, Platform (Java)",
@@ -77461,7 +77376,7 @@
    "website": "sproutsocial.com",
    "src": "nyc-startups",
    "page": "https://sproutsocial.com/careers/",
-   "crawledAt": 1796544301810
+   "crawledAt": 1796632694574
   },
   {
    "title": "Principal Customer Success Manager",
@@ -77475,7 +77390,7 @@
    "website": "sproutsocial.com",
    "src": "nyc-startups",
    "page": "https://sproutsocial.com/careers/",
-   "crawledAt": 1796544301810
+   "crawledAt": 1796632694574
   },
   {
    "title": "Account Executive, Agency",
@@ -77489,7 +77404,7 @@
    "website": "sproutsocial.com",
    "src": "nyc-startups",
    "page": "https://sproutsocial.com/careers/",
-   "crawledAt": 1796544301810
+   "crawledAt": 1796632694574
   },
   {
    "title": "Engineering Manager",
@@ -77503,7 +77418,7 @@
    "website": "shopltk.com",
    "src": "nyc-startups",
    "page": "https://company.shopltk.com/careers",
-   "crawledAt": 1796544319022
+   "crawledAt": 1796632706928
   },
   {
    "title": "Automation Engineer",
@@ -77517,7 +77432,7 @@
    "website": "atomic.financial",
    "src": "nyc-startups",
    "page": "https://atomic.financial/careers/",
-   "crawledAt": 1796544316784
+   "crawledAt": 1796632709207
   },
   {
    "title": "Senior Software Engineer",
@@ -77531,7 +77446,7 @@
    "website": "atomic.financial",
    "src": "nyc-startups",
    "page": "https://atomic.financial/careers/",
-   "crawledAt": 1796544316784
+   "crawledAt": 1796632709207
   },
   {
    "title": "Product",
@@ -77559,7 +77474,7 @@
    "website": "rayatheapp.com",
    "src": "nyc-startups",
    "page": "https://rayatheapp.com/jobs",
-   "crawledAt": 1796544321846
+   "crawledAt": 1796632713425
   },
   {
    "title": "As an intern",
@@ -77573,7 +77488,7 @@
    "website": "twosigma.com",
    "src": "nyc-startups",
    "page": "https://www.twosigma.com/careers/engineering/",
-   "crawledAt": 1796544326279
+   "crawledAt": 1796632717292
   },
   {
    "title": "Data Engineer",
@@ -77587,7 +77502,7 @@
    "website": "twosigma.com",
    "src": "nyc-startups",
    "page": "https://www.twosigma.com/careers/engineering/",
-   "crawledAt": 1796544326279
+   "crawledAt": 1796632717292
   },
   {
    "title": "Enterprise Engineer",
@@ -77601,7 +77516,7 @@
    "website": "twosigma.com",
    "src": "nyc-startups",
    "page": "https://www.twosigma.com/careers/engineering/",
-   "crawledAt": 1796544326279
+   "crawledAt": 1796632717292
   },
   {
    "title": "Senior Backend Engineer",
@@ -77615,7 +77530,7 @@
    "website": "hinge.co",
    "src": "nyc-startups",
    "page": "https://hinge.co/careers",
-   "crawledAt": 1796544327931
+   "crawledAt": 1796632720348
   },
   {
    "title": "Senior Backend Engineering Manager, Recommendations",
@@ -77629,7 +77544,7 @@
    "website": "hinge.co",
    "src": "nyc-startups",
    "page": "https://hinge.co/careers",
-   "crawledAt": 1796544327931
+   "crawledAt": 1796632720348
   },
   {
    "title": "Senior Data Engineer",
@@ -77643,7 +77558,7 @@
    "website": "hinge.co",
    "src": "nyc-startups",
    "page": "https://hinge.co/careers",
-   "crawledAt": 1796544327931
+   "crawledAt": 1796632720348
   },
   {
    "title": "Senior Engineering Manager, Enablement",
@@ -77657,7 +77572,7 @@
    "website": "hinge.co",
    "src": "nyc-startups",
    "page": "https://hinge.co/careers",
-   "crawledAt": 1796544327931
+   "crawledAt": 1796632720348
   },
   {
    "title": "Design Lead, Hinge Futures",
@@ -77671,7 +77586,7 @@
    "website": "hinge.co",
    "src": "nyc-startups",
    "page": "https://hinge.co/careers",
-   "crawledAt": 1796544327931
+   "crawledAt": 1796632720348
   },
   {
    "title": "Lead UX Researcher, Growth",
@@ -77685,7 +77600,7 @@
    "website": "hinge.co",
    "src": "nyc-startups",
    "page": "https://hinge.co/careers",
-   "crawledAt": 1796544327931
+   "crawledAt": 1796632720348
   },
   {
    "title": "Senior Research Operations Program Manager",
@@ -77699,7 +77614,7 @@
    "website": "hinge.co",
    "src": "nyc-startups",
    "page": "https://hinge.co/careers",
-   "crawledAt": 1796544327931
+   "crawledAt": 1796632720348
   },
   {
    "title": "Lead Researcher, Cultural & Consumer Insights",
@@ -77713,7 +77628,7 @@
    "website": "hinge.co",
    "src": "nyc-startups",
    "page": "https://hinge.co/careers",
-   "crawledAt": 1796544327931
+   "crawledAt": 1796632720348
   },
   {
    "title": "Remediation Specialist",
@@ -77727,7 +77642,7 @@
    "website": "hinge.co",
    "src": "nyc-startups",
    "page": "https://hinge.co/careers",
-   "crawledAt": 1796544327931
+   "crawledAt": 1796632720348
   },
   {
    "title": "Accounting Senior Manager, Global Indirect Tax San Francisco, CA",
@@ -77741,7 +77656,7 @@
    "website": "discord.com",
    "src": "nyc-startups",
    "page": "https://discord.com/careers",
-   "crawledAt": 1796544332111
+   "crawledAt": 1796632724027
   },
   {
    "title": "Advertising Solutions Account Executive, EMEA London, England, United Kingdom",
@@ -77755,7 +77670,7 @@
    "website": "discord.com",
    "src": "nyc-startups",
    "page": "https://discord.com/careers",
-   "crawledAt": 1796544332111
+   "crawledAt": 1796632724027
   },
   {
    "title": "Advertising Solutions Account Executive, Media & Entertainment Los Angeles, CA | New York, NY",
@@ -77769,7 +77684,7 @@
    "website": "discord.com",
    "src": "nyc-startups",
    "page": "https://discord.com/careers",
-   "crawledAt": 1796544332111
+   "crawledAt": 1796632724027
   },
   {
    "title": "Advertising Solutions Account Executive, Mobile Gaming & Apps San Francisco, CA",
@@ -77783,7 +77698,7 @@
    "website": "discord.com",
    "src": "nyc-startups",
    "page": "https://discord.com/careers",
-   "crawledAt": 1796544332111
+   "crawledAt": 1796632724027
   },
   {
    "title": "Advertising Solutions Manager, Sales - Tech & Telco Los Angeles, CA | New York, NY | San Francisco, CA",
@@ -77797,7 +77712,7 @@
    "website": "discord.com",
    "src": "nyc-startups",
    "page": "https://discord.com/careers",
-   "crawledAt": 1796544332111
+   "crawledAt": 1796632724027
   },
   {
    "title": "Business Systems QA/DevOps Engineer Remote (US)",
@@ -77811,7 +77726,7 @@
    "website": "discord.com",
    "src": "nyc-startups",
    "page": "https://discord.com/careers",
-   "crawledAt": 1796544332111
+   "crawledAt": 1796632724027
   },
   {
    "title": "Core Tech Engineering Engineering Director & Site Lead- Lisbon Lisbon, Portugal",
@@ -77825,7 +77740,7 @@
    "website": "discord.com",
    "src": "nyc-startups",
    "page": "https://discord.com/careers",
-   "crawledAt": 1796544332111
+   "crawledAt": 1796632724027
   },
   {
    "title": "Core Tech Engineering Engineering Manager, Data Platform - Lisbon Lisbon, Portugal",
@@ -77839,7 +77754,7 @@
    "website": "discord.com",
    "src": "nyc-startups",
    "page": "https://discord.com/careers",
-   "crawledAt": 1796544332111
+   "crawledAt": 1796632724027
   },
   {
    "title": "Core Tech Engineering Senior Software Engineer, Data Platform - Lisbon Lisbon, Portugal",
@@ -77853,7 +77768,7 @@
    "website": "discord.com",
    "src": "nyc-startups",
    "page": "https://discord.com/careers",
-   "crawledAt": 1796544332111
+   "crawledAt": 1796632724027
   },
   {
    "title": "Core Tech Engineering Senior Software Engineer, Privacy Engineering Amsterdam, Netherlands",
@@ -77867,7 +77782,7 @@
    "website": "discord.com",
    "src": "nyc-startups",
    "page": "https://discord.com/careers",
-   "crawledAt": 1796544332111
+   "crawledAt": 1796632724027
   },
   {
    "title": "Core Tech Engineering Staff Software Engineer, Data Platform - Lisbon Lisbon, Portugal",
@@ -77881,7 +77796,7 @@
    "website": "discord.com",
    "src": "nyc-startups",
    "page": "https://discord.com/careers",
-   "crawledAt": 1796544332111
+   "crawledAt": 1796632724027
   },
   {
    "title": "Core Tech Engineering Staff Software Engineer, Privacy Engineering Amsterdam, Netherlands",
@@ -77895,7 +77810,7 @@
    "website": "discord.com",
    "src": "nyc-startups",
    "page": "https://discord.com/careers",
-   "crawledAt": 1796544332111
+   "crawledAt": 1796632724027
   },
   {
    "title": "Customer Experience Customer Experience Associate (Interim) Amsterdam, Netherlands",
@@ -77909,7 +77824,7 @@
    "website": "discord.com",
    "src": "nyc-startups",
    "page": "https://discord.com/careers",
-   "crawledAt": 1796544332111
+   "crawledAt": 1796632724027
   },
   {
    "title": "Customer Success & Ops Solutions Architect, Singapore Singapore",
@@ -77923,7 +77838,7 @@
    "website": "discord.com",
    "src": "nyc-startups",
    "page": "https://discord.com/careers",
-   "crawledAt": 1796544332111
+   "crawledAt": 1796632724027
   },
   {
    "title": "Data Science & Engineering Data Engineer San Francisco, CA",
@@ -77937,7 +77852,7 @@
    "website": "discord.com",
    "src": "nyc-startups",
    "page": "https://discord.com/careers",
-   "crawledAt": 1796544332111
+   "crawledAt": 1796632724027
   },
   {
    "title": "Data Science & Engineering Senior Data Engineer, Ads Remote (US)",
@@ -77951,7 +77866,7 @@
    "website": "discord.com",
    "src": "nyc-startups",
    "page": "https://discord.com/careers",
-   "crawledAt": 1796544332111
+   "crawledAt": 1796632724027
   },
   {
    "title": "Data Science & Engineering Staff Data Engineer San Francisco, CA",
@@ -77965,7 +77880,7 @@
    "website": "discord.com",
    "src": "nyc-startups",
    "page": "https://discord.com/careers",
-   "crawledAt": 1796544332111
+   "crawledAt": 1796632724027
   },
   {
    "title": "Data Science & Engineering Staff Data Scientist, Causal Inference & Experimentation San Francisco, CA",
@@ -77979,7 +77894,7 @@
    "website": "discord.com",
    "src": "nyc-startups",
    "page": "https://discord.com/careers",
-   "crawledAt": 1796544332111
+   "crawledAt": 1796632724027
   },
   {
    "title": "Developer Solutions Senior Manager APAC, Developer Solutions Singapore",
@@ -77993,7 +77908,7 @@
    "website": "discord.com",
    "src": "nyc-startups",
    "page": "https://discord.com/careers",
-   "crawledAt": 1796544332111
+   "crawledAt": 1796632724027
   },
   {
    "title": "Developer Solutions Senior Manager, Developer Solutions New York, NY | San Francisco, CA",
@@ -78007,7 +77922,7 @@
    "website": "discord.com",
    "src": "nyc-startups",
    "page": "https://discord.com/careers",
-   "crawledAt": 1796544332111
+   "crawledAt": 1796632724027
   },
   {
    "title": "IT & Corporate Security Regional Security Manager, EMEA Lisbon, Portugal",
@@ -78021,7 +77936,7 @@
    "website": "discord.com",
    "src": "nyc-startups",
    "page": "https://discord.com/careers",
-   "crawledAt": 1796544332111
+   "crawledAt": 1796632724027
   },
   {
    "title": "IT & Corporate Security Senior Software Engineer, Enterprise Platform San Francisco, CA",
@@ -78035,7 +77950,7 @@
    "website": "discord.com",
    "src": "nyc-startups",
    "page": "https://discord.com/careers",
-   "crawledAt": 1796544332111
+   "crawledAt": 1796632724027
   },
   {
    "title": "Legal Associate Commercial Counsel San Francisco, CA",
@@ -78049,7 +77964,7 @@
    "website": "discord.com",
    "src": "nyc-startups",
    "page": "https://discord.com/careers",
-   "crawledAt": 1796544332111
+   "crawledAt": 1796632724027
   },
   {
    "title": "Legal Senior Litigation Counsel Los Angeles, CA | New York, NY | San Francisco, CA | Washington, D.C.",
@@ -78063,7 +77978,7 @@
    "website": "discord.com",
    "src": "nyc-startups",
    "page": "https://discord.com/careers",
-   "crawledAt": 1796544332111
+   "crawledAt": 1796632724027
   },
   {
    "title": "Office of the CTO Staff Technical Program Manager, Security + IT San Francisco, CA",
@@ -78077,7 +77992,7 @@
    "website": "discord.com",
    "src": "nyc-startups",
    "page": "https://discord.com/careers",
-   "crawledAt": 1796544332111
+   "crawledAt": 1796632724027
   },
   {
    "title": "Product Design Director of User Experience (UX) Research San Francisco, CA",
@@ -78091,7 +78006,7 @@
    "website": "discord.com",
    "src": "nyc-startups",
    "page": "https://discord.com/careers",
-   "crawledAt": 1796544332111
+   "crawledAt": 1796632724027
   },
   {
    "title": "Product Design Senior Product Designer, Consumer Revenue San Francisco, CA",
@@ -78105,7 +78020,7 @@
    "website": "discord.com",
    "src": "nyc-startups",
    "page": "https://discord.com/careers",
-   "crawledAt": 1796544332111
+   "crawledAt": 1796632724027
   },
   {
    "title": "Product Design Senior Staff Brand Designer San Francisco, CA",
@@ -78119,7 +78034,7 @@
    "website": "discord.com",
    "src": "nyc-startups",
    "page": "https://discord.com/careers",
-   "crawledAt": 1796544332111
+   "crawledAt": 1796632724027
   },
   {
    "title": "Product Engineering Engineering Manager, Machine Learning - Safety San Francisco, CA",
@@ -78133,7 +78048,7 @@
    "website": "discord.com",
    "src": "nyc-startups",
    "page": "https://discord.com/careers",
-   "crawledAt": 1796544332111
+   "crawledAt": 1796632724027
   },
   {
    "title": "Product Engineering Senior Developer Advocate, Gaming Advertising San Francisco, CA",
@@ -78147,7 +78062,7 @@
    "website": "discord.com",
    "src": "nyc-startups",
    "page": "https://discord.com/careers",
-   "crawledAt": 1796544332111
+   "crawledAt": 1796632724027
   },
   {
    "title": "Product Engineering Senior Machine Learning Engineer (Growth) San Francisco, CA",
@@ -78161,7 +78076,7 @@
    "website": "discord.com",
    "src": "nyc-startups",
    "page": "https://discord.com/careers",
-   "crawledAt": 1796544332111
+   "crawledAt": 1796632724027
   },
   {
    "title": "Product Engineering Senior Software Engineer, Consumer Revenue San Francisco, CA",
@@ -78175,7 +78090,7 @@
    "website": "discord.com",
    "src": "nyc-startups",
    "page": "https://discord.com/careers",
-   "crawledAt": 1796544332111
+   "crawledAt": 1796632724027
   },
   {
    "title": "Product Engineering Staff Software Engineer, Machine Learning (Consumer Revenue) San Francisco, CA",
@@ -78189,7 +78104,7 @@
    "website": "discord.com",
    "src": "nyc-startups",
    "page": "https://discord.com/careers",
-   "crawledAt": 1796544332111
+   "crawledAt": 1796632724027
   },
   {
    "title": "Product Engineering Staff Software Engineer, Safety Platform Remote (US)",
@@ -78203,7 +78118,7 @@
    "website": "discord.com",
    "src": "nyc-startups",
    "page": "https://discord.com/careers",
-   "crawledAt": 1796544332111
+   "crawledAt": 1796632724027
   },
   {
    "title": "Product Engineering Staff Software Engineer, Safety Processing San Francisco, CA",
@@ -78217,7 +78132,7 @@
    "website": "discord.com",
    "src": "nyc-startups",
    "page": "https://discord.com/careers",
-   "crawledAt": 1796544332111
+   "crawledAt": 1796632724027
   },
   {
    "title": "Recruiting Senior Recruiter - Lisbon Lisbon, Portugal",
@@ -78231,7 +78146,7 @@
    "website": "discord.com",
    "src": "nyc-startups",
    "page": "https://discord.com/careers",
-   "crawledAt": 1796544332111
+   "crawledAt": 1796632724027
   },
   {
    "title": "Security Engineering Engineering Manager, Platform Security Remote (US)",
@@ -78245,7 +78160,7 @@
    "website": "discord.com",
    "src": "nyc-startups",
    "page": "https://discord.com/careers",
-   "crawledAt": 1796544332111
+   "crawledAt": 1796632724027
   },
   {
    "title": "Security Engineering Senior Platform Security Engineer Remote (US)",
@@ -78259,7 +78174,7 @@
    "website": "discord.com",
    "src": "nyc-startups",
    "page": "https://discord.com/careers",
-   "crawledAt": 1796544332111
+   "crawledAt": 1796632724027
   },
   {
    "title": "Talent Development Sr. HR Manager, Europe Amsterdam, Netherlands",
@@ -78273,7 +78188,7 @@
    "website": "discord.com",
    "src": "nyc-startups",
    "page": "https://discord.com/careers",
-   "crawledAt": 1796544332111
+   "crawledAt": 1796632724027
   },
   {
    "title": "Trust & Safety Director, Global Legal Response Operations San Francisco, CA",
@@ -78287,7 +78202,7 @@
    "website": "discord.com",
    "src": "nyc-startups",
    "page": "https://discord.com/careers",
-   "crawledAt": 1796544332111
+   "crawledAt": 1796632724027
   },
   {
    "title": "Trust & Safety Staff Scaled Abuse Scientist San Francisco, CA",
@@ -78301,7 +78216,7 @@
    "website": "discord.com",
    "src": "nyc-startups",
    "page": "https://discord.com/careers",
-   "crawledAt": 1796544332111
+   "crawledAt": 1796632724027
   },
   {
    "title": "Trust & Safety Threat Investigator Team Lead Los Angeles, CA | New York, NY | San Francisco, CA | Washington, D.C.",
@@ -78315,7 +78230,7 @@
    "website": "discord.com",
    "src": "nyc-startups",
    "page": "https://discord.com/careers",
-   "crawledAt": 1796544332111
+   "crawledAt": 1796632724027
   },
   {
    "title": "Workplace Workplace Ops Program Manager - Lisbon Lisbon, Portugal",
@@ -78329,7 +78244,7 @@
    "website": "discord.com",
    "src": "nyc-startups",
    "page": "https://discord.com/careers",
-   "crawledAt": 1796544332111
+   "crawledAt": 1796632724027
   },
   {
    "title": "Marketing",
@@ -78444,8 +78359,8 @@
    "crawledAt": 1796631357754
   },
   {
-   "title": "Principal Product Manager - Agentic Support Automation",
-   "url": "https://wise.jobs/job/principal-product-manager-agentic-support-automation-in-london-jid-4619",
+   "title": "Senior Software Engineer II - Risk Control & Governance",
+   "url": "https://wise.jobs/job/senior-software-engineer-ii-risk-control-and-governance-in-london-jid-4621",
    "datePosted": null,
    "locations": [],
    "employmentType": null,
@@ -78455,7 +78370,35 @@
    "website": "wise.com",
    "src": "nyc-startups",
    "page": "https://wise.jobs/",
-   "crawledAt": 1796544342402
+   "crawledAt": 1796632733431
+  },
+  {
+   "title": "Wise Platform Enterprise Specialist",
+   "url": "https://wise.jobs/job/wise-platform-enterprise-specialist-in-singapore-jid-4337",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Wise",
+   "website": "wise.com",
+   "src": "nyc-startups",
+   "page": "https://wise.jobs/",
+   "crawledAt": 1796632733431
+  },
+  {
+   "title": "Customer Support Specialist (1-Year FTC)",
+   "url": "https://wise.jobs/job/customer-support-specialist-1-year-ftc-in-tokyo-jid-4087",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Wise",
+   "website": "wise.com",
+   "src": "nyc-startups",
+   "page": "https://wise.jobs/",
+   "crawledAt": 1796632733431
   },
   {
    "title": "Sr Platform Engineer I - Cloud Foundation",
@@ -78469,7 +78412,7 @@
    "website": "wise.com",
    "src": "nyc-startups",
    "page": "https://wise.jobs/",
-   "crawledAt": 1796544342402
+   "crawledAt": 1796632733431
   },
   {
    "title": "APAC Regional Information Security Officer",
@@ -78483,7 +78426,7 @@
    "website": "wise.com",
    "src": "nyc-startups",
    "page": "https://wise.jobs/",
-   "crawledAt": 1796544342402
+   "crawledAt": 1796632733431
   },
   {
    "title": "Senior Data Analyst - CRM Analytics",
@@ -78497,7 +78440,7 @@
    "website": "wise.com",
    "src": "nyc-startups",
    "page": "https://wise.jobs/",
-   "crawledAt": 1796544342402
+   "crawledAt": 1796632733431
   },
   {
    "title": "KYC Operations Senior Analysts - Deactivations",
@@ -78511,7 +78454,7 @@
    "website": "wise.com",
    "src": "nyc-startups",
    "page": "https://wise.jobs/",
-   "crawledAt": 1796544342402
+   "crawledAt": 1796632733431
   },
   {
    "title": "CS Social Media Specialist",
@@ -78525,7 +78468,7 @@
    "website": "wise.com",
    "src": "nyc-startups",
    "page": "https://wise.jobs/",
-   "crawledAt": 1796544342402
+   "crawledAt": 1796632733431
   },
   {
    "title": "Senior Product Manager - AML Investigator Experience",
@@ -78539,35 +78482,7 @@
    "website": "wise.com",
    "src": "nyc-startups",
    "page": "https://wise.jobs/",
-   "crawledAt": 1796544342402
-  },
-  {
-   "title": "Senior Software Engineer II - Risk Control & Governance",
-   "url": "https://wise.jobs/job/senior-software-engineer-ii-risk-control-and-governance-in-london-jid-4621",
-   "datePosted": null,
-   "locations": [],
-   "employmentType": null,
-   "startDate": null,
-   "via": "link",
-   "company": "Wise",
-   "website": "wise.com",
-   "src": "nyc-startups",
-   "page": "https://wise.jobs/",
-   "crawledAt": 1796544342402
-  },
-  {
-   "title": "Associate Tech Recruiter",
-   "url": "https://wise.jobs/job/associate-tech-recruiter-in-sao-paulo-jid-4620",
-   "datePosted": null,
-   "locations": [],
-   "employmentType": null,
-   "startDate": null,
-   "via": "link",
-   "company": "Wise",
-   "website": "wise.com",
-   "src": "nyc-startups",
-   "page": "https://wise.jobs/",
-   "crawledAt": 1796544342402
+   "crawledAt": 1796632733431
   },
   {
    "title": "User Acquisition Lead",
@@ -78581,7 +78496,7 @@
    "website": "timeleft.com",
    "src": "nyc-startups",
    "page": "https://timeleft.com/work-with-us/",
-   "crawledAt": 1796544341991
+   "crawledAt": 1796632732707
   },
   {
    "title": "Product Manager",
@@ -78595,7 +78510,7 @@
    "website": "timeleft.com",
    "src": "nyc-startups",
    "page": "https://timeleft.com/work-with-us/",
-   "crawledAt": 1796544341991
+   "crawledAt": 1796632732707
   },
   {
    "title": "Content Studio Manager",
@@ -78609,7 +78524,7 @@
    "website": "timeleft.com",
    "src": "nyc-startups",
    "page": "https://timeleft.com/work-with-us/",
-   "crawledAt": 1796544341991
+   "crawledAt": 1796632732707
   },
   {
    "title": "HR Ops Manager",
@@ -78623,7 +78538,7 @@
    "website": "timeleft.com",
    "src": "nyc-startups",
    "page": "https://timeleft.com/work-with-us/",
-   "crawledAt": 1796544341991
+   "crawledAt": 1796632732707
   },
   {
    "title": "Customer Support Representative (Colombia)",
@@ -78637,7 +78552,7 @@
    "website": "timeleft.com",
    "src": "nyc-startups",
    "page": "https://timeleft.com/work-with-us/",
-   "crawledAt": 1796544341991
+   "crawledAt": 1796632732707
   },
   {
    "title": "Senior Data Scientist",
@@ -78651,7 +78566,7 @@
    "website": "timeleft.com",
    "src": "nyc-startups",
    "page": "https://timeleft.com/work-with-us/",
-   "crawledAt": 1796544341991
+   "crawledAt": 1796632732707
   },
   {
    "title": "Senior Data Scientist (Freelance)",
@@ -78665,35 +78580,7 @@
    "website": "timeleft.com",
    "src": "nyc-startups",
    "page": "https://timeleft.com/work-with-us/",
-   "crawledAt": 1796544341991
-  },
-  {
-   "title": "Senior / Staff Backend Engineer - Product",
-   "url": "https://timeleft.com/careers/#senior-staff-backend-engineer-product",
-   "datePosted": null,
-   "locations": [],
-   "employmentType": null,
-   "startDate": null,
-   "via": "text",
-   "company": "Timeleft",
-   "website": "timeleft.com",
-   "src": "nyc-startups",
-   "page": "https://timeleft.com/work-with-us/",
-   "crawledAt": 1796544341991
-  },
-  {
-   "title": "Senior Mobile Engineer (React Native)",
-   "url": "https://timeleft.com/careers/#senior-mobile-engineer-react-native-",
-   "datePosted": null,
-   "locations": [],
-   "employmentType": null,
-   "startDate": null,
-   "via": "text",
-   "company": "Timeleft",
-   "website": "timeleft.com",
-   "src": "nyc-startups",
-   "page": "https://timeleft.com/work-with-us/",
-   "crawledAt": 1796544341991
+   "crawledAt": 1796632732707
   },
   {
    "title": "Global Alliance Lead, Capgemini",
@@ -78707,7 +78594,7 @@
    "website": "getdbt.com",
    "src": "nyc-startups",
    "page": "https://www.getdbt.com/about-us/careers",
-   "crawledAt": 1796544357629
+   "crawledAt": 1796632750633
   },
   {
    "title": "Partner Sales Manager",
@@ -78721,7 +78608,7 @@
    "website": "getdbt.com",
    "src": "nyc-startups",
    "page": "https://www.getdbt.com/about-us/careers",
-   "crawledAt": 1796544357629
+   "crawledAt": 1796632750633
   },
   {
    "title": "Senior Partner Manager",
@@ -78735,7 +78622,7 @@
    "website": "getdbt.com",
    "src": "nyc-startups",
    "page": "https://www.getdbt.com/about-us/careers",
-   "crawledAt": 1796544357629
+   "crawledAt": 1796632750633
   },
   {
    "title": "Senior Product Analyst",
@@ -78749,7 +78636,7 @@
    "website": "getdbt.com",
    "src": "nyc-startups",
    "page": "https://www.getdbt.com/about-us/careers",
-   "crawledAt": 1796544357629
+   "crawledAt": 1796632750633
   },
   {
    "title": "Principal Product Designer",
@@ -78763,7 +78650,7 @@
    "website": "getdbt.com",
    "src": "nyc-startups",
    "page": "https://www.getdbt.com/about-us/careers",
-   "crawledAt": 1796544357629
+   "crawledAt": 1796632750633
   },
   {
    "title": "Customer Solutions Architect (Austin)",
@@ -78777,7 +78664,7 @@
    "website": "getdbt.com",
    "src": "nyc-startups",
    "page": "https://www.getdbt.com/about-us/careers",
-   "crawledAt": 1796544357629
+   "crawledAt": 1796632750633
   },
   {
    "title": "Customer Solutions Architect (Denver)",
@@ -78791,7 +78678,7 @@
    "website": "getdbt.com",
    "src": "nyc-startups",
    "page": "https://www.getdbt.com/about-us/careers",
-   "crawledAt": 1796544357629
+   "crawledAt": 1796632750633
   },
   {
    "title": "Customer Solutions Architect (NYC)",
@@ -78805,7 +78692,7 @@
    "website": "getdbt.com",
    "src": "nyc-startups",
    "page": "https://www.getdbt.com/about-us/careers",
-   "crawledAt": 1796544357629
+   "crawledAt": 1796632750633
   },
   {
    "title": "Customer Success Manager (Denver)",
@@ -78819,7 +78706,7 @@
    "website": "getdbt.com",
    "src": "nyc-startups",
    "page": "https://www.getdbt.com/about-us/careers",
-   "crawledAt": 1796544357629
+   "crawledAt": 1796632750633
   },
   {
    "title": "Senior Escalations Manager",
@@ -78833,7 +78720,7 @@
    "website": "getdbt.com",
    "src": "nyc-startups",
    "page": "https://www.getdbt.com/about-us/careers",
-   "crawledAt": 1796544357629
+   "crawledAt": 1796632750633
   },
   {
    "title": "Staff Site Reliability Engineer",
@@ -78847,7 +78734,7 @@
    "website": "getdbt.com",
    "src": "nyc-startups",
    "page": "https://www.getdbt.com/about-us/careers",
-   "crawledAt": 1796544357629
+   "crawledAt": 1796632750633
   },
   {
    "title": "Senior Software Engineer",
@@ -78861,7 +78748,7 @@
    "website": "getdbt.com",
    "src": "nyc-startups",
    "page": "https://www.getdbt.com/about-us/careers",
-   "crawledAt": 1796544357629
+   "crawledAt": 1796632750633
   },
   {
    "title": "Principal Software Engineer, Data Lakes",
@@ -78875,7 +78762,7 @@
    "website": "getdbt.com",
    "src": "nyc-startups",
    "page": "https://www.getdbt.com/about-us/careers",
-   "crawledAt": 1796544357629
+   "crawledAt": 1796632750633
   },
   {
    "title": "Staff Software Engineer",
@@ -78889,7 +78776,7 @@
    "website": "getdbt.com",
    "src": "nyc-startups",
    "page": "https://www.getdbt.com/about-us/careers",
-   "crawledAt": 1796544357629
+   "crawledAt": 1796632750633
   },
   {
    "title": "Software Engineer",
@@ -78903,7 +78790,7 @@
    "website": "getdbt.com",
    "src": "nyc-startups",
    "page": "https://www.getdbt.com/about-us/careers",
-   "crawledAt": 1796544357629
+   "crawledAt": 1796632750633
   },
   {
    "title": "Principal Software Engineer, AI Tooling & Adoption",
@@ -78917,7 +78804,7 @@
    "website": "getdbt.com",
    "src": "nyc-startups",
    "page": "https://www.getdbt.com/about-us/careers",
-   "crawledAt": 1796544357629
+   "crawledAt": 1796632750633
   },
   {
    "title": "Staff Software Engineer, Full Stack",
@@ -78931,7 +78818,7 @@
    "website": "getdbt.com",
    "src": "nyc-startups",
    "page": "https://www.getdbt.com/about-us/careers",
-   "crawledAt": 1796544357629
+   "crawledAt": 1796632750633
   },
   {
    "title": "Staff Software Engineer, Fusion Adapters",
@@ -78945,7 +78832,7 @@
    "website": "getdbt.com",
    "src": "nyc-startups",
    "page": "https://www.getdbt.com/about-us/careers",
-   "crawledAt": 1796544357629
+   "crawledAt": 1796632750633
   },
   {
    "title": "Staff Software Engineer, Developer Productivity",
@@ -78959,7 +78846,7 @@
    "website": "getdbt.com",
    "src": "nyc-startups",
    "page": "https://www.getdbt.com/about-us/careers",
-   "crawledAt": 1796544357629
+   "crawledAt": 1796632750633
   },
   {
    "title": "Staff Software Engineer, Infrastructure",
@@ -78973,7 +78860,7 @@
    "website": "getdbt.com",
    "src": "nyc-startups",
    "page": "https://www.getdbt.com/about-us/careers",
-   "crawledAt": 1796544357629
+   "crawledAt": 1796632750633
   },
   {
    "title": "Senior Software Engineer, Developer Productivity",
@@ -78987,7 +78874,7 @@
    "website": "getdbt.com",
    "src": "nyc-startups",
    "page": "https://www.getdbt.com/about-us/careers",
-   "crawledAt": 1796544357629
+   "crawledAt": 1796632750633
   },
   {
    "title": "Staff Software Engineer, dbt core",
@@ -79001,7 +78888,7 @@
    "website": "getdbt.com",
    "src": "nyc-startups",
    "page": "https://www.getdbt.com/about-us/careers",
-   "crawledAt": 1796544357629
+   "crawledAt": 1796632750633
   },
   {
    "title": "Senior Software Engineer, Metadata",
@@ -79015,7 +78902,7 @@
    "website": "getdbt.com",
    "src": "nyc-startups",
    "page": "https://www.getdbt.com/about-us/careers",
-   "crawledAt": 1796544357629
+   "crawledAt": 1796632750633
   },
   {
    "title": "Senior Engineering Manager, dbt Engine",
@@ -79029,7 +78916,7 @@
    "website": "getdbt.com",
    "src": "nyc-startups",
    "page": "https://www.getdbt.com/about-us/careers",
-   "crawledAt": 1796544357629
+   "crawledAt": 1796632750633
   },
   {
    "title": "Senior Staff Software Engineer",
@@ -79043,21 +78930,7 @@
    "website": "getdbt.com",
    "src": "nyc-startups",
    "page": "https://www.getdbt.com/about-us/careers",
-   "crawledAt": 1796544357629
-  },
-  {
-   "title": "Staff Software Engineer, Metadata",
-   "url": "https://www.getdbt.com/about-us/careers#staff-software-engineer-metadata",
-   "datePosted": null,
-   "locations": [],
-   "employmentType": null,
-   "startDate": null,
-   "via": "text",
-   "company": "dbt Labs",
-   "website": "getdbt.com",
-   "src": "nyc-startups",
-   "page": "https://www.getdbt.com/about-us/careers",
-   "crawledAt": 1796544357629
+   "crawledAt": 1796632750633
   },
   {
    "title": "Technical Program Manager, Security",
@@ -79071,7 +78944,7 @@
    "website": "getdbt.com",
    "src": "nyc-startups",
    "page": "https://www.getdbt.com/about-us/careers",
-   "crawledAt": 1796544357629
+   "crawledAt": 1796632750633
   },
   {
    "title": "Senior Software Engineer, Orchestration",
@@ -79085,7 +78958,7 @@
    "website": "getdbt.com",
    "src": "nyc-startups",
    "page": "https://www.getdbt.com/about-us/careers",
-   "crawledAt": 1796544357629
+   "crawledAt": 1796632750633
   },
   {
    "title": "Senior Staff Site Reliability Engineer",
@@ -79099,7 +78972,7 @@
    "website": "getdbt.com",
    "src": "nyc-startups",
    "page": "https://www.getdbt.com/about-us/careers",
-   "crawledAt": 1796544357629
+   "crawledAt": 1796632750633
   },
   {
    "title": "Senior Program Manager",
@@ -79113,7 +78986,7 @@
    "website": "getdbt.com",
    "src": "nyc-startups",
    "page": "https://www.getdbt.com/about-us/careers",
-   "crawledAt": 1796544357629
+   "crawledAt": 1796632750633
   },
   {
    "title": "Senior Software Engineer, Developer Experience",
@@ -79127,7 +79000,7 @@
    "website": "getdbt.com",
    "src": "nyc-startups",
    "page": "https://www.getdbt.com/about-us/careers",
-   "crawledAt": 1796544357629
+   "crawledAt": 1796632750633
   },
   {
    "title": "Senior Site Reliability Engineer",
@@ -79141,7 +79014,7 @@
    "website": "getdbt.com",
    "src": "nyc-startups",
    "page": "https://www.getdbt.com/about-us/careers",
-   "crawledAt": 1796544357629
+   "crawledAt": 1796632750633
   },
   {
    "title": "Senior Software Engineer - Fusion Adapters",
@@ -79155,7 +79028,7 @@
    "website": "getdbt.com",
    "src": "nyc-startups",
    "page": "https://www.getdbt.com/about-us/careers",
-   "crawledAt": 1796544357629
+   "crawledAt": 1796632750633
   },
   {
    "title": "Lead Full Stack Engineer",
@@ -79169,7 +79042,7 @@
    "website": "getdbt.com",
    "src": "nyc-startups",
    "page": "https://www.getdbt.com/about-us/careers",
-   "crawledAt": 1796544357629
+   "crawledAt": 1796632750633
   },
   {
    "title": "Senior Full Stack Engineer",
@@ -79183,7 +79056,7 @@
    "website": "getdbt.com",
    "src": "nyc-startups",
    "page": "https://www.getdbt.com/about-us/careers",
-   "crawledAt": 1796544357629
+   "crawledAt": 1796632750633
   },
   {
    "title": "Staff Program Manager, Knowledge Management",
@@ -79197,7 +79070,7 @@
    "website": "getdbt.com",
    "src": "nyc-startups",
    "page": "https://www.getdbt.com/about-us/careers",
-   "crawledAt": 1796544357629
+   "crawledAt": 1796632750633
   },
   {
    "title": "Engineering Manager",
@@ -79211,7 +79084,7 @@
    "website": "getdbt.com",
    "src": "nyc-startups",
    "page": "https://www.getdbt.com/about-us/careers",
-   "crawledAt": 1796544357629
+   "crawledAt": 1796632750633
   },
   {
    "title": "Staff Software Engineer, Backend",
@@ -79225,7 +79098,7 @@
    "website": "getdbt.com",
    "src": "nyc-startups",
    "page": "https://www.getdbt.com/about-us/careers",
-   "crawledAt": 1796544357629
+   "crawledAt": 1796632750633
   },
   {
    "title": "Principal Software Engineer",
@@ -79239,7 +79112,7 @@
    "website": "getdbt.com",
    "src": "nyc-startups",
    "page": "https://www.getdbt.com/about-us/careers",
-   "crawledAt": 1796544357629
+   "crawledAt": 1796632750633
   },
   {
    "title": "Senior Staff Forward Deployed Engineer",
@@ -79253,7 +79126,7 @@
    "website": "getdbt.com",
    "src": "nyc-startups",
    "page": "https://www.getdbt.com/about-us/careers",
-   "crawledAt": 1796544357629
+   "crawledAt": 1796632750633
   },
   {
    "title": "Global Payroll Analyst",
@@ -79267,7 +79140,7 @@
    "website": "getdbt.com",
    "src": "nyc-startups",
    "page": "https://www.getdbt.com/about-us/careers",
-   "crawledAt": 1796544357629
+   "crawledAt": 1796632750633
   },
   {
    "title": "GTM Finance Manager",
@@ -79281,7 +79154,7 @@
    "website": "getdbt.com",
    "src": "nyc-startups",
    "page": "https://www.getdbt.com/about-us/careers",
-   "crawledAt": 1796544357629
+   "crawledAt": 1796632750633
   },
   {
    "title": "Revenue Technical Accounting Manager",
@@ -79295,7 +79168,7 @@
    "website": "getdbt.com",
    "src": "nyc-startups",
    "page": "https://www.getdbt.com/about-us/careers",
-   "crawledAt": 1796544357629
+   "crawledAt": 1796632750633
   },
   {
    "title": "Manager Security Engineer, Operations",
@@ -79309,7 +79182,7 @@
    "website": "getdbt.com",
    "src": "nyc-startups",
    "page": "https://www.getdbt.com/about-us/careers",
-   "crawledAt": 1796544357629
+   "crawledAt": 1796632750633
   },
   {
    "title": "GRC Staff Engineer",
@@ -79323,7 +79196,7 @@
    "website": "getdbt.com",
    "src": "nyc-startups",
    "page": "https://www.getdbt.com/about-us/careers",
-   "crawledAt": 1796544357629
+   "crawledAt": 1796632750633
   },
   {
    "title": "Senior Commercial Counsel",
@@ -79337,7 +79210,7 @@
    "website": "getdbt.com",
    "src": "nyc-startups",
    "page": "https://www.getdbt.com/about-us/careers",
-   "crawledAt": 1796544357629
+   "crawledAt": 1796632750633
   },
   {
    "title": "Marketing Strategy Insights Lead",
@@ -79351,7 +79224,7 @@
    "website": "getdbt.com",
    "src": "nyc-startups",
    "page": "https://www.getdbt.com/about-us/careers",
-   "crawledAt": 1796544357629
+   "crawledAt": 1796632750633
   },
   {
    "title": "Enterprise Demand Generation Lead, North America",
@@ -79365,7 +79238,7 @@
    "website": "getdbt.com",
    "src": "nyc-startups",
    "page": "https://www.getdbt.com/about-us/careers",
-   "crawledAt": 1796544357629
+   "crawledAt": 1796632750633
   },
   {
    "title": "Enterprise Growth Marketing Lead, EMEA",
@@ -79379,7 +79252,7 @@
    "website": "getdbt.com",
    "src": "nyc-startups",
    "page": "https://www.getdbt.com/about-us/careers",
-   "crawledAt": 1796544357629
+   "crawledAt": 1796632750633
   },
   {
    "title": "Staff Web Designer",
@@ -79393,7 +79266,7 @@
    "website": "getdbt.com",
    "src": "nyc-startups",
    "page": "https://www.getdbt.com/about-us/careers",
-   "crawledAt": 1796544357629
+   "crawledAt": 1796632750633
   },
   {
    "title": "Senior Web Growth & Analytics Manager",
@@ -79407,7 +79280,7 @@
    "website": "getdbt.com",
    "src": "nyc-startups",
    "page": "https://www.getdbt.com/about-us/careers",
-   "crawledAt": 1796544357629
+   "crawledAt": 1796632750633
   },
   {
    "title": "Product Manager, Integrations",
@@ -79421,7 +79294,7 @@
    "website": "getdbt.com",
    "src": "nyc-startups",
    "page": "https://www.getdbt.com/about-us/careers",
-   "crawledAt": 1796544357629
+   "crawledAt": 1796632750633
   },
   {
    "title": "Staff Product Manager, Connectors",
@@ -79435,7 +79308,7 @@
    "website": "getdbt.com",
    "src": "nyc-startups",
    "page": "https://www.getdbt.com/about-us/careers",
-   "crawledAt": 1796544357629
+   "crawledAt": 1796632750633
   },
   {
    "title": "Staff Product Manager, AI & Developer Experience",
@@ -79449,7 +79322,7 @@
    "website": "getdbt.com",
    "src": "nyc-startups",
    "page": "https://www.getdbt.com/about-us/careers",
-   "crawledAt": 1796544357629
+   "crawledAt": 1796632750633
   },
   {
    "title": "Senior Product Design Manager",
@@ -79463,7 +79336,7 @@
    "website": "getdbt.com",
    "src": "nyc-startups",
    "page": "https://www.getdbt.com/about-us/careers",
-   "crawledAt": 1796544357629
+   "crawledAt": 1796632750633
   },
   {
    "title": "Senior Product Manager, Orchestration",
@@ -79477,7 +79350,7 @@
    "website": "getdbt.com",
    "src": "nyc-startups",
    "page": "https://www.getdbt.com/about-us/careers",
-   "crawledAt": 1796544357629
+   "crawledAt": 1796632750633
   },
   {
    "title": "Senior Product Manager, Adapters",
@@ -79491,7 +79364,7 @@
    "website": "getdbt.com",
    "src": "nyc-startups",
    "page": "https://www.getdbt.com/about-us/careers",
-   "crawledAt": 1796544357629
+   "crawledAt": 1796632750633
   },
   {
    "title": "Staff Product Manager, Databases",
@@ -79505,7 +79378,7 @@
    "website": "getdbt.com",
    "src": "nyc-startups",
    "page": "https://www.getdbt.com/about-us/careers",
-   "crawledAt": 1796544357629
+   "crawledAt": 1796632750633
   },
   {
    "title": "Staff Technical Writer",
@@ -79519,7 +79392,7 @@
    "website": "getdbt.com",
    "src": "nyc-startups",
    "page": "https://www.getdbt.com/about-us/careers",
-   "crawledAt": 1796544357629
+   "crawledAt": 1796632750633
   },
   {
    "title": "Senior Product Designer",
@@ -79533,7 +79406,7 @@
    "website": "getdbt.com",
    "src": "nyc-startups",
    "page": "https://www.getdbt.com/about-us/careers",
-   "crawledAt": 1796544357629
+   "crawledAt": 1796632750633
   },
   {
    "title": "Product Designer",
@@ -79547,7 +79420,7 @@
    "website": "getdbt.com",
    "src": "nyc-startups",
    "page": "https://www.getdbt.com/about-us/careers",
-   "crawledAt": 1796544357629
+   "crawledAt": 1796632750633
   },
   {
    "title": "Staff Product Operations Manager",
@@ -79561,7 +79434,7 @@
    "website": "getdbt.com",
    "src": "nyc-startups",
    "page": "https://www.getdbt.com/about-us/careers",
-   "crawledAt": 1796544357629
+   "crawledAt": 1796632750633
   },
   {
    "title": "Senior Product Operations Manager",
@@ -79575,7 +79448,7 @@
    "website": "getdbt.com",
    "src": "nyc-startups",
    "page": "https://www.getdbt.com/about-us/careers",
-   "crawledAt": 1796544357629
+   "crawledAt": 1796632750633
   },
   {
    "title": "Resident Solution Architect",
@@ -79589,7 +79462,7 @@
    "website": "getdbt.com",
    "src": "nyc-startups",
    "page": "https://www.getdbt.com/about-us/careers",
-   "crawledAt": 1796544357629
+   "crawledAt": 1796632750633
   },
   {
    "title": "Account Executive, Commercial (Denver)",
@@ -79603,7 +79476,7 @@
    "website": "getdbt.com",
    "src": "nyc-startups",
    "page": "https://www.getdbt.com/about-us/careers",
-   "crawledAt": 1796544357629
+   "crawledAt": 1796632750633
   },
   {
    "title": "Senior Sales Engineer, Enterprise",
@@ -79617,7 +79490,7 @@
    "website": "getdbt.com",
    "src": "nyc-startups",
    "page": "https://www.getdbt.com/about-us/careers",
-   "crawledAt": 1796544357629
+   "crawledAt": 1796632750633
   },
   {
    "title": "Business Development Representative (Austin)",
@@ -79631,7 +79504,7 @@
    "website": "getdbt.com",
    "src": "nyc-startups",
    "page": "https://www.getdbt.com/about-us/careers",
-   "crawledAt": 1796544357629
+   "crawledAt": 1796632750633
   },
   {
    "title": "Account Executive, Mid-Market (Austin)",
@@ -79645,7 +79518,7 @@
    "website": "getdbt.com",
    "src": "nyc-startups",
    "page": "https://www.getdbt.com/about-us/careers",
-   "crawledAt": 1796544357629
+   "crawledAt": 1796632750633
   },
   {
    "title": "Account Manager (Austin)",
@@ -79659,7 +79532,7 @@
    "website": "getdbt.com",
    "src": "nyc-startups",
    "page": "https://www.getdbt.com/about-us/careers",
-   "crawledAt": 1796544357629
+   "crawledAt": 1796632750633
   },
   {
    "title": "Senior Solutions Architect, Enterprise",
@@ -79673,7 +79546,7 @@
    "website": "getdbt.com",
    "src": "nyc-startups",
    "page": "https://www.getdbt.com/about-us/careers",
-   "crawledAt": 1796544357629
+   "crawledAt": 1796632750633
   },
   {
    "title": "Regional Director",
@@ -79687,7 +79560,7 @@
    "website": "getdbt.com",
    "src": "nyc-startups",
    "page": "https://www.getdbt.com/about-us/careers",
-   "crawledAt": 1796544357629
+   "crawledAt": 1796632750633
   },
   {
    "title": "Sales Director",
@@ -79701,7 +79574,7 @@
    "website": "getdbt.com",
    "src": "nyc-startups",
    "page": "https://www.getdbt.com/about-us/careers",
-   "crawledAt": 1796544357629
+   "crawledAt": 1796632750633
   },
   {
    "title": "Enterprise Account Executive",
@@ -79715,7 +79588,7 @@
    "website": "getdbt.com",
    "src": "nyc-startups",
    "page": "https://www.getdbt.com/about-us/careers",
-   "crawledAt": 1796544357629
+   "crawledAt": 1796632750633
   },
   {
    "title": "Business Development Representative (Sydney)",
@@ -79729,7 +79602,7 @@
    "website": "getdbt.com",
    "src": "nyc-startups",
    "page": "https://www.getdbt.com/about-us/careers",
-   "crawledAt": 1796544357629
+   "crawledAt": 1796632750633
   },
   {
    "title": "Business Development Representative (Denver)",
@@ -79743,7 +79616,7 @@
    "website": "getdbt.com",
    "src": "nyc-startups",
    "page": "https://www.getdbt.com/about-us/careers",
-   "crawledAt": 1796544357629
+   "crawledAt": 1796632750633
   },
   {
    "title": "Senior Solutions Architect",
@@ -79757,7 +79630,7 @@
    "website": "getdbt.com",
    "src": "nyc-startups",
    "page": "https://www.getdbt.com/about-us/careers",
-   "crawledAt": 1796544357629
+   "crawledAt": 1796632750633
   },
   {
    "title": "Principal Partner Solutions Architect (GSI)",
@@ -79771,7 +79644,7 @@
    "website": "getdbt.com",
    "src": "nyc-startups",
    "page": "https://www.getdbt.com/about-us/careers",
-   "crawledAt": 1796544357629
+   "crawledAt": 1796632750633
   },
   {
    "title": "Senior Sales Compensation Analyst",
@@ -79785,7 +79658,7 @@
    "website": "getdbt.com",
    "src": "nyc-startups",
    "page": "https://www.getdbt.com/about-us/careers",
-   "crawledAt": 1796544357629
+   "crawledAt": 1796632750633
   },
   {
    "title": "Senior Value Engineer",
@@ -79799,7 +79672,7 @@
    "website": "getdbt.com",
    "src": "nyc-startups",
    "page": "https://www.getdbt.com/about-us/careers",
-   "crawledAt": 1796544357629
+   "crawledAt": 1796632750633
   },
   {
    "title": "Senior Pricing Enablement Manager",
@@ -79813,7 +79686,21 @@
    "website": "getdbt.com",
    "src": "nyc-startups",
    "page": "https://www.getdbt.com/about-us/careers",
-   "crawledAt": 1796544357629
+   "crawledAt": 1796632750633
+  },
+  {
+   "title": "Account Manager (Denver)",
+   "url": "https://www.getdbt.com/about-us/careers#account-manager-denver-",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "dbt Labs",
+   "website": "getdbt.com",
+   "src": "nyc-startups",
+   "page": "https://www.getdbt.com/about-us/careers",
+   "crawledAt": 1796632750633
   },
   {
    "title": "Senior IT Engineer",
@@ -79841,7 +79728,7 @@
    "website": "nextinsurance.com",
    "src": "nyc-startups",
    "page": "https://www.nextinsurance.com/careers/",
-   "crawledAt": 1796544353247
+   "crawledAt": 1796632747062
   },
   {
    "title": "Backend Software Engineer",
@@ -79855,7 +79742,7 @@
    "website": "nextinsurance.com",
    "src": "nyc-startups",
    "page": "https://www.nextinsurance.com/careers/",
-   "crawledAt": 1796544353247
+   "crawledAt": 1796632747062
   },
   {
    "title": "Backend Software Engineer, Agents Channel",
@@ -79869,7 +79756,7 @@
    "website": "nextinsurance.com",
    "src": "nyc-startups",
    "page": "https://www.nextinsurance.com/careers/",
-   "crawledAt": 1796544353247
+   "crawledAt": 1796632747062
   },
   {
    "title": "Bilingual P&C Sales Producer",
@@ -79883,7 +79770,7 @@
    "website": "nextinsurance.com",
    "src": "nyc-startups",
    "page": "https://www.nextinsurance.com/careers/",
-   "crawledAt": 1796544353247
+   "crawledAt": 1796632747062
   },
   {
    "title": "Claims Specialist",
@@ -79897,7 +79784,7 @@
    "website": "nextinsurance.com",
    "src": "nyc-startups",
    "page": "https://www.nextinsurance.com/careers/",
-   "crawledAt": 1796544353247
+   "crawledAt": 1796632747062
   },
   {
    "title": "Corporate Finance Manager",
@@ -79911,7 +79798,7 @@
    "website": "nextinsurance.com",
    "src": "nyc-startups",
    "page": "https://www.nextinsurance.com/careers/",
-   "crawledAt": 1796544353247
+   "crawledAt": 1796632747062
   },
   {
    "title": "Senior Business Intelligence Manager",
@@ -79925,7 +79812,7 @@
    "website": "amperity.com",
    "src": "nyc",
    "page": "https://amperity.com/careers",
-   "crawledAt": 1796544362438
+   "crawledAt": 1796632755555
   },
   {
    "title": "Customer Insights & Analytics Manager",
@@ -79939,7 +79826,7 @@
    "website": "amperity.com",
    "src": "nyc",
    "page": "https://amperity.com/careers",
-   "crawledAt": 1796544362438
+   "crawledAt": 1796632755555
   },
   {
    "title": "Intern - Software Development Engineer",
@@ -79953,7 +79840,7 @@
    "website": "amperity.com",
    "src": "nyc",
    "page": "https://amperity.com/careers",
-   "crawledAt": 1796544362438
+   "crawledAt": 1796632755555
   },
   {
    "title": "Lead Software Development Engineer",
@@ -79967,7 +79854,7 @@
    "website": "amperity.com",
    "src": "nyc",
    "page": "https://amperity.com/careers",
-   "crawledAt": 1796544362438
+   "crawledAt": 1796632755555
   },
   {
    "title": "Lead Software Development Engineer - Infrastructure",
@@ -79981,7 +79868,7 @@
    "website": "amperity.com",
    "src": "nyc",
    "page": "https://amperity.com/careers",
-   "crawledAt": 1796544362438
+   "crawledAt": 1796632755555
   },
   {
    "title": "Senior Engineering Manager",
@@ -79995,7 +79882,7 @@
    "website": "amperity.com",
    "src": "nyc",
    "page": "https://amperity.com/careers",
-   "crawledAt": 1796544362438
+   "crawledAt": 1796632755555
   },
   {
    "title": "Senior IT Systems Engineer",
@@ -80009,7 +79896,7 @@
    "website": "amperity.com",
    "src": "nyc",
    "page": "https://amperity.com/careers",
-   "crawledAt": 1796544362438
+   "crawledAt": 1796632755555
   },
   {
    "title": "Senior Recruiter",
@@ -80023,7 +79910,7 @@
    "website": "amperity.com",
    "src": "nyc",
    "page": "https://amperity.com/careers",
-   "crawledAt": 1796544362438
+   "crawledAt": 1796632755555
   },
   {
    "title": "Senior Sales Director",
@@ -80037,7 +79924,7 @@
    "website": "amperity.com",
    "src": "nyc",
    "page": "https://amperity.com/careers",
-   "crawledAt": 1796544362438
+   "crawledAt": 1796632755555
   },
   {
    "title": "Senior Software Development Engineer",
@@ -80051,7 +79938,7 @@
    "website": "amperity.com",
    "src": "nyc",
    "page": "https://amperity.com/careers",
-   "crawledAt": 1796544362438
+   "crawledAt": 1796632755555
   },
   {
    "title": "Design Consultant",
@@ -80079,7 +79966,7 @@
    "website": "alaffiahealth.com",
    "src": "nyc",
    "page": "https://alaffiahealth.com/careers",
-   "crawledAt": 1796544364436
+   "crawledAt": 1796632757765
   },
   {
    "title": "Workplace Experience Associate",
@@ -80093,7 +79980,7 @@
    "website": "alaffiahealth.com",
    "src": "nyc",
    "page": "https://alaffiahealth.com/careers",
-   "crawledAt": 1796544364436
+   "crawledAt": 1796632757765
   },
   {
    "title": "Payment Integrity Analyst",
@@ -80107,7 +79994,7 @@
    "website": "alaffiahealth.com",
    "src": "nyc",
    "page": "https://alaffiahealth.com/careers",
-   "crawledAt": 1796544364436
+   "crawledAt": 1796632757765
   },
   {
    "title": "Senior Software Engineer",
@@ -80121,11 +80008,11 @@
    "website": "alaffiahealth.com",
    "src": "nyc",
    "page": "https://alaffiahealth.com/careers",
-   "crawledAt": 1796544364436
+   "crawledAt": 1796632757765
   },
   {
-   "title": "Graphic Design Director",
-   "url": "https://www.ispot.tv/about/careers#graphic-design-director",
+   "title": "HR Generalist",
+   "url": "https://www.ispot.tv/about/careers#hr-generalist",
    "datePosted": null,
    "locations": [],
    "employmentType": null,
@@ -80135,7 +80022,7 @@
    "website": "605.tv",
    "src": "nyc",
    "page": "https://www.ispot.tv/about/careers",
-   "crawledAt": 1796544373843
+   "crawledAt": 1796632762822
   },
   {
    "title": "President & Chief Revenue Officer",
@@ -80149,7 +80036,7 @@
    "website": "605.tv",
    "src": "nyc",
    "page": "https://www.ispot.tv/about/careers",
-   "crawledAt": 1796544373843
+   "crawledAt": 1796632762822
   },
   {
    "title": "Chief Technology Officer",
@@ -80163,7 +80050,7 @@
    "website": "605.tv",
    "src": "nyc",
    "page": "https://www.ispot.tv/about/careers",
-   "crawledAt": 1796544373843
+   "crawledAt": 1796632762822
   },
   {
    "title": "Chief Product Officer",
@@ -80177,7 +80064,7 @@
    "website": "605.tv",
    "src": "nyc",
    "page": "https://www.ispot.tv/about/careers",
-   "crawledAt": 1796544373843
+   "crawledAt": 1796632762822
   },
   {
    "title": "Chief Financial Officer",
@@ -80191,7 +80078,7 @@
    "website": "605.tv",
    "src": "nyc",
    "page": "https://www.ispot.tv/about/careers",
-   "crawledAt": 1796544373843
+   "crawledAt": 1796632762822
   },
   {
    "title": "Senior Software Engineering Manager, Data Infrastructure",
@@ -80247,7 +80134,7 @@
    "website": "amogy.co",
    "src": "nyc",
    "page": "https://amogy.co/careers",
-   "crawledAt": 1796544372359
+   "crawledAt": 1796632766410
   },
   {
    "title": "Principal Mechanical FEA Engineer",
@@ -80261,21 +80148,7 @@
    "website": "amogy.co",
    "src": "nyc",
    "page": "https://amogy.co/careers",
-   "crawledAt": 1796544372359
-  },
-  {
-   "title": "Staff Mechanical Engineer",
-   "url": "https://amogy.co/careers#staff-mechanical-engineer",
-   "datePosted": null,
-   "locations": [],
-   "employmentType": null,
-   "startDate": null,
-   "via": "text",
-   "company": "Amogy",
-   "website": "amogy.co",
-   "src": "nyc",
-   "page": "https://amogy.co/careers",
-   "crawledAt": 1796544372359
+   "crawledAt": 1796632766410
   },
   {
    "title": "Senior Mechanical Engineer",
@@ -80289,7 +80162,7 @@
    "website": "amogy.co",
    "src": "nyc",
    "page": "https://amogy.co/careers",
-   "crawledAt": 1796544372359
+   "crawledAt": 1796632766410
   },
   {
    "title": "Software Engineer (Newark, CA)",
@@ -80303,7 +80176,7 @@
    "website": "apninc.com",
    "src": "nyc",
    "page": "https://apninc.com/careers/",
-   "crawledAt": 1796544377642
+   "crawledAt": 1796632766481
   },
   {
    "title": "IT TECHNICAL RECRUITER",
@@ -80317,7 +80190,7 @@
    "website": "apninc.com",
    "src": "nyc",
    "page": "https://apninc.com/careers/",
-   "crawledAt": 1796544377642
+   "crawledAt": 1796632766481
   },
   {
    "title": "Cashier Lead",
@@ -80331,7 +80204,7 @@
    "website": "260samplesale.com",
    "src": "nyc",
    "page": "https://260samplesale.com/pages/careers",
-   "crawledAt": 1796544390632
+   "crawledAt": 1796632779084
   },
   {
    "title": "Growth Designer, Web & Email",
@@ -80397,7 +80270,7 @@
    "website": "beaglesecurity.com",
    "src": "nyc",
    "page": "https://beaglesecurity.com/404",
-   "crawledAt": 1796544381454
+   "crawledAt": 1796632770275
   },
   {
    "title": "Java Developer",
@@ -80411,7 +80284,7 @@
    "website": "beaglesecurity.com",
    "src": "nyc",
    "page": "https://beaglesecurity.com/404",
-   "crawledAt": 1796544381454
+   "crawledAt": 1796632770275
   },
   {
    "title": "SDR Executive (Sales & Marketing)",
@@ -80425,7 +80298,7 @@
    "website": "beaglesecurity.com",
    "src": "nyc",
    "page": "https://beaglesecurity.com/404",
-   "crawledAt": 1796544381454
+   "crawledAt": 1796632770275
   },
   {
    "title": "Postdoctoral Fellow — OCD, Anxiety &amp; ERP Focus",
@@ -80471,7 +80344,7 @@
    "website": "assistamerica.com",
    "src": "nyc",
    "page": "https://www.assistamerica.com/careers/",
-   "crawledAt": 1796544387889
+   "crawledAt": 1796632777587
   },
   {
    "title": "International Customer Service Representative",
@@ -80485,21 +80358,7 @@
    "website": "assistamerica.com",
    "src": "nyc",
    "page": "https://www.assistamerica.com/careers/",
-   "crawledAt": 1796544387889
-  },
-  {
-   "title": "Junior Software developer",
-   "url": "https://www.chaosology.com/jobs#junior-software-developer",
-   "datePosted": null,
-   "locations": [],
-   "employmentType": null,
-   "startDate": null,
-   "via": "text",
-   "company": "Chaosology Technologies Private Limited",
-   "website": "chaosology.com",
-   "src": "nyc",
-   "page": "https://www.chaosology.com/jobs",
-   "crawledAt": 1796544395030
+   "crawledAt": 1796632777587
   },
   {
    "title": "Senior Process Analyst - Night Shift",
@@ -80513,11 +80372,11 @@
    "website": "chaosology.com",
    "src": "nyc",
    "page": "https://www.chaosology.com/jobs",
-   "crawledAt": 1796544395030
+   "crawledAt": 1796632783599
   },
   {
-   "title": "Junior UI/UX Designer - Night Shift",
-   "url": "https://www.chaosology.com/jobs#junior-ui-ux-designer-night-shift",
+   "title": "Junior Software developer",
+   "url": "https://www.chaosology.com/jobs#junior-software-developer",
    "datePosted": null,
    "locations": [],
    "employmentType": null,
@@ -80527,35 +80386,7 @@
    "website": "chaosology.com",
    "src": "nyc",
    "page": "https://www.chaosology.com/jobs",
-   "crawledAt": 1796544395030
-  },
-  {
-   "title": "Junior Process Analyst - Kazhakoottam",
-   "url": "https://www.chaosology.com/jobs#junior-process-analyst-kazhakoottam",
-   "datePosted": null,
-   "locations": [],
-   "employmentType": null,
-   "startDate": null,
-   "via": "text",
-   "company": "Chaosology Technologies Private Limited",
-   "website": "chaosology.com",
-   "src": "nyc",
-   "page": "https://www.chaosology.com/jobs",
-   "crawledAt": 1796544395030
-  },
-  {
-   "title": "IT Support Executive",
-   "url": "https://www.chaosology.com/jobs#it-support-executive",
-   "datePosted": null,
-   "locations": [],
-   "employmentType": null,
-   "startDate": null,
-   "via": "text",
-   "company": "Chaosology Technologies Private Limited",
-   "website": "chaosology.com",
-   "src": "nyc",
-   "page": "https://www.chaosology.com/jobs",
-   "crawledAt": 1796544395030
+   "crawledAt": 1796632783599
   },
   {
    "title": "Junior Process Analyst - Night Shift",
@@ -80569,11 +80400,11 @@
    "website": "chaosology.com",
    "src": "nyc",
    "page": "https://www.chaosology.com/jobs",
-   "crawledAt": 1796544395030
+   "crawledAt": 1796632783599
   },
   {
-   "title": "IT Support Specialist",
-   "url": "https://www.chaosology.com/jobs#it-support-specialist",
+   "title": "Junior Process Analyst - Kazhakoottam",
+   "url": "https://www.chaosology.com/jobs#junior-process-analyst-kazhakoottam",
    "datePosted": null,
    "locations": [],
    "employmentType": null,
@@ -80583,49 +80414,7 @@
    "website": "chaosology.com",
    "src": "nyc",
    "page": "https://www.chaosology.com/jobs",
-   "crawledAt": 1796544395030
-  },
-  {
-   "title": "Senior IT Support Engineer",
-   "url": "https://www.chaosology.com/jobs#senior-it-support-engineer",
-   "datePosted": null,
-   "locations": [],
-   "employmentType": null,
-   "startDate": null,
-   "via": "text",
-   "company": "Chaosology Technologies Private Limited",
-   "website": "chaosology.com",
-   "src": "nyc",
-   "page": "https://www.chaosology.com/jobs",
-   "crawledAt": 1796544395030
-  },
-  {
-   "title": "IT Support Engineer",
-   "url": "https://www.chaosology.com/jobs#it-support-engineer",
-   "datePosted": null,
-   "locations": [],
-   "employmentType": null,
-   "startDate": null,
-   "via": "text",
-   "company": "Chaosology Technologies Private Limited",
-   "website": "chaosology.com",
-   "src": "nyc",
-   "page": "https://www.chaosology.com/jobs",
-   "crawledAt": 1796544395030
-  },
-  {
-   "title": "CRM Specialist",
-   "url": "https://www.chaosology.com/jobs#crm-specialist",
-   "datePosted": null,
-   "locations": [],
-   "employmentType": null,
-   "startDate": null,
-   "via": "text",
-   "company": "Chaosology Technologies Private Limited",
-   "website": "chaosology.com",
-   "src": "nyc",
-   "page": "https://www.chaosology.com/jobs",
-   "crawledAt": 1796544395030
+   "crawledAt": 1796632783599
   },
   {
    "title": "Lead Analyst",
@@ -80639,7 +80428,91 @@
    "website": "chaosology.com",
    "src": "nyc",
    "page": "https://www.chaosology.com/jobs",
-   "crawledAt": 1796544395030
+   "crawledAt": 1796632783599
+  },
+  {
+   "title": "IT Support Engineer",
+   "url": "https://www.chaosology.com/jobs#it-support-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Chaosology Technologies Private Limited",
+   "website": "chaosology.com",
+   "src": "nyc",
+   "page": "https://www.chaosology.com/jobs",
+   "crawledAt": 1796632783599
+  },
+  {
+   "title": "IT Support Executive",
+   "url": "https://www.chaosology.com/jobs#it-support-executive",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Chaosology Technologies Private Limited",
+   "website": "chaosology.com",
+   "src": "nyc",
+   "page": "https://www.chaosology.com/jobs",
+   "crawledAt": 1796632783599
+  },
+  {
+   "title": "Junior UI/UX Designer - Night Shift",
+   "url": "https://www.chaosology.com/jobs#junior-ui-ux-designer-night-shift",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Chaosology Technologies Private Limited",
+   "website": "chaosology.com",
+   "src": "nyc",
+   "page": "https://www.chaosology.com/jobs",
+   "crawledAt": 1796632783599
+  },
+  {
+   "title": "IT Support Specialist",
+   "url": "https://www.chaosology.com/jobs#it-support-specialist",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Chaosology Technologies Private Limited",
+   "website": "chaosology.com",
+   "src": "nyc",
+   "page": "https://www.chaosology.com/jobs",
+   "crawledAt": 1796632783599
+  },
+  {
+   "title": "Senior IT Support Engineer",
+   "url": "https://www.chaosology.com/jobs#senior-it-support-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Chaosology Technologies Private Limited",
+   "website": "chaosology.com",
+   "src": "nyc",
+   "page": "https://www.chaosology.com/jobs",
+   "crawledAt": 1796632783599
+  },
+  {
+   "title": "CRM Specialist",
+   "url": "https://www.chaosology.com/jobs#crm-specialist",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Chaosology Technologies Private Limited",
+   "website": "chaosology.com",
+   "src": "nyc",
+   "page": "https://www.chaosology.com/jobs",
+   "crawledAt": 1796632783599
   },
   {
    "title": "Part-Time Telemarketing Executive",
@@ -80653,7 +80526,7 @@
    "website": "chaosology.com",
    "src": "nyc",
    "page": "https://www.chaosology.com/jobs",
-   "crawledAt": 1796544395030
+   "crawledAt": 1796632783599
   },
   {
    "title": "Junior Process Analyst",
@@ -80667,7 +80540,7 @@
    "website": "chaosology.com",
    "src": "nyc",
    "page": "https://www.chaosology.com/jobs",
-   "crawledAt": 1796544395030
+   "crawledAt": 1796632783599
   },
   {
    "title": "Senior Software Developer",
@@ -80681,7 +80554,7 @@
    "website": "chaosology.com",
    "src": "nyc",
    "page": "https://www.chaosology.com/jobs",
-   "crawledAt": 1796544395030
+   "crawledAt": 1796632783599
   },
   {
    "title": "Tele Marketing Executive",
@@ -80695,7 +80568,7 @@
    "website": "chaosology.com",
    "src": "nyc",
    "page": "https://www.chaosology.com/jobs",
-   "crawledAt": 1796544395030
+   "crawledAt": 1796632783599
   },
   {
    "title": "Software Engineer – Web Development (React)",
@@ -80709,7 +80582,7 @@
    "website": "btechinc.com",
    "src": "nyc",
    "page": "https://www.btechinc.com/careers/",
-   "crawledAt": 1796544394922
+   "crawledAt": 1796632785754
   },
   {
    "title": "Technical Customer Service Specialist",
@@ -80723,7 +80596,7 @@
    "website": "btechinc.com",
    "src": "nyc",
    "page": "https://www.btechinc.com/careers/",
-   "crawledAt": 1796544394922
+   "crawledAt": 1796632785754
   },
   {
    "title": "Senior IT Systems & Infrastructure Specialist",
@@ -80737,7 +80610,7 @@
    "website": "btechinc.com",
    "src": "nyc",
    "page": "https://www.btechinc.com/careers/",
-   "crawledAt": 1796544394922
+   "crawledAt": 1796632785754
   },
   {
    "title": "Head of Business Development, Asia Pacific",
@@ -87595,7 +87468,7 @@
    "website": "pgim.com",
    "src": "seed",
    "page": "https://www.pgim.com/us/en/institutional/insights/markets-in-motion/fed-debate-heats-up-amid-resilient-jobs-growth",
-   "crawledAt": 1796549431173
+   "crawledAt": 1796632516001
   },
   {
    "title": "Reema Joukhai, Investment Operations Analyst, PGIM",
@@ -87609,7 +87482,7 @@
    "website": "pgim.com",
    "src": "seed",
    "page": "https://www.pgim.com/us/en/institutional/insights/markets-in-motion/fed-debate-heats-up-amid-resilient-jobs-growth",
-   "crawledAt": 1796549431173
+   "crawledAt": 1796632516001
   },
   {
    "title": "Reema Joukhai, Investment Operations Analyst, PGIM",
@@ -87623,7 +87496,7 @@
    "website": "pgim.com",
    "src": "seed",
    "page": "https://www.pgim.com/us/en/institutional/insights/markets-in-motion/fed-debate-heats-up-amid-resilient-jobs-growth",
-   "crawledAt": 1796549431173
+   "crawledAt": 1796632516001
   },
   {
    "title": "Launch Manager",
