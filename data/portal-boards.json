@@ -1,6 +1,6 @@
 {
  "_doc": "Enterprise career portals src-portals.mjs polls (built by scripts/discover-portals.mjs; types phenom, jibe, successfactors, avature, oracle, eightfold, tiktok, tencent). Companies here are NOT in chrome-only-sites.json.",
- "generated": "2026-12-07T06:05:36.851Z",
+ "generated": "2026-12-08T06:05:07.954Z",
  "counts": {
   "successfactors": 66,
   "phenom": 27,
@@ -14,7 +14,7 @@
   "google": 1,
   "apple": 1,
   "goldman": 1,
-  "eightfold": 25,
+  "eightfold": 27,
   "icims": 103,
   "radancy": 18,
   "ibm": 1
@@ -4377,6 +4377,32 @@
    "site": "default",
    "jobs": 4439,
    "verified": "oracle portal answers (4439 jobs)"
+  },
+  {
+   "_was": "HP Inc.",
+   "company": "HP Inc.",
+   "group": "sp500",
+   "tier": 2,
+   "industry": "S&P 500",
+   "type": "eightfold",
+   "base": "https://apply.hp.com",
+   "domain": "hp.com",
+   "pcsx": true,
+   "jobs": 360,
+   "verified": "eightfold portal answers (360 jobs)"
+  },
+  {
+   "_was": "Johns Hopkins University",
+   "company": "Johns Hopkins University",
+   "group": "capexempt",
+   "tier": 1,
+   "industry": "university",
+   "type": "eightfold",
+   "base": "https://hiring.jhu.edu",
+   "domain": "jhu.edu",
+   "pcsx": true,
+   "jobs": 620,
+   "verified": "eightfold portal answers (620 jobs)"
   }
  ]
 }
