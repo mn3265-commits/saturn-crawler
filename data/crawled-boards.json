@@ -1,17 +1,17 @@
 {
- "generated": "2026-12-09T14:53:31.422Z",
+ "generated": "2026-12-09T14:58:39.403Z",
  "companies": 22940,
  "status": {
   "down": 5255,
-  "found": 2868,
+  "found": 2871,
   "site": 3148,
-  "no-ats": 11669
+  "no-ats": 11666
  },
  "byType": {
   "dover": 5,
   "ashby": 602,
   "workday": 545,
-  "gh": 783,
+  "gh": 785,
   "lever": 240,
   "gem": 58,
   "workable": 158,
@@ -19,7 +19,7 @@
   "bamboohr": 143,
   "smartrecruiters": 55,
   "eightfold": 39,
-  "recruitee": 23,
+  "recruitee": 24,
   "icims": 158,
   "successfactors": 14,
   "oracle": 88
@@ -9163,6 +9163,15 @@
    "src": "nyc"
   },
   {
+   "type": "recruitee",
+   "token": "career",
+   "url": "career.recruitee.com",
+   "label": "Economic Security Project",
+   "website": "economicsecurityproject.org",
+   "page": "https://economicsecurityproject.org/careers/",
+   "src": "nyc"
+  },
+  {
    "type": "workday",
    "token": "docgo.wd1.myworkdayjobs.com",
    "url": "docgo.wd1.myworkdayjobs.com/DocGo",
@@ -9198,6 +9207,15 @@
    "label": "Empire State Realty Trust",
    "website": "esrtreit.com",
    "page": "https://www.esrtreit.com/careers/",
+   "src": "nyc"
+  },
+  {
+   "type": "gh",
+   "token": "emigrantbank",
+   "url": "boards.greenhouse.io/emigrantbank",
+   "label": "Emigrant Bank",
+   "website": "emigrant.com",
+   "page": "https://www.emigrant.com/home.html",
    "src": "nyc"
   },
   {
@@ -9261,6 +9279,15 @@
    "label": "EquityMultiple",
    "website": "equitymultiple.com",
    "page": "https://equitymultiple.com/careers",
+   "src": "nyc"
+  },
+  {
+   "type": "gh",
+   "token": "engineersgate",
+   "url": "boards-api.greenhouse.io/v1/boards/engineersgate",
+   "label": "Engineers Gate",
+   "website": "eglp.com",
+   "page": "https://www.eglp.com/",
    "src": "nyc"
   },
   {
