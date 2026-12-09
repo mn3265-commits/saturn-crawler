@@ -1,22 +1,22 @@
 {
- "generated": "2026-12-09T14:22:33.571Z",
+ "generated": "2026-12-09T14:27:19.622Z",
  "companies": 22940,
  "status": {
   "down": 5255,
-  "found": 2826,
+  "found": 2834,
   "site": 3147,
-  "no-ats": 11712
+  "no-ats": 11704
  },
  "byType": {
   "dover": 5,
-  "ashby": 599,
-  "workday": 542,
-  "gh": 773,
+  "ashby": 600,
+  "workday": 543,
+  "gh": 774,
   "lever": 233,
   "gem": 58,
-  "workable": 154,
-  "rippling": 112,
-  "bamboohr": 134,
+  "workable": 156,
+  "rippling": 113,
+  "bamboohr": 136,
   "smartrecruiters": 54,
   "eightfold": 39,
   "recruitee": 23,
@@ -6591,6 +6591,15 @@
   },
   {
    "type": "gh",
+   "token": "thefarmersdog",
+   "url": "boards-api.greenhouse.io/v1/boards/thefarmersdog",
+   "label": "The Farmer\\u0027s Dog",
+   "website": "thefarmersdog.com",
+   "page": "https://www.thefarmersdog.com/p/jobs",
+   "src": "nyc"
+  },
+  {
+   "type": "gh",
    "token": "thunder",
    "url": "job-boards.greenhouse.io/thunder",
    "label": "Thunder (thundersf.com)",
@@ -6868,6 +6877,25 @@
    "src": "nyc"
   },
   {
+   "type": "workday",
+   "token": "spgi.wd5.myworkdayjobs.com",
+   "url": "spgi.wd5.myworkdayjobs.com/en-us/SPGI_Careers",
+   "site": "SPGI_Careers",
+   "label": "451 Research",
+   "website": "451research.com",
+   "page": "https://www.451research.com/",
+   "src": "nyc"
+  },
+  {
+   "type": "bamboohr",
+   "token": "350",
+   "url": "350.bamboohr.com/jobs",
+   "label": "350.org",
+   "website": "350.org",
+   "page": "https://350.org/about/work-with-us/",
+   "src": "nyc"
+  },
+  {
    "type": "successfactors",
    "token": "C0016306184P",
    "url": "career5.successfactors.eu/career?company=C0016306184P",
@@ -6892,6 +6920,15 @@
    "label": "Acai Travel",
    "website": "acaitravel.com",
    "page": "https://www.acaitravel.com/about/careers",
+   "src": "nyc"
+  },
+  {
+   "type": "bamboohr",
+   "token": "abfacilityservice",
+   "url": "abfacilityservice.bamboohr.com/jobs",
+   "label": "AB Facility Services",
+   "website": "abfacilityservice.com",
+   "page": "https://www.abfacilityservice.com/careers/",
    "src": "nyc"
   },
   {
@@ -6941,6 +6978,24 @@
    "src": "nyc"
   },
   {
+   "type": "ashby",
+   "token": "Adaptive",
+   "url": "jobs.ashbyhq.com/Adaptive",
+   "label": "Adaptive (adaptive.build)",
+   "website": "adaptive.build",
+   "page": "https://www.adaptive.build/careers",
+   "src": "nyc"
+  },
+  {
+   "type": "rippling",
+   "token": "cdn-cgi",
+   "url": "ats.rippling.com/cdn-cgi",
+   "label": "Adelaide",
+   "website": "adelaidemetrics.com",
+   "page": "https://www.adelaidemetrics.com/careers",
+   "src": "nyc"
+  },
+  {
    "type": "bamboohr",
    "token": "accessnow",
    "url": "accessnow.bamboohr.com/jobs",
@@ -6984,6 +7039,24 @@
    "label": "AdGate Media",
    "website": "adgatemedia.com",
    "page": "https://www.prodege.com/careers/",
+   "src": "nyc"
+  },
+  {
+   "type": "workable",
+   "token": "j",
+   "url": "apply.workable.com/j",
+   "label": "AdParlor",
+   "website": "adparlor.com",
+   "page": "https://www.trevant.com/careers",
+   "src": "nyc"
+  },
+  {
+   "type": "workable",
+   "token": "j",
+   "url": "apply.workable.com/j",
+   "label": "AdMed Inc.",
+   "website": "admedinc.com",
+   "page": "https://www.admedinc.com/careers/",
    "src": "nyc"
   },
   {
