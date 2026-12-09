@@ -1,22 +1,22 @@
 {
- "generated": "2026-12-09T14:58:39.403Z",
+ "generated": "2026-12-09T15:04:07.906Z",
  "companies": 22940,
  "status": {
   "down": 5255,
-  "found": 2871,
+  "found": 2880,
   "site": 3148,
-  "no-ats": 11666
+  "no-ats": 11657
  },
  "byType": {
   "dover": 5,
-  "ashby": 602,
-  "workday": 545,
-  "gh": 785,
-  "lever": 240,
+  "ashby": 604,
+  "workday": 546,
+  "gh": 787,
+  "lever": 241,
   "gem": 58,
   "workable": 158,
-  "rippling": 115,
-  "bamboohr": 143,
+  "rippling": 116,
+  "bamboohr": 144,
   "smartrecruiters": 55,
   "eightfold": 39,
   "recruitee": 24,
@@ -9426,6 +9426,15 @@
    "src": "nyc"
   },
   {
+   "type": "ashby",
+   "token": "promethean",
+   "url": "jobs.ashbyhq.com/promethean",
+   "label": "Explain Everything",
+   "website": "explaineverything.com",
+   "page": "https://explaineverything.com/",
+   "src": "nyc"
+  },
+  {
    "type": "workable",
    "token": "fifty-five",
    "url": "apply.workable.com/fifty-five",
@@ -9450,6 +9459,15 @@
    "label": "First Street Foundation",
    "website": "firststreet.org",
    "page": "https://firststreet.org/",
+   "src": "nyc"
+  },
+  {
+   "type": "gh",
+   "token": "fairsteadescllc",
+   "url": "job-boards.greenhouse.io/fairsteadescllc",
+   "label": "Fairstead",
+   "website": "fairstead.com",
+   "page": "https://fairstead.com/careers/",
    "src": "nyc"
   },
   {
@@ -9486,6 +9504,15 @@
    "label": "Flatiron Energy",
    "website": "flatiron.energy",
    "page": "https://www.flatiron.energy/careers",
+   "src": "nyc"
+  },
+  {
+   "type": "bamboohr",
+   "token": "equalitynow",
+   "url": "equalitynow.bamboohr.com/jobs",
+   "label": "Equality Now",
+   "website": "equalitynow.org",
+   "page": "https://equalitynow.org/equality-now-jobs/",
    "src": "nyc"
   },
   {
@@ -9526,6 +9553,15 @@
   },
   {
    "type": "ashby",
+   "token": "Fuel-Cycle",
+   "url": "jobs.ashbyhq.com/Fuel-Cycle",
+   "label": "Fuel Cycle",
+   "website": "fuelcycle.com",
+   "page": "https://fuelcycle.com/",
+   "src": "nyc"
+  },
+  {
+   "type": "ashby",
    "token": "fwd-people",
    "url": "jobs.ashbyhq.com/fwd-people",
    "label": "FWD People",
@@ -9552,12 +9588,31 @@
    "src": "nyc"
   },
   {
+   "type": "rippling",
+   "token": "cdn-cgi",
+   "url": "ats.rippling.com/cdn-cgi",
+   "label": "Fusion Health",
+   "website": "fusionehr.com",
+   "page": "https://fusionehr.com/careers/",
+   "src": "nyc"
+  },
+  {
    "type": "smartrecruiters",
    "token": "PitchBlackCreative",
    "url": "careers.smartrecruiters.com/PitchBlackCreative",
    "label": "FuseFX",
    "website": "fusefx.com",
    "page": "https://folksvfx.com/careers/open-positions/",
+   "src": "nyc"
+  },
+  {
+   "type": "workday",
+   "token": "adobe.wd5.myworkdayjobs.com",
+   "url": "adobe.wd5.myworkdayjobs.com/en-US/external_experienced",
+   "site": "external_experienced",
+   "label": "Frame.io",
+   "website": "frame.io",
+   "page": "https://frame.io/",
    "src": "nyc"
   },
   {
@@ -9585,6 +9640,15 @@
    "label": "General Atlantic",
    "website": "generalatlantic.com",
    "page": "https://www.generalatlantic.com/careers/",
+   "src": "nyc"
+  },
+  {
+   "type": "lever",
+   "token": "wpromote",
+   "url": "jobs.lever.co/wpromote",
+   "label": "Giant Spoon",
+   "website": "giantspoon.com",
+   "page": "https://giantspoon.com/",
    "src": "nyc"
   },
   {
@@ -9676,6 +9740,15 @@
    "label": "Grant Thornton Gibraltar",
    "website": "grantthornton.gi",
    "page": "https://www.grantthornton.gi/careers/",
+   "src": "nyc"
+  },
+  {
+   "type": "gh",
+   "token": "globalwebindex",
+   "url": "boards-api.greenhouse.io/v1/boards/globalwebindex",
+   "label": "GWI",
+   "website": "gwi.com",
+   "page": "https://www.gwi.com/careers",
    "src": "nyc"
   },
   {
