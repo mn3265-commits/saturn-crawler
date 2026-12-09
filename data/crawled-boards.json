@@ -1,22 +1,22 @@
 {
- "generated": "2026-12-09T14:18:23.690Z",
+ "generated": "2026-12-09T14:22:33.571Z",
  "companies": 22940,
  "status": {
   "down": 5255,
-  "found": 2820,
+  "found": 2826,
   "site": 3147,
-  "no-ats": 11718
+  "no-ats": 11712
  },
  "byType": {
   "dover": 5,
   "ashby": 599,
   "workday": 542,
-  "gh": 771,
+  "gh": 773,
   "lever": 233,
   "gem": 58,
-  "workable": 152,
+  "workable": 154,
   "rippling": 112,
-  "bamboohr": 132,
+  "bamboohr": 134,
   "smartrecruiters": 54,
   "eightfold": 39,
   "recruitee": 23,
@@ -6221,6 +6221,15 @@
   },
   {
    "type": "gh",
+   "token": "loverboy",
+   "url": "job-boards.greenhouse.io/loverboy",
+   "label": "Loverboy Inc.",
+   "website": "drinkloverboy.com",
+   "page": "https://drinkloverboy.com/",
+   "src": "nyc"
+  },
+  {
+   "type": "gh",
    "token": "missionnorth",
    "url": "boards-api.greenhouse.io/v1/boards/missionnorth",
    "label": "Mission North",
@@ -6289,6 +6298,15 @@
    "label": "Monte Carlo",
    "website": "montecarlo.ai",
    "page": "https://montecarlo.ai/careers-at-monte-carlo",
+   "src": "nyc"
+  },
+  {
+   "type": "workable",
+   "token": "j",
+   "url": "apply.workable.com/j",
+   "label": "mParticle by Rokt",
+   "website": "mparticle.com",
+   "page": "https://www.rokt.com/company/careers",
    "src": "nyc"
   },
   {
@@ -6391,6 +6409,24 @@
    "src": "nyc"
   },
   {
+   "type": "bamboohr",
+   "token": "ninthwave",
+   "url": "ninthwave.bamboohr.com/jobs",
+   "label": "Ninth Wave",
+   "website": "ninth-wave.com",
+   "page": "https://ninth-wave.com/careers/",
+   "src": "nyc"
+  },
+  {
+   "type": "gh",
+   "token": "piermontbank",
+   "url": "job-boards.greenhouse.io/piermontbank",
+   "label": "Piermont Bank",
+   "website": "piermontbank.com",
+   "page": "https://www.piermontbank.com/join-the-team/",
+   "src": "nyc"
+  },
+  {
    "type": "lever",
    "token": "regal.ai",
    "url": "jobs.lever.co/regal.ai",
@@ -6437,6 +6473,15 @@
    "src": "nyc"
   },
   {
+   "type": "workable",
+   "token": "j",
+   "url": "apply.workable.com/j",
+   "label": "Rokt",
+   "website": "rokt.com",
+   "page": "https://www.rokt.com/company/careers",
+   "src": "nyc"
+  },
+  {
    "type": "ashby",
    "token": "semgrep",
    "url": "jobs.ashbyhq.com/semgrep",
@@ -6479,6 +6524,15 @@
    "label": "SESTEK",
    "website": "sestek.com",
    "page": "https://www.sestek.com/careers/sales-account-manager",
+   "src": "nyc"
+  },
+  {
+   "type": "bamboohr",
+   "token": "realeyes",
+   "url": "realeyes.bamboohr.com/careers",
+   "label": "Realeyes - Vision AI",
+   "website": "realeyesit.com",
+   "page": "https://realeyes.ai/company/",
    "src": "nyc"
   },
   {
