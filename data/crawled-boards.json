@@ -1,22 +1,22 @@
 {
- "generated": "2026-12-09T15:26:48.053Z",
+ "generated": "2026-12-09T15:33:00.744Z",
  "companies": 22940,
  "status": {
   "down": 5255,
-  "found": 2901,
+  "found": 2908,
   "site": 3149,
-  "no-ats": 11635
+  "no-ats": 11628
  },
  "byType": {
   "dover": 5,
-  "ashby": 608,
+  "ashby": 610,
   "workday": 546,
-  "gh": 791,
-  "lever": 245,
+  "gh": 792,
+  "lever": 247,
   "gem": 59,
-  "workable": 162,
+  "workable": 163,
   "rippling": 120,
-  "bamboohr": 144,
+  "bamboohr": 145,
   "smartrecruiters": 56,
   "eightfold": 39,
   "recruitee": 24,
@@ -10935,6 +10935,15 @@
   },
   {
    "type": "gh",
+   "token": "modaoperandi",
+   "url": "boards-api.greenhouse.io/v1/boards/modaoperandi",
+   "label": "Moda Operandi",
+   "website": "modaoperandi.com",
+   "page": "https://www.modaoperandi.com/about",
+   "src": "nyc"
+  },
+  {
+   "type": "gh",
    "token": "morty",
    "url": "boards.greenhouse.io/embed/job_board/js?for=morty",
    "label": "Morty",
@@ -10949,6 +10958,15 @@
    "label": "Monte Nido",
    "website": "montenido.com",
    "page": "https://careers.montenidoaffiliates.com/careershome",
+   "src": "nyc"
+  },
+  {
+   "type": "bamboohr",
+   "token": "moduscapital",
+   "url": "moduscapital.bamboohr.com/jobs",
+   "label": "Modus Capital",
+   "website": "modus.vc",
+   "page": "https://modus.vc/careers/",
    "src": "nyc"
   },
   {
@@ -11044,6 +11062,15 @@
    "src": "nyc"
   },
   {
+   "type": "lever",
+   "token": "mylaurelhealth",
+   "url": "jobs.lever.co/mylaurelhealth",
+   "label": "myLaurel",
+   "website": "mylaurelhealth.com",
+   "page": "https://www.mylaurelhealth.com/careers",
+   "src": "nyc"
+  },
+  {
    "type": "ashby",
    "token": "kayak",
    "url": "jobs.ashbyhq.com/kayak",
@@ -11104,6 +11131,15 @@
    "label": "NavVis",
    "website": "navvis.com",
    "page": "https://www.navvis.com/company/careers",
+   "src": "nyc"
+  },
+  {
+   "type": "workable",
+   "token": "j",
+   "url": "apply.workable.com/j",
+   "label": "Navarino",
+   "website": "navarino.co.uk",
+   "page": "https://navarino.co.uk/careers/",
    "src": "nyc"
   },
   {
@@ -11233,6 +11269,15 @@
    "src": "nyc"
   },
   {
+   "type": "ashby",
+   "token": "novellia",
+   "url": "jobs.ashbyhq.com/novellia",
+   "label": "Novellia",
+   "website": "novellia.com",
+   "page": "https://novellia.com/careers",
+   "src": "nyc"
+  },
+  {
    "type": "gh",
    "token": "numerix",
    "url": "boards.greenhouse.io/embed/job_board/js?for=numerix",
@@ -11251,12 +11296,30 @@
    "src": "nyc"
   },
   {
+   "type": "ashby",
+   "token": "novo",
+   "url": "jobs.ashbyhq.com/novo",
+   "label": "Novo",
+   "website": "novo.co",
+   "page": "https://www.novo.co/small-business-resources/job-estimator",
+   "src": "nyc"
+  },
+  {
    "type": "gh",
    "token": "nutrafol",
    "url": "job-boards.greenhouse.io/nutrafol",
    "label": "Nutrafol",
    "website": "nutrafol.com",
    "page": "https://nutrafol.com/",
+   "src": "nyc"
+  },
+  {
+   "type": "lever",
+   "token": "noodle",
+   "url": "jobs.lever.co/noodle",
+   "label": "Noodle",
+   "website": "noodle.com",
+   "page": "https://about.noodle.com/careers-culture/",
    "src": "nyc"
   },
   {
