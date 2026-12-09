@@ -1,22 +1,22 @@
 {
- "generated": "2026-12-09T14:48:27.587Z",
+ "generated": "2026-12-09T14:53:31.422Z",
  "companies": 22940,
  "status": {
   "down": 5255,
-  "found": 2861,
+  "found": 2868,
   "site": 3148,
-  "no-ats": 11676
+  "no-ats": 11669
  },
  "byType": {
   "dover": 5,
   "ashby": 602,
-  "workday": 544,
-  "gh": 781,
-  "lever": 238,
+  "workday": 545,
+  "gh": 783,
+  "lever": 240,
   "gem": 58,
-  "workable": 157,
+  "workable": 158,
   "rippling": 115,
-  "bamboohr": 142,
+  "bamboohr": 143,
   "smartrecruiters": 55,
   "eightfold": 39,
   "recruitee": 23,
@@ -8750,6 +8750,42 @@
   },
   {
    "type": "workable",
+   "token": "j",
+   "url": "apply.workable.com/j",
+   "label": "Coursedog",
+   "website": "coursedog.com",
+   "page": "https://www.coursedog.com/company/careers",
+   "src": "nyc"
+  },
+  {
+   "type": "gh",
+   "token": "crowdstreet",
+   "url": "boards-api.greenhouse.io/v1/boards/crowdstreet",
+   "label": "Crowd Street",
+   "website": "crowdstreet.com",
+   "page": "https://crowdstreet.com/about/careers",
+   "src": "nyc"
+  },
+  {
+   "type": "lever",
+   "token": "cprime",
+   "url": "jobs.lever.co/cprime",
+   "label": "Cprime",
+   "website": "cprime.com",
+   "page": "https://www.cprime.com/careers/",
+   "src": "nyc"
+  },
+  {
+   "type": "bamboohr",
+   "token": "coresightresearch",
+   "url": "coresightresearch.bamboohr.com/jobs",
+   "label": "Coresight Research",
+   "website": "coresight.com",
+   "page": "https://coresight.com/about-us/",
+   "src": "nyc"
+  },
+  {
+   "type": "workable",
    "token": "cubx",
    "url": "apply.workable.com/cubx",
    "label": "CubX",
@@ -8764,6 +8800,16 @@
    "label": "Cutover",
    "website": "cutover.com",
    "page": "https://cutover.com/careers",
+   "src": "nyc"
+  },
+  {
+   "type": "workday",
+   "token": "visa.wd5.myworkdayjobs.com",
+   "url": "visa.wd5.myworkdayjobs.com/Visa",
+   "site": "Visa",
+   "label": "Currencycloud",
+   "website": "currencycloud.com",
+   "page": "https://www.currencycloud.com/jobs",
    "src": "nyc"
   },
   {
@@ -8851,6 +8897,15 @@
    "src": "nyc"
   },
   {
+   "type": "lever",
+   "token": "getdeardoc",
+   "url": "jobs.lever.co/getdeardoc",
+   "label": "DearDoc",
+   "website": "getdeardoc.com",
+   "page": "https://getdeardoc.com/jobs",
+   "src": "nyc"
+  },
+  {
    "type": "gh",
    "token": "density",
    "url": "boards.greenhouse.io/embed/job_board/js?for=density",
@@ -8921,6 +8976,15 @@
    "label": "DEVRIES GLOBAL",
    "website": "devriesglobal.com",
    "page": "https://devriesglobal.com/",
+   "src": "nyc"
+  },
+  {
+   "type": "gh",
+   "token": "derris",
+   "url": "boards.greenhouse.io/derris",
+   "label": "Derris",
+   "website": "derris.com",
+   "page": "https://www.derris.com/careers",
    "src": "nyc"
   },
   {
