@@ -1,22 +1,22 @@
 {
- "generated": "2026-12-09T14:37:35.121Z",
+ "generated": "2026-12-09T14:42:28.738Z",
  "companies": 22940,
  "status": {
   "down": 5255,
-  "found": 2848,
+  "found": 2856,
   "site": 3147,
-  "no-ats": 11690
+  "no-ats": 11682
  },
  "byType": {
   "dover": 5,
-  "ashby": 600,
+  "ashby": 601,
   "workday": 544,
-  "gh": 778,
-  "lever": 236,
+  "gh": 779,
+  "lever": 237,
   "gem": 58,
   "workable": 156,
-  "rippling": 114,
-  "bamboohr": 138,
+  "rippling": 115,
+  "bamboohr": 142,
   "smartrecruiters": 55,
   "eightfold": 39,
   "recruitee": 23,
@@ -7951,12 +7951,30 @@
    "src": "nyc"
   },
   {
+   "type": "bamboohr",
+   "token": "boltontechnology",
+   "url": "boltontechnology.bamboohr.com/careers",
+   "label": "BOLT ON TECHNOLOGY",
+   "website": "boltontechnology.com",
+   "page": "https://boltontechnology.com/error.aspx?aspxerrorpath=/jobs",
+   "src": "nyc"
+  },
+  {
    "type": "ashby",
    "token": "bonfireanalytics",
    "url": "jobs.ashbyhq.com/bonfireanalytics",
    "label": "Bonfire Analytics",
    "website": "bonfireanalytics.com",
    "page": "https://www.bonfireanalytics.com/",
+   "src": "nyc"
+  },
+  {
+   "type": "rippling",
+   "token": "cdn-cgi",
+   "url": "ats.rippling.com/cdn-cgi",
+   "label": "Bombora",
+   "website": "bombora.com",
+   "page": "https://bombora.com/careers/",
    "src": "nyc"
   },
   {
@@ -8041,12 +8059,48 @@
    "src": "nyc"
   },
   {
+   "type": "bamboohr",
+   "token": "bugs",
+   "url": "bugs.bamboohr.com/jobs",
+   "label": "Brooklyn Urban Garden Charter School",
+   "website": "bugsbrooklyn.org",
+   "page": "https://www.bugsbrooklyn.org/careers",
+   "src": "nyc"
+  },
+  {
+   "type": "lever",
+   "token": "todaytixgroup",
+   "url": "jobs.lever.co/todaytixgroup",
+   "label": "Broadway Roulette",
+   "website": "broadwayroulette.com",
+   "page": "https://broadwayroulette.com/jobs",
+   "src": "nyc"
+  },
+  {
+   "type": "ashby",
+   "token": "bubble",
+   "url": "jobs.ashbyhq.com/bubble",
+   "label": "Bubble",
+   "website": "bubble.io",
+   "page": "https://bubble.io/careers",
+   "src": "nyc"
+  },
+  {
    "type": "icims",
    "token": "belardiwong",
    "url": "careers-belardiwong.icims.com",
    "label": "Belardi Wong",
    "website": "belardiwong.com",
    "page": "https://belardiwong.com/careers/",
+   "src": "nyc"
+  },
+  {
+   "type": "gh",
+   "token": "broadsign",
+   "url": "boards-api.greenhouse.io/v1/boards/broadsign",
+   "label": "Broadsign",
+   "website": "broadsign.com",
+   "page": "https://broadsign.com/careers/",
    "src": "nyc"
   },
   {
@@ -8074,6 +8128,15 @@
    "label": "Buoy Software",
    "website": "buoysoftware.com",
    "page": "https://www.buoysoftware.com/",
+   "src": "nyc"
+  },
+  {
+   "type": "bamboohr",
+   "token": "buoyhealth",
+   "url": "buoyhealth.bamboohr.com/jobs",
+   "label": "Buoy Health",
+   "website": "buoyhealth.com",
+   "page": "https://www.buoyhealth.com/careers",
    "src": "nyc"
   },
   {
@@ -8174,6 +8237,15 @@
    "label": "Brookdale Community College",
    "website": "brookdalecc.edu",
    "page": "https://www.brookdalecc.edu/",
+   "src": "nyc"
+  },
+  {
+   "type": "bamboohr",
+   "token": "bringoz",
+   "url": "bringoz.bamboohr.com/careers",
+   "label": "Bringoz",
+   "website": "bringoz.com",
+   "page": "https://www.bringoz.com/careers/",
    "src": "nyc"
   },
   {
