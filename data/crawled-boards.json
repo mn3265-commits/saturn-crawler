@@ -1,21 +1,21 @@
 {
- "generated": "2026-12-09T15:04:07.906Z",
+ "generated": "2026-12-09T15:10:06.741Z",
  "companies": 22940,
  "status": {
   "down": 5255,
-  "found": 2880,
+  "found": 2885,
   "site": 3148,
-  "no-ats": 11657
+  "no-ats": 11652
  },
  "byType": {
   "dover": 5,
-  "ashby": 604,
+  "ashby": 605,
   "workday": 546,
   "gh": 787,
-  "lever": 241,
+  "lever": 243,
   "gem": 58,
-  "workable": 158,
-  "rippling": 116,
+  "workable": 160,
+  "rippling": 117,
   "bamboohr": 144,
   "smartrecruiters": 55,
   "eightfold": 39,
@@ -9780,6 +9780,15 @@
    "src": "nyc"
   },
   {
+   "type": "ashby",
+   "token": "HaydenAI",
+   "url": "jobs.ashbyhq.com/HaydenAI",
+   "label": "Hayden AI",
+   "website": "hayden.ai",
+   "page": "https://www.hayden.ai/careers",
+   "src": "nyc"
+  },
+  {
    "type": "icims",
    "token": "greenstreet",
    "url": "careers-greenstreet.icims.com",
@@ -9854,6 +9863,24 @@
    "src": "nyc"
   },
   {
+   "type": "workable",
+   "token": "hold-brothers",
+   "url": "apply.workable.com/hold-brothers",
+   "label": "Hold Brothers",
+   "website": "hold.com",
+   "page": "https://hold.com/",
+   "src": "nyc"
+  },
+  {
+   "type": "workable",
+   "token": "cdn-cgi",
+   "url": "apply.workable.com/cdn-cgi",
+   "label": "Hold Brothers",
+   "website": "hold.com",
+   "page": "https://hold.com/",
+   "src": "nyc"
+  },
+  {
    "type": "ashby",
    "token": "Homebound",
    "url": "jobs.ashbyhq.com/Homebound",
@@ -9905,6 +9932,24 @@
    "label": "Horizen Labs",
    "website": "horizenlabs.io",
    "page": "https://horizenlabs.io/careers",
+   "src": "nyc"
+  },
+  {
+   "type": "rippling",
+   "token": "begin-careers",
+   "url": "ats.rippling.com/begin-careers",
+   "label": "HOMER",
+   "website": "learnwithhomer.com",
+   "page": "https://learnwithhomer.com/jobs",
+   "src": "nyc"
+  },
+  {
+   "type": "lever",
+   "token": "Huckleberrylabs",
+   "url": "jobs.lever.co/Huckleberrylabs",
+   "label": "Huckleberry",
+   "website": "huckleberrycare.com",
+   "page": "https://huckleberrycare.com/careers",
    "src": "nyc"
   },
   {
@@ -9978,6 +10023,15 @@
    "label": "Hyperquake",
    "website": "hyperquake.com",
    "page": "https://hyperquake.com/careers",
+   "src": "nyc"
+  },
+  {
+   "type": "lever",
+   "token": "hypebeast",
+   "url": "jobs.lever.co/hypebeast",
+   "label": "HYPEBEAST",
+   "website": "hypebeast.com",
+   "page": "https://hypebeast.com/jobs",
    "src": "nyc"
   },
   {
