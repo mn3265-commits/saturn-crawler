@@ -1,26 +1,26 @@
 {
- "generated": "2026-12-09T14:27:19.622Z",
+ "generated": "2026-12-09T14:32:28.469Z",
  "companies": 22940,
  "status": {
   "down": 5255,
-  "found": 2834,
+  "found": 2838,
   "site": 3147,
-  "no-ats": 11704
+  "no-ats": 11700
  },
  "byType": {
   "dover": 5,
   "ashby": 600,
-  "workday": 543,
+  "workday": 544,
   "gh": 774,
-  "lever": 233,
+  "lever": 234,
   "gem": 58,
   "workable": 156,
   "rippling": 113,
   "bamboohr": 136,
-  "smartrecruiters": 54,
+  "smartrecruiters": 55,
   "eightfold": 39,
   "recruitee": 23,
-  "icims": 157,
+  "icims": 158,
   "successfactors": 14,
   "oracle": 88
  },
@@ -7151,6 +7151,25 @@
    "src": "nyc"
   },
   {
+   "type": "workday",
+   "token": "acrisure.wd1.myworkdayjobs.com",
+   "url": "acrisure.wd1.myworkdayjobs.com/Acrisure",
+   "site": "Acrisure",
+   "label": "Acrisure Innovation",
+   "website": "acrisure.com",
+   "page": "https://careers.acrisure.com/us/en",
+   "src": "nyc"
+  },
+  {
+   "type": "smartrecruiters",
+   "token": "AgNovosHealthcare",
+   "url": "careers.smartrecruiters.com/AgNovosHealthcare",
+   "label": "AgNovos",
+   "website": "agnovos.com",
+   "page": "https://www.agnovos.com/",
+   "src": "nyc"
+  },
+  {
    "type": "ashby",
    "token": "airops",
    "url": "jobs.ashbyhq.com/airops",
@@ -7251,12 +7270,30 @@
    "src": "nyc"
   },
   {
+   "type": "lever",
+   "token": "run-alloy",
+   "url": "jobs.lever.co/run-alloy",
+   "label": "Alloy Automation",
+   "website": "runalloy.com",
+   "page": "https://runalloy.com/jobs/",
+   "src": "nyc"
+  },
+  {
    "type": "ashby",
    "token": "Almabase",
    "url": "jobs.ashbyhq.com/Almabase",
    "label": "Almabase",
    "website": "almabase.com",
    "page": "https://www.almabase.com/careers",
+   "src": "nyc"
+  },
+  {
+   "type": "icims",
+   "token": "alliedbeverage",
+   "url": "careers-alliedbeverage.icims.com",
+   "label": "Allied Beverage Group",
+   "website": "alliedbeverage.com",
+   "page": "https://alliedbeveragecareers.multiscreensite.com/",
    "src": "nyc"
   },
   {
