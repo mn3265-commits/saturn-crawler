@@ -1,21 +1,21 @@
 {
- "generated": "2026-12-09T15:21:07.614Z",
+ "generated": "2026-12-09T15:26:48.053Z",
  "companies": 22940,
  "status": {
   "down": 5255,
-  "found": 2898,
+  "found": 2901,
   "site": 3149,
-  "no-ats": 11638
+  "no-ats": 11635
  },
  "byType": {
   "dover": 5,
   "ashby": 608,
   "workday": 546,
-  "gh": 790,
-  "lever": 244,
+  "gh": 791,
+  "lever": 245,
   "gem": 59,
   "workable": 162,
-  "rippling": 119,
+  "rippling": 120,
   "bamboohr": 144,
   "smartrecruiters": 56,
   "eightfold": 39,
@@ -10689,6 +10689,15 @@
    "src": "nyc"
   },
   {
+   "type": "rippling",
+   "token": "manhead-careers",
+   "url": "ats.rippling.com/manhead-careers",
+   "label": "Manhead",
+   "website": "manheadmerch.com",
+   "page": "https://www.manheadmerch.com/careers/",
+   "src": "nyc"
+  },
+  {
    "type": "icims",
    "token": "lumanity",
    "url": "careers-lumanity.icims.com",
@@ -10808,6 +10817,15 @@
   },
   {
    "type": "lever",
+   "token": "liveauctioneers",
+   "url": "jobs.lever.co/liveauctioneers",
+   "label": "LiveAuctioneers",
+   "website": "liveauctioneers.com",
+   "page": "https://www.auctiontechnologygroup.com/careers/",
+   "src": "nyc"
+  },
+  {
+   "type": "lever",
    "token": "milltownpartners",
    "url": "jobs.lever.co/milltownpartners",
    "label": "Milltown Partners",
@@ -10877,6 +10895,15 @@
    "label": "Monoceros",
    "website": "monoceros.com",
    "page": "https://www.monoceros.com/",
+   "src": "nyc"
+  },
+  {
+   "type": "gh",
+   "token": "modernmeadow",
+   "url": "boards-api.greenhouse.io/v1/boards/modernmeadow",
+   "label": "Modern Meadow",
+   "website": "modernmeadow.com",
+   "page": "https://modernmeadow.com/",
    "src": "nyc"
   },
   {
