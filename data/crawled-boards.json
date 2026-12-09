@@ -1,20 +1,20 @@
 {
- "generated": "2026-12-09T14:42:28.738Z",
+ "generated": "2026-12-09T14:48:27.587Z",
  "companies": 22940,
  "status": {
   "down": 5255,
-  "found": 2856,
-  "site": 3147,
-  "no-ats": 11682
+  "found": 2861,
+  "site": 3148,
+  "no-ats": 11676
  },
  "byType": {
   "dover": 5,
-  "ashby": 601,
+  "ashby": 602,
   "workday": 544,
-  "gh": 779,
-  "lever": 237,
+  "gh": 781,
+  "lever": 238,
   "gem": 58,
-  "workable": 156,
+  "workable": 157,
   "rippling": 115,
   "bamboohr": 142,
   "smartrecruiters": 55,
@@ -8378,6 +8378,15 @@
    "src": "nyc"
   },
   {
+   "type": "lever",
+   "token": "charitywater",
+   "url": "jobs.lever.co/charitywater",
+   "label": "charity: water",
+   "website": "charitywater.org",
+   "page": "https://www.charitywater.org/jobs",
+   "src": "nyc"
+  },
+  {
    "type": "workday",
    "token": "chathamfinancial.wd501.myworkdayjobs.com",
    "url": "chathamfinancial.wd501.myworkdayjobs.com/ChathamFinancial",
@@ -8461,6 +8470,15 @@
    "src": "nyc"
   },
   {
+   "type": "workable",
+   "token": "j",
+   "url": "apply.workable.com/j",
+   "label": "Circit",
+   "website": "circit.io",
+   "page": "https://circit.io/",
+   "src": "nyc"
+  },
+  {
    "type": "lever",
    "token": "circadiahealth",
    "url": "jobs.lever.co/circadiahealth",
@@ -8516,6 +8534,15 @@
   },
   {
    "type": "gh",
+   "token": "costar",
+   "url": "boards-api.greenhouse.io/v1/boards/costar",
+   "label": "Co-Star",
+   "website": "costarastrology.com",
+   "page": "https://www.costarastrology.com/jobs",
+   "src": "nyc"
+  },
+  {
+   "type": "gh",
    "token": "cognism",
    "url": "boards.eu.greenhouse.io/embed/job_board/js?for=cognism",
    "label": "Cognism",
@@ -8551,6 +8578,15 @@
    "src": "nyc"
   },
   {
+   "type": "gh",
+   "token": "terarecon",
+   "url": "boards-api.greenhouse.io/v1/boards/terarecon",
+   "label": "ConcertAI",
+   "website": "concertai.com",
+   "page": "https://www.terarecon.com/careers",
+   "src": "nyc"
+  },
+  {
    "type": "rippling",
    "token": "conductor",
    "url": "ats.rippling.com/conductor",
@@ -8566,6 +8602,15 @@
    "label": "ComplyAdvantage",
    "website": "complyadvantage.com",
    "page": "https://complyadvantage.com/careers/jobs/",
+   "src": "nyc"
+  },
+  {
+   "type": "ashby",
+   "token": "conduit-health",
+   "url": "jobs.ashbyhq.com/conduit-health",
+   "label": "Conduit Health",
+   "website": "conduithealth.com",
+   "page": "https://www.conduithealth.com/careers",
    "src": "nyc"
   },
   {
@@ -94647,6 +94692,20 @@
    "src": "nyc",
    "page": "https://www.conduktor.io/careers",
    "crawledAt": 1796818522875
+  },
+  {
+   "title": "Autism Support Specialist – Behavior Tech Role",
+   "url": "https://apply.clearcompany.com/cbsupports",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Comprehensive Behavior Supports",
+   "website": "cbsupports.org",
+   "src": "nyc",
+   "page": "https://apply.clearcompany.com/cbsupports?noheader=False",
+   "crawledAt": 1796827674027
   },
   {
    "title": "Career Growth",
