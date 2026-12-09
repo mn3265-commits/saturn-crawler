@@ -1,23 +1,23 @@
 {
- "generated": "2026-12-09T15:10:06.741Z",
+ "generated": "2026-12-09T15:15:34.391Z",
  "companies": 22940,
  "status": {
   "down": 5255,
-  "found": 2885,
+  "found": 2892,
   "site": 3148,
-  "no-ats": 11652
+  "no-ats": 11645
  },
  "byType": {
   "dover": 5,
-  "ashby": 605,
+  "ashby": 606,
   "workday": 546,
   "gh": 787,
-  "lever": 243,
-  "gem": 58,
-  "workable": 160,
-  "rippling": 117,
+  "lever": 244,
+  "gem": 59,
+  "workable": 161,
+  "rippling": 119,
   "bamboohr": 144,
-  "smartrecruiters": 55,
+  "smartrecruiters": 56,
   "eightfold": 39,
   "recruitee": 24,
   "icims": 158,
@@ -10117,12 +10117,39 @@
    "src": "nyc"
   },
   {
+   "type": "workable",
+   "token": "j",
+   "url": "apply.workable.com/j",
+   "label": "Innocence Project",
+   "website": "innocenceproject.org",
+   "page": "https://innocenceproject.org/careers/",
+   "src": "nyc"
+  },
+  {
+   "type": "lever",
+   "token": "infobase",
+   "url": "jobs.lever.co/infobase",
+   "label": "Infobase",
+   "website": "infobase.com",
+   "page": "https://infobase.com/about/careers/",
+   "src": "nyc"
+  },
+  {
    "type": "lever",
    "token": "instrument",
    "url": "jobs.lever.co/instrument",
    "label": "Instrument",
    "website": "instrument.com",
    "page": "https://www.instrument.com/",
+   "src": "nyc"
+  },
+  {
+   "type": "smartrecruiters",
+   "token": "enthuse-marketing",
+   "url": "jobs.smartrecruiters.com/enthuse-marketing",
+   "label": "Inspira Marketing",
+   "website": "inspiramarketing.com",
+   "page": "https://inspiramarketing.com/careers/",
    "src": "nyc"
   },
   {
@@ -10141,6 +10168,15 @@
    "label": "InterWorks",
    "website": "interworks.com",
    "page": "https://interworks.com/careers",
+   "src": "nyc"
+  },
+  {
+   "type": "gem",
+   "token": "soundhound",
+   "url": "jobs.gem.com/soundhound",
+   "label": "Interactions",
+   "website": "interactions.com",
+   "page": "https://www.soundhound.com/careers",
    "src": "nyc"
   },
   {
@@ -10191,6 +10227,24 @@
    "src": "nyc"
   },
   {
+   "type": "rippling",
+   "token": "cdn-cgi",
+   "url": "ats.rippling.com/cdn-cgi",
+   "label": "Integrate",
+   "website": "integrate.com",
+   "page": "https://www.integrate.com/company/careers/",
+   "src": "nyc"
+  },
+  {
+   "type": "rippling",
+   "token": "cdn-cgi",
+   "url": "ats.rippling.com/cdn-cgi",
+   "label": "Inspiration Mobility",
+   "website": "inspirationmobility.com",
+   "page": "https://inspirationmobility.com/about/careers",
+   "src": "nyc"
+  },
+  {
    "type": "bamboohr",
    "token": "itrellis",
    "url": "itrellis.bamboohr.com/jobs",
@@ -10206,6 +10260,15 @@
    "label": "Jones Knowles Ritchie",
    "website": "jkrglobal.com",
    "page": "https://www.jkrglobal.com/",
+   "src": "nyc"
+  },
+  {
+   "type": "ashby",
+   "token": "joor",
+   "url": "jobs.ashbyhq.com/joor",
+   "label": "JOOR",
+   "website": "jooraccess.com",
+   "page": "https://auth.jooraccess.com/auth/realms/joor/protocol/openid-connect/auth?client_id=web-sessions&response_type=code&scope=openid&redirect_uri=https://web-sessions-main.kube.jooraccess.com/login",
    "src": "nyc"
   },
   {
