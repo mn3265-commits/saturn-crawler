@@ -1,22 +1,22 @@
 {
- "generated": "2026-12-09T14:12:13.673Z",
+ "generated": "2026-12-09T14:18:23.690Z",
  "companies": 22940,
  "status": {
   "down": 5255,
-  "found": 2812,
-  "site": 3146,
-  "no-ats": 11727
+  "found": 2820,
+  "site": 3147,
+  "no-ats": 11718
  },
  "byType": {
   "dover": 5,
-  "ashby": 598,
+  "ashby": 599,
   "workday": 542,
-  "gh": 769,
+  "gh": 771,
   "lever": 233,
-  "gem": 57,
-  "workable": 151,
-  "rippling": 110,
-  "bamboohr": 131,
+  "gem": 58,
+  "workable": 152,
+  "rippling": 112,
+  "bamboohr": 132,
   "smartrecruiters": 54,
   "eightfold": 39,
   "recruitee": 23,
@@ -5308,6 +5308,15 @@
   },
   {
    "type": "gh",
+   "token": "affirm",
+   "url": "boards-api.greenhouse.io/v1/boards/affirm",
+   "label": "Affirm",
+   "website": "affirm.com",
+   "page": "https://www.affirm.com/careers",
+   "src": "nyc"
+  },
+  {
+   "type": "gh",
    "token": "fartherfinance",
    "url": "job-boards.greenhouse.io/fartherfinance",
    "label": "Farther",
@@ -5340,6 +5349,15 @@
    "label": "Petal",
    "website": "petalcard.com",
    "page": "https://tilt.com/careers",
+   "src": "nyc"
+  },
+  {
+   "type": "gh",
+   "token": "robinhood",
+   "url": "boards.greenhouse.io/robinhood",
+   "label": "Robin Hood",
+   "website": "robinhood.com",
+   "page": "https://careers.robinhood.com/",
    "src": "nyc"
   },
   {
@@ -5523,12 +5541,30 @@
    "src": "nyc"
   },
   {
+   "type": "gem",
+   "token": "air-labs-inc-",
+   "url": "jobs.gem.com/air-labs-inc-",
+   "label": "Air",
+   "website": "air.inc",
+   "page": "https://air.inc/careers",
+   "src": "nyc"
+  },
+  {
    "type": "ashby",
    "token": "akasa",
    "url": "jobs.ashbyhq.com/akasa",
    "label": "AKASA",
    "website": "akasa.com",
    "page": "https://akasa.com/careers/",
+   "src": "nyc"
+  },
+  {
+   "type": "rippling",
+   "token": "cdn-cgi",
+   "url": "ats.rippling.com/cdn-cgi",
+   "label": "Advisor360\\u00B0",
+   "website": "advisor360.com",
+   "page": "https://www.advisor360.com/careers",
    "src": "nyc"
   },
   {
@@ -5750,6 +5786,15 @@
    "src": "nyc"
   },
   {
+   "type": "rippling",
+   "token": "cdn-cgi",
+   "url": "ats.rippling.com/cdn-cgi",
+   "label": "Chartis.io",
+   "website": "chartis.io",
+   "page": "https://chartis.io/careers",
+   "src": "nyc"
+  },
+  {
    "type": "lever",
    "token": "clarifyhealth",
    "url": "jobs.lever.co/clarifyhealth",
@@ -5783,6 +5828,15 @@
    "label": "CUBE (cube.global)",
    "website": "cube.global",
    "page": "https://www.cube.global/company/careers",
+   "src": "nyc"
+  },
+  {
+   "type": "workable",
+   "token": "j",
+   "url": "apply.workable.com/j",
+   "label": "CurbWaste",
+   "website": "curbwaste.com",
+   "page": "https://www.curbwaste.com/careers",
    "src": "nyc"
   },
   {
@@ -5874,6 +5928,15 @@
    "label": "Engine",
    "website": "engine.com",
    "page": "https://engine.com/jobs",
+   "src": "nyc"
+  },
+  {
+   "type": "bamboohr",
+   "token": "emptor",
+   "url": "emptor.bamboohr.com/jobs",
+   "label": "Emptor",
+   "website": "emptor.io",
+   "page": "https://www.emptor.io/careers",
    "src": "nyc"
   },
   {
@@ -6000,6 +6063,15 @@
    "label": "Hanover Park",
    "website": "hanoverpark.com",
    "page": "https://www.hanoverpark.com/careers",
+   "src": "nyc"
+  },
+  {
+   "type": "ashby",
+   "token": "hedra",
+   "url": "jobs.ashbyhq.com/hedra",
+   "label": "Hedra",
+   "website": "hedra.com",
+   "page": "https://www.hedra.com/careers",
    "src": "nyc"
   },
   {
@@ -79568,6 +79640,34 @@
    "src": "nyc",
    "page": "https://www.assistamerica.com/careers/",
    "crawledAt": 1796817808747
+  },
+  {
+   "title": "Warehouse Manager",
+   "url": "https://secure8.entertimeonline.com/ta/CADOGANTATE.careers?CareersSearch&lang=en-US#warehouse-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Cadogan Tate New York Limited",
+   "website": "cadogantate.com",
+   "src": "nyc",
+   "page": "https://secure8.entertimeonline.com/ta/CADOGANTATE.careers?CareersSearch&lang=en-US",
+   "crawledAt": 1796825725167
+  },
+  {
+   "title": "International Shipping Coordinator",
+   "url": "https://secure8.entertimeonline.com/ta/CADOGANTATE.careers?CareersSearch&lang=en-US#international-shipping-coordinator",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Cadogan Tate New York Limited",
+   "website": "cadogantate.com",
+   "src": "nyc",
+   "page": "https://secure8.entertimeonline.com/ta/CADOGANTATE.careers?CareersSearch&lang=en-US",
+   "crawledAt": 1796825725167
   },
   {
    "title": "IT Support Engineer",
