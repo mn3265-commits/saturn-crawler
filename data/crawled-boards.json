@@ -1,22 +1,22 @@
 {
- "generated": "2026-12-09T14:32:28.469Z",
+ "generated": "2026-12-09T14:37:35.121Z",
  "companies": 22940,
  "status": {
   "down": 5255,
-  "found": 2838,
+  "found": 2848,
   "site": 3147,
-  "no-ats": 11700
+  "no-ats": 11690
  },
  "byType": {
   "dover": 5,
   "ashby": 600,
   "workday": 544,
-  "gh": 774,
-  "lever": 234,
+  "gh": 778,
+  "lever": 236,
   "gem": 58,
   "workable": 156,
-  "rippling": 113,
-  "bamboohr": 136,
+  "rippling": 114,
+  "bamboohr": 138,
   "smartrecruiters": 55,
   "eightfold": 39,
   "recruitee": 23,
@@ -7517,12 +7517,30 @@
    "src": "nyc"
   },
   {
+   "type": "rippling",
+   "token": "cdn-cgi",
+   "url": "ats.rippling.com/cdn-cgi",
+   "label": "Assembly Software",
+   "website": "assemblysoftware.com",
+   "page": "https://www.assemblysoftware.com/careers",
+   "src": "nyc"
+  },
+  {
    "type": "ashby",
    "token": "assembledhq",
    "url": "jobs.ashbyhq.com/assembledhq",
    "label": "Assembled",
    "website": "assembled.com",
    "page": "https://www.assembled.com/careers-at-assembled",
+   "src": "nyc"
+  },
+  {
+   "type": "gh",
+   "token": "atiadvisory",
+   "url": "boards-api.greenhouse.io/v1/boards/atiadvisory",
+   "label": "ATI Advisory",
+   "website": "atiadvisory.com",
+   "page": "https://atiadvisory.com/404",
    "src": "nyc"
   },
   {
@@ -7553,6 +7571,15 @@
    "src": "nyc"
   },
   {
+   "type": "lever",
+   "token": "articulate",
+   "url": "jobs.lever.co/articulate",
+   "label": "Articulate",
+   "website": "articulate.com",
+   "page": "https://www.articulate.com/about/careers/",
+   "src": "nyc"
+  },
+  {
    "type": "workable",
    "token": "archimed",
    "url": "apply.workable.com/archimed",
@@ -7577,6 +7604,15 @@
    "label": "Ava Labs",
    "website": "avalabs.org",
    "page": "https://www.avalabs.org/careers",
+   "src": "nyc"
+  },
+  {
+   "type": "bamboohr",
+   "token": "atiinc",
+   "url": "atiinc.bamboohr.com/jobs",
+   "label": "ATI Inc.",
+   "website": "atiinc.com",
+   "page": "https://atiinc.com/careers",
    "src": "nyc"
   },
   {
@@ -7625,6 +7661,15 @@
    "src": "nyc"
   },
   {
+   "type": "gh",
+   "token": "beaconbiosignals",
+   "url": "boards-api.greenhouse.io/v1/boards/beaconbiosignals",
+   "label": "Beacon Biosignals",
+   "website": "beacon.bio",
+   "page": "https://beacon.bio/careers",
+   "src": "nyc"
+  },
+  {
    "type": "ashby",
    "token": "baseten",
    "url": "jobs.ashbyhq.com/baseten",
@@ -7649,6 +7694,15 @@
    "label": "Banza",
    "website": "eatbanza.com",
    "page": "https://www.eatbanza.com/pages/careers",
+   "src": "nyc"
+  },
+  {
+   "type": "gh",
+   "token": "behavox",
+   "url": "job-boards.greenhouse.io/behavox",
+   "label": "Behavox",
+   "website": "behavox.com",
+   "page": "https://behavox.com/",
    "src": "nyc"
   },
   {
@@ -7697,6 +7751,15 @@
    "src": "nyc"
   },
   {
+   "type": "bamboohr",
+   "token": "bcmone",
+   "url": "bcmone.bamboohr.com/jobs",
+   "label": "BCM One",
+   "website": "bcmone.com",
+   "page": "https://www.bcmone.com/company/careers/",
+   "src": "nyc"
+  },
+  {
    "type": "workable",
    "token": "bergen-logistics-1",
    "url": "apply.workable.com/bergen-logistics-1",
@@ -7730,6 +7793,15 @@
    "label": "Bidease",
    "website": "bidease.com",
    "page": "https://www.bidease.com/careers/senior-sales-manager-greater-china",
+   "src": "nyc"
+  },
+  {
+   "type": "gh",
+   "token": "bursonglobalcareers",
+   "url": "boards-api.greenhouse.io/v1/boards/bursonglobalcareers",
+   "label": "Benenson Strategy Group",
+   "website": "bsgco.com",
+   "page": "https://www.bursonglobal.com/careers",
    "src": "nyc"
   },
   {
@@ -7830,6 +7902,15 @@
    "label": "Blockgraph",
    "website": "blockgraph.co",
    "page": "https://www.blockgraph.co/about-us/careers-and-culture",
+   "src": "nyc"
+  },
+  {
+   "type": "lever",
+   "token": "blinkux",
+   "url": "jobs.lever.co/blinkux",
+   "label": "Blink UX",
+   "website": "blinkux.com",
+   "page": "https://blinkux.com/careers",
    "src": "nyc"
   },
   {
