@@ -1,21 +1,21 @@
 {
- "generated": "2026-12-10T17:07:25.098Z",
+ "generated": "2026-12-10T17:12:04.848Z",
  "companies": 22940,
  "status": {
   "down": 5671,
-  "found": 2830,
+  "found": 2833,
   "site": 3191,
-  "no-ats": 11248
+  "no-ats": 11245
  },
  "byType": {
   "dover": 5,
-  "ashby": 608,
+  "ashby": 609,
   "workday": 525,
   "gh": 769,
-  "lever": 242,
+  "lever": 243,
   "gem": 58,
   "workable": 157,
-  "rippling": 117,
+  "rippling": 118,
   "bamboohr": 140,
   "smartrecruiters": 52,
   "eightfold": 34,
@@ -12605,6 +12605,15 @@
    "src": "nyc"
   },
   {
+   "type": "ashby",
+   "token": "SlingshotAI",
+   "url": "jobs.ashbyhq.com/SlingshotAI",
+   "label": "Slingshot AI",
+   "website": "slingshot.xyz",
+   "page": "https://slingshotai.com/careers",
+   "src": "nyc"
+  },
+  {
    "type": "gh",
    "token": "smallgirlspr2",
    "url": "boards.greenhouse.io/embed/job_board/js?for=smallgirlspr2",
@@ -12642,12 +12651,30 @@
    "src": "nyc"
   },
   {
+   "type": "lever",
+   "token": "solarlandscape",
+   "url": "jobs.lever.co/solarlandscape",
+   "label": "Solar Landscape",
+   "website": "solarlandscape.com",
+   "page": "https://solarlandscape.com/careers",
+   "src": "nyc"
+  },
+  {
    "type": "gh",
    "token": "sourcescrub",
    "url": "boards.greenhouse.io/sourcescrub",
    "label": "SourceScrub",
    "website": "sourcescrub.com",
    "page": "https://www.sourcescrub.com/about/careers",
+   "src": "nyc"
+  },
+  {
+   "type": "rippling",
+   "token": "en-GB",
+   "url": "ats.rippling.com/en-GB",
+   "label": "SPREEAI",
+   "website": "spreeai.com",
+   "page": "https://spreeai.com/",
    "src": "nyc"
   },
   {
