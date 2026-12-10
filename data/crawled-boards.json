@@ -1,22 +1,22 @@
 {
- "generated": "2026-12-10T16:56:22.594Z",
+ "generated": "2026-12-10T17:02:20.906Z",
  "companies": 22940,
  "status": {
   "down": 5671,
-  "found": 2823,
+  "found": 2828,
   "site": 3189,
-  "no-ats": 11257
+  "no-ats": 11252
  },
  "byType": {
   "dover": 5,
   "ashby": 607,
   "workday": 525,
   "gh": 769,
-  "lever": 240,
+  "lever": 242,
   "gem": 58,
-  "workable": 156,
-  "rippling": 114,
-  "bamboohr": 139,
+  "workable": 157,
+  "rippling": 116,
+  "bamboohr": 140,
   "smartrecruiters": 52,
   "eightfold": 34,
   "recruitee": 22,
@@ -11995,6 +11995,24 @@
    "src": "nyc"
   },
   {
+   "type": "bamboohr",
+   "token": "prescientsecurity",
+   "url": "prescientsecurity.bamboohr.com/jobs",
+   "label": "Prescient Security",
+   "website": "prescientsecurity.com",
+   "page": "https://prescientsecurity.com/company/careers",
+   "src": "nyc"
+  },
+  {
+   "type": "workable",
+   "token": "j",
+   "url": "apply.workable.com/j",
+   "label": "Public Goods",
+   "website": "publicgoods.com",
+   "page": "https://www.publicgoods.com/pages/careers",
+   "src": "nyc"
+  },
+  {
    "type": "lever",
    "token": "everlywell",
    "url": "jobs.lever.co/everlywell",
@@ -12032,6 +12050,15 @@
    "src": "nyc"
   },
   {
+   "type": "lever",
+   "token": "purvis",
+   "url": "jobs.lever.co/purvis",
+   "label": "PURVIS Systems",
+   "website": "purvis.com",
+   "page": "https://www.purvis.com/join-our-team/",
+   "src": "nyc"
+  },
+  {
    "type": "workday",
    "token": "rakuten.wd1.myworkdayjobs.com",
    "url": "rakuten.wd1.myworkdayjobs.com/Rakutenadvertising",
@@ -12039,6 +12066,15 @@
    "label": "Rakuten Advertising",
    "website": "rakutenadvertising.com",
    "page": "https://rakutenadvertising.com/",
+   "src": "nyc"
+  },
+  {
+   "type": "lever",
+   "token": "radformation",
+   "url": "jobs.lever.co/radformation",
+   "label": "Radformation",
+   "website": "radformation.com",
+   "page": "https://www.radformation.com/careers",
    "src": "nyc"
   },
   {
@@ -12131,6 +12167,24 @@
    "label": "Relay Commerce",
    "website": "relaycommerce.io",
    "page": "https://relaycommerce.io/careers",
+   "src": "nyc"
+  },
+  {
+   "type": "rippling",
+   "token": "red-antler",
+   "url": "ats.rippling.com/red-antler",
+   "label": "Red Antler",
+   "website": "redantler.com",
+   "page": "https://www.redantler.com/careers",
+   "src": "nyc"
+  },
+  {
+   "type": "rippling",
+   "token": "fat-earth",
+   "url": "ats.rippling.com/fat-earth",
+   "label": "Red Antler",
+   "website": "redantler.com",
+   "page": "https://www.redantler.com/careers",
    "src": "nyc"
   },
   {
