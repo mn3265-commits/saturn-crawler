@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-10T17:20:47.271Z",
+ "generated": "2026-12-10T17:25:55.282Z",
  "companies": 22940,
  "status": {
   "down": 5671,
-  "found": 2836,
-  "site": 3191,
-  "no-ats": 11242
+  "found": 2840,
+  "site": 3192,
+  "no-ats": 11237
  },
  "byType": {
   "dover": 5,
   "ashby": 609,
   "workday": 525,
-  "gh": 770,
-  "lever": 245,
+  "gh": 772,
+  "lever": 246,
   "gem": 58,
   "workable": 157,
   "rippling": 118,
-  "bamboohr": 140,
+  "bamboohr": 141,
   "smartrecruiters": 52,
   "eightfold": 34,
-  "recruitee": 22,
+  "recruitee": 23,
   "icims": 146,
   "successfactors": 14,
   "oracle": 83
@@ -12887,6 +12887,15 @@
   },
   {
    "type": "lever",
+   "token": "todaytixgroup",
+   "url": "jobs.lever.co/todaytixgroup",
+   "label": "TodayTix Group",
+   "website": "todaytixgroup.com",
+   "page": "https://www.todaytixgroup.com/careers",
+   "src": "nyc"
+  },
+  {
+   "type": "lever",
    "token": "togetherhood",
    "url": "jobs.lever.co/togetherhood",
    "label": "Togetherhood",
@@ -12901,6 +12910,15 @@
    "label": "Thrillist",
    "website": "thrillist.com",
    "page": "https://www.voxmedia.com/jobs/",
+   "src": "nyc"
+  },
+  {
+   "type": "recruitee",
+   "token": "career",
+   "url": "career.recruitee.com",
+   "label": "Trafilea",
+   "website": "trafilea.com",
+   "page": "https://www.trafilea.com/careers",
    "src": "nyc"
   },
   {
@@ -12937,6 +12955,15 @@
    "label": "Travelzoo",
    "website": "travelzoo.com",
    "page": "https://www.travelzoo.com/careers/",
+   "src": "nyc"
+  },
+  {
+   "type": "bamboohr",
+   "token": "travefy",
+   "url": "travefy.bamboohr.com/jobs",
+   "label": "Travefy",
+   "website": "travefy.com",
+   "page": "https://travefy.com/company/careers",
    "src": "nyc"
   },
   {
@@ -13019,6 +13046,24 @@
    "label": "Unily",
    "website": "unily.com",
    "page": "https://www.unily.com/careers",
+   "src": "nyc"
+  },
+  {
+   "type": "gh",
+   "token": "tubitv",
+   "url": "boards-api.greenhouse.io/v1/boards/tubitv",
+   "label": "Tubi",
+   "website": "tubitv.com",
+   "page": "https://corporate.tubitv.com/careers/",
+   "src": "nyc"
+  },
+  {
+   "type": "gh",
+   "token": "tubi-canada",
+   "url": "boards-api.greenhouse.io/v1/boards/tubi-canada",
+   "label": "Tubi",
+   "website": "tubitv.com",
+   "page": "https://corporate.tubitv.com/careers/",
    "src": "nyc"
   },
   {
@@ -117493,6 +117538,20 @@
    "src": "nyc",
    "page": "https://www.themoneystore.com/careers/",
    "crawledAt": 1796914808291
+  },
+  {
+   "title": "Occupational Therapist / Outpatient Clinic Coordinator – Pediatrics",
+   "url": "https://www.theracareinc.com/search-jobs#occupational-therapist-outpatient-clinic-coordinator-pediatrics",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Theracare Inc.",
+   "website": "theracareinc.com",
+   "src": "nyc",
+   "page": "https://www.theracareinc.com/search-jobs",
+   "crawledAt": 1796923340817
   },
   {
    "title": "Educational Consultant",
