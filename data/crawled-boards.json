@@ -1,18 +1,18 @@
 {
- "generated": "2026-12-10T13:16:13.879Z",
+ "generated": "2026-12-10T14:39:33.292Z",
  "companies": 22940,
  "status": {
-  "down": 5668,
-  "found": 2814,
-  "site": 3200,
-  "no-ats": 11258
+  "down": 5671,
+  "found": 2813,
+  "site": 3201,
+  "no-ats": 11255
  },
  "byType": {
   "dover": 5,
   "ashby": 604,
   "workday": 523,
   "gh": 766,
-  "lever": 241,
+  "lever": 240,
   "gem": 58,
   "workable": 156,
   "rippling": 114,
@@ -12860,6 +12860,15 @@
   },
   {
    "type": "gh",
+   "token": "updater",
+   "url": "boards-api.greenhouse.io/v1/boards/updater",
+   "label": "Updater",
+   "website": "updater.com",
+   "page": "https://updater.com/jobs/openings",
+   "src": "nyc"
+  },
+  {
+   "type": "gh",
    "token": "urby",
    "url": "boards.greenhouse.io/urby",
    "label": "Urby",
@@ -13014,15 +13023,6 @@
   },
   {
    "type": "gh",
-   "token": "videoamp",
-   "url": "boards-api.greenhouse.io/v1/boards/videoamp",
-   "label": "VideoAmp",
-   "website": "videoamp.com",
-   "page": "https://videoamp.com/jobs/",
-   "src": "nyc"
-  },
-  {
-   "type": "gh",
    "token": "voxmedia",
    "url": "boards.greenhouse.io/voxmedia",
    "label": "Vox Media",
@@ -13055,15 +13055,6 @@
    "label": "Walker Consultants",
    "website": "walkerconsultants.com",
    "page": "http://walkerconsultants.com/careers/join-us/",
-   "src": "nyc"
-  },
-  {
-   "type": "lever",
-   "token": "waremalcomb",
-   "url": "jobs.lever.co/waremalcomb",
-   "label": "Ware Malcomb",
-   "website": "waremalcomb.com",
-   "page": "https://waremalcomb.com/join-our-team/",
    "src": "nyc"
   },
   {
@@ -117907,6 +117898,518 @@
    "src": "nyc",
    "page": "https://wachsman.com/careers/",
    "crawledAt": 1796819980124
+  },
+  {
+   "title": "Android with Flutter Developer",
+   "url": "https://webitoinfotech.com/career",
+   "datePosted": "2026-12-10",
+   "locations": [
+    "Surat, GJ, IN"
+   ],
+   "employmentType": "FULL_TIME",
+   "startDate": null,
+   "via": "jsonld",
+   "company": "Webito Infotech",
+   "website": "webitoinfotech.com",
+   "src": "nyc",
+   "page": "https://webitoinfotech.com/hiring",
+   "crawledAt": 1796913554842
+  },
+  {
+   "title": "Business Analyst",
+   "url": "https://webitoinfotech.com/career",
+   "datePosted": "2026-12-10",
+   "locations": [
+    "Surat, GJ, IN"
+   ],
+   "employmentType": "FULL_TIME",
+   "startDate": null,
+   "via": "jsonld",
+   "company": "Webito Infotech",
+   "website": "webitoinfotech.com",
+   "src": "nyc",
+   "page": "https://webitoinfotech.com/hiring",
+   "crawledAt": 1796913554842
+  },
+  {
+   "title": "Dot Net MVC Developer",
+   "url": "https://webitoinfotech.com/career",
+   "datePosted": "2026-12-10",
+   "locations": [
+    "Surat, GJ, IN"
+   ],
+   "employmentType": "FULL_TIME",
+   "startDate": null,
+   "via": "jsonld",
+   "company": "Webito Infotech",
+   "website": "webitoinfotech.com",
+   "src": "nyc",
+   "page": "https://webitoinfotech.com/hiring",
+   "crawledAt": 1796913554842
+  },
+  {
+   "title": "Full Stack Developer",
+   "url": "https://webitoinfotech.com/career",
+   "datePosted": "2026-12-10",
+   "locations": [
+    "Surat, GJ, IN"
+   ],
+   "employmentType": "FULL_TIME",
+   "startDate": null,
+   "via": "jsonld",
+   "company": "Webito Infotech",
+   "website": "webitoinfotech.com",
+   "src": "nyc",
+   "page": "https://webitoinfotech.com/hiring",
+   "crawledAt": 1796913554842
+  },
+  {
+   "title": "iOS with Flutter Developer",
+   "url": "https://webitoinfotech.com/career",
+   "datePosted": "2026-12-10",
+   "locations": [
+    "Surat, GJ, IN"
+   ],
+   "employmentType": "FULL_TIME",
+   "startDate": null,
+   "via": "jsonld",
+   "company": "Webito Infotech",
+   "website": "webitoinfotech.com",
+   "src": "nyc",
+   "page": "https://webitoinfotech.com/hiring",
+   "crawledAt": 1796913554842
+  },
+  {
+   "title": "Laravel Developer",
+   "url": "https://webitoinfotech.com/career",
+   "datePosted": "2026-12-10",
+   "locations": [
+    "Surat, GJ, IN"
+   ],
+   "employmentType": "FULL_TIME",
+   "startDate": null,
+   "via": "jsonld",
+   "company": "Webito Infotech",
+   "website": "webitoinfotech.com",
+   "src": "nyc",
+   "page": "https://webitoinfotech.com/hiring",
+   "crawledAt": 1796913554842
+  },
+  {
+   "title": "Magento Developer",
+   "url": "https://webitoinfotech.com/career",
+   "datePosted": "2026-12-10",
+   "locations": [
+    "Surat, GJ, IN"
+   ],
+   "employmentType": "FULL_TIME",
+   "startDate": null,
+   "via": "jsonld",
+   "company": "Webito Infotech",
+   "website": "webitoinfotech.com",
+   "src": "nyc",
+   "page": "https://webitoinfotech.com/hiring",
+   "crawledAt": 1796913554842
+  },
+  {
+   "title": "Mern Stack Developer",
+   "url": "https://webitoinfotech.com/career",
+   "datePosted": "2026-12-10",
+   "locations": [
+    "Surat, GJ, IN"
+   ],
+   "employmentType": "FULL_TIME",
+   "startDate": null,
+   "via": "jsonld",
+   "company": "Webito Infotech",
+   "website": "webitoinfotech.com",
+   "src": "nyc",
+   "page": "https://webitoinfotech.com/hiring",
+   "crawledAt": 1796913554842
+  },
+  {
+   "title": "Android with Flutter Developer",
+   "url": "https://webitoinfotech.com/hiring",
+   "datePosted": "2026-12-10",
+   "locations": [
+    "Surat, GJ, IN"
+   ],
+   "employmentType": "FULL_TIME",
+   "startDate": null,
+   "via": "jsonld",
+   "company": "Webito Infotech",
+   "website": "webitoinfotech.com",
+   "src": "nyc",
+   "page": "https://webitoinfotech.com/hiring",
+   "crawledAt": 1796913554842
+  },
+  {
+   "title": "Business Analyst",
+   "url": "https://webitoinfotech.com/hiring",
+   "datePosted": "2026-12-10",
+   "locations": [
+    "Surat, GJ, IN"
+   ],
+   "employmentType": "FULL_TIME",
+   "startDate": null,
+   "via": "jsonld",
+   "company": "Webito Infotech",
+   "website": "webitoinfotech.com",
+   "src": "nyc",
+   "page": "https://webitoinfotech.com/hiring",
+   "crawledAt": 1796913554842
+  },
+  {
+   "title": "Dot Net MVC Developer",
+   "url": "https://webitoinfotech.com/hiring",
+   "datePosted": "2026-12-10",
+   "locations": [
+    "Surat, GJ, IN"
+   ],
+   "employmentType": "FULL_TIME",
+   "startDate": null,
+   "via": "jsonld",
+   "company": "Webito Infotech",
+   "website": "webitoinfotech.com",
+   "src": "nyc",
+   "page": "https://webitoinfotech.com/hiring",
+   "crawledAt": 1796913554842
+  },
+  {
+   "title": "Full Stack Developer",
+   "url": "https://webitoinfotech.com/hiring",
+   "datePosted": "2026-12-10",
+   "locations": [
+    "Surat, GJ, IN"
+   ],
+   "employmentType": "FULL_TIME",
+   "startDate": null,
+   "via": "jsonld",
+   "company": "Webito Infotech",
+   "website": "webitoinfotech.com",
+   "src": "nyc",
+   "page": "https://webitoinfotech.com/hiring",
+   "crawledAt": 1796913554842
+  },
+  {
+   "title": "iOS with Flutter Developer",
+   "url": "https://webitoinfotech.com/hiring",
+   "datePosted": "2026-12-10",
+   "locations": [
+    "Surat, GJ, IN"
+   ],
+   "employmentType": "FULL_TIME",
+   "startDate": null,
+   "via": "jsonld",
+   "company": "Webito Infotech",
+   "website": "webitoinfotech.com",
+   "src": "nyc",
+   "page": "https://webitoinfotech.com/hiring",
+   "crawledAt": 1796913554842
+  },
+  {
+   "title": "Laravel Developer",
+   "url": "https://webitoinfotech.com/hiring",
+   "datePosted": "2026-12-10",
+   "locations": [
+    "Surat, GJ, IN"
+   ],
+   "employmentType": "FULL_TIME",
+   "startDate": null,
+   "via": "jsonld",
+   "company": "Webito Infotech",
+   "website": "webitoinfotech.com",
+   "src": "nyc",
+   "page": "https://webitoinfotech.com/hiring",
+   "crawledAt": 1796913554842
+  },
+  {
+   "title": "Magento Developer",
+   "url": "https://webitoinfotech.com/hiring",
+   "datePosted": "2026-12-10",
+   "locations": [
+    "Surat, GJ, IN"
+   ],
+   "employmentType": "FULL_TIME",
+   "startDate": null,
+   "via": "jsonld",
+   "company": "Webito Infotech",
+   "website": "webitoinfotech.com",
+   "src": "nyc",
+   "page": "https://webitoinfotech.com/hiring",
+   "crawledAt": 1796913554842
+  },
+  {
+   "title": "Mern Stack Developer",
+   "url": "https://webitoinfotech.com/hiring",
+   "datePosted": "2026-12-10",
+   "locations": [
+    "Surat, GJ, IN"
+   ],
+   "employmentType": "FULL_TIME",
+   "startDate": null,
+   "via": "jsonld",
+   "company": "Webito Infotech",
+   "website": "webitoinfotech.com",
+   "src": "nyc",
+   "page": "https://webitoinfotech.com/hiring",
+   "crawledAt": 1796913554842
+  },
+  {
+   "title": "React Native Developer",
+   "url": "https://webitoinfotech.com/hiring",
+   "datePosted": "2026-12-10",
+   "locations": [
+    "Surat, GJ, IN"
+   ],
+   "employmentType": "FULL_TIME",
+   "startDate": null,
+   "via": "jsonld",
+   "company": "Webito Infotech",
+   "website": "webitoinfotech.com",
+   "src": "nyc",
+   "page": "https://webitoinfotech.com/hiring",
+   "crawledAt": 1796913554842
+  },
+  {
+   "title": "ReactJs Developer",
+   "url": "https://webitoinfotech.com/hiring",
+   "datePosted": "2026-12-10",
+   "locations": [
+    "Surat, GJ, IN"
+   ],
+   "employmentType": "FULL_TIME",
+   "startDate": null,
+   "via": "jsonld",
+   "company": "Webito Infotech",
+   "website": "webitoinfotech.com",
+   "src": "nyc",
+   "page": "https://webitoinfotech.com/hiring",
+   "crawledAt": 1796913554842
+  },
+  {
+   "title": "Sr. Laravel Developer",
+   "url": "https://webitoinfotech.com/hiring",
+   "datePosted": "2026-12-10",
+   "locations": [
+    "Surat, GJ, IN"
+   ],
+   "employmentType": "FULL_TIME",
+   "startDate": null,
+   "via": "jsonld",
+   "company": "Webito Infotech",
+   "website": "webitoinfotech.com",
+   "src": "nyc",
+   "page": "https://webitoinfotech.com/hiring",
+   "crawledAt": 1796913554842
+  },
+  {
+   "title": "Sr. QA Engineer",
+   "url": "https://webitoinfotech.com/hiring",
+   "datePosted": "2026-12-10",
+   "locations": [
+    "Surat, GJ, IN"
+   ],
+   "employmentType": "FULL_TIME",
+   "startDate": null,
+   "via": "jsonld",
+   "company": "Webito Infotech",
+   "website": "webitoinfotech.com",
+   "src": "nyc",
+   "page": "https://webitoinfotech.com/hiring",
+   "crawledAt": 1796913554842
+  },
+  {
+   "title": "Android with Flutter Developer",
+   "url": "https://webitoinfotech.com/hiring?role=1",
+   "datePosted": "2026-12-10",
+   "locations": [
+    "Surat, GJ, IN"
+   ],
+   "employmentType": "FULL_TIME",
+   "startDate": null,
+   "via": "jsonld",
+   "company": "Webito Infotech",
+   "website": "webitoinfotech.com",
+   "src": "nyc",
+   "page": "https://webitoinfotech.com/hiring",
+   "crawledAt": 1796913554842
+  },
+  {
+   "title": "Business Analyst",
+   "url": "https://webitoinfotech.com/hiring?role=1",
+   "datePosted": "2026-12-10",
+   "locations": [
+    "Surat, GJ, IN"
+   ],
+   "employmentType": "FULL_TIME",
+   "startDate": null,
+   "via": "jsonld",
+   "company": "Webito Infotech",
+   "website": "webitoinfotech.com",
+   "src": "nyc",
+   "page": "https://webitoinfotech.com/hiring",
+   "crawledAt": 1796913554842
+  },
+  {
+   "title": "Dot Net MVC Developer",
+   "url": "https://webitoinfotech.com/hiring?role=1",
+   "datePosted": "2026-12-10",
+   "locations": [
+    "Surat, GJ, IN"
+   ],
+   "employmentType": "FULL_TIME",
+   "startDate": null,
+   "via": "jsonld",
+   "company": "Webito Infotech",
+   "website": "webitoinfotech.com",
+   "src": "nyc",
+   "page": "https://webitoinfotech.com/hiring",
+   "crawledAt": 1796913554842
+  },
+  {
+   "title": "Full Stack Developer",
+   "url": "https://webitoinfotech.com/hiring?role=1",
+   "datePosted": "2026-12-10",
+   "locations": [
+    "Surat, GJ, IN"
+   ],
+   "employmentType": "FULL_TIME",
+   "startDate": null,
+   "via": "jsonld",
+   "company": "Webito Infotech",
+   "website": "webitoinfotech.com",
+   "src": "nyc",
+   "page": "https://webitoinfotech.com/hiring",
+   "crawledAt": 1796913554842
+  },
+  {
+   "title": "iOS with Flutter Developer",
+   "url": "https://webitoinfotech.com/hiring?role=1",
+   "datePosted": "2026-12-10",
+   "locations": [
+    "Surat, GJ, IN"
+   ],
+   "employmentType": "FULL_TIME",
+   "startDate": null,
+   "via": "jsonld",
+   "company": "Webito Infotech",
+   "website": "webitoinfotech.com",
+   "src": "nyc",
+   "page": "https://webitoinfotech.com/hiring",
+   "crawledAt": 1796913554842
+  },
+  {
+   "title": "Laravel Developer",
+   "url": "https://webitoinfotech.com/hiring?role=1",
+   "datePosted": "2026-12-10",
+   "locations": [
+    "Surat, GJ, IN"
+   ],
+   "employmentType": "FULL_TIME",
+   "startDate": null,
+   "via": "jsonld",
+   "company": "Webito Infotech",
+   "website": "webitoinfotech.com",
+   "src": "nyc",
+   "page": "https://webitoinfotech.com/hiring",
+   "crawledAt": 1796913554842
+  },
+  {
+   "title": "Magento Developer",
+   "url": "https://webitoinfotech.com/hiring?role=1",
+   "datePosted": "2026-12-10",
+   "locations": [
+    "Surat, GJ, IN"
+   ],
+   "employmentType": "FULL_TIME",
+   "startDate": null,
+   "via": "jsonld",
+   "company": "Webito Infotech",
+   "website": "webitoinfotech.com",
+   "src": "nyc",
+   "page": "https://webitoinfotech.com/hiring",
+   "crawledAt": 1796913554842
+  },
+  {
+   "title": "Mern Stack Developer",
+   "url": "https://webitoinfotech.com/hiring?role=1",
+   "datePosted": "2026-12-10",
+   "locations": [
+    "Surat, GJ, IN"
+   ],
+   "employmentType": "FULL_TIME",
+   "startDate": null,
+   "via": "jsonld",
+   "company": "Webito Infotech",
+   "website": "webitoinfotech.com",
+   "src": "nyc",
+   "page": "https://webitoinfotech.com/hiring",
+   "crawledAt": 1796913554842
+  },
+  {
+   "title": "React Native Developer",
+   "url": "https://webitoinfotech.com/hiring?role=1",
+   "datePosted": "2026-12-10",
+   "locations": [
+    "Surat, GJ, IN"
+   ],
+   "employmentType": "FULL_TIME",
+   "startDate": null,
+   "via": "jsonld",
+   "company": "Webito Infotech",
+   "website": "webitoinfotech.com",
+   "src": "nyc",
+   "page": "https://webitoinfotech.com/hiring",
+   "crawledAt": 1796913554842
+  },
+  {
+   "title": "ReactJs Developer",
+   "url": "https://webitoinfotech.com/hiring?role=1",
+   "datePosted": "2026-12-10",
+   "locations": [
+    "Surat, GJ, IN"
+   ],
+   "employmentType": "FULL_TIME",
+   "startDate": null,
+   "via": "jsonld",
+   "company": "Webito Infotech",
+   "website": "webitoinfotech.com",
+   "src": "nyc",
+   "page": "https://webitoinfotech.com/hiring",
+   "crawledAt": 1796913554842
+  },
+  {
+   "title": "Sr. Laravel Developer",
+   "url": "https://webitoinfotech.com/hiring?role=1",
+   "datePosted": "2026-12-10",
+   "locations": [
+    "Surat, GJ, IN"
+   ],
+   "employmentType": "FULL_TIME",
+   "startDate": null,
+   "via": "jsonld",
+   "company": "Webito Infotech",
+   "website": "webitoinfotech.com",
+   "src": "nyc",
+   "page": "https://webitoinfotech.com/hiring",
+   "crawledAt": 1796913554842
+  },
+  {
+   "title": "Sr. QA Engineer",
+   "url": "https://webitoinfotech.com/hiring?role=1",
+   "datePosted": "2026-12-10",
+   "locations": [
+    "Surat, GJ, IN"
+   ],
+   "employmentType": "FULL_TIME",
+   "startDate": null,
+   "via": "jsonld",
+   "company": "Webito Infotech",
+   "website": "webitoinfotech.com",
+   "src": "nyc",
+   "page": "https://webitoinfotech.com/hiring",
+   "crawledAt": 1796913554842
   },
   {
    "title": "Team Engineer",
