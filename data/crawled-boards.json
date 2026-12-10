@@ -1,22 +1,22 @@
 {
- "generated": "2026-12-10T16:43:13.680Z",
+ "generated": "2026-12-10T16:50:32.047Z",
  "companies": 22940,
  "status": {
   "down": 5671,
-  "found": 2816,
+  "found": 2819,
   "site": 3189,
-  "no-ats": 11264
+  "no-ats": 11261
  },
  "byType": {
   "dover": 5,
   "ashby": 604,
   "workday": 524,
-  "gh": 767,
+  "gh": 769,
   "lever": 240,
   "gem": 58,
   "workable": 156,
   "rippling": 114,
-  "bamboohr": 138,
+  "bamboohr": 139,
   "smartrecruiters": 52,
   "eightfold": 34,
   "recruitee": 22,
@@ -11315,6 +11315,15 @@
   },
   {
    "type": "gh",
+   "token": "octave",
+   "url": "boards.greenhouse.io/octave",
+   "label": "Octave",
+   "website": "findoctave.com",
+   "page": "https://www.octavementalhealth.com/careers",
+   "src": "nyc"
+  },
+  {
+   "type": "gh",
    "token": "obligo",
    "url": "job-boards.greenhouse.io/obligo",
    "label": "Obligo",
@@ -11329,6 +11338,15 @@
    "label": "Nucleus Global",
    "website": "nucleusglobal.com",
    "page": "https://www.nucleusglobal.com/join-us/vacancies/",
+   "src": "nyc"
+  },
+  {
+   "type": "gh",
+   "token": "octaura",
+   "url": "boards-api.greenhouse.io/v1/boards/octaura",
+   "label": "Octaura",
+   "website": "octaura.com",
+   "page": "https://octaura.com/about",
    "src": "nyc"
   },
   {
@@ -11401,6 +11419,15 @@
    "label": "One Brooklyn Health",
    "website": "onebrooklynhealth.org",
    "page": "https://careers.onebrooklynhealth.org/",
+   "src": "nyc"
+  },
+  {
+   "type": "bamboohr",
+   "token": "nmshealth",
+   "url": "nmshealth.bamboohr.com/jobs",
+   "label": "NMS Health",
+   "website": "nmshealth.com",
+   "page": "https://nmshealth.com/careers/",
    "src": "nyc"
   },
   {
