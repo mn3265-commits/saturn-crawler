@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-10T16:50:32.047Z",
+ "generated": "2026-12-10T16:56:22.594Z",
  "companies": 22940,
  "status": {
   "down": 5671,
-  "found": 2819,
+  "found": 2823,
   "site": 3189,
-  "no-ats": 11261
+  "no-ats": 11257
  },
  "byType": {
   "dover": 5,
-  "ashby": 604,
-  "workday": 524,
+  "ashby": 607,
+  "workday": 525,
   "gh": 769,
   "lever": 240,
   "gem": 58,
@@ -11532,6 +11532,15 @@
    "src": "nyc"
   },
   {
+   "type": "ashby",
+   "token": "output",
+   "url": "jobs.ashbyhq.com/output",
+   "label": "Output Biosciences",
+   "website": "outputbiosciences.com",
+   "page": "https://www.outputlabs.ai/careers",
+   "src": "nyc"
+  },
+  {
    "type": "bamboohr",
    "token": "opus3artists",
    "url": "opus3artists.bamboohr.com/careers",
@@ -11694,6 +11703,15 @@
    "src": "nyc"
   },
   {
+   "type": "ashby",
+   "token": "parloa",
+   "url": "jobs.ashbyhq.com/parloa",
+   "label": "Parloa",
+   "website": "parloa.com",
+   "page": "https://www.parloa.com/company/careers/",
+   "src": "nyc"
+  },
+  {
    "type": "gh",
    "token": "physicsx",
    "url": "job-boards.eu.greenhouse.io/physicsx",
@@ -11736,6 +11754,15 @@
    "label": "Piano",
    "website": "piano.io",
    "page": "https://www.piano.io/company/careers",
+   "src": "nyc"
+  },
+  {
+   "type": "ashby",
+   "token": "people-data-labs",
+   "url": "jobs.ashbyhq.com/people-data-labs",
+   "label": "People Data Labs",
+   "website": "peopledatalabs.com",
+   "page": "https://www.peopledatalabs.com/company",
    "src": "nyc"
   },
   {
@@ -11900,6 +11927,16 @@
    "label": "PRECISIONscientia",
    "website": "precisionscientia.com",
    "page": "https://www.precisionaq.com/",
+   "src": "nyc"
+  },
+  {
+   "type": "workday",
+   "token": "ms.wd5.myworkdayjobs.com",
+   "url": "ms.wd5.myworkdayjobs.com/en-US/External",
+   "site": "External",
+   "label": "PowerToFly",
+   "website": "powertofly.com",
+   "page": "https://powertofly.com/jobs?keywords=Marketing",
    "src": "nyc"
   },
   {
