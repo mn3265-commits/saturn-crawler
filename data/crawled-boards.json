@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-10T13:01:54.825Z",
+ "generated": "2026-12-10T13:16:13.879Z",
  "companies": 22940,
  "status": {
-  "down": 5638,
-  "found": 2823,
+  "down": 5668,
+  "found": 2814,
   "site": 3200,
-  "no-ats": 11279
+  "no-ats": 11258
  },
  "byType": {
   "dover": 5,
   "ashby": 604,
-  "workday": 524,
-  "gh": 768,
-  "lever": 242,
+  "workday": 523,
+  "gh": 766,
+  "lever": 241,
   "gem": 58,
-  "workable": 157,
-  "rippling": 116,
-  "bamboohr": 141,
+  "workable": 156,
+  "rippling": 114,
+  "bamboohr": 138,
   "smartrecruiters": 52,
   "eightfold": 34,
-  "recruitee": 23,
+  "recruitee": 22,
   "icims": 145,
   "successfactors": 14,
   "oracle": 83
@@ -12597,30 +12597,12 @@
    "src": "nyc"
   },
   {
-   "type": "bamboohr",
-   "token": "theevokeagency",
-   "url": "theevokeagency.bamboohr.com/jobs",
-   "label": "The Evoke Agency",
-   "website": "theevokeagency.com",
-   "page": "https://www.theevokeagency.com/careers",
-   "src": "nyc"
-  },
-  {
    "type": "workable",
    "token": "thetie",
    "url": "apply.workable.com/thetie",
    "label": "The TIE",
    "website": "thetie.io",
    "page": "https://www.thetie.io/",
-   "src": "nyc"
-  },
-  {
-   "type": "workable",
-   "token": "j",
-   "url": "apply.workable.com/j",
-   "label": "The Marketing Practice",
-   "website": "themarketingpractice.com",
-   "page": "https://www.tmpb2b.com/en-gb/culture-and-careers",
    "src": "nyc"
   },
   {
@@ -12639,34 +12621,6 @@
    "label": "TheGuarantors",
    "website": "theguarantors.com",
    "page": "https://www.theguarantors.com/careers",
-   "src": "nyc"
-  },
-  {
-   "type": "rippling",
-   "token": "cdn-cgi",
-   "url": "ats.rippling.com/cdn-cgi",
-   "label": "The Publisher Desk",
-   "website": "publisherdesk.com",
-   "page": "https://www.publisherdesk.com/careers/",
-   "src": "nyc"
-  },
-  {
-   "type": "rippling",
-   "token": "_next",
-   "url": "ats.rippling.com/_next",
-   "label": "The Publisher Desk",
-   "website": "publisherdesk.com",
-   "page": "https://www.publisherdesk.com/careers/",
-   "src": "nyc"
-  },
-  {
-   "type": "workday",
-   "token": "wnet.wd1.myworkdayjobs.com",
-   "url": "wnet.wd1.myworkdayjobs.com/en-US/WNETCareers",
-   "site": "WNETCareers",
-   "label": "The WNET Group",
-   "website": "wnet.org",
-   "page": "https://www.wnet.org/jobs",
    "src": "nyc"
   },
   {
@@ -12743,24 +12697,6 @@
   },
   {
    "type": "lever",
-   "token": "traackr",
-   "url": "jobs.lever.co/traackr",
-   "label": "Traackr",
-   "website": "traackr.com",
-   "page": "https://www.traackr.com/careers",
-   "src": "nyc"
-  },
-  {
-   "type": "recruitee",
-   "token": "career",
-   "url": "career.recruitee.com",
-   "label": "Trafilea",
-   "website": "trafilea.com",
-   "page": "https://www.trafilea.com/careers",
-   "src": "nyc"
-  },
-  {
-   "type": "lever",
    "token": "torchdental",
    "url": "jobs.lever.co/torchdental",
    "label": "Torch Dental",
@@ -12793,15 +12729,6 @@
    "label": "Travelzoo",
    "website": "travelzoo.com",
    "page": "https://www.travelzoo.com/careers/",
-   "src": "nyc"
-  },
-  {
-   "type": "bamboohr",
-   "token": "travefy",
-   "url": "travefy.bamboohr.com/jobs",
-   "label": "Travefy",
-   "website": "travefy.com",
-   "page": "https://travefy.com/company/careers",
    "src": "nyc"
   },
   {
@@ -12869,15 +12796,6 @@
    "src": "nyc"
   },
   {
-   "type": "bamboohr",
-   "token": "unacast",
-   "url": "unacast.bamboohr.com/jobs",
-   "label": "Unacast",
-   "website": "unacast.com",
-   "page": "https://www.unacast.com/careers",
-   "src": "nyc"
-  },
-  {
    "type": "gh",
    "token": "underscoremarketing",
    "url": "job-boards.greenhouse.io/underscoremarketing",
@@ -12893,24 +12811,6 @@
    "label": "Unily",
    "website": "unily.com",
    "page": "https://www.unily.com/careers",
-   "src": "nyc"
-  },
-  {
-   "type": "gh",
-   "token": "tubitv",
-   "url": "boards-api.greenhouse.io/v1/boards/tubitv",
-   "label": "Tubi",
-   "website": "tubitv.com",
-   "page": "https://corporate.tubitv.com/careers/",
-   "src": "nyc"
-  },
-  {
-   "type": "gh",
-   "token": "tubi-canada",
-   "url": "boards-api.greenhouse.io/v1/boards/tubi-canada",
-   "label": "Tubi",
-   "website": "tubitv.com",
-   "page": "https://corporate.tubitv.com/careers/",
    "src": "nyc"
   },
   {
