@@ -1,22 +1,22 @@
 {
- "generated": "2026-12-11T18:53:46.994Z",
+ "generated": "2026-12-11T18:57:48.397Z",
  "companies": 22940,
  "status": {
-  "found": 2995,
-  "site": 3346,
-  "no-ats": 11495,
-  "down": 5104
+  "found": 3021,
+  "site": 3348,
+  "no-ats": 11527,
+  "down": 5044
  },
  "byType": {
   "dover": 6,
-  "ashby": 661,
-  "workday": 530,
-  "gh": 830,
-  "lever": 255,
+  "ashby": 666,
+  "workday": 535,
+  "gh": 838,
+  "lever": 258,
   "gem": 63,
-  "workable": 166,
-  "rippling": 125,
-  "bamboohr": 149,
+  "workable": 168,
+  "rippling": 126,
+  "bamboohr": 151,
   "smartrecruiters": 52,
   "eightfold": 34,
   "recruitee": 24,
@@ -13943,6 +13943,30 @@
    "src": "nyc"
   },
   {
+   "type": "gh",
+   "token": "journey",
+   "url": "job-boards.greenhouse.io/journey",
+   "label": "Squint Opera",
+   "website": "squintopera.com",
+   "src": "nyc"
+  },
+  {
+   "type": "gh",
+   "token": "precisionaq",
+   "url": "job-boards.greenhouse.io/precisionaq",
+   "label": "Stern Investor Relations",
+   "website": "sternir.com",
+   "src": "nyc"
+  },
+  {
+   "type": "bamboohr",
+   "token": "strigo",
+   "url": "strigo.bamboohr.com/careers",
+   "label": "Strigo",
+   "website": "strigo.io",
+   "src": "nyc"
+  },
+  {
    "type": "lever",
    "token": "snaplogic",
    "url": "jobs.lever.co/snaplogic",
@@ -13952,12 +13976,44 @@
    "src": "nyc"
   },
   {
+   "type": "rippling",
+   "token": "studiomuseumcareers",
+   "url": "ats.rippling.com/studiomuseumcareers",
+   "label": "Studio Museum in Harlem",
+   "website": "studiomuseum.org",
+   "src": "nyc"
+  },
+  {
+   "type": "ashby",
+   "token": "stuut-ai",
+   "url": "jobs.ashbyhq.com/stuut-ai",
+   "label": "Stuut",
+   "website": "stuut.co",
+   "src": "nyc"
+  },
+  {
+   "type": "ashby",
+   "token": "delinea",
+   "url": "jobs.ashbyhq.com/delinea",
+   "label": "strongDM",
+   "website": "strongdm.com",
+   "src": "nyc"
+  },
+  {
    "type": "gh",
    "token": "studsinc",
    "url": "job-boards.greenhouse.io/studsinc",
    "label": "Studs",
    "website": "studs.com",
    "page": "https://studs.com/pages/studs-careers",
+   "src": "nyc"
+  },
+  {
+   "type": "workable",
+   "token": "supernormal",
+   "url": "apply.workable.com/supernormal",
+   "label": "Supernormal",
+   "website": "supernormal.com",
    "src": "nyc"
   },
   {
@@ -13971,11 +14027,60 @@
   },
   {
    "type": "lever",
+   "token": "studypoint",
+   "url": "jobs.lever.co/studypoint",
+   "label": "StudyPoint",
+   "website": "studypoint.com",
+   "src": "nyc"
+  },
+  {
+   "type": "gh",
+   "token": "supportingstrategies",
+   "url": "job-boards.greenhouse.io/supportingstrategies",
+   "label": "Supporting Strategies",
+   "website": "supportingstrategies.com",
+   "src": "nyc"
+  },
+  {
+   "type": "workday",
+   "token": "workiva.wd503.myworkdayjobs.com",
+   "url": "workiva.wd503.myworkdayjobs.com/careers",
+   "site": "careers",
+   "label": "Sustain.Life",
+   "website": "sustain.life",
+   "src": "nyc"
+  },
+  {
+   "type": "ashby",
+   "token": "surgimate",
+   "url": "jobs.ashbyhq.com/surgimate",
+   "label": "Surgimate",
+   "website": "surgimate.com",
+   "src": "nyc"
+  },
+  {
+   "type": "lever",
    "token": "sunshinesachs",
    "url": "jobs.lever.co/sunshinesachs",
    "label": "Sunshine Sachs Morgan & Lylis",
    "website": "ssmandl.com",
    "page": "https://ssmandl.com/careers/",
+   "src": "nyc"
+  },
+  {
+   "type": "bamboohr",
+   "token": "supplywisdom",
+   "url": "supplywisdom.bamboohr.com/careers",
+   "label": "Supply Wisdom",
+   "website": "supplywisdom.com",
+   "src": "nyc"
+  },
+  {
+   "type": "gh",
+   "token": "bdainc",
+   "url": "job-boards.greenhouse.io/bdainc",
+   "label": "SwagUp",
+   "website": "swagup.com",
    "src": "nyc"
   },
   {
@@ -14006,6 +14111,14 @@
    "src": "nyc"
   },
   {
+   "type": "lever",
+   "token": "syntax",
+   "url": "jobs.lever.co/syntax",
+   "label": "Syntax Data",
+   "website": "syntaxdata.com",
+   "src": "nyc"
+  },
+  {
    "type": "recruitee",
    "token": "gbu",
    "url": "gbu.recruitee.com",
@@ -14024,6 +14137,72 @@
    "src": "nyc"
   },
   {
+   "type": "workday",
+   "token": "wwwinc.wd1.myworkdayjobs.com",
+   "url": "wwwinc.wd1.myworkdayjobs.com/WWW",
+   "site": "WWW",
+   "label": "Sweaty Betty",
+   "website": "sweatybetty.com",
+   "src": "nyc"
+  },
+  {
+   "type": "ashby",
+   "token": "talkiatry",
+   "url": "jobs.ashbyhq.com/talkiatry",
+   "label": "Talkiatry",
+   "website": "talkiatry.com",
+   "src": "nyc"
+  },
+  {
+   "type": "workday",
+   "token": "wonder.wd1.myworkdayjobs.com",
+   "url": "wonder.wd1.myworkdayjobs.com/WG",
+   "site": "WG",
+   "label": "Tastemade",
+   "website": "tastemade.com",
+   "src": "nyc"
+  },
+  {
+   "type": "gh",
+   "token": "tankww",
+   "url": "job-boards.greenhouse.io/tankww",
+   "label": "Tank Worldwide",
+   "website": "tankww.com",
+   "src": "nyc"
+  },
+  {
+   "type": "gh",
+   "token": "tailwind",
+   "url": "boards.greenhouse.io/embed/job_board/js?for=tailwind",
+   "label": "Tailwind",
+   "website": "tailwindapp.com",
+   "src": "nyc"
+  },
+  {
+   "type": "gh",
+   "token": "tatari",
+   "url": "job-boards.greenhouse.io/embed/job_board?for=tatari",
+   "label": "Tatari",
+   "website": "tatari.tv",
+   "src": "nyc"
+  },
+  {
+   "type": "workable",
+   "token": "itg",
+   "url": "apply.workable.com/itg",
+   "label": "teamitg",
+   "website": "teamitg.com",
+   "src": "nyc"
+  },
+  {
+   "type": "lever",
+   "token": "teamsnap",
+   "url": "jobs.lever.co/teamsnap",
+   "label": "TeamSnap",
+   "website": "teamsnap.com",
+   "src": "nyc"
+  },
+  {
    "type": "gh",
    "token": "taxbit",
    "url": "job-boards.greenhouse.io/taxbit",
@@ -14033,12 +14212,46 @@
    "src": "nyc"
   },
   {
+   "type": "workday",
+   "token": "stellamccartney.wd3.myworkdayjobs.com",
+   "url": "stellamccartney.wd3.myworkdayjobs.com/SMCExternal",
+   "site": "SMCExternal",
+   "label": "Stella McCartney",
+   "website": "stellamccartney.com",
+   "src": "nyc"
+  },
+  {
+   "type": "gh",
+   "token": "techary",
+   "url": "job-boards.eu.greenhouse.io/embed/job_board?for=techary",
+   "label": "Techary",
+   "website": "techary.com",
+   "src": "nyc"
+  },
+  {
+   "type": "workday",
+   "token": "atlanticmedia.wd1.myworkdayjobs.com",
+   "url": "atlanticmedia.wd1.myworkdayjobs.com/Careers",
+   "site": "Careers",
+   "label": "The Atlantic",
+   "website": "theatlantic.com",
+   "src": "nyc"
+  },
+  {
    "type": "smartrecruiters",
    "token": "TheClassByTarynToomey",
    "url": "jobs.smartrecruiters.com/TheClassByTarynToomey",
    "label": "The Class",
    "website": "theclass.com",
    "page": "https://theclass.com/careers",
+   "src": "nyc"
+  },
+  {
+   "type": "ashby",
+   "token": "teza-technologies",
+   "url": "jobs.ashbyhq.com/teza-technologies",
+   "label": "Teza Technologies",
+   "website": "teza.com",
    "src": "nyc"
   },
   {
@@ -117912,6 +118125,32 @@
    "crawledAt": 1797005805123
   },
   {
+   "title": "Events Marketing Manager",
+   "url": "https://staffbase.com/careers#events-marketing-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Staffbase",
+   "website": "staffbase.com",
+   "src": "nyc",
+   "crawledAt": 1797015279984
+  },
+  {
+   "title": "Associate People Operations and Benefits Specialist",
+   "url": "https://staffbase.com/careers#associate-people-operations-and-benefits-specialist",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Staffbase",
+   "website": "staffbase.com",
+   "src": "nyc",
+   "crawledAt": 1797015279984
+  },
+  {
    "title": "Engineering Tech Lead",
    "url": "https://www.starcompliance.com/careers/#engineering-tech-lead",
    "datePosted": null,
@@ -119520,6 +119759,19 @@
    "src": "nyc",
    "page": "https://www.sunbirddcim.com/",
    "crawledAt": 1797005835894
+  },
+  {
+   "title": "Marketing Associate Program January 2027 — NYC",
+   "url": "https://www.superbolt.agency/careers/marketing-associate-program-nyc-june-2026-start",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": "January 2027",
+   "via": "link",
+   "company": "Superbolt",
+   "website": "superbolt.agency",
+   "src": "nyc",
+   "crawledAt": 1797015310803
   },
   {
    "title": "Senior Customer Success Manager, Enterprise",
