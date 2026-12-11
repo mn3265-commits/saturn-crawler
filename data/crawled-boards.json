@@ -1,19 +1,19 @@
 {
- "generated": "2026-12-11T18:08:26.753Z",
+ "generated": "2026-12-11T18:13:59.744Z",
  "companies": 22940,
  "status": {
-  "found": 2930,
-  "site": 3318,
-  "no-ats": 11048,
-  "down": 5644
+  "found": 2934,
+  "site": 3320,
+  "no-ats": 11102,
+  "down": 5584
  },
  "byType": {
   "dover": 6,
   "ashby": 652,
   "workday": 528,
-  "gh": 802,
-  "lever": 250,
-  "gem": 62,
+  "gh": 804,
+  "lever": 251,
+  "gem": 63,
   "workable": 162,
   "rippling": 120,
   "bamboohr": 142,
@@ -7298,12 +7298,28 @@
    "src": "nyc"
   },
   {
+   "type": "lever",
+   "token": "theathletic",
+   "url": "jobs.lever.co/theathletic",
+   "label": "The Athletic",
+   "website": "theathletic.com",
+   "src": "nyc"
+  },
+  {
    "type": "gh",
    "token": "thefarmersdog",
    "url": "boards-api.greenhouse.io/v1/boards/thefarmersdog",
    "label": "The Farmer\\u0027s Dog",
    "website": "thefarmersdog.com",
    "page": "https://www.thefarmersdog.com/p/jobs",
+   "src": "nyc"
+  },
+  {
+   "type": "gh",
+   "token": "trustpilot",
+   "url": "boards-api.greenhouse.io/v1/boards/trustpilot",
+   "label": "Trustpilot",
+   "website": "trustpilot.com",
    "src": "nyc"
   },
   {
@@ -8033,6 +8049,14 @@
    "src": "nyc"
   },
   {
+   "type": "gem",
+   "token": "soundhound",
+   "url": "jobs.gem.com/soundhound",
+   "label": "Amelia",
+   "website": "amelia.com",
+   "src": "nyc"
+  },
+  {
    "type": "workable",
    "token": "amazing-athletes-2",
    "url": "apply.workable.com/amazing-athletes-2",
@@ -8113,6 +8137,14 @@
    "label": "Amplity Health",
    "website": "amplity.com",
    "page": "https://amplity.com/careers",
+   "src": "nyc"
+  },
+  {
+   "type": "gh",
+   "token": "ambercharterschools",
+   "url": "job-boards.greenhouse.io/ambercharterschools",
+   "label": "Amber Charter Schools",
+   "website": "ambercharter.org",
    "src": "nyc"
   },
   {
@@ -86918,6 +86950,32 @@
    "crawledAt": 1797004150193
   },
   {
+   "title": "Senior Manager, Growth",
+   "url": "https://unibuddy.com/careers/#senior-manager-growth",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Unibuddy",
+   "website": "unibuddy.com",
+   "src": "nyc",
+   "crawledAt": 1797012628203
+  },
+  {
+   "title": "Chief Technology Officer",
+   "url": "https://unibuddy.com/careers/#chief-technology-officer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Unibuddy",
+   "website": "unibuddy.com",
+   "src": "nyc",
+   "crawledAt": 1797012628203
+  },
+  {
    "title": "Senior Machine Learning Engineer",
    "url": "https://www.ravelin.com/careers#senior-machine-learning-engineer",
    "datePosted": null,
@@ -89735,6 +89793,45 @@
    "src": "nyc",
    "page": "https://actable.com/careers",
    "crawledAt": 1797004243318
+  },
+  {
+   "title": "Sales Consulting",
+   "url": "https://careers.actgroup.com/salesconsulting",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "ACT Commodities Group",
+   "website": "actcommodities.com",
+   "src": "nyc",
+   "crawledAt": 1797012732115
+  },
+  {
+   "title": "Marketing",
+   "url": "https://careers.actgroup.com/marketing",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "ACT Commodities Group",
+   "website": "actcommodities.com",
+   "src": "nyc",
+   "crawledAt": 1797012732115
+  },
+  {
+   "title": "Read more about Finance & Operations",
+   "url": "https://careers.actgroup.com/finance-operations",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "ACT Commodities Group",
+   "website": "actcommodities.com",
+   "src": "nyc",
+   "crawledAt": 1797012732115
   },
   {
    "title": "Senior Business Analyst",
