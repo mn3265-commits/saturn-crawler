@@ -1,26 +1,26 @@
 {
- "generated": "2026-12-11T18:57:48.397Z",
+ "generated": "2026-12-11T19:02:23.922Z",
  "companies": 22940,
  "status": {
-  "found": 3021,
-  "site": 3348,
-  "no-ats": 11527,
-  "down": 5044
+  "found": 3032,
+  "site": 3351,
+  "no-ats": 11573,
+  "down": 4984
  },
  "byType": {
   "dover": 6,
   "ashby": 666,
-  "workday": 535,
-  "gh": 838,
-  "lever": 258,
+  "workday": 536,
+  "gh": 840,
+  "lever": 259,
   "gem": 63,
-  "workable": 168,
-  "rippling": 126,
-  "bamboohr": 151,
+  "workable": 169,
+  "rippling": 127,
+  "bamboohr": 155,
   "smartrecruiters": 52,
   "eightfold": 34,
   "recruitee": 24,
-  "icims": 147,
+  "icims": 148,
   "successfactors": 14,
   "oracle": 85
  },
@@ -14273,12 +14273,52 @@
    "src": "nyc"
   },
   {
+   "type": "bamboohr",
+   "token": "theevokeagency",
+   "url": "theevokeagency.bamboohr.com/jobs",
+   "label": "The Evoke Agency",
+   "website": "theevokeagency.com",
+   "src": "nyc"
+  },
+  {
+   "type": "icims",
+   "token": "theharrispoll",
+   "url": "careers-theharrispoll.icims.com",
+   "label": "The Harris Poll",
+   "website": "theharrispoll.com",
+   "src": "nyc"
+  },
+  {
+   "type": "bamboohr",
+   "token": "thecallgurus",
+   "url": "thecallgurus.bamboohr.com/careers",
+   "label": "The Call Gurus",
+   "website": "thecallgurus.com",
+   "src": "nyc"
+  },
+  {
+   "type": "gh",
+   "token": "theknotworldwide",
+   "url": "job-boards.greenhouse.io/theknotworldwide",
+   "label": "The Knot Worldwide",
+   "website": "theknotww.com",
+   "src": "nyc"
+  },
+  {
    "type": "workable",
    "token": "thetie",
    "url": "apply.workable.com/thetie",
    "label": "The TIE",
    "website": "thetie.io",
    "page": "https://www.thetie.io/",
+   "src": "nyc"
+  },
+  {
+   "type": "workable",
+   "token": "j",
+   "url": "apply.workable.com/j",
+   "label": "The Marketing Practice",
+   "website": "themarketingpractice.com",
    "src": "nyc"
   },
   {
@@ -14297,6 +14337,31 @@
    "label": "TheGuarantors",
    "website": "theguarantors.com",
    "page": "https://www.theguarantors.com/careers",
+   "src": "nyc"
+  },
+  {
+   "type": "lever",
+   "token": "thimble",
+   "url": "jobs.lever.co/thimble",
+   "label": "Thimble",
+   "website": "thimble.com",
+   "src": "nyc"
+  },
+  {
+   "type": "rippling",
+   "token": "cdn-cgi",
+   "url": "ats.rippling.com/cdn-cgi",
+   "label": "The Publisher Desk",
+   "website": "publisherdesk.com",
+   "src": "nyc"
+  },
+  {
+   "type": "workday",
+   "token": "wnet.wd1.myworkdayjobs.com",
+   "url": "wnet.wd1.myworkdayjobs.com/WNETCareers",
+   "site": "WNETCareers",
+   "label": "The WNET Group",
+   "website": "wnet.org",
    "src": "nyc"
   },
   {
@@ -14369,6 +14434,22 @@
    "label": "Togetherhood",
    "website": "togetherhood.us",
    "page": "https://www.togetherhood.us/",
+   "src": "nyc"
+  },
+  {
+   "type": "gh",
+   "token": "trainingthestreet",
+   "url": "job-boards.greenhouse.io/embed/job_board?for=trainingthestreet",
+   "label": "Training The Street",
+   "website": "trainingthestreet.com",
+   "src": "nyc"
+  },
+  {
+   "type": "bamboohr",
+   "token": "touchcast",
+   "url": "touchcast.bamboohr.com/jobs",
+   "label": "Touchcast",
+   "website": "touchcast.com",
    "src": "nyc"
   },
   {
@@ -14496,6 +14577,14 @@
    "label": "UnboundEd",
    "website": "unbounded.org",
    "page": "https://unbounded.org/careers/",
+   "src": "nyc"
+  },
+  {
+   "type": "bamboohr",
+   "token": "unacast",
+   "url": "unacast.bamboohr.com/jobs",
+   "label": "Unacast",
+   "website": "unacast.com",
    "src": "nyc"
   },
   {
@@ -120435,6 +120524,32 @@
    "crawledAt": 1797005876305
   },
   {
+   "title": "Sales Head",
+   "url": "https://www.thedigitalgroup.com/careers#sales-head",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "The Digital Group",
+   "website": "thedigitalgroup.com",
+   "src": "nyc",
+   "crawledAt": 1797015524466
+  },
+  {
+   "title": "Lead Generation Executive",
+   "url": "https://www.thedigitalgroup.com/careers#lead-generation-executive",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "The Digital Group",
+   "website": "thedigitalgroup.com",
+   "src": "nyc",
+   "crawledAt": 1797015524466
+  },
+  {
    "title": "Senior Implementation Manager, Copenhagen",
    "url": "https://www.templafy.com/home/about-us/careers/#senior-implementation-manager-copenhagen",
    "datePosted": null,
@@ -121692,6 +121807,45 @@
    "crawledAt": 1797006393771
   },
   {
+   "title": "Backend Software Engineer, Golang",
+   "url": "https://reflexivity.com/en/careers#backend-software-engineer-golang",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Toggle AI",
+   "website": "toggle.ai",
+   "src": "nyc",
+   "crawledAt": 1797015677805
+  },
+  {
+   "title": "Machine Learning and AI Engineer",
+   "url": "https://reflexivity.com/en/careers#machine-learning-and-ai-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Toggle AI",
+   "website": "toggle.ai",
+   "src": "nyc",
+   "crawledAt": 1797015677805
+  },
+  {
+   "title": "Machine Learning and Quant Engineer",
+   "url": "https://reflexivity.com/en/careers#machine-learning-and-quant-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Toggle AI",
+   "website": "toggle.ai",
+   "src": "nyc",
+   "crawledAt": 1797015677805
+  },
+  {
    "title": "Business Development Associate, ETFs",
    "url": "https://www.tradingcentral.com/about/careers#business-development-associate-etfs",
    "datePosted": null,
@@ -122160,6 +122314,19 @@
    "src": "nyc",
    "page": "https://trimont.com/careers/",
    "crawledAt": 1797005994654
+  },
+  {
+   "title": "Sr. Software Engineer, Big Data, tvScientific",
+   "url": "https://www.pinterestcareers.com/jobs/8402429/sr-software-engineer-big-data-tvscientific/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "tvScientific",
+   "website": "tvscientific.com",
+   "src": "nyc",
+   "crawledAt": 1797015701674
   },
   {
    "title": "Senior Product Manager",
