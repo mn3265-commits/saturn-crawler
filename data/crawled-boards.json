@@ -1,22 +1,22 @@
 {
- "generated": "2026-12-11T18:04:43.527Z",
+ "generated": "2026-12-11T18:08:26.753Z",
  "companies": 22940,
  "status": {
-  "found": 2910,
-  "site": 3311,
-  "no-ats": 11015,
-  "down": 5704
+  "found": 2930,
+  "site": 3318,
+  "no-ats": 11048,
+  "down": 5644
  },
  "byType": {
   "dover": 6,
-  "ashby": 645,
-  "workday": 527,
-  "gh": 792,
+  "ashby": 652,
+  "workday": 528,
+  "gh": 802,
   "lever": 250,
   "gem": 62,
-  "workable": 161,
+  "workable": 162,
   "rippling": 120,
-  "bamboohr": 141,
+  "bamboohr": 142,
   "smartrecruiters": 52,
   "eightfold": 32,
   "recruitee": 23,
@@ -6649,12 +6649,37 @@
    "src": "nyc"
   },
   {
+   "type": "gh",
+   "token": "huntress",
+   "url": "job-boards.greenhouse.io/huntress",
+   "label": "Huntress",
+   "website": "huntress.com",
+   "src": "nyc"
+  },
+  {
+   "type": "workable",
+   "token": "j",
+   "url": "apply.workable.com/j",
+   "label": "Global Gateway Advisors",
+   "website": "globalgatewayadvisors.com",
+   "src": "nyc"
+  },
+  {
    "type": "ashby",
    "token": "hume-ai",
    "url": "jobs.ashbyhq.com/hume-ai",
    "label": "Hume AI",
    "website": "hume.ai",
    "page": "https://www.hume.ai/careers",
+   "src": "nyc"
+  },
+  {
+   "type": "workday",
+   "token": "curemd.wd1.myworkdayjobs.com",
+   "url": "curemd.wd1.myworkdayjobs.com/en-US/CureMD",
+   "site": "CureMD",
+   "label": "CureMD",
+   "website": "curemd.com",
    "src": "nyc"
   },
   {
@@ -6695,6 +6720,14 @@
    "src": "nyc"
   },
   {
+   "type": "ashby",
+   "token": "inspiren",
+   "url": "jobs.ashbyhq.com/inspiren",
+   "label": "Inspiren",
+   "website": "inspiren.com",
+   "src": "nyc"
+  },
+  {
    "type": "lever",
    "token": "intenseye",
    "url": "jobs.lever.co/intenseye",
@@ -6710,6 +6743,30 @@
    "label": "ID5",
    "website": "id5.io",
    "page": "https://id5.io/jobs",
+   "src": "nyc"
+  },
+  {
+   "type": "gh",
+   "token": "ivalua",
+   "url": "boards.greenhouse.io/embed/job_board/js?for=ivalua",
+   "label": "Ivalua",
+   "website": "ivalua.com",
+   "src": "nyc"
+  },
+  {
+   "type": "gh",
+   "token": "invisibletech",
+   "url": "boards-api.greenhouse.io/v1/boards/invisibletech",
+   "label": "Invisible Technologies",
+   "website": "invisible.co",
+   "src": "nyc"
+  },
+  {
+   "type": "ashby",
+   "token": "cognition",
+   "url": "jobs.ashbyhq.com/cognition",
+   "label": "Interaction",
+   "website": "interaction.co",
    "src": "nyc"
   },
   {
@@ -6750,6 +6807,78 @@
   },
   {
    "type": "ashby",
+   "token": "Kombo",
+   "url": "jobs.ashbyhq.com/Kombo",
+   "label": "Kombo",
+   "website": "kombo.dev",
+   "src": "nyc"
+  },
+  {
+   "type": "gh",
+   "token": "januarydigital",
+   "url": "job-boards.greenhouse.io/embed/job_board?for=januarydigital",
+   "label": "January Digital",
+   "website": "januarydigital.com",
+   "src": "nyc"
+  },
+  {
+   "type": "gh",
+   "token": "litify",
+   "url": "job-boards.greenhouse.io/embed/job_board?for=litify",
+   "label": "Litify",
+   "website": "litify.com",
+   "src": "nyc"
+  },
+  {
+   "type": "gh",
+   "token": "legalservicesnyc",
+   "url": "job-boards.greenhouse.io/embed/job_board?for=legalservicesnyc",
+   "label": "Legal Services NYC",
+   "website": "legalservicesnyc.org",
+   "src": "nyc"
+  },
+  {
+   "type": "gh",
+   "token": "ltx",
+   "url": "boards-api.greenhouse.io/v1/boards/ltx",
+   "label": "LTX",
+   "website": "ltx.io",
+   "src": "nyc"
+  },
+  {
+   "type": "ashby",
+   "token": "Lorikeet",
+   "url": "jobs.ashbyhq.com/Lorikeet",
+   "label": "Lorikeet",
+   "website": "lorikeetcx.ai",
+   "src": "nyc"
+  },
+  {
+   "type": "gh",
+   "token": "magnamarketing",
+   "url": "job-boards.greenhouse.io/embed/job_board?for=magnamarketing",
+   "label": "Magna Technology Group",
+   "website": "magnatech.io",
+   "src": "nyc"
+  },
+  {
+   "type": "gh",
+   "token": "manhattaninstituteforpolicyresearchinc",
+   "url": "boards.greenhouse.io/embed/job_board/js?for=manhattaninstituteforpolicyresearchinc",
+   "label": "Manhattan Institute",
+   "website": "manhattan.institute",
+   "src": "nyc"
+  },
+  {
+   "type": "ashby",
+   "token": "m13",
+   "url": "jobs.ashbyhq.com/m13",
+   "label": "M13",
+   "website": "m13.co",
+   "src": "nyc"
+  },
+  {
+   "type": "ashby",
    "token": "maybern",
    "url": "jobs.ashbyhq.com/maybern",
    "label": "Maybern",
@@ -6764,6 +6893,14 @@
    "label": "Medsender",
    "website": "medsender.com",
    "page": "https://medsender.com/careers",
+   "src": "nyc"
+  },
+  {
+   "type": "ashby",
+   "token": "mariner-careers",
+   "url": "jobs.ashbyhq.com/mariner-careers",
+   "label": "Mariner Wealth Advisors",
+   "website": "marinerwealthadvisors.com",
    "src": "nyc"
   },
   {
@@ -6821,6 +6958,14 @@
    "src": "nyc"
   },
   {
+   "type": "bamboohr",
+   "token": "lognet",
+   "url": "lognet.bamboohr.com/careers",
+   "label": "LOG-NET, Inc.",
+   "website": "log-net.com",
+   "src": "nyc"
+  },
+  {
    "type": "gh",
    "token": "nayya",
    "url": "boards-api.greenhouse.io/v1/boards/nayya",
@@ -6854,6 +6999,14 @@
    "label": "mParticle by Rokt",
    "website": "mparticle.com",
    "page": "https://www.rokt.com/company/careers",
+   "src": "nyc"
+  },
+  {
+   "type": "ashby",
+   "token": "openai-deployment-company",
+   "url": "jobs.ashbyhq.com/openai-deployment-company",
+   "label": "Northslope",
+   "website": "northslope.com",
    "src": "nyc"
   },
   {
@@ -6971,6 +7124,14 @@
    "label": "Piermont Bank",
    "website": "piermontbank.com",
    "page": "https://www.piermontbank.com/join-the-team/",
+   "src": "nyc"
+  },
+  {
+   "type": "gh",
+   "token": "reformation",
+   "url": "boards-api.greenhouse.io/v1/boards/reformation",
+   "label": "Reformation",
+   "website": "thereformation.com",
    "src": "nyc"
   },
   {
@@ -83343,6 +83504,32 @@
    "crawledAt": 1797004058396
   },
   {
+   "title": "Junior AI Engineer",
+   "url": "https://cleancapital.com/careers/#junior-ai-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "CleanCapital",
+   "website": "cleancapital.com",
+   "src": "nyc",
+   "crawledAt": 1797012351908
+  },
+  {
+   "title": "Data Engineer",
+   "url": "https://cleancapital.com/careers/#data-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "CleanCapital",
+   "website": "cleancapital.com",
+   "src": "nyc",
+   "crawledAt": 1797012351908
+  },
+  {
    "title": "Technical Product Manager",
    "url": "https://diligencevault.com/careers/#technical-product-manager",
    "datePosted": null,
@@ -84136,6 +84323,84 @@
    "crawledAt": 1797004078470
   },
   {
+   "title": "Product Engineer, Backend",
+   "url": "https://kinship.io/careers#product-engineer-backend",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Kinship (kinship.io)",
+   "website": "kinship.io",
+   "src": "nyc",
+   "crawledAt": 1797012387657
+  },
+  {
+   "title": "Product Engineer, Frontend",
+   "url": "https://kinship.io/careers#product-engineer-frontend",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Kinship (kinship.io)",
+   "website": "kinship.io",
+   "src": "nyc",
+   "crawledAt": 1797012387657
+  },
+  {
+   "title": "Product Engineer, C#/.NET",
+   "url": "https://kinship.io/careers#product-engineer-c-net",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Kinship (kinship.io)",
+   "website": "kinship.io",
+   "src": "nyc",
+   "crawledAt": 1797012387657
+  },
+  {
+   "title": "Product Designer (UI/UX)",
+   "url": "https://kinship.io/careers#product-designer-ui-ux-",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Kinship (kinship.io)",
+   "website": "kinship.io",
+   "src": "nyc",
+   "crawledAt": 1797012387657
+  },
+  {
+   "title": "Junior Product Specialist, Revit",
+   "url": "https://kinship.io/careers#junior-product-specialist-revit",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Kinship (kinship.io)",
+   "website": "kinship.io",
+   "src": "nyc",
+   "crawledAt": 1797012387657
+  },
+  {
+   "title": "Junior Operations Specialist",
+   "url": "https://kinship.io/careers#junior-operations-specialist",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Kinship (kinship.io)",
+   "website": "kinship.io",
+   "src": "nyc",
+   "crawledAt": 1797012387657
+  },
+  {
    "title": "AI Workflow Specialist",
    "url": "https://kensho.com/careers#ai-workflow-specialist",
    "datePosted": null,
@@ -84498,6 +84763,45 @@
    "src": "nyc",
    "page": "https://www.kargo.com/careers",
    "crawledAt": 1797004081529
+  },
+  {
+   "title": "Fleet Operations Associate",
+   "url": "https://www.levyelectric.com/careers#fleet-operations-associate",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Levy Electric",
+   "website": "levyelectric.com",
+   "src": "nyc",
+   "crawledAt": 1797012417035
+  },
+  {
+   "title": "Retail Experience Lead",
+   "url": "https://www.levyelectric.com/careers#retail-experience-lead",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Levy Electric",
+   "website": "levyelectric.com",
+   "src": "nyc",
+   "crawledAt": 1797012417035
+  },
+  {
+   "title": "Support Specialist (Remote)",
+   "url": "https://www.levyelectric.com/careers#support-specialist-remote-",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Levy Electric",
+   "website": "levyelectric.com",
+   "src": "nyc",
+   "crawledAt": 1797012417035
   },
   {
    "title": "Senior Consultant – Salesforce",
@@ -85172,6 +85476,84 @@
    "crawledAt": 1797004090908
   },
   {
+   "title": "UI/UX Developer",
+   "url": "https://infologitech.com/careers/#ui-ux-developer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "InfoLogitech",
+   "website": "infologitech.com",
+   "src": "nyc",
+   "crawledAt": 1797012467786
+  },
+  {
+   "title": "Sr Java Developer",
+   "url": "https://infologitech.com/careers/#sr-java-developer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "InfoLogitech",
+   "website": "infologitech.com",
+   "src": "nyc",
+   "crawledAt": 1797012467786
+  },
+  {
+   "title": "Sr/Mid Level Domestic Recruiter",
+   "url": "https://infologitech.com/careers/#sr-mid-level-domestic-recruiter",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "InfoLogitech",
+   "website": "infologitech.com",
+   "src": "nyc",
+   "crawledAt": 1797012467786
+  },
+  {
+   "title": "NetSuite Techno Functional Consultant",
+   "url": "https://infologitech.com/careers/#netsuite-techno-functional-consultant",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "InfoLogitech",
+   "website": "infologitech.com",
+   "src": "nyc",
+   "crawledAt": 1797012467786
+  },
+  {
+   "title": "Power BI Analyst",
+   "url": "https://infologitech.com/careers/#power-bi-analyst",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "InfoLogitech",
+   "website": "infologitech.com",
+   "src": "nyc",
+   "crawledAt": 1797012467786
+  },
+  {
+   "title": "DevOps Engineer",
+   "url": "https://infologitech.com/careers/#devops-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "InfoLogitech",
+   "website": "infologitech.com",
+   "src": "nyc",
+   "crawledAt": 1797012467786
+  },
+  {
    "title": "A Great Lead",
    "url": "https://bendingspoons.com/careers#a-great-lead",
    "datePosted": null,
@@ -85352,6 +85734,32 @@
    "crawledAt": 1797002934224
   },
   {
+   "title": "Chief Growth Officer",
+   "url": "https://www.linkedin.com/jobs/search/?f_C=5363007&position=1&pageNum=0#chief-growth-officer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "quip",
+   "website": "getquip.com",
+   "src": "nyc",
+   "crawledAt": 1797012479438
+  },
+  {
+   "title": "Marketplace Operations Manager",
+   "url": "https://www.linkedin.com/jobs/search/?f_C=5363007&position=1&pageNum=0#marketplace-operations-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "quip",
+   "website": "getquip.com",
+   "src": "nyc",
+   "crawledAt": 1797012479438
+  },
+  {
    "title": "Sales Representative",
    "url": "https://secure7.saashr.com/ta/6219063.careers?CareersSearch&&lang=en-US#sales-representative",
    "datePosted": null,
@@ -85520,6 +85928,32 @@
    "crawledAt": 1797004101687
   },
   {
+   "title": "Legal Officer",
+   "url": "https://onixrenewable.com/career.php#legal-officer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Onix Renewable",
+   "website": "onixrenewable.com",
+   "src": "nyc",
+   "crawledAt": 1797012488092
+  },
+  {
+   "title": "Sales Executive / Sales Engineer",
+   "url": "https://onixrenewable.com/career.php#sales-executive-sales-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Onix Renewable",
+   "website": "onixrenewable.com",
+   "src": "nyc",
+   "crawledAt": 1797012488092
+  },
+  {
    "title": "Staff Writer",
    "url": "https://www.creativebloq.com/professional-development/creative-careers/day-in-the-life-nolan-cabeje#staff-writer",
    "datePosted": null,
@@ -85532,6 +85966,214 @@
    "src": "nyc",
    "page": "https://www.ruca.co/",
    "crawledAt": 1797004105229
+  },
+  {
+   "title": "Support Engineer, IL",
+   "url": "https://www.ox.security/careers/#support-engineer-il",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "OX Security",
+   "website": "ox.security",
+   "src": "nyc",
+   "crawledAt": 1797012493599
+  },
+  {
+   "title": "Automation Engineer",
+   "url": "https://www.ox.security/careers/#automation-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "OX Security",
+   "website": "ox.security",
+   "src": "nyc",
+   "crawledAt": 1797012493599
+  },
+  {
+   "title": "Software Developer",
+   "url": "https://www.ox.security/careers/#software-developer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "OX Security",
+   "website": "ox.security",
+   "src": "nyc",
+   "crawledAt": 1797012493599
+  },
+  {
+   "title": "Senior Backend Engineer – Vibesec",
+   "url": "https://www.ox.security/careers/#senior-backend-engineer-vibesec",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "OX Security",
+   "website": "ox.security",
+   "src": "nyc",
+   "crawledAt": 1797012493599
+  },
+  {
+   "title": "Application Security Researcher",
+   "url": "https://www.ox.security/careers/#application-security-researcher",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "OX Security",
+   "website": "ox.security",
+   "src": "nyc",
+   "crawledAt": 1797012493599
+  },
+  {
+   "title": "AE Sales Associate",
+   "url": "https://www.ox.security/careers/#ae-sales-associate",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "OX Security",
+   "website": "ox.security",
+   "src": "nyc",
+   "crawledAt": 1797012493599
+  },
+  {
+   "title": "AE Sales Associate – Iberia",
+   "url": "https://www.ox.security/careers/#ae-sales-associate-iberia",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "OX Security",
+   "website": "ox.security",
+   "src": "nyc",
+   "crawledAt": 1797012493599
+  },
+  {
+   "title": "Commercial Account Executive – CA",
+   "url": "https://www.ox.security/careers/#commercial-account-executive-ca",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "OX Security",
+   "website": "ox.security",
+   "src": "nyc",
+   "crawledAt": 1797012493599
+  },
+  {
+   "title": "Commercial Account Executive – Dach",
+   "url": "https://www.ox.security/careers/#commercial-account-executive-dach",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "OX Security",
+   "website": "ox.security",
+   "src": "nyc",
+   "crawledAt": 1797012493599
+  },
+  {
+   "title": "Commercial Account Executive – France & Benelux",
+   "url": "https://www.ox.security/careers/#commercial-account-executive-france-benelux",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "OX Security",
+   "website": "ox.security",
+   "src": "nyc",
+   "crawledAt": 1797012493599
+  },
+  {
+   "title": "Commercial Account Executive – TOLA",
+   "url": "https://www.ox.security/careers/#commercial-account-executive-tola",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "OX Security",
+   "website": "ox.security",
+   "src": "nyc",
+   "crawledAt": 1797012493599
+  },
+  {
+   "title": "Enterprise Account Executive – NY",
+   "url": "https://www.ox.security/careers/#enterprise-account-executive-ny",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "OX Security",
+   "website": "ox.security",
+   "src": "nyc",
+   "crawledAt": 1797012493599
+  },
+  {
+   "title": "Enterprise Account Executive – UK",
+   "url": "https://www.ox.security/careers/#enterprise-account-executive-uk",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "OX Security",
+   "website": "ox.security",
+   "src": "nyc",
+   "crawledAt": 1797012493599
+  },
+  {
+   "title": "Sales Development Representative",
+   "url": "https://www.ox.security/careers/#sales-development-representative",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "OX Security",
+   "website": "ox.security",
+   "src": "nyc",
+   "crawledAt": 1797012493599
+  },
+  {
+   "title": "Sales Development Representative – Iberia & Italy",
+   "url": "https://www.ox.security/careers/#sales-development-representative-iberia-italy",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "OX Security",
+   "website": "ox.security",
+   "src": "nyc",
+   "crawledAt": 1797012493599
+  },
+  {
+   "title": "Customer Success Manager",
+   "url": "https://www.ox.security/careers/#customer-success-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "OX Security",
+   "website": "ox.security",
+   "src": "nyc",
+   "crawledAt": 1797012493599
   },
   {
    "title": "Analyst Programs",
