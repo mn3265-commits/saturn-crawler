@@ -1,20 +1,20 @@
 {
- "generated": "2026-12-11T17:47:48.449Z",
+ "generated": "2026-12-11T17:53:32.428Z",
  "companies": 22940,
  "status": {
   "down": 5879,
-  "found": 2841,
-  "site": 3295,
-  "no-ats": 10925
+  "found": 2844,
+  "site": 3297,
+  "no-ats": 10920
  },
  "byType": {
   "dover": 5,
   "ashby": 610,
   "workday": 525,
-  "gh": 774,
-  "lever": 246,
+  "gh": 775,
+  "lever": 247,
   "gem": 58,
-  "workable": 157,
+  "workable": 158,
   "rippling": 118,
   "bamboohr": 141,
   "smartrecruiters": 52,
@@ -13294,6 +13294,15 @@
   },
   {
    "type": "gh",
+   "token": "videoamp",
+   "url": "boards-api.greenhouse.io/v1/boards/videoamp",
+   "label": "VideoAmp",
+   "website": "videoamp.com",
+   "page": "https://videoamp.com/jobs/",
+   "src": "nyc"
+  },
+  {
+   "type": "gh",
    "token": "voxmedia",
    "url": "boards.greenhouse.io/voxmedia",
    "label": "Vox Media",
@@ -13326,6 +13335,24 @@
    "label": "Walker Consultants",
    "website": "walkerconsultants.com",
    "page": "http://walkerconsultants.com/careers/join-us/",
+   "src": "nyc"
+  },
+  {
+   "type": "workable",
+   "token": "j",
+   "url": "apply.workable.com/j",
+   "label": "WeatherBug",
+   "website": "weatherbug.com",
+   "page": "https://www.groundtruth.com/jobs/?job-company=4780",
+   "src": "nyc"
+  },
+  {
+   "type": "lever",
+   "token": "waremalcomb",
+   "url": "jobs.lever.co/waremalcomb",
+   "label": "Ware Malcomb",
+   "website": "waremalcomb.com",
+   "page": "https://waremalcomb.com/join-our-team/",
    "src": "nyc"
   },
   {
@@ -76765,6 +76792,160 @@
    "crawledAt": 1797003807068
   },
   {
+   "title": "Software Engineer (L3)",
+   "url": "https://jobs.twilio.com/careers?start=0&pid=1099557627004&sort_by=timestamp#software-engineer-l3-",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Stytch",
+   "website": "stytch.com",
+   "src": "nyc",
+   "page": "https://jobs.twilio.com/careers",
+   "crawledAt": 1797011353207
+  },
+  {
+   "title": "Regulated Verticals Senior Strategic Account Executive",
+   "url": "https://jobs.twilio.com/careers?start=0&pid=1099557627004&sort_by=timestamp#regulated-verticals-senior-strategic-account-executive",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Stytch",
+   "website": "stytch.com",
+   "src": "nyc",
+   "page": "https://jobs.twilio.com/careers",
+   "crawledAt": 1797011353207
+  },
+  {
+   "title": "Senior Partner Development Manager",
+   "url": "https://jobs.twilio.com/careers?start=0&pid=1099557627004&sort_by=timestamp#senior-partner-development-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Stytch",
+   "website": "stytch.com",
+   "src": "nyc",
+   "page": "https://jobs.twilio.com/careers",
+   "crawledAt": 1797011353207
+  },
+  {
+   "title": "Senior Strategic Account Executive",
+   "url": "https://jobs.twilio.com/careers?start=0&pid=1099557627004&sort_by=timestamp#senior-strategic-account-executive",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Stytch",
+   "website": "stytch.com",
+   "src": "nyc",
+   "page": "https://jobs.twilio.com/careers",
+   "crawledAt": 1797011353207
+  },
+  {
+   "title": "Strategic Account Executive",
+   "url": "https://jobs.twilio.com/careers?start=0&pid=1099557627004&sort_by=timestamp#strategic-account-executive",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Stytch",
+   "website": "stytch.com",
+   "src": "nyc",
+   "page": "https://jobs.twilio.com/careers",
+   "crawledAt": 1797011353207
+  },
+  {
+   "title": "RevOps Business Automation Manager (AI Workflows & GTM Systems)",
+   "url": "https://jobs.twilio.com/careers?start=0&pid=1099557627004&sort_by=timestamp#revops-business-automation-manager-ai-workflows-gtm-systems-",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Stytch",
+   "website": "stytch.com",
+   "src": "nyc",
+   "page": "https://jobs.twilio.com/careers",
+   "crawledAt": 1797011353207
+  },
+  {
+   "title": "Senior/Staff Engineer - Agent Shield",
+   "url": "https://jobs.twilio.com/careers?start=0&pid=1099557627004&sort_by=timestamp#senior-staff-engineer-agent-shield",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Stytch",
+   "website": "stytch.com",
+   "src": "nyc",
+   "page": "https://jobs.twilio.com/careers",
+   "crawledAt": 1797011353207
+  },
+  {
+   "title": "Staff, Software Engineer (L4)",
+   "url": "https://jobs.twilio.com/careers?start=0&pid=1099557627004&sort_by=timestamp#staff-software-engineer-l4-",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Stytch",
+   "website": "stytch.com",
+   "src": "nyc",
+   "page": "https://jobs.twilio.com/careers",
+   "crawledAt": 1797011353207
+  },
+  {
+   "title": "Technical Account Manager",
+   "url": "https://jobs.twilio.com/careers?start=0&pid=1099557627004&sort_by=timestamp#technical-account-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Stytch",
+   "website": "stytch.com",
+   "src": "nyc",
+   "page": "https://jobs.twilio.com/careers",
+   "crawledAt": 1797011353207
+  },
+  {
+   "title": "Staff, Technical Account Manager",
+   "url": "https://jobs.twilio.com/careers?start=0&pid=1099557627004&sort_by=timestamp#staff-technical-account-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Stytch",
+   "website": "stytch.com",
+   "src": "nyc",
+   "page": "https://jobs.twilio.com/careers",
+   "crawledAt": 1797011353207
+  },
+  {
+   "title": "Director/Executive",
+   "url": "https://jobs.twilio.com/careers?start=0&pid=1099557627004&sort_by=timestamp#director-executive",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Stytch",
+   "website": "stytch.com",
+   "src": "nyc",
+   "page": "https://jobs.twilio.com/careers",
+   "crawledAt": 1797011353207
+  },
+  {
    "title": "As an intern",
    "url": "https://www.twosigma.com/careers/engineering/#as-an-intern",
    "datePosted": null,
@@ -87149,6 +87330,34 @@
    "src": "nyc",
    "page": "https://agamonhealth.com/join-us",
    "crawledAt": 1797004270342
+  },
+  {
+   "title": "Senior Linux & Kubernetes Engineer",
+   "url": "https://career.irisity.com/jobs/8865357-senior-linux-kubernetes-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Agent Video Intelligence",
+   "website": "agentvi.com",
+   "src": "nyc",
+   "page": "http://www.agentvi.com/",
+   "crawledAt": 1797011351710
+  },
+  {
+   "title": "Customer Success Engineer, Brazil",
+   "url": "https://career.irisity.com/jobs/8670329-customer-success-engineer-brazil",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Agent Video Intelligence",
+   "website": "agentvi.com",
+   "src": "nyc",
+   "page": "http://www.agentvi.com/",
+   "crawledAt": 1797011351710
   },
   {
    "title": "Product Manager",
@@ -201947,7 +202156,7 @@
    "website": "cwc-i.com",
    "src": "h1b",
    "page": "https://www.cwc-i.com/",
-   "crawledAt": 1796920324972
+   "crawledAt": 1797011321199
   },
   {
    "title": "Senior Integration Architect",
@@ -202143,7 +202352,7 @@
    "website": "klgates.com",
    "src": "h1b",
    "page": "https://www.klgates.com/job-opportunities",
-   "crawledAt": 1796920330452
+   "crawledAt": 1797011325560
   },
   {
    "title": "Desktop Support Senior Specialist",
@@ -202157,7 +202366,7 @@
    "website": "klgates.com",
    "src": "h1b",
    "page": "https://www.klgates.com/job-opportunities",
-   "crawledAt": 1796920330452
+   "crawledAt": 1797011325560
   },
   {
    "title": "Office Operations Manager",
@@ -202171,7 +202380,7 @@
    "website": "klgates.com",
    "src": "h1b",
    "page": "https://www.klgates.com/job-opportunities",
-   "crawledAt": 1796920330452
+   "crawledAt": 1797011325560
   },
   {
    "title": "Senior QA Analyst",
@@ -202647,7 +202856,7 @@
    "website": "radise.com",
    "src": "h1b",
    "page": "https://smart-infrastructure.zohorecruit.com/jobs/Radise",
-   "crawledAt": 1796920391081
+   "crawledAt": 1797011324241
   },
   {
    "title": "FIND A DOBLE REPRESENTATIVE",
