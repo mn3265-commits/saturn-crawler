@@ -1,21 +1,21 @@
 {
- "generated": "2026-12-11T18:19:00.735Z",
+ "generated": "2026-12-11T18:24:12.129Z",
  "companies": 22940,
  "status": {
-  "found": 2941,
-  "site": 3321,
-  "no-ats": 11154,
-  "down": 5524
+  "found": 2949,
+  "site": 3325,
+  "no-ats": 11202,
+  "down": 5464
  },
  "byType": {
   "dover": 6,
-  "ashby": 652,
+  "ashby": 654,
   "workday": 528,
-  "gh": 807,
-  "lever": 251,
+  "gh": 809,
+  "lever": 252,
   "gem": 63,
-  "workable": 162,
-  "rippling": 122,
+  "workable": 163,
+  "rippling": 124,
   "bamboohr": 143,
   "smartrecruiters": 52,
   "eightfold": 34,
@@ -9044,6 +9044,14 @@
    "src": "nyc"
   },
   {
+   "type": "rippling",
+   "token": "cdn-cgi",
+   "url": "ats.rippling.com/cdn-cgi",
+   "label": "Carbon Health",
+   "website": "carbonhealth.com",
+   "src": "nyc"
+  },
+  {
    "type": "bamboohr",
    "token": "bringoz",
    "url": "bringoz.bamboohr.com/careers",
@@ -9077,6 +9085,14 @@
    "label": "Causaly",
    "website": "causaly.com",
    "page": "https://www.causaly.com/",
+   "src": "nyc"
+  },
+  {
+   "type": "gh",
+   "token": "centerforemploymentopportunities",
+   "url": "boards-api.greenhouse.io/v1/boards/centerforemploymentopportunities",
+   "label": "Center for Employment Opportunities",
+   "website": "ceoworks.org",
    "src": "nyc"
   },
   {
@@ -9234,6 +9250,14 @@
    "label": "Cellectis",
    "website": "cellectis.com",
    "page": "https://www.cellectis.com/en/",
+   "src": "nyc"
+  },
+  {
+   "type": "lever",
+   "token": "cherre",
+   "url": "jobs.lever.co/cherre",
+   "label": "Cherre",
+   "website": "cherre.com",
    "src": "nyc"
   },
   {
@@ -9406,6 +9430,14 @@
    "label": "ComplyAdvantage",
    "website": "complyadvantage.com",
    "page": "https://complyadvantage.com/careers/jobs/",
+   "src": "nyc"
+  },
+  {
+   "type": "rippling",
+   "token": "complycareers",
+   "url": "ats.rippling.com/complycareers",
+   "label": "ComplySci",
+   "website": "complysci.com",
    "src": "nyc"
   },
   {
@@ -9617,6 +9649,22 @@
    "src": "nyc"
   },
   {
+   "type": "ashby",
+   "token": "cybcube",
+   "url": "jobs.ashbyhq.com/cybcube",
+   "label": "Cybercube",
+   "website": "cybcube.com",
+   "src": "nyc"
+  },
+  {
+   "type": "gh",
+   "token": "cuyana",
+   "url": "job-boards.greenhouse.io/embed/job_board?for=cuyana",
+   "label": "Cuyana",
+   "website": "cuyana.com",
+   "src": "nyc"
+  },
+  {
    "type": "gh",
    "token": "dameproducts",
    "url": "boards.greenhouse.io/embed/job_board/js?for=dameproducts",
@@ -9652,6 +9700,14 @@
    "label": "Cohen & Company",
    "website": "cohencpa.com",
    "page": "https://www.cohenco.com/careers",
+   "src": "nyc"
+  },
+  {
+   "type": "workable",
+   "token": "daybreaker",
+   "url": "apply.workable.com/daybreaker",
+   "label": "DAYBREAKER",
+   "website": "daybreaker.com",
    "src": "nyc"
   },
   {
@@ -9698,6 +9754,14 @@
    "label": "Davidson Kempner Capital Management",
    "website": "davidsonkempner.com",
    "page": "https://www.davidsonkempner.com/careers",
+   "src": "nyc"
+  },
+  {
+   "type": "ashby",
+   "token": "DealMaker",
+   "url": "jobs.ashbyhq.com/DealMaker",
+   "label": "DealMaker",
+   "website": "dealmaker.tech",
    "src": "nyc"
   },
   {
@@ -97605,6 +97669,136 @@
    "crawledAt": 1797004581221
   },
   {
+   "title": "Product Marketing Manager",
+   "url": "https://about.chrono24.com/en/career#product-marketing-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Chrono24",
+   "website": "chrono24.com",
+   "src": "nyc",
+   "crawledAt": 1797013233810
+  },
+  {
+   "title": "Fraud Prevention Manager",
+   "url": "https://about.chrono24.com/en/career#fraud-prevention-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Chrono24",
+   "website": "chrono24.com",
+   "src": "nyc",
+   "crawledAt": 1797013233810
+  },
+  {
+   "title": "People Partner & Development Specialist",
+   "url": "https://about.chrono24.com/en/career#people-partner-development-specialist",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Chrono24",
+   "website": "chrono24.com",
+   "src": "nyc",
+   "crawledAt": 1797013233810
+  },
+  {
+   "title": "Senior Data Engineer",
+   "url": "https://about.chrono24.com/en/career#senior-data-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Chrono24",
+   "website": "chrono24.com",
+   "src": "nyc",
+   "crawledAt": 1797013233810
+  },
+  {
+   "title": "Backend Engineer",
+   "url": "https://cheq.ai/careers/#backend-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "CHEQ",
+   "website": "cheq.ai",
+   "src": "nyc",
+   "crawledAt": 1797013262444
+  },
+  {
+   "title": "Business Development Representative",
+   "url": "https://cheq.ai/careers/#business-development-representative",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "CHEQ",
+   "website": "cheq.ai",
+   "src": "nyc",
+   "crawledAt": 1797013262444
+  },
+  {
+   "title": "Customer Success Engineer",
+   "url": "https://cheq.ai/careers/#customer-success-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "CHEQ",
+   "website": "cheq.ai",
+   "src": "nyc",
+   "crawledAt": 1797013262444
+  },
+  {
+   "title": "Enterprise Account Manager",
+   "url": "https://cheq.ai/careers/#enterprise-account-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "CHEQ",
+   "website": "cheq.ai",
+   "src": "nyc",
+   "crawledAt": 1797013262444
+  },
+  {
+   "title": "Product Marketing Director, Identity Security",
+   "url": "https://cheq.ai/careers/#product-marketing-director-identity-security",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "CHEQ",
+   "website": "cheq.ai",
+   "src": "nyc",
+   "crawledAt": 1797013262444
+  },
+  {
+   "title": "Senior Enterprise Account Executive",
+   "url": "https://cheq.ai/careers/#senior-enterprise-account-executive",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "CHEQ",
+   "website": "cheq.ai",
+   "src": "nyc",
+   "crawledAt": 1797013262444
+  },
+  {
    "title": "Hire AI Developer",
    "url": "https://www.clariontech.com/careers#hire-ai-developer",
    "datePosted": null,
@@ -98415,6 +98609,19 @@
    "src": "nyc",
    "page": "https://www.conduktor.io/careers",
    "crawledAt": 1797004624461
+  },
+  {
+   "title": "Executive Director",
+   "url": "https://www.collieryouthservices.org/get-involved/career-opportunities#executive-director",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Collier Youth Services",
+   "website": "collieryouthservices.org",
+   "src": "nyc",
+   "crawledAt": 1797013322959
   },
   {
    "title": "Career Growth",
@@ -99547,6 +99754,19 @@
    "website": "datarails.com",
    "src": "nyc",
    "crawledAt": 1797006157840
+  },
+  {
+   "title": "Video Editor",
+   "url": "https://dbuglab.com/careers/open-positions#video-editor",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Dbug Lab",
+   "website": "dbuglab.com",
+   "src": "nyc",
+   "crawledAt": 1797013448141
   },
   {
    "title": "Medical Director - San Jose",
