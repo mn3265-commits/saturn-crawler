@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-11T18:29:06.365Z",
+ "generated": "2026-12-11T18:34:14.583Z",
  "companies": 22940,
  "status": {
-  "found": 2961,
-  "site": 3328,
-  "no-ats": 11247,
-  "down": 5404
+  "found": 2968,
+  "site": 3333,
+  "no-ats": 11295,
+  "down": 5344
  },
  "byType": {
   "dover": 6,
   "ashby": 656,
-  "workday": 528,
-  "gh": 815,
+  "workday": 529,
+  "gh": 819,
   "lever": 252,
   "gem": 63,
   "workable": 165,
   "rippling": 124,
-  "bamboohr": 144,
+  "bamboohr": 145,
   "smartrecruiters": 52,
   "eightfold": 34,
-  "recruitee": 23,
+  "recruitee": 24,
   "icims": 146,
   "successfactors": 14,
   "oracle": 84
@@ -10498,6 +10498,23 @@
    "src": "nyc"
   },
   {
+   "type": "workday",
+   "token": "fordfoundation.wd1.myworkdayjobs.com",
+   "url": "fordfoundation.wd1.myworkdayjobs.com/FordFoundationCareerPage",
+   "site": "FordFoundationCareerPage",
+   "label": "Ford Foundation",
+   "website": "fordfoundation.org",
+   "src": "nyc"
+  },
+  {
+   "type": "bamboohr",
+   "token": "fourtheorem",
+   "url": "fourtheorem.bamboohr.com/jobs",
+   "label": "fourTheorem",
+   "website": "fourtheorem.com",
+   "src": "nyc"
+  },
+  {
    "type": "rippling",
    "token": "frank-and-eileen",
    "url": "ats.rippling.com/frank-and-eileen",
@@ -10513,6 +10530,14 @@
    "label": "FreeWill",
    "website": "freewill.com",
    "page": "https://www.freewill.com/careers",
+   "src": "nyc"
+  },
+  {
+   "type": "gh",
+   "token": "fiveringsllc",
+   "url": "job-boards.greenhouse.io/fiveringsllc",
+   "label": "Five Rings",
+   "website": "fiverings.com",
    "src": "nyc"
   },
   {
@@ -10577,6 +10602,14 @@
    "label": "Frame.io",
    "website": "frame.io",
    "page": "https://frame.io/",
+   "src": "nyc"
+  },
+  {
+   "type": "gh",
+   "token": "gallerymediagroup",
+   "url": "boards-api.greenhouse.io/v1/boards/gallerymediagroup",
+   "label": "Gallery Media Group",
+   "website": "gallerymediagroup.com",
    "src": "nyc"
   },
   {
@@ -10658,6 +10691,22 @@
    "label": "GoMaterials",
    "website": "gomaterials.com",
    "page": "https://gomaterials.com/",
+   "src": "nyc"
+  },
+  {
+   "type": "gh",
+   "token": "grailed",
+   "url": "boards.greenhouse.io/grailed",
+   "label": "Grailed",
+   "website": "grailed.com",
+   "src": "nyc"
+  },
+  {
+   "type": "recruitee",
+   "token": "goodwall",
+   "url": "goodwall.recruitee.com",
+   "label": "Goodwall",
+   "website": "goodwall.io",
    "src": "nyc"
   },
   {
@@ -10796,6 +10845,14 @@
    "label": "HelloPrivacy",
    "website": "helloprivacy.com",
    "page": "https://brandyourself.com/careers",
+   "src": "nyc"
+  },
+  {
+   "type": "gh",
+   "token": "hillel",
+   "url": "job-boards.greenhouse.io/hillel",
+   "label": "Hillel International",
+   "website": "hillel.org",
    "src": "nyc"
   },
   {
@@ -102394,6 +102451,19 @@
    "crawledAt": 1797004906869
   },
   {
+   "title": "Warehouse Maintenance Associate",
+   "url": "https://www.linkedin.com/jobs/search?trk=organization_guest_guest_nav_menu_jobs&position=1&pageNum=0#warehouse-maintenance-associate",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Foundry Brands",
+   "website": "foundrybrands.com",
+   "src": "nyc",
+   "crawledAt": 1797013817612
+  },
+  {
    "title": "FP&A Manager",
    "url": "https://frtservices.com/careers/#fp-a-manager",
    "datePosted": null,
@@ -103027,6 +103097,19 @@
    "src": "nyc",
    "page": "https://genuinefoods.com/careers",
    "crawledAt": 1797004928136
+  },
+  {
+   "title": "Engineer / Scientist",
+   "url": "https://www.ganitinc.com/careers#engineer-scientist",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Ganit",
+   "website": "ganitinc.com",
+   "src": "nyc",
+   "crawledAt": 1797013863088
   },
   {
    "title": "AI sales development representative",
@@ -103701,6 +103784,19 @@
    "crawledAt": 1797004968092
   },
   {
+   "title": "Senior Director - Fiscal Sponsorship",
+   "url": "https://www.goodnation.io/careers#senior-director-fiscal-sponsorship",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Goodnation",
+   "website": "goodnation.io",
+   "src": "nyc",
+   "crawledAt": 1797013922336
+  },
+  {
    "title": "Intern at Gro",
    "url": "https://gro-intelligence.com/careers/intern-at-gro",
    "datePosted": null,
@@ -103851,6 +103947,45 @@
    "website": "grownyc.org",
    "src": "nyc",
    "crawledAt": 1797006174521
+  },
+  {
+   "title": "Web Designer (Figma + HTML/CSS)",
+   "url": "https://guestcentric.com/careers/#web-designer-figma-html-css-",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "GuestCentric Systems",
+   "website": "guestcentric.com",
+   "src": "nyc",
+   "crawledAt": 1797013970828
+  },
+  {
+   "title": "EMEA SALES EXECUTIVE",
+   "url": "https://guestcentric.com/careers/#emea-sales-executive",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "GuestCentric Systems",
+   "website": "guestcentric.com",
+   "src": "nyc",
+   "crawledAt": 1797013970828
+  },
+  {
+   "title": "Channel Manager",
+   "url": "https://guestcentric.com/careers/#channel-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "GuestCentric Systems",
+   "website": "guestcentric.com",
+   "src": "nyc",
+   "crawledAt": 1797013970828
   },
   {
    "title": "BTP AI Developer",
@@ -104671,6 +104806,19 @@
    "src": "nyc",
    "page": "https://hamiltonmillerlaw.isolvedhire.com/jobs/",
    "crawledAt": 1797005001113
+  },
+  {
+   "title": "join our intern program",
+   "url": "https://www.hendersonengineers.com/who-we-are/careers/internships/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": "INTERN",
+   "startDate": null,
+   "via": "link",
+   "company": "Henderson Engineers",
+   "website": "hendersonengineers.com",
+   "src": "nyc",
+   "crawledAt": 1797014001321
   },
   {
    "title": "Project Manager",
