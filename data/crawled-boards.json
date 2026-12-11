@@ -1,24 +1,24 @@
 {
- "generated": "2026-12-11T18:13:59.744Z",
+ "generated": "2026-12-11T18:19:00.735Z",
  "companies": 22940,
  "status": {
-  "found": 2934,
-  "site": 3320,
-  "no-ats": 11102,
-  "down": 5584
+  "found": 2941,
+  "site": 3321,
+  "no-ats": 11154,
+  "down": 5524
  },
  "byType": {
   "dover": 6,
   "ashby": 652,
   "workday": 528,
-  "gh": 804,
+  "gh": 807,
   "lever": 251,
   "gem": 63,
   "workable": 162,
-  "rippling": 120,
-  "bamboohr": 142,
+  "rippling": 122,
+  "bamboohr": 143,
   "smartrecruiters": 52,
-  "eightfold": 32,
+  "eightfold": 34,
   "recruitee": 23,
   "icims": 146,
   "successfactors": 14,
@@ -8356,12 +8356,36 @@
    "src": "nyc"
   },
   {
+   "type": "gh",
+   "token": "axios",
+   "url": "boards.greenhouse.io/axios",
+   "label": "Axios",
+   "website": "axios.com",
+   "src": "nyc"
+  },
+  {
+   "type": "rippling",
+   "token": "en-GB",
+   "url": "ats.rippling.com/en-GB",
+   "label": "Atrium",
+   "website": "atriumhq.com",
+   "src": "nyc"
+  },
+  {
    "type": "ashby",
    "token": "august",
    "url": "jobs.ashbyhq.com/august",
    "label": "August Law",
    "website": "augustlaw.com",
    "page": "https://www.august.law/careers",
+   "src": "nyc"
+  },
+  {
+   "type": "gh",
+   "token": "axial",
+   "url": "boards.greenhouse.io/axial",
+   "label": "Axial",
+   "website": "axial.net",
    "src": "nyc"
   },
   {
@@ -8663,6 +8687,14 @@
    "src": "nyc"
   },
   {
+   "type": "bamboohr",
+   "token": "bitly",
+   "url": "bitly.bamboohr.com/jobs",
+   "label": "Bitly",
+   "website": "bitly.com",
+   "src": "nyc"
+  },
+  {
    "type": "workday",
    "token": "genmills.wd1.myworkdayjobs.com",
    "url": "genmills.wd1.myworkdayjobs.com/GMI_External_Careers",
@@ -8736,6 +8768,22 @@
    "src": "nyc"
   },
   {
+   "type": "eightfold",
+   "token": "paypal",
+   "url": "paypal.eightfold.ai",
+   "label": "Braintree",
+   "website": "braintreepayments.com",
+   "src": "nyc"
+  },
+  {
+   "type": "eightfold",
+   "token": "2Fpaypal",
+   "url": "2Fpaypal.eightfold.ai",
+   "label": "Braintree",
+   "website": "braintreepayments.com",
+   "src": "nyc"
+  },
+  {
    "type": "workable",
    "token": "brandbastion",
    "url": "apply.workable.com/brandbastion",
@@ -8796,6 +8844,14 @@
    "label": "Brighton Jones",
    "website": "brightonjones.com",
    "page": "https://www.brightonjones.com/careers/",
+   "src": "nyc"
+  },
+  {
+   "type": "rippling",
+   "token": "bsr",
+   "url": "ats.rippling.com/bsr",
+   "label": "BSR",
+   "website": "bsr.org",
    "src": "nyc"
   },
   {
@@ -8913,6 +8969,14 @@
    "label": "Canvas Worldwide",
    "website": "canvasworldwide.com",
    "page": "https://www.canvasworldwide.com/",
+   "src": "nyc"
+  },
+  {
+   "type": "gh",
+   "token": "boingo",
+   "url": "boards-api.greenhouse.io/v1/boards/boingo",
+   "label": "Boingo Wireless",
+   "website": "boingo.com",
    "src": "nyc"
   },
   {
@@ -95005,6 +95069,19 @@
    "src": "nyc",
    "page": "https://www.augury.com/careers/",
    "crawledAt": 1797002866619
+  },
+  {
+   "title": "Contract Commercial Counsel",
+   "url": "https://bigid.com/company/careers/job-details/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": "CONTRACTOR",
+   "startDate": null,
+   "via": "link",
+   "company": "BigID",
+   "website": "bigid.com",
+   "src": "nyc",
+   "crawledAt": 1797012946560
   },
   {
    "title": "Retail Sales Associate",
