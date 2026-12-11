@@ -1,28 +1,28 @@
 {
- "generated": "2026-12-11T18:24:12.129Z",
+ "generated": "2026-12-11T18:29:06.365Z",
  "companies": 22940,
  "status": {
-  "found": 2949,
-  "site": 3325,
-  "no-ats": 11202,
-  "down": 5464
+  "found": 2961,
+  "site": 3328,
+  "no-ats": 11247,
+  "down": 5404
  },
  "byType": {
   "dover": 6,
-  "ashby": 654,
+  "ashby": 656,
   "workday": 528,
-  "gh": 809,
+  "gh": 815,
   "lever": 252,
   "gem": 63,
-  "workable": 163,
+  "workable": 165,
   "rippling": 124,
-  "bamboohr": 143,
+  "bamboohr": 144,
   "smartrecruiters": 52,
   "eightfold": 34,
   "recruitee": 23,
   "icims": 146,
   "successfactors": 14,
-  "oracle": 83
+  "oracle": 84
  },
  "boards": [
   {
@@ -9920,6 +9920,14 @@
    "src": "nyc"
   },
   {
+   "type": "gh",
+   "token": "newengeninc",
+   "url": "job-boards.greenhouse.io/newengeninc",
+   "label": "Donut Digital",
+   "website": "donutdigital.co",
+   "src": "nyc"
+  },
+  {
    "type": "workable",
    "token": "dstillery",
    "url": "apply.workable.com/dstillery",
@@ -10084,6 +10092,14 @@
    "label": "Emigrant Bank",
    "website": "emigrant.com",
    "page": "https://www.emigrant.com/home.html",
+   "src": "nyc"
+  },
+  {
+   "type": "bamboohr",
+   "token": "enginedigital",
+   "url": "enginedigital.bamboohr.com/careers",
+   "label": "Engine Digital",
+   "website": "enginedigital.com",
    "src": "nyc"
   },
   {
@@ -10339,6 +10355,14 @@
    "src": "nyc"
   },
   {
+   "type": "gh",
+   "token": "localitymediallcdbafirstdue",
+   "url": "job-boards.greenhouse.io/localitymediallcdbafirstdue",
+   "label": "First Due",
+   "website": "firstdue.com",
+   "src": "nyc"
+  },
+  {
    "type": "rippling",
    "token": "firehydrant",
    "url": "ats.rippling.com/firehydrant",
@@ -10385,6 +10409,22 @@
   },
   {
    "type": "gh",
+   "token": "flowtraders",
+   "url": "boards-api.greenhouse.io/v1/boards/flowtraders",
+   "label": "Flow Traders",
+   "website": "flowtraders.com",
+   "src": "nyc"
+  },
+  {
+   "type": "workable",
+   "token": "flowxai",
+   "url": "apply.workable.com/flowxai",
+   "label": "FlowX.AI",
+   "website": "flowx.ai",
+   "src": "nyc"
+  },
+  {
+   "type": "gh",
    "token": "flowcarbon",
    "url": "boards.greenhouse.io/flowcarbon",
    "label": "Flowcarbon",
@@ -10399,6 +10439,62 @@
    "label": "Flowcarbon",
    "website": "flowcarbon.com",
    "page": "https://www.flowcarbon.com/careers",
+   "src": "nyc"
+  },
+  {
+   "type": "gh",
+   "token": "flowdesk",
+   "url": "job-boards.eu.greenhouse.io/flowdesk",
+   "label": "Flowdesk",
+   "website": "flowdesk.co",
+   "src": "nyc"
+  },
+  {
+   "type": "gh",
+   "token": "flowcode",
+   "url": "job-boards.greenhouse.io/embed/job_board?for=flowcode",
+   "label": "Flowcode",
+   "website": "flowcode.com",
+   "src": "nyc"
+  },
+  {
+   "type": "ashby",
+   "token": "flashpoint.io",
+   "url": "jobs.ashbyhq.com/flashpoint.io",
+   "label": "Flashpoint",
+   "website": "flashpoint.io",
+   "src": "nyc"
+  },
+  {
+   "type": "gh",
+   "token": "focusfinancialpartners",
+   "url": "job-boards.greenhouse.io/focusfinancialpartners",
+   "label": "Focus Financial Partners",
+   "website": "focusfinancialpartners.com",
+   "src": "nyc"
+  },
+  {
+   "type": "workable",
+   "token": "fooda-careers",
+   "url": "apply.workable.com/fooda-careers",
+   "label": "Fooda",
+   "website": "fooda.com",
+   "src": "nyc"
+  },
+  {
+   "type": "ashby",
+   "token": "forcetherapeutics",
+   "url": "jobs.ashbyhq.com/forcetherapeutics",
+   "label": "Force Therapeutics",
+   "website": "forcetherapeutics.com",
+   "src": "nyc"
+  },
+  {
+   "type": "oracle",
+   "token": "efds.fa.em5.oraclecloud.com",
+   "url": "efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1",
+   "label": "Ford Pro",
+   "website": "fordpro.com",
    "src": "nyc"
   },
   {
@@ -100455,6 +100551,162 @@
    "crawledAt": 1797004846636
   },
   {
+   "title": "NA Customer Success Manager",
+   "url": "https://wellfound.com/jobs/5300127-na-customer-success-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Dollaride",
+   "website": "dollaride.com",
+   "src": "nyc",
+   "crawledAt": 1797013547406
+  },
+  {
+   "title": "Partner Manager",
+   "url": "https://wellfound.com/jobs/5287412-partner-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Dollaride",
+   "website": "dollaride.com",
+   "src": "nyc",
+   "crawledAt": 1797013547406
+  },
+  {
+   "title": "Growth And Product Intern",
+   "url": "https://wellfound.com/jobs/5250935-growth-and-product-intern",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": "INTERN",
+   "startDate": null,
+   "via": "link",
+   "company": "Dollaride",
+   "website": "dollaride.com",
+   "src": "nyc",
+   "crawledAt": 1797013547406
+  },
+  {
+   "title": "Chief Financial Officer",
+   "url": "https://wellfound.com/jobs/5167115-chief-financial-officer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Dollaride",
+   "website": "dollaride.com",
+   "src": "nyc",
+   "crawledAt": 1797013547406
+  },
+  {
+   "title": "Data Science & Engineering Manager",
+   "url": "https://wellfound.com/jobs/5110445-data-science-engineering-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Dollaride",
+   "website": "dollaride.com",
+   "src": "nyc",
+   "crawledAt": 1797013547406
+  },
+  {
+   "title": "Systems Analyst",
+   "url": "https://wellfound.com/jobs/5208525-systems-analyst",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Dollaride",
+   "website": "dollaride.com",
+   "src": "nyc",
+   "crawledAt": 1797013547406
+  },
+  {
+   "title": "Software Engineer, Ads",
+   "url": "https://wellfound.com/jobs/5081416-software-engineer-ads",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Dollaride",
+   "website": "dollaride.com",
+   "src": "nyc",
+   "crawledAt": 1797013547406
+  },
+  {
+   "title": "Manager I, Engineering - Observability Pipelines",
+   "url": "https://wellfound.com/jobs/5037948-manager-i-engineering-observability-pipelines",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Dollaride",
+   "website": "dollaride.com",
+   "src": "nyc",
+   "crawledAt": 1797013547406
+  },
+  {
+   "title": "Sales Representative - St. Louis",
+   "url": "https://wellfound.com/jobs/5051053-sales-representative-st-louis",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Dollaride",
+   "website": "dollaride.com",
+   "src": "nyc",
+   "crawledAt": 1797013547406
+  },
+  {
+   "title": "Project Manager",
+   "url": "https://wellfound.com/jobs/5223277-project-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Dollaride",
+   "website": "dollaride.com",
+   "src": "nyc",
+   "crawledAt": 1797013547406
+  },
+  {
+   "title": "Senior Product Manager, Data Interfaces",
+   "url": "https://wellfound.com/jobs/5050869-senior-product-manager-data-interfaces",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Dollaride",
+   "website": "dollaride.com",
+   "src": "nyc",
+   "crawledAt": 1797013547406
+  },
+  {
+   "title": "Account Manager, San Francisco",
+   "url": "https://wellfound.com/jobs/5108307-account-manager-san-francisco",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Dollaride",
+   "website": "dollaride.com",
+   "src": "nyc",
+   "crawledAt": 1797013547406
+  },
+  {
    "title": "Automation Test Engineer",
    "url": "https://dwpglobalcorp.com/careers/#automation-test-engineer",
    "datePosted": null,
@@ -101210,6 +101462,71 @@
    "crawledAt": 1797004876766
   },
   {
+   "title": "Practice Director – Presales (Engineering Services- 5-9 years)",
+   "url": "https://www.everestgrp.com/job/practice-director-presales-engineering-services-5-9-years/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Everest Group",
+   "website": "everestgrp.com",
+   "src": "nyc",
+   "crawledAt": 1797013606131
+  },
+  {
+   "title": "Practice Director – Healthcare and Life Sciences",
+   "url": "https://www.everestgrp.com/job/practice-director-healthcare-and-life-sciences-2/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Everest Group",
+   "website": "everestgrp.com",
+   "src": "nyc",
+   "crawledAt": 1797013606131
+  },
+  {
+   "title": "Practice Director – Locations",
+   "url": "https://www.everestgrp.com/job/practice-director-locations/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Everest Group",
+   "website": "everestgrp.com",
+   "src": "nyc",
+   "crawledAt": 1797013606131
+  },
+  {
+   "title": "Senior Analyst – CIS",
+   "url": "https://www.everestgrp.com/job/senior-analyst-cis/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Everest Group",
+   "website": "everestgrp.com",
+   "src": "nyc",
+   "crawledAt": 1797013606131
+  },
+  {
+   "title": "Senior Analyst – Application Services",
+   "url": "https://www.everestgrp.com/job/senior-analyst-application-services/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Everest Group",
+   "website": "everestgrp.com",
+   "src": "nyc",
+   "crawledAt": 1797013606131
+  },
+  {
    "title": "Chief Relationship Officer",
    "url": "https://egamigroup.com/careers/#chief-relationship-officer",
    "datePosted": null,
@@ -101578,6 +101895,19 @@
    "src": "nyc",
    "page": "https://ftpartners.com/careers",
    "crawledAt": 1797002879384
+  },
+  {
+   "title": "HR Staff Writer",
+   "url": "https://fitsmallbusiness.com/how-to-write-a-job-description/#hr-staff-writer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Fit Small Business",
+   "website": "fitsmallbusiness.com",
+   "src": "nyc",
+   "crawledAt": 1797013677005
   },
   {
    "title": "Operations Associate/Manager (Full time)",
