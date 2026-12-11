@@ -1,20 +1,20 @@
 {
- "generated": "2026-12-11T18:01:05.523Z",
+ "generated": "2026-12-11T18:04:43.527Z",
  "companies": 22940,
  "status": {
-  "found": 2892,
-  "site": 3305,
-  "no-ats": 10979,
-  "down": 5764
+  "found": 2910,
+  "site": 3311,
+  "no-ats": 11015,
+  "down": 5704
  },
  "byType": {
   "dover": 6,
-  "ashby": 637,
-  "workday": 526,
-  "gh": 787,
-  "lever": 248,
+  "ashby": 645,
+  "workday": 527,
+  "gh": 792,
+  "lever": 250,
   "gem": 62,
-  "workable": 158,
+  "workable": 161,
   "rippling": 120,
   "bamboohr": 141,
   "smartrecruiters": 52,
@@ -5326,6 +5326,22 @@
    "src": "nyc"
   },
   {
+   "type": "ashby",
+   "token": "hinge-health",
+   "url": "jobs.ashbyhq.com/hinge-health",
+   "label": "Hinge Health",
+   "website": "hingehealth.com",
+   "src": "nyc"
+  },
+  {
+   "type": "lever",
+   "token": "olo",
+   "url": "jobs.lever.co/olo",
+   "label": "Olo",
+   "website": "olo.com",
+   "src": "nyc"
+  },
+  {
    "type": "workday",
    "token": "meredith.wd5.myworkdayjobs.com",
    "url": "meredith.wd5.myworkdayjobs.com/EXT",
@@ -5364,6 +5380,38 @@
   },
   {
    "type": "gh",
+   "token": "renttherunway",
+   "url": "boards.greenhouse.io/renttherunway",
+   "label": "Rent the Runway",
+   "website": "renttherunway.com",
+   "src": "nyc"
+  },
+  {
+   "type": "workable",
+   "token": "skillshare",
+   "url": "apply.workable.com/skillshare",
+   "label": "Skillshare",
+   "website": "skillshare.com",
+   "src": "nyc"
+  },
+  {
+   "type": "workable",
+   "token": "cdn-cgi",
+   "url": "apply.workable.com/cdn-cgi",
+   "label": "Skillshare",
+   "website": "skillshare.com",
+   "src": "nyc"
+  },
+  {
+   "type": "gh",
+   "token": "harrys",
+   "url": "job-boards.greenhouse.io/harrys",
+   "label": "Harry's",
+   "website": "harrys.com",
+   "src": "nyc"
+  },
+  {
+   "type": "gh",
    "token": "teachablecareers",
    "url": "boards.greenhouse.io/embed/job_board/js?for=teachablecareers",
    "label": "Teachable",
@@ -5387,6 +5435,14 @@
    "label": "Away",
    "website": "awaytravel.com",
    "page": "https://www.awaytravel.com/pages/careers",
+   "src": "nyc"
+  },
+  {
+   "type": "ashby",
+   "token": "hims-and-hers",
+   "url": "jobs.ashbyhq.com/hims-and-hers",
+   "label": "Hims & Hers",
+   "website": "forhims.com",
    "src": "nyc"
   },
   {
@@ -5542,6 +5598,14 @@
    "label": "Census",
    "website": "getcensus.com",
    "page": "https://www.fivetran.com/careers",
+   "src": "nyc"
+  },
+  {
+   "type": "ashby",
+   "token": "synthesia",
+   "url": "jobs.ashbyhq.com/synthesia",
+   "label": "Synthesia",
+   "website": "synthesia.io",
    "src": "nyc"
   },
   {
@@ -5720,6 +5784,14 @@
   },
   {
    "type": "ashby",
+   "token": "checkout.com",
+   "url": "jobs.ashbyhq.com/checkout.com",
+   "label": "Checkout.com",
+   "website": "checkout.com",
+   "src": "nyc"
+  },
+  {
+   "type": "ashby",
    "token": "cardless",
    "url": "jobs.ashbyhq.com/cardless",
    "label": "Cardless",
@@ -5734,6 +5806,14 @@
    "label": "Lithic",
    "website": "lithic.com",
    "page": "https://www.lithic.com/about/careers",
+   "src": "nyc"
+  },
+  {
+   "type": "ashby",
+   "token": "range",
+   "url": "jobs.ashbyhq.com/range",
+   "label": "Range",
+   "website": "range.com",
    "src": "nyc"
   },
   {
@@ -5792,6 +5872,14 @@
   },
   {
    "type": "ashby",
+   "token": "openly",
+   "url": "jobs.ashbyhq.com/openly",
+   "label": "Openly",
+   "website": "openly.com",
+   "src": "nyc"
+  },
+  {
+   "type": "ashby",
    "token": "airwallex",
    "url": "jobs.ashbyhq.com/airwallex",
    "label": "Airwallex",
@@ -5815,6 +5903,14 @@
    "label": "AlphaSense",
    "website": "alpha-sense.com",
    "page": "https://www.alpha-sense.com/careers/",
+   "src": "nyc"
+  },
+  {
+   "type": "gh",
+   "token": "later",
+   "url": "boards-api.greenhouse.io/v1/boards/later",
+   "label": "Later",
+   "website": "later.com",
    "src": "nyc"
   },
   {
@@ -5872,6 +5968,14 @@
    "src": "nyc"
   },
   {
+   "type": "ashby",
+   "token": "partiful",
+   "url": "jobs.ashbyhq.com/partiful",
+   "label": "Partiful",
+   "website": "partiful.com",
+   "src": "nyc"
+  },
+  {
    "type": "gh",
    "token": "grammarly",
    "url": "job-boards.greenhouse.io/grammarly",
@@ -5879,6 +5983,14 @@
    "website": "grammarly.com",
    "page": "https://superhuman.com/company/careers",
    "src": "chrome-only"
+  },
+  {
+   "type": "ashby",
+   "token": "oyster",
+   "url": "jobs.ashbyhq.com/oyster",
+   "label": "Oyster",
+   "website": "oysterhr.com",
+   "src": "nyc"
   },
   {
    "type": "workable",
@@ -5896,6 +6008,14 @@
    "label": "Feeld",
    "website": "feeld.co",
    "page": "https://feeld.co/careers",
+   "src": "nyc"
+  },
+  {
+   "type": "gh",
+   "token": "figma",
+   "url": "boards-api.greenhouse.io/v1/boards/figma",
+   "label": "Figma",
+   "website": "figma.com",
    "src": "nyc"
   },
   {
@@ -5932,6 +6052,14 @@
    "label": "accessiBe",
    "website": "accessibe.com",
    "page": "https://accessibe.com/careers",
+   "src": "nyc"
+  },
+  {
+   "type": "gh",
+   "token": "alumniventures",
+   "url": "job-boards.greenhouse.io/alumniventures",
+   "label": "Alumni Ventures",
+   "website": "av-funds.com",
    "src": "nyc"
   },
   {
@@ -6397,12 +6525,28 @@
    "src": "nyc"
   },
   {
+   "type": "lever",
+   "token": "floqast",
+   "url": "jobs.lever.co/floqast",
+   "label": "FloQast",
+   "website": "floqast.com",
+   "src": "nyc"
+  },
+  {
    "type": "ashby",
    "token": "formance",
    "url": "jobs.ashbyhq.com/formance",
    "label": "Formance",
    "website": "formance.com",
    "page": "https://www.formance.com/",
+   "src": "nyc"
+  },
+  {
+   "type": "workable",
+   "token": "j",
+   "url": "apply.workable.com/j",
+   "label": "Fluent, Inc.",
+   "website": "fluentco.com",
    "src": "nyc"
   },
   {
@@ -6439,6 +6583,15 @@
    "label": "Genius AI",
    "website": "genius.ai",
    "page": "https://genius.ai/careers",
+   "src": "nyc"
+  },
+  {
+   "type": "workday",
+   "token": "digitalturbine.wd501.myworkdayjobs.com",
+   "url": "digitalturbine.wd501.myworkdayjobs.com/Digital_Turbine_External_Careers",
+   "site": "Digital_Turbine_External_Careers",
+   "label": "Fyber",
+   "website": "fyber.com",
    "src": "nyc"
   },
   {
@@ -77062,6 +77215,58 @@
    "crawledAt": 1797003754017
   },
   {
+   "title": "Android Engineer",
+   "url": "https://www.whoop.com/us/en/careers/#android-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Whoop",
+   "website": "whoop.com",
+   "src": "nyc",
+   "crawledAt": 1797012103359
+  },
+  {
+   "title": "Staff Engineer",
+   "url": "https://www.whoop.com/us/en/careers/#staff-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Whoop",
+   "website": "whoop.com",
+   "src": "nyc",
+   "crawledAt": 1797012103359
+  },
+  {
+   "title": "Global Head of Human Performance Principal Scientist",
+   "url": "https://www.whoop.com/us/en/careers/#global-head-of-human-performance-principal-scientist",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Whoop",
+   "website": "whoop.com",
+   "src": "nyc",
+   "crawledAt": 1797012103359
+  },
+  {
+   "title": "Product Manager",
+   "url": "https://www.whoop.com/us/en/careers/#product-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Whoop",
+   "website": "whoop.com",
+   "src": "nyc",
+   "crawledAt": 1797012103359
+  },
+  {
    "title": "Customer Engagement Account Consultant, UK",
    "url": "https://www.mediaocean.com/careers#customer-engagement-account-consultant-uk",
    "datePosted": null,
@@ -77073,6 +77278,45 @@
    "website": "mediaocean.com",
    "src": "nyc-startups",
    "crawledAt": 1797006109634
+  },
+  {
+   "title": "GTM Engineer",
+   "url": "https://drata.com/about/careers#gtm-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Drata",
+   "website": "drata.com",
+   "src": "nyc",
+   "crawledAt": 1797012111849
+  },
+  {
+   "title": "Commercial Account Executive - PA, OH, CT",
+   "url": "https://drata.com/about/careers#commercial-account-executive-pa-oh-ct",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Drata",
+   "website": "drata.com",
+   "src": "nyc",
+   "crawledAt": 1797012111849
+  },
+  {
+   "title": "Emerging Account Executive - London",
+   "url": "https://drata.com/about/careers#emerging-account-executive-london",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Drata",
+   "website": "drata.com",
+   "src": "nyc",
+   "crawledAt": 1797012111849
   },
   {
    "title": "Director of Maintenance",
@@ -77129,6 +77373,71 @@
    "src": "nyc",
    "page": "https://daily-harvest.com/pages/careers",
    "crawledAt": 1797002925928
+  },
+  {
+   "title": "Senior Software Engineer",
+   "url": "https://pilot.com/careers#senior-software-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Pilot",
+   "website": "pilot.com",
+   "src": "nyc",
+   "crawledAt": 1797012122057
+  },
+  {
+   "title": "Senior Product Manager",
+   "url": "https://oscarhealth.com/careers#senior-product-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Oscar Health",
+   "website": "hioscar.com",
+   "src": "nyc",
+   "crawledAt": 1797012128862
+  },
+  {
+   "title": "Associate Director, Data Science",
+   "url": "https://oscarhealth.com/careers#associate-director-data-science",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Oscar Health",
+   "website": "hioscar.com",
+   "src": "nyc",
+   "crawledAt": 1797012128862
+  },
+  {
+   "title": "Account Executive",
+   "url": "https://oscarhealth.com/careers#account-executive",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Oscar Health",
+   "website": "hioscar.com",
+   "src": "nyc",
+   "crawledAt": 1797012128862
+  },
+  {
+   "title": "Associate Director, Claims Compliance",
+   "url": "https://oscarhealth.com/careers#associate-director-claims-compliance",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Oscar Health",
+   "website": "hioscar.com",
+   "src": "nyc",
+   "crawledAt": 1797012128862
   },
   {
    "title": "Front Desk Coordinator",
@@ -78342,6 +78651,32 @@
    "src": "nyc-startups",
    "page": "https://vimeo.com/careers/culture",
    "crawledAt": 1797003787147
+  },
+  {
+   "title": "Marketing 4 ROLES",
+   "url": "https://careers.sweetgreen.com/departments/63117/marketing-6371",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Sweetgreen",
+   "website": "sweetgreen.com",
+   "src": "nyc",
+   "crawledAt": 1797012144144
+  },
+  {
+   "title": "Operations 1 ROLE",
+   "url": "https://careers.sweetgreen.com/departments/63117/operations-6372",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Sweetgreen",
+   "website": "sweetgreen.com",
+   "src": "nyc",
+   "crawledAt": 1797012144144
   },
   {
    "title": "Onboarding Manager",
@@ -82388,6 +82723,162 @@
    "src": "nyc",
    "page": "https://www.cypresshills.org/career-education",
    "crawledAt": 1797004009321
+  },
+  {
+   "title": "Operations",
+   "url": "https://careers.energyaspects.com/operations",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Energy Aspects Ltd",
+   "website": "energyaspects.com",
+   "src": "nyc",
+   "crawledAt": 1797012268220
+  },
+  {
+   "title": "Commercial Executive",
+   "url": "https://careers.energyaspects.com/en/postings/0e6d172d-eb2a-4b97-9faf-25b0ccc8d47c",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Energy Aspects Ltd",
+   "website": "energyaspects.com",
+   "src": "nyc",
+   "crawledAt": 1797012268220
+  },
+  {
+   "title": "Events Specialist",
+   "url": "https://careers.energyaspects.com/en/postings/69d0a2a1-92b5-4690-827e-4ab88e0dfb87",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Energy Aspects Ltd",
+   "website": "energyaspects.com",
+   "src": "nyc",
+   "crawledAt": 1797012268220
+  },
+  {
+   "title": "Freight Analyst",
+   "url": "https://careers.energyaspects.com/en/postings/8a66a743-1334-407b-bc44-cfc1b8bde3ad",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Energy Aspects Ltd",
+   "website": "energyaspects.com",
+   "src": "nyc",
+   "crawledAt": 1797012268220
+  },
+  {
+   "title": "Freight Analyst",
+   "url": "https://careers.energyaspects.com/en/postings/fc079fde-faa8-4865-998e-c57e91636d3f",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Energy Aspects Ltd",
+   "website": "energyaspects.com",
+   "src": "nyc",
+   "crawledAt": 1797012268220
+  },
+  {
+   "title": "Gas Analyst - Chinese Markets",
+   "url": "https://careers.energyaspects.com/en/postings/d211cd5b-6970-48eb-b6b1-876ba49bebb9",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Energy Aspects Ltd",
+   "website": "energyaspects.com",
+   "src": "nyc",
+   "crawledAt": 1797012268220
+  },
+  {
+   "title": "Junior Product Analyst Interns",
+   "url": "https://careers.energyaspects.com/en/postings/0e2347d0-a4c2-4ba1-b7c8-4179b731af00",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Energy Aspects Ltd",
+   "website": "energyaspects.com",
+   "src": "nyc",
+   "crawledAt": 1797012268220
+  },
+  {
+   "title": "Sales Operations Specialist",
+   "url": "https://careers.energyaspects.com/en/postings/b0162257-4e62-4d96-be70-818f253b2cc1",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Energy Aspects Ltd",
+   "website": "energyaspects.com",
+   "src": "nyc",
+   "crawledAt": 1797012268220
+  },
+  {
+   "title": "Senior FP&A Manager",
+   "url": "https://careers.energyaspects.com/en/postings/3dcbc2bb-7377-439a-bbe3-9d7dc4ce25cc",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Energy Aspects Ltd",
+   "website": "energyaspects.com",
+   "src": "nyc",
+   "crawledAt": 1797012268220
+  },
+  {
+   "title": "Senior Full Stack Software Engineer",
+   "url": "https://careers.energyaspects.com/en/postings/6771c8a3-bcdf-4799-bce5-5caaec2cd5fc",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Energy Aspects Ltd",
+   "website": "energyaspects.com",
+   "src": "nyc",
+   "crawledAt": 1797012268220
+  },
+  {
+   "title": "Senior Software Engineer",
+   "url": "https://careers.energyaspects.com/en/postings/2b394394-03b2-4090-a821-8826331c43d4",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Energy Aspects Ltd",
+   "website": "energyaspects.com",
+   "src": "nyc",
+   "crawledAt": 1797012268220
+  },
+  {
+   "title": "Strategy, Business Development & Operations Intern- 6 Months",
+   "url": "https://careers.energyaspects.com/en/postings/2414b50a-b0e1-4fa2-88f1-f9affd72a951",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": "INTERN",
+   "startDate": null,
+   "via": "link",
+   "company": "Energy Aspects Ltd",
+   "website": "energyaspects.com",
+   "src": "nyc",
+   "crawledAt": 1797012268220
   },
   {
    "title": "Director, Business Development & Origination",
