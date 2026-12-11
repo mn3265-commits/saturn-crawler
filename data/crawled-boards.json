@@ -1,22 +1,22 @@
 {
- "generated": "2026-12-11T18:49:41.096Z",
+ "generated": "2026-12-11T18:53:46.994Z",
  "companies": 22940,
  "status": {
-  "found": 2979,
-  "site": 3343,
-  "no-ats": 11454,
-  "down": 5164
+  "found": 2995,
+  "site": 3346,
+  "no-ats": 11495,
+  "down": 5104
  },
  "byType": {
   "dover": 6,
-  "ashby": 658,
+  "ashby": 661,
   "workday": 530,
-  "gh": 824,
-  "lever": 252,
+  "gh": 830,
+  "lever": 255,
   "gem": 63,
   "workable": 166,
   "rippling": 125,
-  "bamboohr": 145,
+  "bamboohr": 149,
   "smartrecruiters": 52,
   "eightfold": 34,
   "recruitee": 24,
@@ -13360,6 +13360,14 @@
    "src": "nyc"
   },
   {
+   "type": "lever",
+   "token": "riverdale",
+   "url": "jobs.lever.co/riverdale",
+   "label": "Riverdale Country School",
+   "website": "riverdale.edu",
+   "src": "nyc"
+  },
+  {
    "type": "gh",
    "token": "ridgeline",
    "url": "boards.greenhouse.io/embed/job_board/js?for=ridgeline",
@@ -13467,6 +13475,14 @@
    "src": "nyc"
   },
   {
+   "type": "ashby",
+   "token": "RWA.xyz",
+   "url": "jobs.ashbyhq.com/RWA.xyz",
+   "label": "RWA.xyz",
+   "website": "rwa.xyz",
+   "src": "nyc"
+  },
+  {
    "type": "workday",
    "token": "nabancard.wd1.myworkdayjobs.com",
    "url": "nabancard.wd1.myworkdayjobs.com/nab",
@@ -13519,6 +13535,14 @@
    "label": "Sealed",
    "website": "sealed.com",
    "page": "https://www.sealed.com/jobs/",
+   "src": "nyc"
+  },
+  {
+   "type": "gh",
+   "token": "seed",
+   "url": "job-boards.greenhouse.io/seed",
+   "label": "Seed",
+   "website": "seed.com",
    "src": "nyc"
   },
   {
@@ -13584,6 +13608,14 @@
    "label": "SEI Novus",
    "website": "novus.com",
    "page": "https://www.seic.com/careers/home",
+   "src": "nyc"
+  },
+  {
+   "type": "lever",
+   "token": "sesame",
+   "url": "jobs.lever.co/sesame",
+   "label": "Sesame",
+   "website": "sesamecare.com",
    "src": "nyc"
   },
   {
@@ -13768,6 +13800,14 @@
    "src": "nyc"
   },
   {
+   "type": "ashby",
+   "token": "Snappy",
+   "url": "jobs.ashbyhq.com/Snappy",
+   "label": "Snappy",
+   "website": "snappy.com",
+   "src": "nyc"
+  },
+  {
    "type": "workday",
    "token": "skywardinsurance.wd12.myworkdayjobs.com",
    "url": "skywardinsurance.wd12.myworkdayjobs.com/SKY",
@@ -13787,12 +13827,60 @@
    "src": "nyc"
   },
   {
+   "type": "ashby",
+   "token": "siepe",
+   "url": "jobs.ashbyhq.com/siepe",
+   "label": "Siepe",
+   "website": "siepe.com",
+   "src": "nyc"
+  },
+  {
+   "type": "bamboohr",
+   "token": "snadisplays",
+   "url": "snadisplays.bamboohr.com/jobs",
+   "label": "SNA Displays",
+   "website": "snadisplays.com",
+   "src": "nyc"
+  },
+  {
+   "type": "bamboohr",
+   "token": "sohodragon",
+   "url": "sohodragon.bamboohr.com/jobs",
+   "label": "SoHo Dragon",
+   "website": "sohodragon.nyc",
+   "src": "nyc"
+  },
+  {
+   "type": "gh",
+   "token": "solsten",
+   "url": "boards-api.greenhouse.io/v1/boards/solsten",
+   "label": "Solsten",
+   "website": "solsten.io",
+   "src": "nyc"
+  },
+  {
+   "type": "lever",
+   "token": "solutionsjournalism",
+   "url": "jobs.lever.co/solutionsjournalism",
+   "label": "Solutions Journalism Network",
+   "website": "solutionsjournalism.org",
+   "src": "nyc"
+  },
+  {
    "type": "gh",
    "token": "sourcescrub",
    "url": "boards.greenhouse.io/sourcescrub",
    "label": "SourceScrub",
    "website": "sourcescrub.com",
    "page": "https://www.sourcescrub.com/about/careers",
+   "src": "nyc"
+  },
+  {
+   "type": "bamboohr",
+   "token": "solstice",
+   "url": "solstice.bamboohr.com/jobs",
+   "label": "Solstice",
+   "website": "solstice.us",
    "src": "nyc"
   },
   {
@@ -13805,6 +13893,38 @@
    "src": "nyc"
   },
   {
+   "type": "gh",
+   "token": "realchemistry",
+   "url": "job-boards.greenhouse.io/embed/job_board?for=realchemistry",
+   "label": "Spring & Bond",
+   "website": "springandbond.com",
+   "src": "nyc"
+  },
+  {
+   "type": "gh",
+   "token": "spotme",
+   "url": "job-boards.greenhouse.io/embed/job_board?for=spotme",
+   "label": "SpotMe",
+   "website": "spotme.com",
+   "src": "nyc"
+  },
+  {
+   "type": "gh",
+   "token": "stackline",
+   "url": "job-boards.greenhouse.io/stackline",
+   "label": "Stackline",
+   "website": "stackline.com",
+   "src": "nyc"
+  },
+  {
+   "type": "gh",
+   "token": "springfertility",
+   "url": "boards-api.greenhouse.io/v1/boards/springfertility",
+   "label": "Spring Fertility",
+   "website": "springfertility.com",
+   "src": "nyc"
+  },
+  {
    "type": "workday",
    "token": "zillow.wd5.myworkdayjobs.com",
    "url": "zillow.wd5.myworkdayjobs.com/Zillow_Group_External",
@@ -13812,6 +13932,14 @@
    "label": "Spruce",
    "website": "spruce.co",
    "page": "https://www.zillow.com/careers/",
+   "src": "nyc"
+  },
+  {
+   "type": "bamboohr",
+   "token": "squirro",
+   "url": "squirro.bamboohr.com/jobs",
+   "label": "Squirro",
+   "website": "squirro.com",
    "src": "nyc"
   },
   {
@@ -116630,6 +116758,32 @@
    "crawledAt": 1797005741552
   },
   {
+   "title": "Client Operations",
+   "url": "https://skai.io/company/careers/client-operations/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Skai",
+   "website": "skai.io",
+   "src": "nyc",
+   "crawledAt": 1797015074265
+  },
+  {
+   "title": "Technical Operations",
+   "url": "https://skai.io/company/careers/technical-operations/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Skai",
+   "website": "skai.io",
+   "src": "nyc",
+   "crawledAt": 1797015074265
+  },
+  {
    "title": "Retail operations leaders",
    "url": "https://yoobic.com/roles/retail-operations/",
    "datePosted": null,
@@ -117121,6 +117275,58 @@
    "crawledAt": 1797006362164
   },
   {
+   "title": "User Experience Designer",
+   "url": "https://www.softnice.com/careers/#user-experience-designer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "SoftNice",
+   "website": "softnice.com",
+   "src": "nyc",
+   "crawledAt": 1797015160289
+  },
+  {
+   "title": "Project Manager",
+   "url": "https://www.softnice.com/careers/#project-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "SoftNice",
+   "website": "softnice.com",
+   "src": "nyc",
+   "crawledAt": 1797015160289
+  },
+  {
+   "title": "Senior Art Director",
+   "url": "https://www.softnice.com/careers/#senior-art-director",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "SoftNice",
+   "website": "softnice.com",
+   "src": "nyc",
+   "crawledAt": 1797015160289
+  },
+  {
+   "title": "Web Developer",
+   "url": "https://www.softnice.com/careers/#web-developer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "SoftNice",
+   "website": "softnice.com",
+   "src": "nyc",
+   "crawledAt": 1797015160289
+  },
+  {
    "title": "Freelance Media Relations Consultant",
    "url": "https://www.spareroom.com/content/about/jobs#freelance-media-relations-consultant",
    "datePosted": null,
@@ -117343,6 +117549,45 @@
    "src": "nyc",
    "page": "https://www.sparxitsolutions.com/career.shtml",
    "crawledAt": 1797005779538
+  },
+  {
+   "title": "Machine Learning Engineer",
+   "url": "https://www.speechmatics.com/company/careers#machine-learning-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Speechmatics",
+   "website": "speechmatics.com",
+   "src": "nyc",
+   "crawledAt": 1797015168622
+  },
+  {
+   "title": "Data Engineer",
+   "url": "https://www.speechmatics.com/company/careers#data-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Speechmatics",
+   "website": "speechmatics.com",
+   "src": "nyc",
+   "crawledAt": 1797015168622
+  },
+  {
+   "title": "Events & Customer Marketing Lead",
+   "url": "https://www.speechmatics.com/company/careers#events-customer-marketing-lead",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Speechmatics",
+   "website": "speechmatics.com",
+   "src": "nyc",
+   "crawledAt": 1797015168622
   },
   {
    "title": "Product Lead",
