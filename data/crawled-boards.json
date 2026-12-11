@@ -1,21 +1,21 @@
 {
- "generated": "2026-12-11T17:53:32.428Z",
+ "generated": "2026-12-11T17:57:12.755Z",
  "companies": 22940,
  "status": {
-  "down": 5879,
-  "found": 2844,
-  "site": 3297,
-  "no-ats": 10920
+  "found": 2865,
+  "site": 3300,
+  "no-ats": 10951,
+  "down": 5824
  },
  "byType": {
-  "dover": 5,
-  "ashby": 610,
+  "dover": 6,
+  "ashby": 622,
   "workday": 525,
-  "gh": 775,
-  "lever": 247,
-  "gem": 58,
+  "gh": 780,
+  "lever": 248,
+  "gem": 60,
   "workable": 158,
-  "rippling": 118,
+  "rippling": 119,
   "bamboohr": 141,
   "smartrecruiters": 52,
   "eightfold": 32,
@@ -25,6 +25,22 @@
   "oracle": 83
  },
  "boards": [
+  {
+   "type": "dover",
+   "token": "Attention",
+   "url": "dover.com/Attention/careers",
+   "label": "Attention",
+   "website": "attention.tech",
+   "src": "nyc"
+  },
+  {
+   "type": "ashby",
+   "token": "ramp",
+   "url": "jobs.ashbyhq.com/ramp",
+   "label": "Ramp",
+   "website": "ramp.com",
+   "src": "nyc"
+  },
   {
    "type": "dover",
    "token": "Attention",
@@ -141,6 +157,14 @@
    "website": "rescale.com",
    "page": "https://rescale.com/company/careers/",
    "src": "h1b"
+  },
+  {
+   "type": "gh",
+   "token": "mixpanel",
+   "url": "job-boards.greenhouse.io/mixpanel",
+   "label": "Mixpanel",
+   "website": "mixpanel.com",
+   "src": "nyc"
   },
   {
    "type": "gh",
@@ -315,6 +339,14 @@
   },
   {
    "type": "gh",
+   "token": "radar",
+   "url": "job-boards.greenhouse.io/embed/job_board?for=radar",
+   "label": "Radar",
+   "website": "goradar.com",
+   "src": "nyc"
+  },
+  {
+   "type": "gh",
    "token": "algolia",
    "url": "job-boards.greenhouse.io/algolia",
    "label": "Algolia",
@@ -351,6 +383,14 @@
   },
   {
    "type": "ashby",
+   "token": "frontcareers",
+   "url": "jobs.ashbyhq.com/frontcareers",
+   "label": "Front",
+   "website": "front.com",
+   "src": "nyc"
+  },
+  {
+   "type": "ashby",
    "token": "hive.co",
    "url": "jobs.ashbyhq.com/hive.co",
    "label": "Hive",
@@ -384,6 +424,14 @@
    "website": "sfox.com",
    "page": "https://www.sfox.com/company/work-with-us/",
    "src": "yc"
+  },
+  {
+   "type": "ashby",
+   "token": "readme",
+   "url": "jobs.ashbyhq.com/readme",
+   "label": "ReadMe",
+   "website": "readme.com",
+   "src": "nyc"
   },
   {
    "type": "gh",
@@ -473,6 +521,14 @@
    "label": "Ironclad",
    "website": "ironcladapp.com",
    "page": "https://ironcladapp.com/careers",
+   "src": "nyc"
+  },
+  {
+   "type": "rippling",
+   "token": "scentbird",
+   "url": "ats.rippling.com/scentbird",
+   "label": "Scentbird",
+   "website": "scentbird.com",
    "src": "nyc"
   },
   {
@@ -611,6 +667,14 @@
    "src": "nyc"
   },
   {
+   "type": "ashby",
+   "token": "gecko-robotics",
+   "url": "jobs.ashbyhq.com/gecko-robotics",
+   "label": "Gecko Robotics",
+   "website": "geckorobotics.com",
+   "src": "nyc"
+  },
+  {
    "type": "gh",
    "token": "podium81",
    "url": "job-boards.greenhouse.io/podium81",
@@ -645,6 +709,14 @@
    "website": "thunkable.com",
    "page": "https://thunkable.com/team",
    "src": "h1b"
+  },
+  {
+   "type": "gh",
+   "token": "sendbird",
+   "url": "boards-api.greenhouse.io/v1/boards/sendbird",
+   "label": "Sendbird",
+   "website": "sendbird.com",
+   "src": "nyc"
   },
   {
    "type": "gh",
@@ -1070,6 +1142,14 @@
    "src": "yc"
   },
   {
+   "type": "ashby",
+   "token": "vanta",
+   "url": "jobs.ashbyhq.com/vanta",
+   "label": "Vanta",
+   "website": "vanta.com",
+   "src": "nyc"
+  },
+  {
    "type": "gh",
    "token": "treasuryprime",
    "url": "job-boards.greenhouse.io/treasuryprime",
@@ -1395,6 +1475,14 @@
   },
   {
    "type": "ashby",
+   "token": "middesk",
+   "url": "jobs.ashbyhq.com/middesk",
+   "label": "Middesk",
+   "website": "middesk.com",
+   "src": "nyc"
+  },
+  {
+   "type": "ashby",
    "token": "bunkerhillhealth",
    "url": "jobs.ashbyhq.com/bunkerhillhealth",
    "label": "Bunkerhill Health",
@@ -1599,6 +1687,14 @@
    "website": "ramenvr.com",
    "page": "https://www.ramenvr.com/careers",
    "src": "yc"
+  },
+  {
+   "type": "gh",
+   "token": "recidiviz",
+   "url": "job-boards.greenhouse.io/recidiviz",
+   "label": "Recidiviz",
+   "website": "recidiviz.org",
+   "src": "nyc"
   },
   {
    "type": "ashby",
@@ -1871,6 +1967,14 @@
    "src": "nyc"
   },
   {
+   "type": "ashby",
+   "token": "roboflow",
+   "url": "jobs.ashbyhq.com/roboflow",
+   "label": "Roboflow",
+   "website": "roboflow.com",
+   "src": "nyc"
+  },
+  {
    "type": "gem",
    "token": "blueonion-ai",
    "url": "jobs.gem.com/blueonion-ai",
@@ -2079,6 +2183,14 @@
   },
   {
    "type": "ashby",
+   "token": "glimpse",
+   "url": "jobs.ashbyhq.com/glimpse",
+   "label": "Glimpse",
+   "website": "tryglimpse.com",
+   "src": "nyc"
+  },
+  {
+   "type": "ashby",
    "token": "herondata",
    "url": "jobs.ashbyhq.com/herondata",
    "label": "Heron",
@@ -2150,6 +2262,22 @@
    "src": "nyc"
   },
   {
+   "type": "gh",
+   "token": "usenourish",
+   "url": "boards.greenhouse.io/usenourish",
+   "label": "Nourish",
+   "website": "nourish.com",
+   "src": "nyc"
+  },
+  {
+   "type": "lever",
+   "token": "joingerald",
+   "url": "jobs.lever.co/joingerald",
+   "label": "Gerald Technologies, Inc",
+   "website": "joingerald.com",
+   "src": "nyc"
+  },
+  {
    "type": "ashby",
    "token": "SigNoz",
    "url": "jobs.ashbyhq.com/SigNoz",
@@ -2205,6 +2333,14 @@
   },
   {
    "type": "ashby",
+   "token": "Gradia",
+   "url": "jobs.ashbyhq.com/Gradia",
+   "label": "Gradia Health",
+   "website": "gradia.com",
+   "src": "nyc"
+  },
+  {
+   "type": "ashby",
    "token": "vapi",
    "url": "jobs.ashbyhq.com/vapi",
    "label": "Vapi",
@@ -2229,6 +2365,14 @@
    "website": "expent.ai",
    "page": "https://hyperproof.io/working-at-hyperproof/",
    "src": "yc"
+  },
+  {
+   "type": "ashby",
+   "token": "popl",
+   "url": "jobs.ashbyhq.com/popl",
+   "label": "Popl",
+   "website": "popl.co",
+   "src": "nyc"
   },
   {
    "type": "rippling",
@@ -2483,6 +2627,22 @@
    "src": "yc"
   },
   {
+   "type": "gem",
+   "token": "gem",
+   "url": "jobs.gem.com/gem",
+   "label": "Forage",
+   "website": "joinforage.com",
+   "src": "nyc"
+  },
+  {
+   "type": "gem",
+   "token": "-joinforage",
+   "url": "jobs.gem.com/-joinforage",
+   "label": "Forage",
+   "website": "joinforage.com",
+   "src": "nyc"
+  },
+  {
    "type": "ashby",
    "token": "kodex",
    "url": "jobs.ashbyhq.com/kodex",
@@ -2700,6 +2860,14 @@
   },
   {
    "type": "ashby",
+   "token": "permitflow",
+   "url": "jobs.ashbyhq.com/permitflow",
+   "label": "PermitFlow",
+   "website": "permitflow.com",
+   "src": "nyc"
+  },
+  {
+   "type": "ashby",
    "token": "flagright.com",
    "url": "jobs.ashbyhq.com/flagright.com",
    "label": "Flagright",
@@ -2759,6 +2927,14 @@
    "label": "Courtyard.io",
    "website": "courtyard.io",
    "page": "https://job-boards.greenhouse.io/courtyardinc",
+   "src": "nyc"
+  },
+  {
+   "type": "ashby",
+   "token": "rallyuxr",
+   "url": "jobs.ashbyhq.com/rallyuxr",
+   "label": "Rally",
+   "website": "rallyuxr.com",
    "src": "nyc"
   },
   {
@@ -27410,6 +27586,19 @@
  ],
  "siteJobs": [
   {
+   "title": "Benefits Sales Lead",
+   "url": "https://gusto.com/about/careers#benefits-sales-lead",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Gusto",
+   "website": "gusto.com",
+   "src": "nyc",
+   "crawledAt": 1797011713336
+  },
+  {
    "title": "Product Marketing Manager",
    "url": "https://www.ycombinator.com/companies/onesignal/jobs/06T3lN5-product-marketing-manager",
    "datePosted": null,
@@ -29377,6 +29566,19 @@
    "src": "yc",
    "page": "https://petcube.com/careers/",
    "crawledAt": 1797006617341
+  },
+  {
+   "title": "Protocol Designer",
+   "url": "https://opentrons.com/about/jobs#protocol-designer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Opentrons",
+   "website": "opentrons.com",
+   "src": "nyc",
+   "crawledAt": 1797011757167
   },
   {
    "title": "Staff Software Engineer",
@@ -32413,6 +32615,32 @@
    "src": "yc",
    "page": "https://acely.com/",
    "crawledAt": 1797006714635
+  },
+  {
+   "title": "Brokerage Sales Executive",
+   "url": "https://nuvocargo.com/careers#brokerage-sales-executive",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Nuvocargo",
+   "website": "nuvocargo.com",
+   "src": "nyc",
+   "crawledAt": 1797011768380
+  },
+  {
+   "title": "Sales Executive",
+   "url": "https://nuvocargo.com/careers#sales-executive",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Nuvocargo",
+   "website": "nuvocargo.com",
+   "src": "nyc",
+   "crawledAt": 1797011768380
   },
   {
    "title": "Senior Software Engineer",
