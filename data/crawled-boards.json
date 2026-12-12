@@ -1,17 +1,17 @@
 {
- "generated": "2026-12-12T17:02:56.633Z",
+ "generated": "2026-12-12T17:08:04.440Z",
  "companies": 22940,
  "status": {
-  "found": 3108,
-  "site": 3416,
-  "no-ats": 11494,
-  "down": 4922
+  "found": 3112,
+  "site": 3423,
+  "no-ats": 11497,
+  "down": 4908
  },
  "byType": {
   "dover": 7,
-  "ashby": 682,
-  "workday": 540,
-  "gh": 859,
+  "ashby": 684,
+  "workday": 541,
+  "gh": 860,
   "lever": 265,
   "gem": 65,
   "rippling": 133,
@@ -2946,6 +2946,15 @@
    "label": "Exa",
    "website": "exa.ai",
    "page": "https://exa.ai/careers",
+   "src": "yc"
+  },
+  {
+   "type": "ashby",
+   "token": "turion-space",
+   "url": "jobs.ashbyhq.com/turion-space",
+   "label": "Turion Space",
+   "website": "turionspace.com",
+   "page": "https://www.turionspace.com/careers",
    "src": "yc"
   },
   {
@@ -7313,6 +7322,14 @@
    "label": "On Board Experiential",
    "website": "obexp.com",
    "page": "https://obexp.com/careers",
+   "src": "nyc"
+  },
+  {
+   "type": "ashby",
+   "token": "Opal-OS",
+   "url": "jobs.ashbyhq.com/Opal-OS",
+   "label": "Opal (opal.so)",
+   "website": "opal.so",
    "src": "nyc"
   },
   {
@@ -12260,6 +12277,14 @@
    "label": "MissionWired",
    "website": "missionwired.com",
    "page": "https://missionwired.com/about/careers/",
+   "src": "nyc"
+  },
+  {
+   "type": "gh",
+   "token": "mindgym",
+   "url": "boards-api.greenhouse.io/v1/boards/mindgym",
+   "label": "MindGym",
+   "website": "themindgym.com",
    "src": "nyc"
   },
   {
@@ -18081,6 +18106,16 @@
    "label": "NOBLE PEOPLE LLC",
    "website": "noblepeople.co",
    "page": "https://www.noblepeople.com/people",
+   "src": "h1b"
+  },
+  {
+   "type": "workday",
+   "token": "mars.wd3.myworkdayjobs.com",
+   "url": "mars.wd3.myworkdayjobs.com/en-US/External",
+   "site": "External",
+   "label": "MARS & CO CONSULTING LLC",
+   "website": "mars.com",
+   "page": "https://careers.mars.com/us/en",
    "src": "h1b"
   },
   {
@@ -69227,6 +69262,19 @@
    "crawledAt": 1797093817447
   },
   {
+   "title": "Founding Engineer → Full-time · NYC with possible travel ·",
+   "url": "https://www.multiplier.ai/careers/founding-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Multiplier",
+   "website": "multiplier.ai",
+   "src": "nyc",
+   "crawledAt": 1797095063850
+  },
+  {
    "title": "Content Producer Contractor · On-site · San Francisco, CA →",
    "url": "https://www.origami-robotics.com/careers/content-producer",
    "datePosted": null,
@@ -70646,6 +70694,20 @@
    "src": "yc",
    "page": "https://www.flowscope.com/careers",
    "crawledAt": 1797093966085
+  },
+  {
+   "title": "Senior Digital Marketing Associate, Soho Square Solutions",
+   "url": "https://pumpgtm.com/solutions/hiring-signals#senior-digital-marketing-associate-soho-square-solutions",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "PumpGTM",
+   "website": "pumpgtm.com",
+   "src": "yc",
+   "page": "https://gigadev.notion.site/Hiring-at-PumpGTM-3e5173a161e381548a45dcb2cd8b5def",
+   "crawledAt": 1797095124840
   },
   {
    "title": "GTM Intern (Founding Team)",
@@ -75012,7 +75074,7 @@
    "company": "Plaid",
    "website": "plaid.com",
    "src": "nyc",
-   "crawledAt": 1797011976944
+   "crawledAt": 1797095037975
   },
   {
    "title": "Commercial Lead, Banking and Wealth",
@@ -75025,7 +75087,7 @@
    "company": "Plaid",
    "website": "plaid.com",
    "src": "nyc",
-   "crawledAt": 1797011976944
+   "crawledAt": 1797095037975
   },
   {
    "title": "Commercial Lead, Enterprise",
@@ -75038,7 +75100,7 @@
    "company": "Plaid",
    "website": "plaid.com",
    "src": "nyc",
-   "crawledAt": 1797011976944
+   "crawledAt": 1797095037975
   },
   {
    "title": "Product Communications Manager",
@@ -75051,7 +75113,7 @@
    "company": "Plaid",
    "website": "plaid.com",
    "src": "nyc",
-   "crawledAt": 1797011976944
+   "crawledAt": 1797095037975
   },
   {
    "title": "Senior Art Director - Campaigns",
@@ -75064,7 +75126,7 @@
    "company": "Plaid",
    "website": "plaid.com",
    "src": "nyc",
-   "crawledAt": 1797011976944
+   "crawledAt": 1797095037975
   },
   {
    "title": "Senior Brand Designer, Systems",
@@ -75077,7 +75139,7 @@
    "company": "Plaid",
    "website": "plaid.com",
    "src": "nyc",
-   "crawledAt": 1797011976944
+   "crawledAt": 1797095037975
   },
   {
    "title": "Sales Engineer - Enterprise",
@@ -75090,7 +75152,7 @@
    "company": "Plaid",
    "website": "plaid.com",
    "src": "nyc",
-   "crawledAt": 1797011976944
+   "crawledAt": 1797095037975
   },
   {
    "title": "Sales Engineer - Banking and Wealth",
@@ -75103,7 +75165,7 @@
    "company": "Plaid",
    "website": "plaid.com",
    "src": "nyc",
-   "crawledAt": 1797011976944
+   "crawledAt": 1797095037975
   },
   {
    "title": "Sales Engineer - Public Sector",
@@ -75116,7 +75178,7 @@
    "company": "Plaid",
    "website": "plaid.com",
    "src": "nyc",
-   "crawledAt": 1797011976944
+   "crawledAt": 1797095037975
   },
   {
    "title": "Sales Engineer - Regulated Industries",
@@ -75129,7 +75191,7 @@
    "company": "Plaid",
    "website": "plaid.com",
    "src": "nyc",
-   "crawledAt": 1797011976944
+   "crawledAt": 1797095037975
   },
   {
    "title": "Technical Account Manager - Enterprise",
@@ -75142,7 +75204,7 @@
    "company": "Plaid",
    "website": "plaid.com",
    "src": "nyc",
-   "crawledAt": 1797011976944
+   "crawledAt": 1797095037975
   },
   {
    "title": "Technical Account Manager -Partnerships",
@@ -75155,7 +75217,7 @@
    "company": "Plaid",
    "website": "plaid.com",
    "src": "nyc",
-   "crawledAt": 1797011976944
+   "crawledAt": 1797095037975
   },
   {
    "title": "Data Science Manager - Fraud",
@@ -75168,7 +75230,7 @@
    "company": "Plaid",
    "website": "plaid.com",
    "src": "nyc",
-   "crawledAt": 1797011976944
+   "crawledAt": 1797095037975
   },
   {
    "title": "Data Scientist - Credit (Retros)",
@@ -75181,7 +75243,7 @@
    "company": "Plaid",
    "website": "plaid.com",
    "src": "nyc",
-   "crawledAt": 1797011976944
+   "crawledAt": 1797095037975
   },
   {
    "title": "Machine Learning Engineer - Income Insights",
@@ -75194,7 +75256,7 @@
    "company": "Plaid",
    "website": "plaid.com",
    "src": "nyc",
-   "crawledAt": 1797011976944
+   "crawledAt": 1797095037975
   },
   {
    "title": "Manager, Machine Learning Engineer - Credit",
@@ -75207,7 +75269,7 @@
    "company": "Plaid",
    "website": "plaid.com",
    "src": "nyc",
-   "crawledAt": 1797011976944
+   "crawledAt": 1797095037975
   },
   {
    "title": "Senior Analytics Engineer",
@@ -75220,7 +75282,7 @@
    "company": "Plaid",
    "website": "plaid.com",
    "src": "nyc",
-   "crawledAt": 1797011976944
+   "crawledAt": 1797095037975
   },
   {
    "title": "Senior Data Scientist - Embedded Insights",
@@ -75233,7 +75295,7 @@
    "company": "Plaid",
    "website": "plaid.com",
    "src": "nyc",
-   "crawledAt": 1797011976944
+   "crawledAt": 1797095037975
   },
   {
    "title": "Senior Machine Learning Engineer - Embedded Insights",
@@ -75246,7 +75308,7 @@
    "company": "Plaid",
    "website": "plaid.com",
    "src": "nyc",
-   "crawledAt": 1797011976944
+   "crawledAt": 1797095037975
   },
   {
    "title": "Senior Machine Learning Engineer - Fraud",
@@ -75259,7 +75321,7 @@
    "company": "Plaid",
    "website": "plaid.com",
    "src": "nyc",
-   "crawledAt": 1797011976944
+   "crawledAt": 1797095037975
   },
   {
    "title": "Staff Data Scientist - Fraud",
@@ -75272,7 +75334,7 @@
    "company": "Plaid",
    "website": "plaid.com",
    "src": "nyc",
-   "crawledAt": 1797011976944
+   "crawledAt": 1797095037975
   },
   {
    "title": "Staff Machine Learning Engineer - Fraud",
@@ -75285,7 +75347,7 @@
    "company": "Plaid",
    "website": "plaid.com",
    "src": "nyc",
-   "crawledAt": 1797011976944
+   "crawledAt": 1797095037975
   },
   {
    "title": "Staff Machine Learning Engineer (Research Scientist) - Fraud",
@@ -75298,7 +75360,7 @@
    "company": "Plaid",
    "website": "plaid.com",
    "src": "nyc",
-   "crawledAt": 1797011976944
+   "crawledAt": 1797095037975
   },
   {
    "title": "Engineering Manager - Dashboard Foundations",
@@ -75311,7 +75373,7 @@
    "company": "Plaid",
    "website": "plaid.com",
    "src": "nyc",
-   "crawledAt": 1797011976944
+   "crawledAt": 1797095037975
   },
   {
    "title": "Experienced Engineering Manager, Payments",
@@ -75324,7 +75386,7 @@
    "company": "Plaid",
    "website": "plaid.com",
    "src": "nyc",
-   "crawledAt": 1797011976944
+   "crawledAt": 1797095037975
   },
   {
    "title": "Integrations Operations Engineer",
@@ -75337,7 +75399,7 @@
    "company": "Plaid",
    "website": "plaid.com",
    "src": "nyc",
-   "crawledAt": 1797011976944
+   "crawledAt": 1797095037975
   },
   {
    "title": "Engineering Manager - Supply & Traffic",
@@ -75350,7 +75412,7 @@
    "company": "Plaid",
    "website": "plaid.com",
    "src": "nyc",
-   "crawledAt": 1797011976944
+   "crawledAt": 1797095037975
   },
   {
    "title": "Senior Infrastructure Engineer - Network Infrastructure",
@@ -75363,7 +75425,7 @@
    "company": "Plaid",
    "website": "plaid.com",
    "src": "nyc",
-   "crawledAt": 1797011976944
+   "crawledAt": 1797095037975
   },
   {
    "title": "Senior Software Engineer, Backend",
@@ -75376,7 +75438,7 @@
    "company": "Plaid",
    "website": "plaid.com",
    "src": "nyc",
-   "crawledAt": 1797011976944
+   "crawledAt": 1797095037975
   },
   {
    "title": "Senior Software Engineer, Full Stack",
@@ -75389,7 +75451,7 @@
    "company": "Plaid",
    "website": "plaid.com",
    "src": "nyc",
-   "crawledAt": 1797011976944
+   "crawledAt": 1797095037975
   },
   {
    "title": "Software Engineer, Backend",
@@ -75402,7 +75464,7 @@
    "company": "Plaid",
    "website": "plaid.com",
    "src": "nyc",
-   "crawledAt": 1797011976944
+   "crawledAt": 1797095037975
   },
   {
    "title": "Software Engineer, Full Stack",
@@ -75415,7 +75477,7 @@
    "company": "Plaid",
    "website": "plaid.com",
    "src": "nyc",
-   "crawledAt": 1797011976944
+   "crawledAt": 1797095037975
   },
   {
    "title": "Engineering Manager, AI Applications",
@@ -75428,7 +75490,7 @@
    "company": "Plaid",
    "website": "plaid.com",
    "src": "nyc",
-   "crawledAt": 1797011976944
+   "crawledAt": 1797095037975
   },
   {
    "title": "Engineering Manager - Consumer",
@@ -75441,7 +75503,7 @@
    "company": "Plaid",
    "website": "plaid.com",
    "src": "nyc",
-   "crawledAt": 1797011976944
+   "crawledAt": 1797095037975
   },
   {
    "title": "Engineering Manager - Experience",
@@ -75454,7 +75516,7 @@
    "company": "Plaid",
    "website": "plaid.com",
    "src": "nyc",
-   "crawledAt": 1797011976944
+   "crawledAt": 1797095037975
   },
   {
    "title": "Tech Lead Software Engineer, Unified Link",
@@ -75467,7 +75529,7 @@
    "company": "Plaid",
    "website": "plaid.com",
    "src": "nyc",
-   "crawledAt": 1797011976944
+   "crawledAt": 1797095037975
   },
   {
    "title": "Senior Data Engineer",
@@ -75480,7 +75542,7 @@
    "company": "Plaid",
    "website": "plaid.com",
    "src": "nyc",
-   "crawledAt": 1797011976944
+   "crawledAt": 1797095037975
   },
   {
    "title": "Senior Site Reliability Engineer",
@@ -75493,7 +75555,7 @@
    "company": "Plaid",
    "website": "plaid.com",
    "src": "nyc",
-   "crawledAt": 1797011976944
+   "crawledAt": 1797095037975
   },
   {
    "title": "Staff Site Reliability Engineer - Release Engineering",
@@ -75506,7 +75568,7 @@
    "company": "Plaid",
    "website": "plaid.com",
    "src": "nyc",
-   "crawledAt": 1797011976944
+   "crawledAt": 1797095037975
   },
   {
    "title": "Staff Software Engineer - AI & Intelligent Tooling",
@@ -75519,7 +75581,7 @@
    "company": "Plaid",
    "website": "plaid.com",
    "src": "nyc",
-   "crawledAt": 1797011976944
+   "crawledAt": 1797095037975
   },
   {
    "title": "Staff Software Engineer - Alternative Access",
@@ -75532,7 +75594,7 @@
    "company": "Plaid",
    "website": "plaid.com",
    "src": "nyc",
-   "crawledAt": 1797011976944
+   "crawledAt": 1797095037975
   },
   {
    "title": "Staff Software Engineer - Data Governance",
@@ -75545,7 +75607,7 @@
    "company": "Plaid",
    "website": "plaid.com",
    "src": "nyc",
-   "crawledAt": 1797011976944
+   "crawledAt": 1797095037975
   },
   {
    "title": "Staff Software Engineer - Data Infrastructure",
@@ -75558,7 +75620,7 @@
    "company": "Plaid",
    "website": "plaid.com",
    "src": "nyc",
-   "crawledAt": 1797011976944
+   "crawledAt": 1797095037975
   },
   {
    "title": "Staff Software Engineer - Device Fingerprinting",
@@ -75571,7 +75633,7 @@
    "company": "Plaid",
    "website": "plaid.com",
    "src": "nyc",
-   "crawledAt": 1797011976944
+   "crawledAt": 1797095037975
   },
   {
    "title": "Staff Software Engineer - KYA & Agent Intelligence",
@@ -75584,7 +75646,7 @@
    "company": "Plaid",
    "website": "plaid.com",
    "src": "nyc",
-   "crawledAt": 1797011976944
+   "crawledAt": 1797095037975
   },
   {
    "title": "Enterprise Account Executive",
@@ -75597,7 +75659,7 @@
    "company": "Plaid",
    "website": "plaid.com",
    "src": "nyc",
-   "crawledAt": 1797011976944
+   "crawledAt": 1797095037975
   },
   {
    "title": "Implementation Engineer",
@@ -75610,7 +75672,7 @@
    "company": "Plaid",
    "website": "plaid.com",
    "src": "nyc",
-   "crawledAt": 1797011976944
+   "crawledAt": 1797095037975
   },
   {
    "title": "Sales Engineer",
@@ -75623,7 +75685,7 @@
    "company": "Plaid",
    "website": "plaid.com",
    "src": "nyc",
-   "crawledAt": 1797011976944
+   "crawledAt": 1797095037975
   },
   {
    "title": "Executive Assistant, CTO & EA Manager",
@@ -75636,7 +75698,7 @@
    "company": "Plaid",
    "website": "plaid.com",
    "src": "nyc",
-   "crawledAt": 1797011976944
+   "crawledAt": 1797095037975
   },
   {
    "title": "Executive Assistant Team Lead",
@@ -75649,7 +75711,7 @@
    "company": "Plaid",
    "website": "plaid.com",
    "src": "nyc",
-   "crawledAt": 1797011976944
+   "crawledAt": 1797095037975
   },
   {
    "title": "Income Tax Manager",
@@ -75662,7 +75724,7 @@
    "company": "Plaid",
    "website": "plaid.com",
    "src": "nyc",
-   "crawledAt": 1797011976944
+   "crawledAt": 1797095037975
   },
   {
    "title": "Senior Financial Analyst, FP&A",
@@ -75675,7 +75737,7 @@
    "company": "Plaid",
    "website": "plaid.com",
    "src": "nyc",
-   "crawledAt": 1797011976944
+   "crawledAt": 1797095037975
   },
   {
    "title": "Senior Financial Analyst, Corporate Finance & Strategy",
@@ -75688,7 +75750,7 @@
    "company": "Plaid",
    "website": "plaid.com",
    "src": "nyc",
-   "crawledAt": 1797011976944
+   "crawledAt": 1797095037975
   },
   {
    "title": "Strategic Finance Lead, Product & Engineering",
@@ -75701,7 +75763,7 @@
    "company": "Plaid",
    "website": "plaid.com",
    "src": "nyc",
-   "crawledAt": 1797011976944
+   "crawledAt": 1797095037975
   },
   {
    "title": "Lifecycle Marketing Manager, Consumer",
@@ -75714,7 +75776,7 @@
    "company": "Plaid",
    "website": "plaid.com",
    "src": "nyc",
-   "crawledAt": 1797011976944
+   "crawledAt": 1797095037975
   },
   {
    "title": "Lifecycle Marketing Specialist",
@@ -75727,7 +75789,7 @@
    "company": "Plaid",
    "website": "plaid.com",
    "src": "nyc",
-   "crawledAt": 1797011976944
+   "crawledAt": 1797095037975
   },
   {
    "title": "Virtual Event Manager",
@@ -75740,7 +75802,7 @@
    "company": "Plaid",
    "website": "plaid.com",
    "src": "nyc",
-   "crawledAt": 1797011976944
+   "crawledAt": 1797095037975
   },
   {
    "title": "GTM Technology Engineer",
@@ -75753,7 +75815,7 @@
    "company": "Plaid",
    "website": "plaid.com",
    "src": "nyc",
-   "crawledAt": 1797011976944
+   "crawledAt": 1797095037975
   },
   {
    "title": "Commercial Counsel",
@@ -75766,7 +75828,7 @@
    "company": "Plaid",
    "website": "plaid.com",
    "src": "nyc",
-   "crawledAt": 1797011976944
+   "crawledAt": 1797095037975
   },
   {
    "title": "Legal Counsel, Europe",
@@ -75779,7 +75841,7 @@
    "company": "Plaid",
    "website": "plaid.com",
    "src": "nyc",
-   "crawledAt": 1797011976944
+   "crawledAt": 1797095037975
   },
   {
    "title": "Business Development Representative - Fintech",
@@ -75792,7 +75854,7 @@
    "company": "Plaid",
    "website": "plaid.com",
    "src": "nyc",
-   "crawledAt": 1797011976944
+   "crawledAt": 1797095037975
   },
   {
    "title": "Business Development Representative - Enterprise",
@@ -75805,7 +75867,7 @@
    "company": "Plaid",
    "website": "plaid.com",
    "src": "nyc",
-   "crawledAt": 1797011976944
+   "crawledAt": 1797095037975
   },
   {
    "title": "Strategic Partner Manager, Banking and Wealth",
@@ -75818,7 +75880,7 @@
    "company": "Plaid",
    "website": "plaid.com",
    "src": "nyc",
-   "crawledAt": 1797011976944
+   "crawledAt": 1797095037975
   },
   {
    "title": "People Operations Manager",
@@ -75831,7 +75893,7 @@
    "company": "Plaid",
    "website": "plaid.com",
    "src": "nyc",
-   "crawledAt": 1797011976944
+   "crawledAt": 1797095037975
   },
   {
    "title": "Policy Manager",
@@ -75844,7 +75906,7 @@
    "company": "Plaid",
    "website": "plaid.com",
    "src": "nyc",
-   "crawledAt": 1797011976944
+   "crawledAt": 1797095037975
   },
   {
    "title": "Product Designer - Dashboard",
@@ -75857,7 +75919,7 @@
    "company": "Plaid",
    "website": "plaid.com",
    "src": "nyc",
-   "crawledAt": 1797011976944
+   "crawledAt": 1797095037975
   },
   {
    "title": "Product Marketing Manager - Credit",
@@ -75870,7 +75932,7 @@
    "company": "Plaid",
    "website": "plaid.com",
    "src": "nyc",
-   "crawledAt": 1797011976944
+   "crawledAt": 1797095037975
   },
   {
    "title": "Product Marketing Manager - Onboarding",
@@ -75883,7 +75945,7 @@
    "company": "Plaid",
    "website": "plaid.com",
    "src": "nyc",
-   "crawledAt": 1797011976944
+   "crawledAt": 1797095037975
   },
   {
    "title": "Product Marketing Manager - Payments",
@@ -75896,7 +75958,7 @@
    "company": "Plaid",
    "website": "plaid.com",
    "src": "nyc",
-   "crawledAt": 1797011976944
+   "crawledAt": 1797095037975
   },
   {
    "title": "Fraud Product Marketing Lead",
@@ -75909,7 +75971,7 @@
    "company": "Plaid",
    "website": "plaid.com",
    "src": "nyc",
-   "crawledAt": 1797011976944
+   "crawledAt": 1797095037975
   },
   {
    "title": "Implementation Specialist - Enterprise",
@@ -75922,7 +75984,7 @@
    "company": "Plaid",
    "website": "plaid.com",
    "src": "nyc",
-   "crawledAt": 1797011976944
+   "crawledAt": 1797095037975
   },
   {
    "title": "Technical Support Engineer",
@@ -75935,7 +75997,7 @@
    "company": "Plaid",
    "website": "plaid.com",
    "src": "nyc",
-   "crawledAt": 1797011976944
+   "crawledAt": 1797095037975
   },
   {
    "title": "Product Operations Specialist",
@@ -75948,7 +76010,7 @@
    "company": "Plaid",
    "website": "plaid.com",
    "src": "nyc",
-   "crawledAt": 1797011976944
+   "crawledAt": 1797095037975
   },
   {
    "title": "Fraud Intelligence Analyst",
@@ -75961,7 +76023,7 @@
    "company": "Plaid",
    "website": "plaid.com",
    "src": "nyc",
-   "crawledAt": 1797011976944
+   "crawledAt": 1797095037975
   },
   {
    "title": "Product Manager - Agent Trust",
@@ -75974,7 +76036,7 @@
    "company": "Plaid",
    "website": "plaid.com",
    "src": "nyc",
-   "crawledAt": 1797011976944
+   "crawledAt": 1797095037975
   },
   {
    "title": "Product Manager - Connectivity Platform",
@@ -75987,7 +76049,7 @@
    "company": "Plaid",
    "website": "plaid.com",
    "src": "nyc",
-   "crawledAt": 1797011976944
+   "crawledAt": 1797095037975
   },
   {
    "title": "Product Manager, Growth",
@@ -76000,7 +76062,7 @@
    "company": "Plaid",
    "website": "plaid.com",
    "src": "nyc",
-   "crawledAt": 1797011976944
+   "crawledAt": 1797095037975
   },
   {
    "title": "Product Manager - Account Verification",
@@ -76013,7 +76075,7 @@
    "company": "Plaid",
    "website": "plaid.com",
    "src": "nyc",
-   "crawledAt": 1797011976944
+   "crawledAt": 1797095037975
   },
   {
    "title": "Product Manager, Financial Management",
@@ -76026,7 +76088,7 @@
    "company": "Plaid",
    "website": "plaid.com",
    "src": "nyc",
-   "crawledAt": 1797011976944
+   "crawledAt": 1797095037975
   },
   {
    "title": "Product Manager, Privacy & Data Governance",
@@ -76039,7 +76101,7 @@
    "company": "Plaid",
    "website": "plaid.com",
    "src": "nyc",
-   "crawledAt": 1797011976944
+   "crawledAt": 1797095037975
   },
   {
    "title": "Money Manager",
@@ -76908,19 +76970,6 @@
    "src": "nyc",
    "page": "https://www.cockroachlabs.com/careers/",
    "crawledAt": 1797087411297
-  },
-  {
-   "title": "Screenprint Operations Manager, Fanatics Brands",
-   "url": "https://www.fanaticsinc.com/careers/#screenprint-operations-manager-fanatics-brands",
-   "datePosted": null,
-   "locations": [],
-   "employmentType": null,
-   "startDate": null,
-   "via": "text",
-   "company": "Fanatics",
-   "website": "fanatics.com",
-   "src": "nyc",
-   "crawledAt": 1797011999833
   },
   {
    "title": "Senior Product Designer",
@@ -78497,58 +78546,6 @@
    "crawledAt": 1797088096963
   },
   {
-   "title": "Android Engineer",
-   "url": "https://www.whoop.com/us/en/careers/#android-engineer",
-   "datePosted": null,
-   "locations": [],
-   "employmentType": null,
-   "startDate": null,
-   "via": "text",
-   "company": "Whoop",
-   "website": "whoop.com",
-   "src": "nyc",
-   "crawledAt": 1797012103359
-  },
-  {
-   "title": "Staff Engineer",
-   "url": "https://www.whoop.com/us/en/careers/#staff-engineer",
-   "datePosted": null,
-   "locations": [],
-   "employmentType": null,
-   "startDate": null,
-   "via": "text",
-   "company": "Whoop",
-   "website": "whoop.com",
-   "src": "nyc",
-   "crawledAt": 1797012103359
-  },
-  {
-   "title": "Global Head of Human Performance Principal Scientist",
-   "url": "https://www.whoop.com/us/en/careers/#global-head-of-human-performance-principal-scientist",
-   "datePosted": null,
-   "locations": [],
-   "employmentType": null,
-   "startDate": null,
-   "via": "text",
-   "company": "Whoop",
-   "website": "whoop.com",
-   "src": "nyc",
-   "crawledAt": 1797012103359
-  },
-  {
-   "title": "Product Manager",
-   "url": "https://www.whoop.com/us/en/careers/#product-manager",
-   "datePosted": null,
-   "locations": [],
-   "employmentType": null,
-   "startDate": null,
-   "via": "text",
-   "company": "Whoop",
-   "website": "whoop.com",
-   "src": "nyc",
-   "crawledAt": 1797012103359
-  },
-  {
    "title": "Customer Engagement Account Consultant, UK",
    "url": "https://www.mediaocean.com/careers#customer-engagement-account-consultant-uk",
    "datePosted": null,
@@ -78572,7 +78569,7 @@
    "company": "Drata",
    "website": "drata.com",
    "src": "nyc",
-   "crawledAt": 1797012111849
+   "crawledAt": 1797095044053
   },
   {
    "title": "Commercial Account Executive - PA, OH, CT",
@@ -78585,7 +78582,7 @@
    "company": "Drata",
    "website": "drata.com",
    "src": "nyc",
-   "crawledAt": 1797012111849
+   "crawledAt": 1797095044053
   },
   {
    "title": "Emerging Account Executive - London",
@@ -78598,7 +78595,7 @@
    "company": "Drata",
    "website": "drata.com",
    "src": "nyc",
-   "crawledAt": 1797012111849
+   "crawledAt": 1797095044053
   },
   {
    "title": "Senior Data Scientist & Machine Learning Engineer",
@@ -78779,7 +78776,7 @@
    "company": "Pilot",
    "website": "pilot.com",
    "src": "nyc",
-   "crawledAt": 1797012122057
+   "crawledAt": 1797095044357
   },
   {
    "title": "Senior Product Manager",
@@ -78792,7 +78789,7 @@
    "company": "Oscar Health",
    "website": "hioscar.com",
    "src": "nyc",
-   "crawledAt": 1797012128862
+   "crawledAt": 1797095049648
   },
   {
    "title": "Associate Director, Data Science",
@@ -78805,7 +78802,7 @@
    "company": "Oscar Health",
    "website": "hioscar.com",
    "src": "nyc",
-   "crawledAt": 1797012128862
+   "crawledAt": 1797095049648
   },
   {
    "title": "Account Executive",
@@ -78818,7 +78815,7 @@
    "company": "Oscar Health",
    "website": "hioscar.com",
    "src": "nyc",
-   "crawledAt": 1797012128862
+   "crawledAt": 1797095049648
   },
   {
    "title": "Associate Director, Claims Compliance",
@@ -78831,7 +78828,7 @@
    "company": "Oscar Health",
    "website": "hioscar.com",
    "src": "nyc",
-   "crawledAt": 1797012128862
+   "crawledAt": 1797095049648
   },
   {
    "title": "Front Desk Coordinator",
@@ -80044,7 +80041,7 @@
    "company": "Sweetgreen",
    "website": "sweetgreen.com",
    "src": "nyc",
-   "crawledAt": 1797012144144
+   "crawledAt": 1797095055498
   },
   {
    "title": "Operations 1 ROLE",
@@ -80057,7 +80054,7 @@
    "company": "Sweetgreen",
    "website": "sweetgreen.com",
    "src": "nyc",
-   "crawledAt": 1797012144144
+   "crawledAt": 1797095055498
   },
   {
    "title": "Onboarding Manager",
@@ -84896,6 +84893,32 @@
    "crawledAt": 1797090267216
   },
   {
+   "title": "DevOps Engineer",
+   "url": "https://ittrident.com/careers#devops-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "itTrident Software Services",
+   "website": "ittrident.com",
+   "src": "nyc",
+   "crawledAt": 1797095065614
+  },
+  {
+   "title": "Microsoft 365 and Power Platform Developer",
+   "url": "https://ittrident.com/careers#microsoft-365-and-power-platform-developer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "itTrident Software Services",
+   "website": "ittrident.com",
+   "src": "nyc",
+   "crawledAt": 1797095065614
+  },
+  {
    "title": "Research Analyst",
    "url": "https://hraadvisors.com/who-we-are/careers/internships/#research-analyst",
    "datePosted": null,
@@ -86358,6 +86381,45 @@
    "src": "nyc",
    "page": "https://careers.lloydslistintelligence.com/",
    "crawledAt": 1797088394303
+  },
+  {
+   "title": "Marketing Director",
+   "url": "https://careers.mitigasolutions.com/jobs/8756880-marketing-director",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Mitiga Solutions",
+   "website": "mitigasolutions.com",
+   "src": "nyc",
+   "crawledAt": 1797095075920
+  },
+  {
+   "title": "Senior Media Manager",
+   "url": "https://www.linkedin.com/company/crispinagency/jobs/#senior-media-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "MMI",
+   "website": "mmiagency.com",
+   "src": "nyc",
+   "crawledAt": 1797095082798
+  },
+  {
+   "title": "Senior Project Manager",
+   "url": "https://www.linkedin.com/company/crispinagency/jobs/#senior-project-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "MMI",
+   "website": "mmiagency.com",
+   "src": "nyc",
+   "crawledAt": 1797095082798
   },
   {
    "title": "Lead Cyber Data Scientist",
@@ -109587,6 +109649,84 @@
    "crawledAt": 1797090417558
   },
   {
+   "title": "David Turbeville, Regional Sales Manager",
+   "url": "https://www.millwoodinc.com/careers/#david-turbeville-regional-sales-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Millwood, Inc.",
+   "website": "millwoodinc.com",
+   "src": "nyc",
+   "crawledAt": 1797095101299
+  },
+  {
+   "title": "Amy O’Connell, National Account Manager",
+   "url": "https://www.millwoodinc.com/careers/#amy-o-connell-national-account-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Millwood, Inc.",
+   "website": "millwoodinc.com",
+   "src": "nyc",
+   "crawledAt": 1797095101299
+  },
+  {
+   "title": "Tyler Ritter, Regional Sales Manager",
+   "url": "https://www.millwoodinc.com/careers/#tyler-ritter-regional-sales-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Millwood, Inc.",
+   "website": "millwoodinc.com",
+   "src": "nyc",
+   "crawledAt": 1797095101299
+  },
+  {
+   "title": "Traci Westrem, Strategic Sourcing Manager",
+   "url": "https://www.millwoodinc.com/careers/#traci-westrem-strategic-sourcing-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Millwood, Inc.",
+   "website": "millwoodinc.com",
+   "src": "nyc",
+   "crawledAt": 1797095101299
+  },
+  {
+   "title": "Zach Lopez, Regional Sales Manager",
+   "url": "https://www.millwoodinc.com/careers/#zach-lopez-regional-sales-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Millwood, Inc.",
+   "website": "millwoodinc.com",
+   "src": "nyc",
+   "crawledAt": 1797095101299
+  },
+  {
+   "title": "Ian Wingard, Sourcing Manager",
+   "url": "https://www.millwoodinc.com/careers/#ian-wingard-sourcing-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Millwood, Inc.",
+   "website": "millwoodinc.com",
+   "src": "nyc",
+   "crawledAt": 1797095101299
+  },
+  {
    "title": "Branch Manager",
    "url": "https://ncbp.com/careers/#branch-manager",
    "datePosted": null,
@@ -110653,6 +110793,58 @@
    "src": "nyc",
    "page": "https://www.nmi.com/about-us/careers/",
    "crawledAt": 1797089512597
+  },
+  {
+   "title": "The role of Full Stack Developer at NeoXam",
+   "url": "https://www.neoxam.com/company/careers/the-role-of-full-stack-developer-at-neoxam/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "NeoXam",
+   "website": "neoxam.com",
+   "src": "nyc",
+   "crawledAt": 1797095099899
+  },
+  {
+   "title": "The role of Implementation Specialist at NeoXam Americas",
+   "url": "https://www.neoxam.com/company/careers/the-role-of-implementation-specialist-at-neoxam-americas/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "NeoXam",
+   "website": "neoxam.com",
+   "src": "nyc",
+   "crawledAt": 1797095099899
+  },
+  {
+   "title": "The role of Implementation Consultant at NeoXam",
+   "url": "https://www.neoxam.com/company/careers/the-role-of-implementation-consultant-at-neoxam/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "NeoXam",
+   "website": "neoxam.com",
+   "src": "nyc",
+   "crawledAt": 1797095099899
+  },
+  {
+   "title": "Interview with Isabelle Bonnaud, Global HR Director at NeoXam",
+   "url": "https://www.neoxam.com/company/careers/discover-our-interview-with-isabelle-bonnaud-global-hr-director-at-neoxam/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "NeoXam",
+   "website": "neoxam.com",
+   "src": "nyc",
+   "crawledAt": 1797095099899
   },
   {
    "title": "Project Engineer",
@@ -148244,6 +148436,20 @@
    "crawledAt": 1797087636523
   },
   {
+   "title": "Cookie Consent Manager",
+   "url": "https://dreamlegal.in/updates/clio-ventures-backs-litem-as-litigation-ai-moves-beyond-depositions#cookie-consent-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "DREAM LEGAL GROUP INC",
+   "website": "dreamlegal.in",
+   "src": "h1b",
+   "page": "https://dreamlegal.in/updates/clio-ventures-backs-litem-as-litigation-ai-moves-beyond-depositions",
+   "crawledAt": 1797095124662
+  },
+  {
    "title": "Michael Brown Senior product manager, Ethyca",
    "url": "https://www.ethyca.com/careers#michael-brown-senior-product-manager-ethyca",
    "datePosted": null,
@@ -155148,6 +155354,34 @@
    "src": "h1b",
    "page": "https://www.ranenetwork.com/",
    "crawledAt": 1797094556054
+  },
+  {
+   "title": "Katie Barrett, Manufacturing Cost Analyst – Green Bay, WI",
+   "url": "https://laforceinc.com/careers/#katie-barrett-manufacturing-cost-analyst-green-bay-wi",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "LAFORCE & COMPANY LLC",
+   "website": "laforceinc.com",
+   "src": "h1b",
+   "page": "https://laforceinc.com/careers/why-laforce/",
+   "crawledAt": 1797095228643
+  },
+  {
+   "title": "Manny Lopez, Account Manager – Chicago, IL",
+   "url": "https://laforceinc.com/careers/#manny-lopez-account-manager-chicago-il",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "LAFORCE & COMPANY LLC",
+   "website": "laforceinc.com",
+   "src": "h1b",
+   "page": "https://laforceinc.com/careers/why-laforce/",
+   "crawledAt": 1797095228643
   },
   {
    "title": "Senior Python Engineer",
@@ -210590,7 +210824,7 @@
    "website": "cwc-i.com",
    "src": "h1b",
    "page": "https://www.cwc-i.com/",
-   "crawledAt": 1797011321199
+   "crawledAt": 1797095052203
   },
   {
    "title": "Senior Integration Architect",
@@ -210786,7 +211020,7 @@
    "website": "klgates.com",
    "src": "h1b",
    "page": "https://www.klgates.com/job-opportunities",
-   "crawledAt": 1797011325560
+   "crawledAt": 1797095057535
   },
   {
    "title": "Desktop Support Senior Specialist",
@@ -210800,7 +211034,7 @@
    "website": "klgates.com",
    "src": "h1b",
    "page": "https://www.klgates.com/job-opportunities",
-   "crawledAt": 1797011325560
+   "crawledAt": 1797095057535
   },
   {
    "title": "Office Operations Manager",
@@ -210814,7 +211048,7 @@
    "website": "klgates.com",
    "src": "h1b",
    "page": "https://www.klgates.com/job-opportunities",
-   "crawledAt": 1797011325560
+   "crawledAt": 1797095057535
   },
   {
    "title": "Senior QA Analyst",
@@ -211290,7 +211524,7 @@
    "website": "radise.com",
    "src": "h1b",
    "page": "https://smart-infrastructure.zohorecruit.com/jobs/Radise",
-   "crawledAt": 1797011324241
+   "crawledAt": 1797095059425
   },
   {
    "title": "FIND A DOBLE REPRESENTATIVE",
