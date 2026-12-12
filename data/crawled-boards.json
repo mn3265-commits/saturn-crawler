@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-12T01:12:03.130Z",
+ "generated": "2026-12-12T01:16:00.683Z",
  "companies": 22940,
  "status": {
-  "found": 3044,
+  "found": 3047,
   "site": 3351,
-  "no-ats": 11610,
+  "no-ats": 11607,
   "down": 4935
  },
  "byType": {
@@ -12,10 +12,10 @@
   "ashby": 670,
   "workday": 536,
   "gh": 842,
-  "lever": 260,
+  "lever": 261,
   "gem": 63,
-  "workable": 171,
-  "rippling": 128,
+  "rippling": 129,
+  "workable": 172,
   "bamboohr": 155,
   "smartrecruiters": 54,
   "eightfold": 34,
@@ -284,6 +284,24 @@
    "src": "nyc"
   },
   {
+   "type": "rippling",
+   "token": "cdn-cgi",
+   "url": "ats.rippling.com/cdn-cgi",
+   "label": "Ambition",
+   "website": "ambition.com",
+   "page": "https://ambition.com/about",
+   "src": "yc"
+  },
+  {
+   "type": "lever",
+   "token": "codecombat",
+   "url": "jobs.lever.co/codecombat",
+   "label": "CodeCombat",
+   "website": "codecombat.com",
+   "page": "https://codecombat.com/about",
+   "src": "yc"
+  },
+  {
    "type": "lever",
    "token": "easypost-2",
    "url": "jobs.lever.co/easypost-2",
@@ -361,6 +379,15 @@
    "label": "PicnicAI",
    "website": "picnic.ai",
    "page": "https://picnic.ai/careers",
+   "src": "yc"
+  },
+  {
+   "type": "workable",
+   "token": "airhelp",
+   "url": "apply.workable.com/airhelp",
+   "label": "AirHelp",
+   "website": "airhelp.com",
+   "page": "https://careers.airhelp.com/",
    "src": "yc"
   },
   {
