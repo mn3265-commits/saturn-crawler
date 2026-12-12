@@ -1,17 +1,17 @@
 {
- "generated": "2026-12-12T02:42:00.639Z",
+ "generated": "2026-12-12T02:45:13.208Z",
  "companies": 22940,
  "status": {
-  "found": 3073,
-  "site": 3369,
-  "no-ats": 11563,
+  "found": 3074,
+  "site": 3371,
+  "no-ats": 11560,
   "down": 4935
  },
  "byType": {
   "dover": 7,
   "ashby": 680,
   "workday": 536,
-  "gh": 849,
+  "gh": 850,
   "lever": 264,
   "gem": 65,
   "rippling": 131,
@@ -5048,6 +5048,15 @@
    "label": "Hedge",
    "website": "hedgespecialty.com",
    "page": "https://www.hedgespecialty.com/careers",
+   "src": "yc"
+  },
+  {
+   "type": "gh",
+   "token": "limrun",
+   "url": "boards-api.greenhouse.io/v1/boards/limrun",
+   "label": "Limrun",
+   "website": "lim.run",
+   "page": "https://limrun.com/careers",
    "src": "yc"
   },
   {
@@ -71065,6 +71074,20 @@
    "crawledAt": 1797010206151
   },
   {
+   "title": "GTM Engineer",
+   "url": "https://reason.bot/careers#gtm-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Reason Machines",
+   "website": "reasonmachines.com",
+   "src": "yc",
+   "page": "https://folsom.ai/careers",
+   "crawledAt": 1797043469084
+  },
+  {
    "title": "Software Engineer — Platform",
    "url": "https://tasklet.ai/careers#software-engineer-platform",
    "datePosted": null,
@@ -71161,6 +71184,20 @@
    "src": "yc",
    "page": "https://www.tryardent.com/",
    "crawledAt": 1797010211127
+  },
+  {
+   "title": "Founding Full-Stack Hardware Engineer",
+   "url": "https://www.ycombinator.com/companies/aquashield/jobs/XUcIcbB-founding-full-stack-hardware-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "AquaShield",
+   "website": "aquashieldai.com",
+   "src": "yc",
+   "page": "https://aquashieldai.com/",
+   "crawledAt": 1797043482303
   },
   {
    "title": "Founding Machine Learning Engineer",
