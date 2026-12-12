@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-12T09:12:08.434Z",
+ "generated": "2026-12-12T09:17:27.138Z",
  "companies": 22940,
  "status": {
-  "found": 3098,
+  "found": 3100,
   "site": 3470,
-  "no-ats": 11493,
+  "no-ats": 11491,
   "down": 4879
  },
  "byType": {
@@ -15,11 +15,11 @@
   "lever": 265,
   "gem": 65,
   "rippling": 133,
-  "workable": 176,
+  "workable": 177,
   "bamboohr": 158,
   "smartrecruiters": 54,
   "eightfold": 34,
-  "recruitee": 24,
+  "recruitee": 25,
   "icims": 151,
   "successfactors": 14,
   "oracle": 85
@@ -17738,6 +17738,15 @@
    "src": "h1b"
   },
   {
+   "type": "workable",
+   "token": "samsung-sds-america",
+   "url": "apply.workable.com/samsung-sds-america",
+   "label": "SAMSUNG SDS AMERICA INC",
+   "website": "samsungsds.com",
+   "page": "http://www.samsungsds.com/en/etc/error/error.html",
+   "src": "h1b"
+  },
+  {
    "type": "ashby",
    "token": "statista",
    "url": "jobs.ashbyhq.com/statista",
@@ -17753,6 +17762,15 @@
    "label": "STATISTA INC",
    "website": "statista.com",
    "page": "https://jobs.ashbyhq.com/statista",
+   "src": "h1b"
+  },
+  {
+   "type": "recruitee",
+   "token": "transperfect",
+   "url": "transperfect.recruitee.com",
+   "label": "TRANSPERFECT INC",
+   "website": "transperfect.com",
+   "page": "https://www.transperfect.com/careers/",
    "src": "h1b"
   },
   {
