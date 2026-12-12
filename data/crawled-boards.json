@@ -1,17 +1,17 @@
 {
- "generated": "2026-12-12T03:54:25.211Z",
+ "generated": "2026-12-12T03:59:48.908Z",
  "companies": 22940,
  "status": {
-  "found": 3093,
-  "site": 3398,
-  "no-ats": 11514,
+  "found": 3094,
+  "site": 3401,
+  "no-ats": 11510,
   "down": 4935
  },
  "byType": {
   "dover": 7,
   "ashby": 682,
   "workday": 540,
-  "gh": 855,
+  "gh": 856,
   "lever": 265,
   "gem": 65,
   "rippling": 132,
@@ -17508,6 +17508,15 @@
    "label": "CERTIFIED LABORATORIES LLC",
    "website": "certified-laboratories.com",
    "page": "https://certified-laboratories.com/",
+   "src": "h1b"
+  },
+  {
+   "type": "gh",
+   "token": "decodedadvertising",
+   "url": "boards-api.greenhouse.io/v1/boards/decodedadvertising",
+   "label": "DECODED ADVERTISING LLC",
+   "website": "decodedadvertising.com",
+   "page": "https://decodedadvertising.com/culture-careers",
    "src": "h1b"
   },
   {
@@ -148209,6 +148218,48 @@
    "crawledAt": 1797003168267
   },
   {
+   "title": "Identity & Access Management (IDAM) Engineer",
+   "url": "https://talentalign.adroitent.ai/careers/xR9z8AShm4ue6wjB9X_Mb640tvagy32RFBVFvnKeI3o#identity-access-management-idam-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "ADROITENT INC",
+   "website": "adroitent.com",
+   "src": "h1b",
+   "page": "https://talentalign.adroitent.ai/careers/xR9z8AShm4ue6wjB9X_Mb640tvagy32RFBVFvnKeI3o",
+   "crawledAt": 1797047831633
+  },
+  {
+   "title": "SAP Signavio Process Insights Consultant",
+   "url": "https://talentalign.adroitent.ai/careers/xR9z8AShm4ue6wjB9X_Mb640tvagy32RFBVFvnKeI3o#sap-signavio-process-insights-consultant",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "ADROITENT INC",
+   "website": "adroitent.com",
+   "src": "h1b",
+   "page": "https://talentalign.adroitent.ai/careers/xR9z8AShm4ue6wjB9X_Mb640tvagy32RFBVFvnKeI3o",
+   "crawledAt": 1797047831633
+  },
+  {
+   "title": "AI QA Engineer (Offshore)",
+   "url": "https://talentalign.adroitent.ai/careers/xR9z8AShm4ue6wjB9X_Mb640tvagy32RFBVFvnKeI3o#ai-qa-engineer-offshore-",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "ADROITENT INC",
+   "website": "adroitent.com",
+   "src": "h1b",
+   "page": "https://talentalign.adroitent.ai/careers/xR9z8AShm4ue6wjB9X_Mb640tvagy32RFBVFvnKeI3o",
+   "crawledAt": 1797047831633
+  },
+  {
    "title": "Executive",
    "url": "https://jobs.adp.com/en/teams/executive/",
    "datePosted": null,
@@ -148361,6 +148412,76 @@
    "src": "h1b",
    "page": "https://www.magicsoftware.com/careers/",
    "crawledAt": 1797003179690
+  },
+  {
+   "title": "AI Infrastructure Associate Engineer (3 x FTE)",
+   "url": "https://www.bristol.ac.uk/jobs/find/#ai-infrastructure-associate-engineer-3-x-fte-",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "BRISTOL INC",
+   "website": "bristol.ac.uk",
+   "src": "h1b",
+   "page": "https://www.bristol.ac.uk/jobs/find/",
+   "crawledAt": 1797047848894
+  },
+  {
+   "title": "AI Supercomputing Infrastructure Engineer (3 x FTE)",
+   "url": "https://www.bristol.ac.uk/jobs/find/#ai-supercomputing-infrastructure-engineer-3-x-fte-",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "BRISTOL INC",
+   "website": "bristol.ac.uk",
+   "src": "h1b",
+   "page": "https://www.bristol.ac.uk/jobs/find/",
+   "crawledAt": 1797047848894
+  },
+  {
+   "title": "Data and Reporting Officer",
+   "url": "https://www.bristol.ac.uk/jobs/find/#data-and-reporting-officer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "BRISTOL INC",
+   "website": "bristol.ac.uk",
+   "src": "h1b",
+   "page": "https://www.bristol.ac.uk/jobs/find/",
+   "crawledAt": 1797047848894
+  },
+  {
+   "title": "Patient Administrator (full time)",
+   "url": "https://www.bristol.ac.uk/jobs/find/#patient-administrator-full-time-",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "BRISTOL INC",
+   "website": "bristol.ac.uk",
+   "src": "h1b",
+   "page": "https://www.bristol.ac.uk/jobs/find/",
+   "crawledAt": 1797047848894
+  },
+  {
+   "title": "Patient Administrator (part time)",
+   "url": "https://www.bristol.ac.uk/jobs/find/#patient-administrator-part-time-",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": "PART_TIME",
+   "startDate": null,
+   "via": "text",
+   "company": "BRISTOL INC",
+   "website": "bristol.ac.uk",
+   "src": "h1b",
+   "page": "https://www.bristol.ac.uk/jobs/find/",
+   "crawledAt": 1797047848894
   },
   {
    "title": "Use SSH and a text editor",
@@ -149229,6 +149350,20 @@
    "src": "h1b",
    "page": "https://gaintheory.com/why-join-us/our-people/",
    "crawledAt": 1797003176467
+  },
+  {
+   "title": "AI-augmented, analyst-validated security testing",
+   "url": "https://palindrometech.com/careers#ai-augmented-analyst-validated-security-testing",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "PALINDROME TECHNOLOGIES",
+   "website": "palindrometech.com",
+   "src": "h1b",
+   "page": "https://palindrometech.com/careers",
+   "crawledAt": 1797047972422
   },
   {
    "title": "Senior Software Developer",
