@@ -1,18 +1,18 @@
 {
- "generated": "2026-12-12T01:16:00.683Z",
+ "generated": "2026-12-12T01:20:31.197Z",
  "companies": 22940,
  "status": {
-  "found": 3047,
-  "site": 3351,
-  "no-ats": 11607,
+  "found": 3052,
+  "site": 3352,
+  "no-ats": 11601,
   "down": 4935
  },
  "byType": {
   "dover": 6,
-  "ashby": 670,
+  "ashby": 671,
   "workday": 536,
-  "gh": 842,
-  "lever": 261,
+  "gh": 844,
+  "lever": 263,
   "gem": 63,
   "rippling": 129,
   "workable": 172,
@@ -586,6 +586,15 @@
    "src": "yc"
   },
   {
+   "type": "lever",
+   "token": "reachpower",
+   "url": "jobs.lever.co/reachpower",
+   "label": "Reach",
+   "website": "reachpower.com",
+   "page": "https://reachpower.com/careers/",
+   "src": "yc"
+  },
+  {
    "type": "gh",
    "token": "lattice",
    "url": "boards.greenhouse.io/embed/job_board/js?for=lattice",
@@ -845,6 +854,15 @@
    "src": "yc"
   },
   {
+   "type": "lever",
+   "token": "multiplylabs",
+   "url": "jobs.lever.co/multiplylabs",
+   "label": "Multiply Labs",
+   "website": "multiplylabs.com",
+   "page": "https://www.multiplylabs.com/_astro/careers.BkOwHNue.css",
+   "src": "yc"
+  },
+  {
    "type": "ashby",
    "token": "Commure-Athelas",
    "url": "jobs.ashbyhq.com/Commure-Athelas",
@@ -869,6 +887,15 @@
    "label": "Expo",
    "website": "expo.dev",
    "page": "https://expo.dev/careers",
+   "src": "yc"
+  },
+  {
+   "type": "gh",
+   "token": "relativity",
+   "url": "boards-api.greenhouse.io/v1/boards/relativity",
+   "label": "Relativity Space",
+   "website": "relativityspace.com",
+   "page": "https://www.relativityspace.com/jobs",
    "src": "yc"
   },
   {
@@ -1007,12 +1034,30 @@
    "src": "yc"
   },
   {
+   "type": "ashby",
+   "token": "UpCodes",
+   "url": "jobs.ashbyhq.com/UpCodes",
+   "label": "UpCodes",
+   "website": "up.codes",
+   "page": "https://up.codes/careers",
+   "src": "yc"
+  },
+  {
    "type": "gh",
    "token": "roofr",
    "url": "boards-api.greenhouse.io/v1/boards/roofr",
    "label": "Roofr",
    "website": "roofr.com",
    "page": "https://roofr.com/careers",
+   "src": "yc"
+  },
+  {
+   "type": "gh",
+   "token": "lively43",
+   "url": "boards.greenhouse.io/embed/job_board/js?for=lively43",
+   "label": "Lively, Inc.",
+   "website": "livelyme.com",
+   "page": "https://livelyme.com/careers",
    "src": "yc"
   },
   {
@@ -30900,6 +30945,20 @@
    "src": "yc",
    "page": "https://lugg.com/mover/jobs/become-a-lugger",
    "crawledAt": 1797006600172
+  },
+  {
+   "title": "{{ product.displayName }}",
+   "url": "https://www.deako.com/careers/%7B%7B%20product.url%20%7D%7D",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Deako",
+   "website": "deako.com",
+   "src": "yc",
+   "page": "https://www.deako.com/",
+   "crawledAt": 1797038249921
   },
   {
    "title": "HR Engineer",
