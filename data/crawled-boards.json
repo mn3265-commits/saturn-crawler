@@ -1,22 +1,22 @@
 {
- "generated": "2026-12-12T03:42:42.959Z",
+ "generated": "2026-12-12T03:48:17.861Z",
  "companies": 22940,
  "status": {
-  "found": 3086,
-  "site": 3394,
-  "no-ats": 11525,
+  "found": 3088,
+  "site": 3397,
+  "no-ats": 11520,
   "down": 4935
  },
  "byType": {
   "dover": 7,
-  "ashby": 681,
+  "ashby": 682,
   "workday": 540,
   "gh": 853,
   "lever": 265,
   "gem": 65,
   "rippling": 131,
   "workable": 174,
-  "bamboohr": 156,
+  "bamboohr": 157,
   "smartrecruiters": 54,
   "eightfold": 34,
   "recruitee": 24,
@@ -17155,6 +17155,15 @@
    "src": "h1b"
   },
   {
+   "type": "bamboohr",
+   "token": "workfusion",
+   "url": "workfusion.bamboohr.com/jobs",
+   "label": "WORKFUSION INC",
+   "website": "workfusion.com",
+   "page": "https://www.workfusion.com/careers/",
+   "src": "h1b"
+  },
+  {
    "type": "workday",
    "token": "hklaw.wd1.myworkdayjobs.com",
    "url": "hklaw.wd1.myworkdayjobs.com/en-US/Holland_Knight_Legal_External_Career_Site",
@@ -17281,6 +17290,15 @@
    "label": "ARXADA LLC",
    "website": "arxada.com",
    "page": "https://arxada.com/en",
+   "src": "h1b"
+  },
+  {
+   "type": "ashby",
+   "token": "radar",
+   "url": "jobs.ashbyhq.com/radar",
+   "label": "AUTOMATON INC D/B/A RADAR",
+   "website": "radar.com",
+   "page": "https://radar.com/careers",
    "src": "h1b"
   },
   {
@@ -143927,6 +143945,20 @@
    "crawledAt": 1797003167434
   },
   {
+   "title": "DevOps Consultant",
+   "url": "https://carnegieinfotech.com/careers/#devops-consultant",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "CARNEGIE INFOTECH INC",
+   "website": "carnegieinfotech.com",
+   "src": "h1b",
+   "page": "https://carnegieinfotech.com/",
+   "crawledAt": 1797047028996
+  },
+  {
    "title": "C12 Python Backend Developer",
    "url": "https://tsrconsulting.com/jobs/c12-python-backend-developer/",
    "datePosted": null,
@@ -144655,6 +144687,20 @@
    "crawledAt": 1797010751158
   },
   {
+   "title": "Recruitment Lead, India",
+   "url": "https://www.keplercannon.com/careers#recruitment-lead-india",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "KEPLER CANNON LLC",
+   "website": "keplercannon.com",
+   "src": "h1b",
+   "page": "https://keplercannon.com/pages/careers/index.html",
+   "crawledAt": 1797047070756
+  },
+  {
    "title": "Support Engineer",
    "url": "https://www.itapps.com/jobs-1#support-engineer",
    "datePosted": null,
@@ -145255,6 +145301,20 @@
    "src": "h1b",
    "page": "https://www.esentire.com/company/careers",
    "crawledAt": 1797003166884
+  },
+  {
+   "title": "Software Developer",
+   "url": "https://trafix.com/careers/#software-developer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "TRAFIX LLC",
+   "website": "trafix.com",
+   "src": "h1b",
+   "page": "https://trafix.com/",
+   "crawledAt": 1797047296703
   },
   {
    "title": "Gaurav Singh, Senior Application Support Engineer",
