@@ -1,17 +1,17 @@
 {
- "generated": "2026-12-12T01:20:31.197Z",
+ "generated": "2026-12-12T01:26:08.647Z",
  "companies": 22940,
  "status": {
-  "found": 3052,
+  "found": 3055,
   "site": 3352,
-  "no-ats": 11601,
+  "no-ats": 11598,
   "down": 4935
  },
  "byType": {
   "dover": 6,
-  "ashby": 671,
+  "ashby": 672,
   "workday": 536,
-  "gh": 844,
+  "gh": 846,
   "lever": 263,
   "gem": 63,
   "rippling": 129,
@@ -1250,6 +1250,15 @@
   },
   {
    "type": "gh",
+   "token": "getshogun",
+   "url": "boards.greenhouse.io/embed/job_board/js?for=getshogun",
+   "label": "Shogun",
+   "website": "getshogun.com",
+   "page": "https://getshogun.com/careers",
+   "src": "yc"
+  },
+  {
+   "type": "gh",
    "token": "observeai",
    "url": "boards.greenhouse.io/embed/job_board/js?for=observeai",
    "label": "Z21 LABS, INC. DBA OBSERVE AI",
@@ -1273,6 +1282,15 @@
    "label": "ZBiotics",
    "website": "zbiotics.com",
    "page": "https://zbiotics.com/pages/careers",
+   "src": "yc"
+  },
+  {
+   "type": "ashby",
+   "token": "captivateiq",
+   "url": "jobs.ashbyhq.com/captivateiq",
+   "label": "CaptivateIQ",
+   "website": "captivateiq.com",
+   "page": "https://www.captivateiq.com/careers",
    "src": "yc"
   },
   {
@@ -1417,6 +1435,15 @@
    "label": "The Good Food Institute",
    "website": "gfi.org",
    "page": "https://gfi.org/careers/",
+   "src": "yc"
+  },
+  {
+   "type": "gh",
+   "token": "papa",
+   "url": "boards-api.greenhouse.io/v1/boards/papa",
+   "label": "Papa",
+   "website": "papa.com",
+   "page": "https://www.papa.com/about/careers",
    "src": "yc"
   },
   {
