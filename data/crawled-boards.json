@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-12T02:31:01.896Z",
+ "generated": "2026-12-12T02:35:16.252Z",
  "companies": 22940,
  "status": {
-  "found": 3070,
+  "found": 3071,
   "site": 3365,
-  "no-ats": 11570,
+  "no-ats": 11569,
   "down": 4935
  },
  "byType": {
@@ -13,7 +13,7 @@
   "workday": 536,
   "gh": 849,
   "lever": 264,
-  "gem": 64,
+  "gem": 65,
   "rippling": 131,
   "workable": 173,
   "bamboohr": 155,
@@ -4860,6 +4860,15 @@
    "label": "Wardstone",
    "website": "wardstone.us",
    "page": "https://wardstone.space/careers",
+   "src": "yc"
+  },
+  {
+   "type": "gem",
+   "token": "unsiloed-ai",
+   "url": "jobs.gem.com/unsiloed-ai",
+   "label": "Unsiloed AI",
+   "website": "unsiloed.ai",
+   "page": "https://www.unsiloed.ai/jobs",
    "src": "yc"
   },
   {
