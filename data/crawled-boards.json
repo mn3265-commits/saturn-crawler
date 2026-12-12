@@ -1,20 +1,20 @@
 {
- "generated": "2026-12-12T01:26:08.647Z",
+ "generated": "2026-12-12T01:30:54.560Z",
  "companies": 22940,
  "status": {
-  "found": 3055,
+  "found": 3058,
   "site": 3352,
-  "no-ats": 11598,
+  "no-ats": 11595,
   "down": 4935
  },
  "byType": {
   "dover": 6,
-  "ashby": 672,
+  "ashby": 673,
   "workday": 536,
   "gh": 846,
-  "lever": 263,
+  "lever": 264,
   "gem": 63,
-  "rippling": 129,
+  "rippling": 130,
   "workable": 172,
   "bamboohr": 155,
   "smartrecruiters": 54,
@@ -1492,6 +1492,15 @@
    "src": "yc"
   },
   {
+   "type": "lever",
+   "token": "culdesac",
+   "url": "jobs.lever.co/culdesac",
+   "label": "Culdesac",
+   "website": "culdesac.com",
+   "page": "https://culdesac.com/careers/",
+   "src": "yc"
+  },
+  {
    "type": "workable",
    "token": "sorting-robotics",
    "url": "apply.workable.com/sorting-robotics",
@@ -1582,6 +1591,15 @@
   },
   {
    "type": "ashby",
+   "token": "ashby",
+   "url": "jobs.ashbyhq.com/ashby",
+   "label": "Ashby",
+   "website": "ashbyhq.com",
+   "page": "https://www.ashbyhq.com/careers",
+   "src": "yc"
+  },
+  {
+   "type": "ashby",
    "token": "bunkerhillhealth",
    "url": "jobs.ashbyhq.com/bunkerhillhealth",
    "label": "Bunkerhill Health",
@@ -1614,6 +1632,15 @@
    "label": "Volta Labs, Inc.",
    "website": "voltalabs.com",
    "page": "https://voltalabs.com/careers",
+   "src": "yc"
+  },
+  {
+   "type": "rippling",
+   "token": "cdn-cgi",
+   "url": "ats.rippling.com/cdn-cgi",
+   "label": "Handle",
+   "website": "handle.com",
+   "page": "https://www.handle.com/careers/",
    "src": "yc"
   },
   {
