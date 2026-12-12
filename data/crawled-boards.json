@@ -1,17 +1,17 @@
 {
- "generated": "2026-12-12T01:36:28.297Z",
+ "generated": "2026-12-12T01:42:22.091Z",
  "companies": 22940,
  "status": {
-  "found": 3061,
-  "site": 3353,
-  "no-ats": 11591,
+  "found": 3065,
+  "site": 3358,
+  "no-ats": 11582,
   "down": 4935
  },
  "byType": {
   "dover": 7,
-  "ashby": 675,
+  "ashby": 676,
   "workday": 536,
-  "gh": 846,
+  "gh": 849,
   "lever": 264,
   "gem": 63,
   "rippling": 130,
@@ -2416,6 +2416,15 @@
   },
   {
    "type": "gh",
+   "token": "albedo",
+   "url": "boards-api.greenhouse.io/v1/boards/albedo",
+   "label": "Albedo",
+   "website": "albedo.com",
+   "page": "https://albedo.com/company",
+   "src": "yc"
+  },
+  {
+   "type": "gh",
    "token": "usenourish",
    "url": "boards.greenhouse.io/usenourish",
    "label": "Nourish",
@@ -2582,6 +2591,15 @@
    "src": "nyc"
   },
   {
+   "type": "gh",
+   "token": "remoracarbon",
+   "url": "boards-api.greenhouse.io/v1/boards/remoracarbon",
+   "label": "Remora",
+   "website": "remoracarbon.com",
+   "page": "https://remoracarbon.com/jobs/",
+   "src": "yc"
+  },
+  {
    "type": "ashby",
    "token": "enode",
    "url": "jobs.ashbyhq.com/enode",
@@ -2597,6 +2615,15 @@
    "label": "Quicknode",
    "website": "quicknode.com",
    "page": "https://www.quicknode.com/careers",
+   "src": "yc"
+  },
+  {
+   "type": "gh",
+   "token": "stokespacetechnologies",
+   "url": "job-boards.greenhouse.io/stokespacetechnologies",
+   "label": "Stoke Space",
+   "website": "stokespace.com",
+   "page": "https://www.stokespace.com/open-roles",
    "src": "yc"
   },
   {
@@ -2634,6 +2661,15 @@
    "website": "flutterflow.io",
    "page": "https://flutterflow.io/",
    "src": "nyc"
+  },
+  {
+   "type": "ashby",
+   "token": "hudu",
+   "url": "jobs.ashbyhq.com/hudu",
+   "label": "Hudu",
+   "website": "hudu.com",
+   "page": "https://www.hudu.com/",
+   "src": "yc"
   },
   {
    "type": "gem",
@@ -40134,6 +40170,34 @@
    "crawledAt": 1797003501369
   },
   {
+   "title": "Customer Success Manager",
+   "url": "https://cyble.com/careers/#customer-success-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "CYBLE INC",
+   "website": "cyble.com",
+   "src": "h1b",
+   "page": "https://cyble.com/",
+   "crawledAt": 1797039452148
+  },
+  {
+   "title": "Brand Monitoring Specialist",
+   "url": "https://cyble.com/careers/#brand-monitoring-specialist",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "CYBLE INC",
+   "website": "cyble.com",
+   "src": "h1b",
+   "page": "https://cyble.com/",
+   "crawledAt": 1797039452148
+  },
+  {
    "title": "Staff Software Engineer",
    "url": "https://www.ycombinator.com/companies/fractional/jobs/4R1LtNe-staff-software-engineer",
    "datePosted": null,
@@ -42108,6 +42172,20 @@
    "crawledAt": 1797003508243
   },
   {
+   "title": "Founding Engineer",
+   "url": "https://www.ycombinator.com/companies/rulebricks/jobs/8EoS8qDo0-founding-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Rulebricks",
+   "website": "rulebricks.com",
+   "src": "yc",
+   "page": "https://rulebricks.com/",
+   "crawledAt": 1797039607692
+  },
+  {
    "title": "Product Marketing",
    "url": "https://www.ycombinator.com/companies/text-blaze/jobs/CidfA3r-product-marketing",
    "datePosted": null,
@@ -42162,6 +42240,76 @@
    "src": "yc",
    "page": "https://www.ycombinator.com/companies/biodock/jobs",
    "crawledAt": 1797003506314
+  },
+  {
+   "title": "Software Engineering Intern",
+   "url": "https://www.ycombinator.com/companies/venu-ai/jobs/4gnWuWW-software-engineering-intern",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": "INTERN",
+   "startDate": null,
+   "via": "link",
+   "company": "Venu AI",
+   "website": "venu3d.com",
+   "src": "yc",
+   "page": "https://www.venu3d.com/",
+   "crawledAt": 1797039661422
+  },
+  {
+   "title": "Sales & Marketing Intern",
+   "url": "https://www.ycombinator.com/companies/venu-ai/jobs/gVj9aEi-sales-marketing-intern",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": "INTERN",
+   "startDate": null,
+   "via": "link",
+   "company": "Venu AI",
+   "website": "venu3d.com",
+   "src": "yc",
+   "page": "https://www.venu3d.com/",
+   "crawledAt": 1797039661422
+  },
+  {
+   "title": "Senior Machine Learning Engineer",
+   "url": "https://www.ycombinator.com/companies/compose-ai/jobs/wUVZnC4-senior-machine-learning-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Compose.ai",
+   "website": "compose.ai",
+   "src": "yc",
+   "page": "https://www.compose.ai/",
+   "crawledAt": 1797039671768
+  },
+  {
+   "title": "Senior Full Stack Engineer",
+   "url": "https://www.ycombinator.com/companies/compose-ai/jobs/IgVKl2N-senior-full-stack-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Compose.ai",
+   "website": "compose.ai",
+   "src": "yc",
+   "page": "https://www.compose.ai/",
+   "crawledAt": 1797039671768
+  },
+  {
+   "title": "Senior Frontend Engineer",
+   "url": "https://www.ycombinator.com/companies/compose-ai/jobs/vUQpBfl-senior-frontend-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Compose.ai",
+   "website": "compose.ai",
+   "src": "yc",
+   "page": "https://www.compose.ai/",
+   "crawledAt": 1797039671768
   },
   {
    "title": "Head of Engineering",
@@ -42358,6 +42506,48 @@
    "src": "yc",
    "page": "https://www.logisticsos.com/careers",
    "crawledAt": 1797007370668
+  },
+  {
+   "title": "International Account Executive (EMEA & Global Expansion) – RegTech / eID / EUDI",
+   "url": "https://www.ycombinator.com/companies/authologic/jobs/foLQ8E0-international-account-executive-emea-global-expansion-regtech-eid-eudi",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Authologic",
+   "website": "authologic.com",
+   "src": "yc",
+   "page": "https://authologic.com/",
+   "crawledAt": 1797039705326
+  },
+  {
+   "title": "Senior Customer Success Specialist (FinTech / Identity Verification)",
+   "url": "https://www.ycombinator.com/companies/authologic/jobs/zOGxxeb-senior-customer-success-specialist-fintech-identity-verification",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Authologic",
+   "website": "authologic.com",
+   "src": "yc",
+   "page": "https://authologic.com/",
+   "crawledAt": 1797039705326
+  },
+  {
+   "title": "Customer Success Specialist (FinTech / Identity Verification)",
+   "url": "https://www.ycombinator.com/companies/authologic/jobs/dpmAXga-customer-success-specialist-fintech-identity-verification",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Authologic",
+   "website": "authologic.com",
+   "src": "yc",
+   "page": "https://authologic.com/",
+   "crawledAt": 1797039705326
   },
   {
    "title": "Designer",
