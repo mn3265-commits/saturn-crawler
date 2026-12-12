@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-12T03:59:48.908Z",
+ "generated": "2026-12-12T04:04:28.621Z",
  "companies": 22940,
  "status": {
-  "found": 3094,
-  "site": 3401,
-  "no-ats": 11510,
+  "found": 3095,
+  "site": 3403,
+  "no-ats": 11507,
   "down": 4935
  },
  "byType": {
@@ -14,7 +14,7 @@
   "gh": 856,
   "lever": 265,
   "gem": 65,
-  "rippling": 132,
+  "rippling": 133,
   "workable": 175,
   "bamboohr": 157,
   "smartrecruiters": 54,
@@ -17554,6 +17554,15 @@
    "label": "RECURSION CO",
    "website": "recursion.com",
    "page": "https://recursion.com/",
+   "src": "h1b"
+  },
+  {
+   "type": "rippling",
+   "token": "cdn-cgi",
+   "url": "ats.rippling.com/cdn-cgi",
+   "label": "FINANCIAL SCIENCES CORPORATION",
+   "website": "fisci.com",
+   "page": "https://trovata.io/company",
    "src": "h1b"
   },
   {
@@ -150392,6 +150401,34 @@
    "crawledAt": 1797003177546
   },
   {
+   "title": "Client Data & Onboarding Manager (12m FTC)",
+   "url": "https://careers.aoshearman.com/en/job/london/client-data-and-onboarding-manager-12m-ftc/3392/47690143488",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "SHEARMAN & STERLING LLP",
+   "website": "shearman.com",
+   "src": "h1b",
+   "page": "https://careers.aoshearman.com/en",
+   "crawledAt": 1797048128070
+  },
+  {
+   "title": "Associate, Debt Finance",
+   "url": "https://careers.aoshearman.com/en/job/new-york/associate-debt-finance/3392/40978924608",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "SHEARMAN & STERLING LLP",
+   "website": "shearman.com",
+   "src": "h1b",
+   "page": "https://careers.aoshearman.com/en",
+   "crawledAt": 1797048128070
+  },
+  {
    "title": "Account Manager",
    "url": "https://www.d-box.com/en/about-us/careers#account-manager",
    "datePosted": null,
@@ -150952,6 +150989,62 @@
    "src": "h1b",
    "page": "https://www.flow.io/careers",
    "crawledAt": 1797003172661
+  },
+  {
+   "title": "Aithent Dispute Manager – Factsheet",
+   "url": "https://www.aithent.com/about-us/careers/#aithent-dispute-manager-factsheet",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "AITHENT INC",
+   "website": "aithent.com",
+   "src": "h1b",
+   "page": "https://www.aithent.com/",
+   "crawledAt": 1797048249036
+  },
+  {
+   "title": "Aithent Fraud Manager - Factsheet",
+   "url": "https://www.aithent.com/about-us/careers/#aithent-fraud-manager-factsheet",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "AITHENT INC",
+   "website": "aithent.com",
+   "src": "h1b",
+   "page": "https://www.aithent.com/",
+   "crawledAt": 1797048249036
+  },
+  {
+   "title": "AITHENT COMPLAINTS MANAGER",
+   "url": "https://www.aithent.com/about-us/careers/#aithent-complaints-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "AITHENT INC",
+   "website": "aithent.com",
+   "src": "h1b",
+   "page": "https://www.aithent.com/",
+   "crawledAt": 1797048249036
+  },
+  {
+   "title": "AITHENT DISPUTE MANAGER",
+   "url": "https://www.aithent.com/about-us/careers/#aithent-dispute-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "AITHENT INC",
+   "website": "aithent.com",
+   "src": "h1b",
+   "page": "https://www.aithent.com/",
+   "crawledAt": 1797048249036
   },
   {
    "title": "SAP B1 Technical Consultant",
