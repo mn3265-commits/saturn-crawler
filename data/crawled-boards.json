@@ -1,22 +1,22 @@
 {
- "generated": "2026-12-12T04:08:53.192Z",
+ "generated": "2026-12-12T04:13:50.784Z",
  "companies": 22940,
  "status": {
-  "found": 3096,
-  "site": 3403,
-  "no-ats": 11506,
+  "found": 3099,
+  "site": 3404,
+  "no-ats": 11502,
   "down": 4935
  },
  "byType": {
   "dover": 7,
   "ashby": 682,
   "workday": 540,
-  "gh": 857,
+  "gh": 858,
   "lever": 265,
   "gem": 65,
   "rippling": 133,
-  "workable": 175,
-  "bamboohr": 157,
+  "workable": 176,
+  "bamboohr": 158,
   "smartrecruiters": 54,
   "eightfold": 34,
   "recruitee": 24,
@@ -17657,6 +17657,24 @@
    "src": "h1b"
   },
   {
+   "type": "bamboohr",
+   "token": "cpjorg",
+   "url": "cpjorg.bamboohr.com/jobs",
+   "label": "THE COMMITTEE TO PROTECT JOURNALISTS INC",
+   "website": "cpj.org",
+   "page": "https://cpj.org/about/jobs/",
+   "src": "h1b"
+  },
+  {
+   "type": "workable",
+   "token": "j",
+   "url": "apply.workable.com/j",
+   "label": "ACCLARO INC",
+   "website": "acclaro.com",
+   "page": "https://www.acclaro.com/company/careers",
+   "src": "h1b"
+  },
+  {
    "type": "gh",
    "token": "60decibelsinc",
    "url": "job-boards.greenhouse.io/60decibelsinc",
@@ -17672,6 +17690,15 @@
    "label": "CERTIK LLC",
    "website": "certik.com",
    "page": "https://www.certik.com/company/careers",
+   "src": "h1b"
+  },
+  {
+   "type": "gh",
+   "token": "dashlane",
+   "url": "job-boards.greenhouse.io/dashlane",
+   "label": "DASHLANE USA INC",
+   "website": "dashlane.com",
+   "page": "https://www.dashlane.com/about/careers",
    "src": "h1b"
   },
   {
@@ -153042,6 +153069,34 @@
    "src": "h1b",
    "page": "https://www.focuslighting.com/careers",
    "crawledAt": 1797003178416
+  },
+  {
+   "title": "Senior Microsoft Dynamics AX/365 F&O Functional Consultant",
+   "url": "https://cembs.com/careers#senior-microsoft-dynamics-ax-365-f-o-functional-consultant",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "CEM BUSINESS SOLUTIONS INC",
+   "website": "cembs.com",
+   "src": "h1b",
+   "page": "https://cembs.com/jobs",
+   "crawledAt": 1797048789930
+  },
+  {
+   "title": "Business Development Executive (Sales)",
+   "url": "https://cembs.com/careers#business-development-executive-sales-",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "CEM BUSINESS SOLUTIONS INC",
+   "website": "cembs.com",
+   "src": "h1b",
+   "page": "https://cembs.com/jobs",
+   "crawledAt": 1797048789930
   },
   {
    "title": "AI Engineer (Agentic Development)",
