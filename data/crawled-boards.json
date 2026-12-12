@@ -1,19 +1,19 @@
 {
- "generated": "2026-12-12T02:27:23.777Z",
+ "generated": "2026-12-12T02:31:01.896Z",
  "companies": 22940,
  "status": {
-  "found": 3067,
-  "site": 3363,
-  "no-ats": 11575,
+  "found": 3070,
+  "site": 3365,
+  "no-ats": 11570,
   "down": 4935
  },
  "byType": {
   "dover": 7,
-  "ashby": 676,
+  "ashby": 678,
   "workday": 536,
   "gh": 849,
   "lever": 264,
-  "gem": 63,
+  "gem": 64,
   "rippling": 131,
   "workable": 173,
   "bamboohr": 155,
@@ -4604,6 +4604,15 @@
   },
   {
    "type": "ashby",
+   "token": "mangodesk",
+   "url": "jobs.ashbyhq.com/mangodesk",
+   "label": "MangoDesk",
+   "website": "mangodesk.com",
+   "page": "https://www.mangodesk.com/jobs",
+   "src": "yc"
+  },
+  {
+   "type": "ashby",
    "token": "agentmail",
    "url": "jobs.ashbyhq.com/agentmail",
    "label": "AgentMail",
@@ -4667,6 +4676,15 @@
   },
   {
    "type": "ashby",
+   "token": "intelligence",
+   "url": "jobs.ashbyhq.com/intelligence",
+   "label": "Design Arena",
+   "website": "designarena.ai",
+   "page": "https://www.designarena.ai/careers",
+   "src": "yc"
+  },
+  {
+   "type": "ashby",
    "token": "flai",
    "url": "jobs.ashbyhq.com/flai",
    "label": "Flai",
@@ -4681,6 +4699,15 @@
    "label": "Fulcrum",
    "website": "fulcrumresearch.ai",
    "page": "https://fulcrum.inc/",
+   "src": "yc"
+  },
+  {
+   "type": "gem",
+   "token": "albacore",
+   "url": "jobs.gem.com/albacore",
+   "label": "Albacore Inc.",
+   "website": "albacore.inc",
+   "page": "https://www.albacore.inc/careers",
    "src": "yc"
   },
   {
@@ -64776,6 +64803,62 @@
    "crawledAt": 1797009418221
   },
   {
+   "title": "Founding Engineer San Francisco Bay Area · Hybrid ·",
+   "url": "https://www.slashy.com/careers/founding-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Slashy",
+   "website": "slashy.com",
+   "src": "yc",
+   "page": "https://www.slashy.com/jobs",
+   "crawledAt": 1797042632913
+  },
+  {
+   "title": "Founding Design Engineer San Francisco Bay Area · Hybrid ·",
+   "url": "https://www.slashy.com/careers/founding-design-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Slashy",
+   "website": "slashy.com",
+   "src": "yc",
+   "page": "https://www.slashy.com/jobs",
+   "crawledAt": 1797042632913
+  },
+  {
+   "title": "Founding Designer San Francisco Bay Area · Hybrid ·",
+   "url": "https://www.slashy.com/careers/founding-designer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Slashy",
+   "website": "slashy.com",
+   "src": "yc",
+   "page": "https://www.slashy.com/jobs",
+   "crawledAt": 1797042632913
+  },
+  {
+   "title": "Generalist San Francisco Bay Area · Hybrid ·",
+   "url": "https://www.slashy.com/careers/generalist",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Slashy",
+   "website": "slashy.com",
+   "src": "yc",
+   "page": "https://www.slashy.com/jobs",
+   "crawledAt": 1797042632913
+  },
+  {
    "title": "Generalist Engineer, AI Advertising Infra",
    "url": "https://www.ycombinator.com/companies/imprezia/jobs/iyluJ8y-generalist-engineer-ai-advertising-infra",
    "datePosted": null,
@@ -64970,6 +65053,62 @@
    "src": "yc",
    "page": "https://www.roboticscenter.ai/careers",
    "crawledAt": 1797009439426
+  },
+  {
+   "title": "Compliance & LCA Analyst",
+   "url": "https://www.rimba.ai/careers#compliance-lca-analyst",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Rimba",
+   "website": "rimba.ai",
+   "src": "yc",
+   "page": "https://www.rimba.ai/",
+   "crawledAt": 1797042643951
+  },
+  {
+   "title": "ISCC Sustainability Certification Manager",
+   "url": "https://www.rimba.ai/careers#iscc-sustainability-certification-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Rimba",
+   "website": "rimba.ai",
+   "src": "yc",
+   "page": "https://www.rimba.ai/",
+   "crawledAt": 1797042643951
+  },
+  {
+   "title": "IT/OT Integration Engineer",
+   "url": "https://www.rimba.ai/careers#it-ot-integration-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Rimba",
+   "website": "rimba.ai",
+   "src": "yc",
+   "page": "https://www.rimba.ai/",
+   "crawledAt": 1797042643951
+  },
+  {
+   "title": "Senior Software Engineer, Core Team",
+   "url": "https://www.rimba.ai/careers#senior-software-engineer-core-team",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Rimba",
+   "website": "rimba.ai",
+   "src": "yc",
+   "page": "https://www.rimba.ai/",
+   "crawledAt": 1797042643951
   },
   {
    "title": "Founding GTM",
