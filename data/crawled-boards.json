@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-12T02:38:32.562Z",
+ "generated": "2026-12-12T02:42:00.639Z",
  "companies": 22940,
  "status": {
-  "found": 3072,
-  "site": 3366,
-  "no-ats": 11567,
+  "found": 3073,
+  "site": 3369,
+  "no-ats": 11563,
   "down": 4935
  },
  "byType": {
   "dover": 7,
-  "ashby": 679,
+  "ashby": 680,
   "workday": 536,
   "gh": 849,
   "lever": 264,
@@ -4977,6 +4977,15 @@
    "label": "Revion",
    "website": "revion.inc",
    "page": "https://revion.inc/auth?next=/jobs",
+   "src": "yc"
+  },
+  {
+   "type": "ashby",
+   "token": "humanarchive",
+   "url": "jobs.ashbyhq.com/humanarchive",
+   "label": "Human Archive",
+   "website": "humanarchive.ai",
+   "page": "https://www.humanarchive.ai/",
    "src": "yc"
   },
   {
@@ -69076,6 +69085,20 @@
    "crawledAt": 1797010011296
   },
   {
+   "title": "Forward Deployed Engineer",
+   "url": "https://www.ycombinator.com/companies/opalite-health/jobs/ri10n0z-forward-deployed-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Opalite Health",
+   "website": "opalitehealth.com",
+   "src": "yc",
+   "page": "https://opalitehealth.com/",
+   "crawledAt": 1797043183178
+  },
+  {
    "title": "Founding GTM Engineer",
    "url": "https://ramain.ai/careers/#founding-gtm-engineer",
    "datePosted": null,
@@ -69636,6 +69659,20 @@
    "crawledAt": 1797010042641
   },
   {
+   "title": "Robot Learning Researcher",
+   "url": "https://www.datoric.com/careers#robot-learning-researcher",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Datoric",
+   "website": "datoric.com",
+   "src": "yc",
+   "page": "https://www.datoric.com/careers",
+   "crawledAt": 1797043218322
+  },
+  {
    "title": "Founding Engineer",
    "url": "https://www.tryrobby.com/careers#founding-engineer",
    "datePosted": null,
@@ -69746,6 +69783,20 @@
    "src": "yc",
    "page": "https://booko.com/",
    "crawledAt": 1797010051781
+  },
+  {
+   "title": "Founding Sales Development Representative",
+   "url": "https://www.atlia.com/careers/#founding-sales-development-representative",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Atlia",
+   "website": "atlia.com",
+   "src": "yc",
+   "page": "https://www.atlia.com/",
+   "crawledAt": 1797043271224
   },
   {
    "title": "Growth Lead (X / Twitter)",
