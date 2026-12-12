@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-12T03:07:13.113Z",
+ "generated": "2026-12-12T03:12:30.175Z",
  "companies": 22940,
  "status": {
-  "found": 3076,
-  "site": 3381,
-  "no-ats": 11548,
+  "found": 3077,
+  "site": 3382,
+  "no-ats": 11546,
   "down": 4935
  },
  "byType": {
   "dover": 7,
   "ashby": 681,
-  "workday": 537,
+  "workday": 538,
   "gh": 850,
   "lever": 264,
   "gem": 65,
@@ -16281,6 +16281,16 @@
    "label": "NIELSEN COMPANY US LLC",
    "website": "nielsen.com",
    "page": "https://www.nielsen.com/careers/",
+   "src": "h1b"
+  },
+  {
+   "type": "workday",
+   "token": "fractal.wd1.myworkdayjobs.com",
+   "url": "fractal.wd1.myworkdayjobs.com/Careers",
+   "site": "Careers",
+   "label": "FRACTAL ANALYTICS INC",
+   "website": "fractalanalytics.com",
+   "page": "https://fractal.ai/",
    "src": "h1b"
   },
   {
@@ -129831,6 +129841,20 @@
    "src": "h1b",
    "page": "https://www.techdemocracy.com/company/careers",
    "crawledAt": 1797002956044
+  },
+  {
+   "title": "IT Project Manager",
+   "url": "https://applabsystems.com/careers#it-project-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "APPLAB SYSTEMS INC",
+   "website": "applabsystems.com",
+   "src": "h1b",
+   "page": "https://applabsystems.com/",
+   "crawledAt": 1797044991292
   },
   {
    "title": "BIG DATA ENGINEER",
