@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-12T02:45:13.208Z",
+ "generated": "2026-12-12T02:48:40.526Z",
  "companies": 22940,
  "status": {
-  "found": 3074,
-  "site": 3371,
-  "no-ats": 11560,
+  "found": 3075,
+  "site": 3372,
+  "no-ats": 11558,
   "down": 4935
  },
  "byType": {
   "dover": 7,
-  "ashby": 680,
+  "ashby": 681,
   "workday": 536,
   "gh": 850,
   "lever": 264,
@@ -5075,6 +5075,15 @@
    "label": "Amboras",
    "website": "amboras.com",
    "page": "https://www.amboras.com/hiring",
+   "src": "yc"
+  },
+  {
+   "type": "ashby",
+   "token": "tolmo",
+   "url": "jobs.ashbyhq.com/tolmo",
+   "label": "Tolmo",
+   "website": "tolmo.com",
+   "page": "https://tolmo.com/",
    "src": "yc"
   },
   {
@@ -71991,6 +72000,48 @@
    "src": "yc",
    "page": "https://www.ycombinator.com/companies/torus/jobs",
    "crawledAt": 1797010283635
+  },
+  {
+   "title": "Electrical and Controls Engineer",
+   "url": "https://massmagnetics.com/careers#electrical-and-controls-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Mass Magnetics",
+   "website": "massmagnetics.com",
+   "src": "yc",
+   "page": "https://massmagnetics.com/",
+   "crawledAt": 1797043643338
+  },
+  {
+   "title": "Machine Vision and Software Engineer",
+   "url": "https://massmagnetics.com/careers#machine-vision-and-software-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Mass Magnetics",
+   "website": "massmagnetics.com",
+   "src": "yc",
+   "page": "https://massmagnetics.com/",
+   "crawledAt": 1797043643338
+  },
+  {
+   "title": "Intern/Co-Op - Electrical Engineer",
+   "url": "https://massmagnetics.com/careers#intern-co-op-electrical-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": "INTERN",
+   "startDate": null,
+   "via": "text",
+   "company": "Mass Magnetics",
+   "website": "massmagnetics.com",
+   "src": "yc",
+   "page": "https://massmagnetics.com/",
+   "crawledAt": 1797043643338
   },
   {
    "title": "Founding Scientist",
