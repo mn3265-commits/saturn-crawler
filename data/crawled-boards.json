@@ -1,17 +1,17 @@
 {
- "generated": "2026-12-12T03:23:15.870Z",
+ "generated": "2026-12-12T03:28:20.769Z",
  "companies": 22940,
  "status": {
-  "found": 3077,
-  "site": 3388,
-  "no-ats": 11540,
+  "found": 3080,
+  "site": 3391,
+  "no-ats": 11534,
   "down": 4935
  },
  "byType": {
   "dover": 7,
   "ashby": 681,
-  "workday": 538,
-  "gh": 850,
+  "workday": 540,
+  "gh": 851,
   "lever": 264,
   "gem": 65,
   "rippling": 131,
@@ -16589,6 +16589,16 @@
    "src": "h1b"
   },
   {
+   "type": "workday",
+   "token": "verizon.wd12.myworkdayjobs.com",
+   "url": "verizon.wd12.myworkdayjobs.com/verizon-careers",
+   "site": "verizon-careers",
+   "label": "CELLCO PARTNERSHIP DBA VERIZON",
+   "website": "verizon.com",
+   "page": "https://www.verizon.com/",
+   "src": "h1b"
+  },
+  {
    "type": "icims",
    "token": "clearygottlieb",
    "url": "careers-clearygottlieb.icims.com",
@@ -16605,6 +16615,16 @@
    "label": "DAVIS POLK WARDWELL LLP",
    "website": "davispolk.com",
    "page": "https://www.davispolk.com/careers/paralegals",
+   "src": "h1b"
+  },
+  {
+   "type": "workday",
+   "token": "vhr-osvhr.wd1.myworkdayjobs.com",
+   "url": "vhr-osvhr.wd1.myworkdayjobs.com/OSV_External_Career_Site",
+   "site": "OSV_External_Career_Site",
+   "label": "ONESOURCE VIRTUAL INC",
+   "website": "onesourcevirtual.com",
+   "page": "https://www.onesourcevirtual.com/careers",
    "src": "h1b"
   },
   {
@@ -16634,6 +16654,15 @@
    "label": "MUREX NORTH AMERICA INC",
    "website": "murex.com",
    "page": "https://www.murex.com/en",
+   "src": "h1b"
+  },
+  {
+   "type": "gh",
+   "token": "genscript",
+   "url": "job-boards.greenhouse.io/genscript",
+   "label": "GENSCRIPT USA INC",
+   "website": "genscript.com",
+   "page": "https://www.genscript.com/CareerOverview.html?src=footer",
    "src": "h1b"
   },
   {
@@ -137465,6 +137494,90 @@
    "crawledAt": 1797002955825
   },
   {
+   "title": "Product",
+   "url": "https://careers.criteo.com/en/teams/product/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "CRITEO CORP",
+   "website": "criteo.com",
+   "src": "h1b",
+   "page": "https://www.criteo.com/",
+   "crawledAt": 1797045881243
+  },
+  {
+   "title": "Operations",
+   "url": "https://careers.criteo.com/en/teams/operations/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "CRITEO CORP",
+   "website": "criteo.com",
+   "src": "h1b",
+   "page": "https://www.criteo.com/",
+   "crawledAt": 1797045881243
+  },
+  {
+   "title": "Marketing & Communications",
+   "url": "https://careers.criteo.com/en/teams/marketing-communications/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "CRITEO CORP",
+   "website": "criteo.com",
+   "src": "h1b",
+   "page": "https://www.criteo.com/",
+   "crawledAt": 1797045881243
+  },
+  {
+   "title": "The tangible impact of psychological safety on team growth",
+   "url": "https://careers.criteo.com/en/criteo-life-blog/the-impact-we-make/the-tangible-impact-of-psychological-safety-on-team-growth/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "CRITEO CORP",
+   "website": "criteo.com",
+   "src": "h1b",
+   "page": "https://www.criteo.com/",
+   "crawledAt": 1797045881243
+  },
+  {
+   "title": "Head of Retailer Partnerships, Retail Media UK",
+   "url": "https://careers.criteo.com/en/jobs/r21168/head-of-retailer-partnerships-retail-media-uk/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "CRITEO CORP",
+   "website": "criteo.com",
+   "src": "h1b",
+   "page": "https://www.criteo.com/",
+   "crawledAt": 1797045881243
+  },
+  {
+   "title": "Head of Retailer Partnerships Consumer Electronics",
+   "url": "https://careers.criteo.com/en/jobs/r21241/head-of-retailer-partnerships-consumer-electronics/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "CRITEO CORP",
+   "website": "criteo.com",
+   "src": "h1b",
+   "page": "https://www.criteo.com/",
+   "crawledAt": 1797045881243
+  },
+  {
    "title": "The Power to Lead",
    "url": "https://mediacomcable.com/careers/Internships#the-power-to-lead",
    "datePosted": null,
@@ -137645,6 +137758,34 @@
    "src": "h1b",
    "page": "https://dmssys.com/careers.php",
    "crawledAt": 1797002994527
+  },
+  {
+   "title": "Lead Programmer Analyst",
+   "url": "https://anginfotech.com/careers/#lead-programmer-analyst",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "ANG INFOTECH LLC",
+   "website": "anginfotech.com",
+   "src": "h1b",
+   "page": "https://anginfotech.com/jobs",
+   "crawledAt": 1797045942416
+  },
+  {
+   "title": "Software Developer",
+   "url": "https://anginfotech.com/careers/#software-developer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "ANG INFOTECH LLC",
+   "website": "anginfotech.com",
+   "src": "h1b",
+   "page": "https://anginfotech.com/jobs",
+   "crawledAt": 1797045942416
   },
   {
    "title": "EPM Consultant",
@@ -138067,6 +138208,48 @@
    "src": "h1b",
    "page": "https://fogartyfinger.com/jobs",
    "crawledAt": 1797002994361
+  },
+  {
+   "title": "AEM DEVELOPER",
+   "url": "https://ventechsoft.com/careers#aem-developer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "VENTECHSOFT INC",
+   "website": "ventechsoft.com",
+   "src": "h1b",
+   "page": "https://ventechsoft.com/jobs",
+   "crawledAt": 1797046016044
+  },
+  {
+   "title": "Software Developer",
+   "url": "https://ventechsoft.com/careers#software-developer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "VENTECHSOFT INC",
+   "website": "ventechsoft.com",
+   "src": "h1b",
+   "page": "https://ventechsoft.com/jobs",
+   "crawledAt": 1797046016044
+  },
+  {
+   "title": "Software Developer (Zero Exp)",
+   "url": "https://ventechsoft.com/careers#software-developer-zero-exp-",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "VENTECHSOFT INC",
+   "website": "ventechsoft.com",
+   "src": "h1b",
+   "page": "https://ventechsoft.com/jobs",
+   "crawledAt": 1797046016044
   },
   {
    "title": "Chief Executive Officer",
