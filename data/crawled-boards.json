@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-12T01:47:57.996Z",
+ "generated": "2026-12-12T01:52:03.839Z",
  "companies": 22940,
  "status": {
-  "found": 3065,
+  "found": 3066,
   "site": 3358,
-  "no-ats": 11582,
+  "no-ats": 11581,
   "down": 4935
  },
  "byType": {
@@ -14,7 +14,7 @@
   "gh": 849,
   "lever": 264,
   "gem": 63,
-  "rippling": 130,
+  "rippling": 131,
   "workable": 172,
   "bamboohr": 155,
   "smartrecruiters": 54,
@@ -3000,6 +3000,15 @@
    "label": "Fleetzero",
    "website": "fleetzero.com",
    "page": "https://fleetzero.com/company",
+   "src": "yc"
+  },
+  {
+   "type": "rippling",
+   "token": "dynamo-ai",
+   "url": "ats.rippling.com/dynamo-ai",
+   "label": "Dynamo AI",
+   "website": "dynamo.ai",
+   "page": "https://www.dynamo.ai/",
    "src": "yc"
   },
   {
