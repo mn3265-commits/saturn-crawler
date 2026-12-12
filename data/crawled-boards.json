@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-12T01:30:54.560Z",
+ "generated": "2026-12-12T01:36:28.297Z",
  "companies": 22940,
  "status": {
-  "found": 3058,
-  "site": 3352,
-  "no-ats": 11595,
+  "found": 3061,
+  "site": 3353,
+  "no-ats": 11591,
   "down": 4935
  },
  "byType": {
-  "dover": 6,
-  "ashby": 673,
+  "dover": 7,
+  "ashby": 675,
   "workday": 536,
   "gh": 846,
   "lever": 264,
@@ -2076,6 +2076,15 @@
   },
   {
    "type": "ashby",
+   "token": "Humanly",
+   "url": "jobs.ashbyhq.com/Humanly",
+   "label": "Humanly",
+   "website": "humanly.io",
+   "page": "https://www.humanly.io/jobs",
+   "src": "yc"
+  },
+  {
+   "type": "ashby",
    "token": "luminai",
    "url": "jobs.ashbyhq.com/luminai",
    "label": "Luminai",
@@ -2170,6 +2179,15 @@
    "label": "Synapticure",
    "website": "synapticure.com",
    "page": "https://www.synapticure.com/careers",
+   "src": "yc"
+  },
+  {
+   "type": "ashby",
+   "token": "airbyte",
+   "url": "jobs.ashbyhq.com/airbyte",
+   "label": "Airbyte",
+   "website": "airbyte.com",
+   "page": "https://airbyte.com/company/careers",
    "src": "yc"
   },
   {
@@ -2279,6 +2297,15 @@
    "website": "kingdomsuperculture.com",
    "page": "https://www.kingdomsuperculture.com/",
    "src": "nyc"
+  },
+  {
+   "type": "dover",
+   "token": "dover",
+   "url": "dover.com/dover/careers",
+   "label": "Volopay",
+   "website": "volopay.com",
+   "page": "https://www.volopay.com/",
+   "src": "yc"
   },
   {
    "type": "ashby",
@@ -38943,6 +38970,34 @@
    "src": "yc",
    "page": "https://www.linkedin.com/jobs/view/4483244602/",
    "crawledAt": 1797007088403
+  },
+  {
+   "title": "Backend Engineer",
+   "url": "https://www.ycombinator.com/companies/atomic/jobs/XWj8902-backend-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Atomic",
+   "website": "atomicvest.com",
+   "src": "yc",
+   "page": "https://www.atomicvest.com/news/atomic-and-bluevine-join-forces",
+   "crawledAt": 1797039321892
+  },
+  {
+   "title": "Senior Backend Engineer - Golang",
+   "url": "https://www.ycombinator.com/companies/atomic/jobs/YGfhkDP-senior-backend-engineer-golang",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Atomic",
+   "website": "atomicvest.com",
+   "src": "yc",
+   "page": "https://www.atomicvest.com/news/atomic-and-bluevine-join-forces",
+   "crawledAt": 1797039321892
   },
   {
    "title": "Sales Development Representative (SDR)",
