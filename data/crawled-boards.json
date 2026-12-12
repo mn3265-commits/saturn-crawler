@@ -1,21 +1,21 @@
 {
- "generated": "2026-12-12T03:48:17.861Z",
+ "generated": "2026-12-12T03:54:25.211Z",
  "companies": 22940,
  "status": {
-  "found": 3088,
-  "site": 3397,
-  "no-ats": 11520,
+  "found": 3093,
+  "site": 3398,
+  "no-ats": 11514,
   "down": 4935
  },
  "byType": {
   "dover": 7,
   "ashby": 682,
   "workday": 540,
-  "gh": 853,
+  "gh": 855,
   "lever": 265,
   "gem": 65,
-  "rippling": 131,
-  "workable": 174,
+  "rippling": 132,
+  "workable": 175,
   "bamboohr": 157,
   "smartrecruiters": 54,
   "eightfold": 34,
@@ -17357,6 +17357,15 @@
    "src": "h1b"
   },
   {
+   "type": "gh",
+   "token": "vestwell",
+   "url": "boards-api.greenhouse.io/v1/boards/vestwell",
+   "label": "VESTWELL HOLDINGS INC",
+   "website": "vestwell.com",
+   "page": "https://www.vestwell.com/careers",
+   "src": "h1b"
+  },
+  {
    "type": "lever",
    "token": "wwprosolutions",
    "url": "jobs.lever.co/wwprosolutions",
@@ -17394,12 +17403,30 @@
    "src": "h1b"
   },
   {
+   "type": "rippling",
+   "token": "workshopapd",
+   "url": "ats.rippling.com/workshopapd",
+   "label": "WORKSHOPAPD ARCHITECTURE DPC DBA WORKSHOPAPD",
+   "website": "workshopapd.com",
+   "page": "https://www.workshopapd.com/studio/careers/",
+   "src": "h1b"
+  },
+  {
    "type": "bamboohr",
    "token": "beqom",
    "url": "beqom.bamboohr.com/careers",
    "label": "BEQOM NORTH AMERICA INC.",
    "website": "beqom.com",
    "page": "https://www.beqom.com/career",
+   "src": "h1b"
+  },
+  {
+   "type": "gh",
+   "token": "ciberspringllc",
+   "url": "boards-api.greenhouse.io/v1/boards/ciberspringllc",
+   "label": "CIBERSPRING INTERNATIONAL LLC",
+   "website": "ciberspring.com",
+   "page": "https://ciberspring.com/jobs",
    "src": "h1b"
   },
   {
@@ -17445,6 +17472,15 @@
    "label": "NAVITAS INC",
    "website": "navitas.com",
    "page": "https://www.navitas.com/section-overview/jobs/",
+   "src": "h1b"
+  },
+  {
+   "type": "workable",
+   "token": "j",
+   "url": "apply.workable.com/j",
+   "label": "OLI SYSTEMS INC",
+   "website": "olisystems.com",
+   "page": "https://olisystems.com/careers/",
    "src": "h1b"
   },
   {
@@ -145511,6 +145547,90 @@
    "src": "h1b",
    "page": "https://www.efficioconsulting.com/en-gb/careers/diversity-efficio/",
    "crawledAt": 1797010767442
+  },
+  {
+   "title": "Business Analyst",
+   "url": "https://rubiksys.com/search-jobs/#business-analyst",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "RUBIK SYSTEMS LLC",
+   "website": "rubiksys.com",
+   "src": "h1b",
+   "page": "https://rubiksys.com/wp-content/plugins/easyjobs/public/assets/dist/css/easyjobs-public.min.css?ver=2.5.1",
+   "crawledAt": 1797047461181
+  },
+  {
+   "title": "Software Engineer",
+   "url": "https://rubiksys.com/search-jobs/#software-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "RUBIK SYSTEMS LLC",
+   "website": "rubiksys.com",
+   "src": "h1b",
+   "page": "https://rubiksys.com/wp-content/plugins/easyjobs/public/assets/dist/css/easyjobs-public.min.css?ver=2.5.1",
+   "crawledAt": 1797047461181
+  },
+  {
+   "title": "Software Quality Analyst",
+   "url": "https://rubiksys.com/search-jobs/#software-quality-analyst",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "RUBIK SYSTEMS LLC",
+   "website": "rubiksys.com",
+   "src": "h1b",
+   "page": "https://rubiksys.com/wp-content/plugins/easyjobs/public/assets/dist/css/easyjobs-public.min.css?ver=2.5.1",
+   "crawledAt": 1797047461181
+  },
+  {
+   "title": "Production Support Analyst",
+   "url": "https://rubiksys.com/search-jobs/#production-support-analyst",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "RUBIK SYSTEMS LLC",
+   "website": "rubiksys.com",
+   "src": "h1b",
+   "page": "https://rubiksys.com/wp-content/plugins/easyjobs/public/assets/dist/css/easyjobs-public.min.css?ver=2.5.1",
+   "crawledAt": 1797047461181
+  },
+  {
+   "title": "Design Lead",
+   "url": "https://rubiksys.com/search-jobs/#design-lead",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "RUBIK SYSTEMS LLC",
+   "website": "rubiksys.com",
+   "src": "h1b",
+   "page": "https://rubiksys.com/wp-content/plugins/easyjobs/public/assets/dist/css/easyjobs-public.min.css?ver=2.5.1",
+   "crawledAt": 1797047461181
+  },
+  {
+   "title": "Outbound Specialist",
+   "url": "https://rubiksys.com/search-jobs/#outbound-specialist",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "RUBIK SYSTEMS LLC",
+   "website": "rubiksys.com",
+   "src": "h1b",
+   "page": "https://rubiksys.com/wp-content/plugins/easyjobs/public/assets/dist/css/easyjobs-public.min.css?ver=2.5.1",
+   "crawledAt": 1797047461181
   },
   {
    "title": "Specification Developer",
