@@ -1,11 +1,11 @@
 {
  "_doc": "Enterprise career portals src-portals.mjs polls (built by scripts/discover-portals.mjs; types phenom, jibe, successfactors, avature, oracle, eightfold, tiktok, tencent). Companies here are NOT in chrome-only-sites.json.",
- "generated": "2026-12-11T06:13:57.811Z",
+ "generated": "2026-12-13T05:21:40.622Z",
  "counts": {
   "successfactors": 66,
   "phenom": 27,
   "jibe": 52,
-  "oracle": 113,
+  "oracle": 114,
   "avature": 3,
   "tiktok": 1,
   "tencent": 1,
@@ -16,7 +16,7 @@
   "goldman": 1,
   "eightfold": 27,
   "icims": 103,
-  "radancy": 18,
+  "radancy": 19,
   "ibm": 1
  },
  "boards": [
@@ -4403,6 +4403,29 @@
    "pcsx": true,
    "jobs": 620,
    "verified": "eightfold portal answers (620 jobs)"
+  },
+  {
+   "_was": "BNY",
+   "company": "BNY",
+   "group": "program",
+   "tier": 1,
+   "industry": "early-career program",
+   "type": "oracle",
+   "host": "eofe.fa.us2.oraclecloud.com",
+   "site": "CX_3001",
+   "jobs": 1122,
+   "verified": "oracle portal answers (1122 jobs)"
+  },
+  {
+   "_was": "Ford Pro",
+   "company": "Ford Pro",
+   "group": "crawl",
+   "tier": 2,
+   "industry": "crawl nyc",
+   "type": "radancy",
+   "base": "https://www.careers.ford.com",
+   "jobs": 100,
+   "verified": "radancy portal answers (100 jobs)"
   }
  ]
 }
