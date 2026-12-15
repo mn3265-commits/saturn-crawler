@@ -1,22 +1,22 @@
 {
- "generated": "2026-12-15T11:37:05.615Z",
+ "generated": "2026-12-15T11:41:38.505Z",
  "companies": 22940,
  "status": {
-  "found": 3229,
-  "no-ats": 11390,
-  "site": 3307,
+  "found": 3232,
+  "no-ats": 11385,
+  "site": 3309,
   "down": 5014
  },
  "byType": {
   "dover": 8,
   "ashby": 703,
   "workday": 552,
-  "lever": 276,
-  "gh": 902,
+  "lever": 277,
+  "gh": 903,
   "gem": 68,
-  "rippling": 145,
+  "rippling": 146,
   "workable": 182,
-  "bamboohr": 169,
+  "bamboohr": 170,
   "smartrecruiters": 57,
   "eightfold": 38,
   "recruitee": 25,
@@ -24903,6 +24903,24 @@
   },
   {
    "type": "gh",
+   "token": "appiabio",
+   "url": "boards-api.greenhouse.io/v1/boards/appiabio",
+   "label": "APPIA BIO, INC.",
+   "website": "appiabio.com",
+   "page": "https://www.appiabio.com/",
+   "src": "h1b"
+  },
+  {
+   "type": "lever",
+   "token": "appia-bio",
+   "url": "jobs.lever.co/appia-bio",
+   "label": "APPIA BIO, INC.",
+   "website": "appiabio.com",
+   "page": "https://www.appiabio.com/",
+   "src": "h1b"
+  },
+  {
+   "type": "gh",
    "token": "dynotherapeutics",
    "url": "boards-api.greenhouse.io/v1/boards/dynotherapeutics",
    "label": "DYNO THERAPEUTICS INC",
@@ -24929,12 +24947,30 @@
    "src": "h1b"
   },
   {
+   "type": "bamboohr",
+   "token": "emeraldcloudlab",
+   "url": "emeraldcloudlab.bamboohr.com/jobs",
+   "label": "EMERALD CLOUD LAB INC",
+   "website": "emeraldcloudlab.com",
+   "page": "https://www.emeraldcloudlab.com/careers/",
+   "src": "h1b"
+  },
+  {
    "type": "lever",
    "token": "fireworkhq",
    "url": "jobs.lever.co/fireworkhq",
    "label": "LOOP NOW TECHNOLOGIES INC D B A FIREWORK",
    "website": "firework.com",
    "page": "https://firework.com/careers",
+   "src": "h1b"
+  },
+  {
+   "type": "rippling",
+   "token": "cdn-cgi",
+   "url": "ats.rippling.com/cdn-cgi",
+   "label": "LATENTAI INC",
+   "website": "latentai.com",
+   "page": "https://latentai.com/careers/",
    "src": "h1b"
   },
   {
@@ -245193,6 +245229,104 @@
    "crawledAt": 1797309531629
   },
   {
+   "title": "Senior DevSecOps Engineer",
+   "url": "https://secure4.saashr.com/ta/6165823.careers?CareersSearch&lang=en-US#senior-devsecops-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "ZYWAVE INC",
+   "website": "zywave.com",
+   "src": "h1b",
+   "page": "https://secure4.saashr.com/ta/6165823.careers?CareersSearch",
+   "crawledAt": 1797334692779
+  },
+  {
+   "title": "Senior Product Manager, New Products",
+   "url": "https://secure4.saashr.com/ta/6165823.careers?CareersSearch&lang=en-US#senior-product-manager-new-products",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "ZYWAVE INC",
+   "website": "zywave.com",
+   "src": "h1b",
+   "page": "https://secure4.saashr.com/ta/6165823.careers?CareersSearch",
+   "crawledAt": 1797334692779
+  },
+  {
+   "title": "Campaign Manager",
+   "url": "https://secure4.saashr.com/ta/6165823.careers?CareersSearch&lang=en-US#campaign-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "ZYWAVE INC",
+   "website": "zywave.com",
+   "src": "h1b",
+   "page": "https://secure4.saashr.com/ta/6165823.careers?CareersSearch",
+   "crawledAt": 1797334692779
+  },
+  {
+   "title": "Marketing Operations Specialist",
+   "url": "https://secure4.saashr.com/ta/6165823.careers?CareersSearch&lang=en-US#marketing-operations-specialist",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "ZYWAVE INC",
+   "website": "zywave.com",
+   "src": "h1b",
+   "page": "https://secure4.saashr.com/ta/6165823.careers?CareersSearch",
+   "crawledAt": 1797334692779
+  },
+  {
+   "title": "Business Development Representative",
+   "url": "https://secure4.saashr.com/ta/6165823.careers?CareersSearch&lang=en-US#business-development-representative",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "ZYWAVE INC",
+   "website": "zywave.com",
+   "src": "h1b",
+   "page": "https://secure4.saashr.com/ta/6165823.careers?CareersSearch",
+   "crawledAt": 1797334692779
+  },
+  {
+   "title": "Enterprise Account Executive",
+   "url": "https://secure4.saashr.com/ta/6165823.careers?CareersSearch&lang=en-US#enterprise-account-executive",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "ZYWAVE INC",
+   "website": "zywave.com",
+   "src": "h1b",
+   "page": "https://secure4.saashr.com/ta/6165823.careers?CareersSearch",
+   "crawledAt": 1797334692779
+  },
+  {
+   "title": "Account Executive",
+   "url": "https://secure4.saashr.com/ta/6165823.careers?CareersSearch&lang=en-US#account-executive",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "ZYWAVE INC",
+   "website": "zywave.com",
+   "src": "h1b",
+   "page": "https://secure4.saashr.com/ta/6165823.careers?CareersSearch",
+   "crawledAt": 1797334692779
+  },
+  {
    "title": "Senior Data Engineer",
    "url": "https://borrowworks.com/join-us/#senior-data-engineer",
    "datePosted": null,
@@ -245561,6 +245695,20 @@
    "src": "h1b",
    "page": "https://frederickinterpreting.com/careers/spoken-language-interpreter/",
    "crawledAt": 1797309532527
+  },
+  {
+   "title": "Senior Sales Engineer",
+   "url": "https://www.corestack.io/careers/#senior-sales-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "CORESTACK INC",
+   "website": "corestack.io",
+   "src": "h1b",
+   "page": "https://www.corestack.io/careers/",
+   "crawledAt": 1797334816865
   },
   {
    "title": "Java Lead",
