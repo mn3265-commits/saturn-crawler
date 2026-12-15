@@ -1,18 +1,18 @@
 {
- "generated": "2026-12-15T06:40:28.590Z",
+ "generated": "2026-12-15T06:43:13.917Z",
  "companies": 22940,
  "status": {
-  "found": 3122,
-  "no-ats": 11674,
-  "site": 3061,
-  "down": 5083
+  "found": 3140,
+  "no-ats": 11653,
+  "site": 3072,
+  "down": 5075
  },
  "byType": {
-  "dover": 7,
-  "ashby": 688,
+  "dover": 8,
+  "ashby": 700,
   "workday": 542,
-  "gh": 863,
-  "lever": 265,
+  "lever": 266,
+  "gh": 867,
   "gem": 65,
   "rippling": 135,
   "workable": 178,
@@ -96,12 +96,30 @@
    "src": "yc"
   },
   {
+   "type": "lever",
+   "token": "quartzy",
+   "url": "jobs.lever.co/quartzy",
+   "label": "Quartzy",
+   "website": "quartzy.com",
+   "page": "https://www.quartzy.com/careers",
+   "src": "yc"
+  },
+  {
    "type": "ashby",
    "token": "apollo-graphql",
    "url": "jobs.ashbyhq.com/apollo-graphql",
    "label": "Apollo",
    "website": "apollographql.com",
    "page": "https://www.apollographql.com/careers",
+   "src": "yc"
+  },
+  {
+   "type": "gh",
+   "token": "goatgroup",
+   "url": "boards.greenhouse.io/goatgroup",
+   "label": "GOAT Group",
+   "website": "goatgroup.com",
+   "page": "https://www.goatgroup.com/jobs",
    "src": "yc"
   },
   {
@@ -543,6 +561,15 @@
   },
   {
    "type": "ashby",
+   "token": "snapmagic",
+   "url": "jobs.ashbyhq.com/snapmagic",
+   "label": "SnapMagic",
+   "website": "snapmagic.com",
+   "page": "https://www.snapmagic.com/",
+   "src": "yc"
+  },
+  {
+   "type": "ashby",
    "token": "ironcladhq",
    "url": "jobs.ashbyhq.com/ironcladhq",
    "label": "Ironclad",
@@ -717,6 +744,15 @@
    "label": "Podium",
    "website": "podium.com",
    "page": "https://www.podium.com/careers",
+   "src": "yc"
+  },
+  {
+   "type": "gh",
+   "token": "instawork",
+   "url": "boards-api.greenhouse.io/v1/boards/instawork",
+   "label": "Instawork",
+   "website": "instawork.com",
+   "page": "https://www.instawork.com/hiring",
    "src": "yc"
   },
   {
@@ -1058,6 +1094,15 @@
    "label": "Lively, Inc.",
    "website": "livelyme.com",
    "page": "https://livelyme.com/careers",
+   "src": "yc"
+  },
+  {
+   "type": "ashby",
+   "token": "prelim",
+   "url": "jobs.ashbyhq.com/prelim",
+   "label": "Prelim",
+   "website": "prelim.com",
+   "page": "https://prelim.com/jobs",
    "src": "yc"
   },
   {
@@ -2781,6 +2826,15 @@
   },
   {
    "type": "ashby",
+   "token": "odys-aviation",
+   "url": "jobs.ashbyhq.com/odys-aviation",
+   "label": "Odys Aviation",
+   "website": "odysaviation.com",
+   "page": "https://www.odysaviation.com/careers",
+   "src": "yc"
+  },
+  {
+   "type": "ashby",
    "token": "legionhealth",
    "url": "jobs.ashbyhq.com/legionhealth",
    "label": "Legion Health",
@@ -3101,6 +3155,15 @@
    "src": "yc"
   },
   {
+   "type": "ashby",
+   "token": "Mintlify",
+   "url": "jobs.ashbyhq.com/Mintlify",
+   "label": "Mintlify",
+   "website": "mintlify.com",
+   "page": "https://www.mintlify.com/careers",
+   "src": "yc"
+  },
+  {
    "type": "bamboohr",
    "token": "grey",
    "url": "grey.bamboohr.com/careers",
@@ -3126,6 +3189,15 @@
    "website": "cinder.ai",
    "page": "https://cinder.ai/careers",
    "src": "nyc"
+  },
+  {
+   "type": "ashby",
+   "token": "broccoli",
+   "url": "jobs.ashbyhq.com/broccoli",
+   "label": "Broccoli AI",
+   "website": "broccoli.com",
+   "page": "https://www.broccoli.com/careers",
+   "src": "yc"
   },
   {
    "type": "gh",
@@ -3646,6 +3718,15 @@
    "src": "yc"
   },
   {
+   "type": "ashby",
+   "token": "automat",
+   "url": "jobs.ashbyhq.com/automat",
+   "label": "Automat",
+   "website": "runautomat.com",
+   "page": "https://runautomat.com/careers/",
+   "src": "yc"
+  },
+  {
    "type": "rippling",
    "token": "bronco-ai",
    "url": "ats.rippling.com/bronco-ai",
@@ -3670,6 +3751,15 @@
    "label": "FleetWorks",
    "website": "fleetworks.ai",
    "page": "https://www.fleetworks.ai/",
+   "src": "yc"
+  },
+  {
+   "type": "dover",
+   "token": "Alguna",
+   "url": "dover.com/Alguna/careers",
+   "label": "Alguna",
+   "website": "alguna.com",
+   "page": "https://alguna.com/careers",
    "src": "yc"
   },
   {
@@ -3769,6 +3859,15 @@
    "label": "HappyRobot",
    "website": "happyrobot.ai",
    "page": "https://www.happyrobot.ai/careers",
+   "src": "yc"
+  },
+  {
+   "type": "ashby",
+   "token": "andromedasurgical",
+   "url": "jobs.ashbyhq.com/andromedasurgical",
+   "label": "Andromeda Surgical",
+   "website": "andromedasurgical.com",
+   "page": "https://www.andromedasurgical.com/careers/",
    "src": "yc"
   },
   {
@@ -3952,6 +4051,15 @@
   },
   {
    "type": "ashby",
+   "token": "artisan",
+   "url": "jobs.ashbyhq.com/artisan",
+   "label": "Artisan",
+   "website": "artisan.co",
+   "page": "https://www.artisan.co/careers",
+   "src": "yc"
+  },
+  {
+   "type": "ashby",
    "token": "tamarindbio",
    "url": "jobs.ashbyhq.com/tamarindbio",
    "label": "Tamarind Bio",
@@ -4014,6 +4122,15 @@
   },
   {
    "type": "ashby",
+   "token": "artosai",
+   "url": "jobs.ashbyhq.com/artosai",
+   "label": "Artos",
+   "website": "artosai.com",
+   "page": "https://artosai.com/careers",
+   "src": "yc"
+  },
+  {
+   "type": "ashby",
    "token": "Raindrop",
    "url": "jobs.ashbyhq.com/Raindrop",
    "label": "Raindrop",
@@ -4028,6 +4145,15 @@
    "label": "Brainbase Labs",
    "website": "brainbaselabs.com",
    "page": "https://brainbaselabs.com/company",
+   "src": "yc"
+  },
+  {
+   "type": "ashby",
+   "token": "circleback",
+   "url": "jobs.ashbyhq.com/circleback",
+   "label": "Circleback",
+   "website": "circleback.ai",
+   "page": "https://circleback.ai/jobs",
    "src": "yc"
   },
   {
@@ -4244,12 +4370,30 @@
    "src": "nyc"
   },
   {
+   "type": "gh",
+   "token": "emergentlabsinc",
+   "url": "boards-api.greenhouse.io/v1/boards/emergentlabsinc",
+   "label": "Emergent",
+   "website": "emergent.sh",
+   "page": "https://emergent.sh/careers",
+   "src": "yc"
+  },
+  {
    "type": "ashby",
    "token": "david-ai",
    "url": "jobs.ashbyhq.com/david-ai",
    "label": "David AI",
    "website": "withdavid.ai",
    "page": "https://www.withdavid.ai/",
+   "src": "yc"
+  },
+  {
+   "type": "ashby",
+   "token": "brighterway",
+   "url": "jobs.ashbyhq.com/brighterway",
+   "label": "Brighterway",
+   "website": "brighterway.ai",
+   "page": "https://www.brighterway.ai/jobs",
    "src": "yc"
   },
   {
@@ -4923,6 +5067,15 @@
    "label": "Oxus",
    "website": "oxus-ai.com",
    "page": "https://www.oxus-ai.com/careers/founding-engineer",
+   "src": "yc"
+  },
+  {
+   "type": "gh",
+   "token": "icarus",
+   "url": "job-boards.greenhouse.io/icarus",
+   "label": "Icarus",
+   "website": "icarus.one",
+   "page": "https://www.icarus.one/",
    "src": "yc"
   },
   {
@@ -10458,6 +10611,14 @@
    "label": "Emigrant Bank",
    "website": "emigrant.com",
    "page": "https://www.emigrant.com/home.html",
+   "src": "nyc"
+  },
+  {
+   "type": "ashby",
+   "token": "encord",
+   "url": "jobs.ashbyhq.com/encord",
+   "label": "Encord",
+   "website": "encord.com",
    "src": "nyc"
   },
   {
@@ -40629,6 +40790,20 @@
    "crawledAt": 1797309274219
   },
   {
+   "title": "Account Executive",
+   "url": "https://www.ycombinator.com/companies/resquared/jobs/0BSOHFJ-account-executive",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Resquared",
+   "website": "re2.ai",
+   "src": "yc",
+   "page": "https://re2.ai/",
+   "crawledAt": 1797316922953
+  },
+  {
    "title": "Account Development Representative",
    "url": "https://careers.tractian.com/jobs#account-development-representative",
    "datePosted": null,
@@ -41371,6 +41546,76 @@
    "crawledAt": 1797309676899
   },
   {
+   "title": "Head of Engineering",
+   "url": "https://www.ycombinator.com/companies/solo/jobs/K5Myxc7-head-of-engineering",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Solo",
+   "website": "solosuit.com",
+   "src": "yc",
+   "page": "https://www.solosuit.com/login?from=%2Fjobs",
+   "crawledAt": 1797316923339
+  },
+  {
+   "title": "Head of Product",
+   "url": "https://www.ycombinator.com/companies/solo/jobs/PbgLt6Y-head-of-product",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Solo",
+   "website": "solosuit.com",
+   "src": "yc",
+   "page": "https://www.solosuit.com/login?from=%2Fjobs",
+   "crawledAt": 1797316923339
+  },
+  {
+   "title": "Product Manager",
+   "url": "https://www.ycombinator.com/companies/solo/jobs/Da0stff-product-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Solo",
+   "website": "solosuit.com",
+   "src": "yc",
+   "page": "https://www.solosuit.com/login?from=%2Fjobs",
+   "crawledAt": 1797316923339
+  },
+  {
+   "title": "Software Engineer",
+   "url": "https://www.ycombinator.com/companies/solo/jobs/sT3t6VQ-software-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Solo",
+   "website": "solosuit.com",
+   "src": "yc",
+   "page": "https://www.solosuit.com/login?from=%2Fjobs",
+   "crawledAt": 1797316923339
+  },
+  {
+   "title": "Senior Software Engineer",
+   "url": "https://www.ycombinator.com/companies/solo/jobs/N3UOV8i-senior-software-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Solo",
+   "website": "solosuit.com",
+   "src": "yc",
+   "page": "https://www.solosuit.com/login?from=%2Fjobs",
+   "crawledAt": 1797316923339
+  },
+  {
    "title": "Advertising Sales Manager, Gurgaon",
    "url": "https://www.tilt.bike/careers#advertising-sales-manager-gurgaon",
    "datePosted": null,
@@ -41735,6 +41980,48 @@
    "crawledAt": 1797313054555
   },
   {
+   "title": "Machine Learning & Python Backend Engineer",
+   "url": "https://www.ycombinator.com/companies/biodock/jobs/JgKCiil-machine-learning-python-backend-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Biodock",
+   "website": "biodock.ai",
+   "src": "yc",
+   "page": "https://www.biodock.ai/",
+   "crawledAt": 1797316928778
+  },
+  {
+   "title": "Biodata Workflow Manager (Remote)",
+   "url": "https://www.ycombinator.com/companies/biodock/jobs/naDDJEv-biodata-workflow-manager-remote",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Biodock",
+   "website": "biodock.ai",
+   "src": "yc",
+   "page": "https://www.biodock.ai/",
+   "crawledAt": 1797316928778
+  },
+  {
+   "title": "Mid/Senior Fullstack Engineer",
+   "url": "https://www.ycombinator.com/companies/biodock/jobs/8DqWTLa-mid-senior-fullstack-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Biodock",
+   "website": "biodock.ai",
+   "src": "yc",
+   "page": "https://www.biodock.ai/",
+   "crawledAt": 1797316928778
+  },
+  {
    "title": "Software Engineering Intern",
    "url": "https://www.ycombinator.com/companies/venu-ai/jobs/4gnWuWW-software-engineering-intern",
    "datePosted": null,
@@ -41831,6 +42118,76 @@
    "src": "yc",
    "page": "https://lamarhealth.com/company/careers",
    "crawledAt": 1797309672224
+  },
+  {
+   "title": "Lead Software Engineer - Connect",
+   "url": "https://www.ycombinator.com/companies/soraban/jobs/f1MenTw-lead-software-engineer-connect",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Soraban",
+   "website": "soraban.com",
+   "src": "yc",
+   "page": "https://www.soraban.com/",
+   "crawledAt": 1797316929495
+  },
+  {
+   "title": "VP of Marketing",
+   "url": "https://www.ycombinator.com/companies/soraban/jobs/YeXSeBa-vp-of-marketing",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Soraban",
+   "website": "soraban.com",
+   "src": "yc",
+   "page": "https://www.soraban.com/",
+   "crawledAt": 1797316929495
+  },
+  {
+   "title": "Full-Stack Software Engineer - Readiness",
+   "url": "https://www.ycombinator.com/companies/soraban/jobs/Rvx0c9Y-full-stack-software-engineer-readiness",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Soraban",
+   "website": "soraban.com",
+   "src": "yc",
+   "page": "https://www.soraban.com/",
+   "crawledAt": 1797316929495
+  },
+  {
+   "title": "Full-Stack Software Engineer - Discovery",
+   "url": "https://www.ycombinator.com/companies/soraban/jobs/1qaL5ow-full-stack-software-engineer-discovery",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Soraban",
+   "website": "soraban.com",
+   "src": "yc",
+   "page": "https://www.soraban.com/",
+   "crawledAt": 1797316929495
+  },
+  {
+   "title": "Business Development Manager",
+   "url": "https://www.ycombinator.com/companies/stayflexi/jobs/mi6n5mv-business-development-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Stayflexi",
+   "website": "business.stayflexi.com",
+   "src": "yc",
+   "page": "https://stayflexi.com/jobs",
+   "crawledAt": 1797316935515
   },
   {
    "title": "Product Designer",
@@ -49456,6 +49813,90 @@
    "src": "yc",
    "page": "https://jobs.dover.com/conduit?src=app",
    "crawledAt": 1797313747101
+  },
+  {
+   "title": "GTM Associate (US)",
+   "url": "https://www.ycombinator.com/companies/kapa-ai/jobs/HqFQ5xA-gtm-associate-us",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "kapa.ai",
+   "website": "kapa.ai",
+   "src": "yc",
+   "page": "https://www.kapa.ai/",
+   "crawledAt": 1797316944550
+  },
+  {
+   "title": "Account Executive (Europe)",
+   "url": "https://www.ycombinator.com/companies/kapa-ai/jobs/O7WYqau-account-executive-europe",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "kapa.ai",
+   "website": "kapa.ai",
+   "src": "yc",
+   "page": "https://www.kapa.ai/",
+   "crawledAt": 1797316944550
+  },
+  {
+   "title": "Account Executive (US)",
+   "url": "https://www.ycombinator.com/companies/kapa-ai/jobs/NxbHVIS-account-executive-us",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "kapa.ai",
+   "website": "kapa.ai",
+   "src": "yc",
+   "page": "https://www.kapa.ai/",
+   "crawledAt": 1797316944550
+  },
+  {
+   "title": "Marketing Lead",
+   "url": "https://www.ycombinator.com/companies/kapa-ai/jobs/TZzJDh1-marketing-lead",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "kapa.ai",
+   "website": "kapa.ai",
+   "src": "yc",
+   "page": "https://www.kapa.ai/",
+   "crawledAt": 1797316944550
+  },
+  {
+   "title": "Research Engineer, Applied AI",
+   "url": "https://www.ycombinator.com/companies/kapa-ai/jobs/huRVu7n-research-engineer-applied-ai",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "kapa.ai",
+   "website": "kapa.ai",
+   "src": "yc",
+   "page": "https://www.kapa.ai/",
+   "crawledAt": 1797316944550
+  },
+  {
+   "title": "Software Engineer (Full-stack)",
+   "url": "https://www.ycombinator.com/companies/kapa-ai/jobs/JPE2ofG-software-engineer-full-stack",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "kapa.ai",
+   "website": "kapa.ai",
+   "src": "yc",
+   "page": "https://www.kapa.ai/",
+   "crawledAt": 1797316944550
   },
   {
    "title": "Backend Engineer Americas / Remote / Full-time",
@@ -67747,6 +68188,19 @@
    "crawledAt": 1797315376269
   },
   {
+   "title": "GTM Lead",
+   "url": "https://www.totalis.trade/careers#gtm-lead",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Totalis",
+   "website": "totalis.trade",
+   "src": "nyc",
+   "crawledAt": 1797316893846
+  },
+  {
    "title": "Founding Engineer",
    "url": "https://chert.dev/careers#founding-engineer",
    "datePosted": null,
@@ -68101,6 +68555,20 @@
    "src": "yc",
    "page": "https://www.rudus.ai/",
    "crawledAt": 1797315400866
+  },
+  {
+   "title": "Founding Research Engineer - Evals",
+   "url": "https://www.ycombinator.com/companies/discovered-materials/jobs/NmvMEyg-founding-research-engineer-evals",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Discovered Materials",
+   "website": "discoveredmaterials.com",
+   "src": "yc",
+   "page": "https://discoveredmaterials.com/",
+   "crawledAt": 1797316965055
   },
   {
    "title": "Content & Brand Intern",
@@ -83819,6 +84287,19 @@
    "src": "nyc",
    "page": "https://www.rethinkfirst.com/careers-old/",
    "crawledAt": 1797310205553
+  },
+  {
+   "title": "Social Media Manager",
+   "url": "https://www.thedailyupside.com/careers/#social-media-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "The Daily Upside, LLC",
+   "website": "thedailyupside.com",
+   "src": "nyc",
+   "crawledAt": 1797316902803
   },
   {
    "title": "Partnerships",
@@ -104058,6 +104539,19 @@
    "crawledAt": 1797245639720
   },
   {
+   "title": "Client Delivery Lead",
+   "url": "https://nextleague.com/culture-careers#client-delivery-lead",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Next League",
+   "website": "nextleague.com",
+   "src": "nyc",
+   "crawledAt": 1797316907153
+  },
+  {
    "title": "David Turbeville, Regional Sales Manager",
    "url": "https://www.millwoodinc.com/careers/#david-turbeville-regional-sales-manager",
    "datePosted": null,
@@ -116432,6 +116926,127 @@
    "src": "nyc",
    "page": "https://wachsman.com/careers/",
    "crawledAt": 1797311865965
+  },
+  {
+   "title": "HR Recruiter",
+   "url": "https://webito.keka.com/careers/jobdetails/172687",
+   "datePosted": "2026-12-03T10:13:12.287Z",
+   "locations": [
+    "Ahmedabad, GJ, IN"
+   ],
+   "employmentType": "FULL_TIME",
+   "startDate": null,
+   "via": "jsonld",
+   "company": "Webito Infotech",
+   "website": "webitoinfotech.com",
+   "src": "nyc",
+   "crawledAt": 1797316913565
+  },
+  {
+   "title": "QA Analyst",
+   "url": "https://webito.keka.com/careers/jobdetails/172415",
+   "datePosted": "2026-12-02T03:37:19.567Z",
+   "locations": [
+    "Ahmedabad, GJ, IN"
+   ],
+   "employmentType": "FULL_TIME",
+   "startDate": null,
+   "via": "jsonld",
+   "company": "Webito Infotech",
+   "website": "webitoinfotech.com",
+   "src": "nyc",
+   "crawledAt": 1797316913565
+  },
+  {
+   "title": "Junior QA Analyst",
+   "url": "https://webito.keka.com/careers/jobdetails/171193",
+   "datePosted": "2026-12-01T14:11:35.15Z",
+   "locations": [
+    "Ahmedabad, GJ, IN"
+   ],
+   "employmentType": "FULL_TIME",
+   "startDate": null,
+   "via": "jsonld",
+   "company": "Webito Infotech",
+   "website": "webitoinfotech.com",
+   "src": "nyc",
+   "crawledAt": 1797316913565
+  },
+  {
+   "title": "Support Executive",
+   "url": "https://webito.keka.com/careers/jobdetails/168287",
+   "datePosted": "2026-10-28T13:16:56.123Z",
+   "locations": [
+    "Surat, GJ, IN",
+    "Remote"
+   ],
+   "employmentType": "FULL_TIME",
+   "startDate": null,
+   "via": "jsonld",
+   "company": "Webito Infotech",
+   "website": "webitoinfotech.com",
+   "src": "nyc",
+   "crawledAt": 1797316913565
+  },
+  {
+   "title": "Support Executive",
+   "url": "https://webito.keka.com/careers/jobdetails/168286",
+   "datePosted": "2026-10-28T13:12:48.853Z",
+   "locations": [
+    "Surat, GJ, IN"
+   ],
+   "employmentType": "FULL_TIME",
+   "startDate": null,
+   "via": "jsonld",
+   "company": "Webito Infotech",
+   "website": "webitoinfotech.com",
+   "src": "nyc",
+   "crawledAt": 1797316913565
+  },
+  {
+   "title": "Jr. Full Stack Laravel Developer",
+   "url": "https://webito.keka.com/careers/jobdetails/167620",
+   "datePosted": "2026-10-23T05:24:58.163Z",
+   "locations": [
+    "Ahmedabad, GJ, IN"
+   ],
+   "employmentType": "FULL_TIME",
+   "startDate": null,
+   "via": "jsonld",
+   "company": "Webito Infotech",
+   "website": "webitoinfotech.com",
+   "src": "nyc",
+   "crawledAt": 1797316913565
+  },
+  {
+   "title": "Implementation Engineer (Saas)",
+   "url": "https://webito.keka.com/careers/jobdetails/156158",
+   "datePosted": "2026-10-21T09:36:26.52Z",
+   "locations": [
+    "Ahmedabad, GJ, IN"
+   ],
+   "employmentType": "FULL_TIME",
+   "startDate": null,
+   "via": "jsonld",
+   "company": "Webito Infotech",
+   "website": "webitoinfotech.com",
+   "src": "nyc",
+   "crawledAt": 1797316913565
+  },
+  {
+   "title": "Business Development Executive",
+   "url": "https://webito.keka.com/careers/jobdetails/156160",
+   "datePosted": "2026-09-10T06:59:08.023Z",
+   "locations": [
+    "Ahmedabad, GJ, IN"
+   ],
+   "employmentType": "FULL_TIME",
+   "startDate": null,
+   "via": "jsonld",
+   "company": "Webito Infotech",
+   "website": "webitoinfotech.com",
+   "src": "nyc",
+   "crawledAt": 1797316913565
   },
   {
    "title": "Team Engineer",
