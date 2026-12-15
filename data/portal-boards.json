@@ -1,11 +1,11 @@
 {
  "_doc": "Enterprise career portals src-portals.mjs polls (built by scripts/discover-portals.mjs; types phenom, jibe, successfactors, avature, oracle, eightfold, tiktok, tencent). Companies here are NOT in chrome-only-sites.json.",
- "generated": "2026-12-13T05:21:40.622Z",
+ "generated": "2026-12-15T06:16:08.358Z",
  "counts": {
   "successfactors": 66,
   "phenom": 27,
   "jibe": 52,
-  "oracle": 114,
+  "oracle": 116,
   "avature": 3,
   "tiktok": 1,
   "tencent": 1,
@@ -4426,6 +4426,30 @@
    "base": "https://www.careers.ford.com",
    "jobs": 100,
    "verified": "radancy portal answers (100 jobs)"
+  },
+  {
+   "_was": "QUEST DIAGNOSTICS INCORPORATED",
+   "company": "QUEST DIAGNOSTICS INCORPORATED",
+   "group": "crawl",
+   "tier": 2,
+   "industry": "crawl h1b",
+   "type": "oracle",
+   "host": "hdox.fa.us6.oraclecloud.com",
+   "site": "CX_1001",
+   "jobs": 2156,
+   "verified": "oracle portal answers (2156 jobs)"
+  },
+  {
+   "_was": "ST OLAF COLLEGE",
+   "company": "ST OLAF COLLEGE",
+   "group": "crawl",
+   "tier": 2,
+   "industry": "crawl h1b",
+   "type": "oracle",
+   "host": "fa-ewur-saasfaprod1.fa.ocs.oraclecloud.com",
+   "site": "CX_3",
+   "jobs": 7,
+   "verified": "oracle portal answers (7 jobs)"
   }
  ]
 }
