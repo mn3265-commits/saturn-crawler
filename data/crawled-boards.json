@@ -1,18 +1,18 @@
 {
- "generated": "2026-12-15T22:07:25.406Z",
+ "generated": "2026-12-15T22:11:38.890Z",
  "companies": 22940,
  "status": {
-  "found": 3354,
-  "no-ats": 11820,
-  "site": 3703,
-  "down": 4063
+  "found": 3360,
+  "no-ats": 11866,
+  "site": 3711,
+  "down": 4003
  },
  "byType": {
   "dover": 8,
   "ashby": 720,
-  "workday": 574,
+  "workday": 578,
   "lever": 294,
-  "gh": 927,
+  "gh": 928,
   "gem": 74,
   "rippling": 154,
   "workable": 191,
@@ -20,7 +20,7 @@
   "smartrecruiters": 59,
   "recruitee": 29,
   "eightfold": 40,
-  "icims": 153,
+  "icims": 154,
   "successfactors": 16,
   "oracle": 88
  },
@@ -18973,6 +18973,15 @@
    "src": "h1b"
   },
   {
+   "type": "workday",
+   "token": "ncr.wd1.myworkdayjobs.com",
+   "url": "ncr.wd1.myworkdayjobs.com/ext_apac",
+   "site": "ext_apac",
+   "label": "NCR CORPORATION",
+   "website": "ncr.com",
+   "src": "h1b"
+  },
+  {
    "type": "gh",
    "token": "sonyinteractiveentertainmentglobal",
    "url": "job-boards.greenhouse.io/sonyinteractiveentertainmentglobal",
@@ -19040,12 +19049,30 @@
   },
   {
    "type": "workday",
+   "token": "wk.wd3.myworkdayjobs.com",
+   "url": "wk.wd3.myworkdayjobs.com/External",
+   "site": "External",
+   "label": "WOLTERS KLUWER UNITED STATES INC",
+   "website": "wolterskluwer.com",
+   "src": "h1b"
+  },
+  {
+   "type": "workday",
    "token": "mckesson.wd3.myworkdayjobs.com",
    "url": "mckesson.wd3.myworkdayjobs.com/en-US/External_Careers",
    "site": "External_Careers",
    "label": "MCKESSON CORPORATION",
    "website": "mckesson.com",
    "page": "https://careers.mckesson.com/en/hiring-process",
+   "src": "h1b"
+  },
+  {
+   "type": "workday",
+   "token": "athenahealth.wd1.myworkdayjobs.com",
+   "url": "athenahealth.wd1.myworkdayjobs.com/en-US/External",
+   "site": "External",
+   "label": "ATHENAHEALTH INC",
+   "website": "athenahealth.com",
    "src": "h1b"
   },
   {
@@ -19137,6 +19164,15 @@
    "src": "h1b"
   },
   {
+   "type": "workday",
+   "token": "relx.wd3.myworkdayjobs.com",
+   "url": "relx.wd3.myworkdayjobs.com/en-US/LexisNexisLegal",
+   "site": "LexisNexisLegal",
+   "label": "LEXISNEXIS USA",
+   "website": "lexisnexis.com",
+   "src": "h1b"
+  },
+  {
    "type": "icims",
    "token": "analysisgroup",
    "url": "careers-analysisgroup.icims.com",
@@ -19190,6 +19226,14 @@
    "label": "COTIVITI INC",
    "website": "cotiviti.com",
    "page": "https://www.structurehealth.com/careers",
+   "src": "h1b"
+  },
+  {
+   "type": "gh",
+   "token": "natera",
+   "url": "job-boards.greenhouse.io/natera",
+   "label": "NATERA INC",
+   "website": "natera.com",
    "src": "h1b"
   },
   {
@@ -19277,6 +19321,14 @@
    "label": "EARLY WARNING SERVICES LLC",
    "website": "earlywarning.com",
    "page": "https://www.earlywarning.com/careers",
+   "src": "h1b"
+  },
+  {
+   "type": "icims",
+   "token": "yelp",
+   "url": "careers-yelp.icims.com",
+   "label": "YELP INC",
+   "website": "yelp.com",
    "src": "h1b"
   },
   {
@@ -163896,6 +163948,214 @@
    "crawledAt": 1797316407984
   },
   {
+   "title": "Senior IT Recruiter",
+   "url": "https://erpa.co.in/careers#senior-it-recruiter",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "ERP ANALYSTS INC",
+   "website": "erpa.co.in",
+   "src": "h1b",
+   "crawledAt": 1797372509777
+  },
+  {
+   "title": "Senior PeopleSoft Manager",
+   "url": "https://erpa.co.in/careers#senior-peoplesoft-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "ERP ANALYSTS INC",
+   "website": "erpa.co.in",
+   "src": "h1b",
+   "crawledAt": 1797372509777
+  },
+  {
+   "title": "Immigration Executive",
+   "url": "https://erpa.co.in/careers#immigration-executive",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "ERP ANALYSTS INC",
+   "website": "erpa.co.in",
+   "src": "h1b",
+   "crawledAt": 1797372509777
+  },
+  {
+   "title": "Network Administrator",
+   "url": "https://erpa.co.in/careers#network-administrator",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "ERP ANALYSTS INC",
+   "website": "erpa.co.in",
+   "src": "h1b",
+   "crawledAt": 1797372509777
+  },
+  {
+   "title": "QA Engineer",
+   "url": "https://www.sapphiresolutions.net/careers#qa-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "SAPPHIRE SOFTWARE SOLUTIONS INC",
+   "website": "sapphiresolutions.net",
+   "src": "h1b",
+   "crawledAt": 1797372512276
+  },
+  {
+   "title": "Business Development Executive",
+   "url": "https://www.sapphiresolutions.net/careers#business-development-executive",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "SAPPHIRE SOFTWARE SOLUTIONS INC",
+   "website": "sapphiresolutions.net",
+   "src": "h1b",
+   "crawledAt": 1797372512276
+  },
+  {
+   "title": "PHP/MERN Lead",
+   "url": "https://www.sapphiresolutions.net/careers#php-mern-lead",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "SAPPHIRE SOFTWARE SOLUTIONS INC",
+   "website": "sapphiresolutions.net",
+   "src": "h1b",
+   "crawledAt": 1797372512276
+  },
+  {
+   "title": "Assistant Manager",
+   "url": "https://www.sapphiresolutions.net/careers#assistant-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "SAPPHIRE SOFTWARE SOLUTIONS INC",
+   "website": "sapphiresolutions.net",
+   "src": "h1b",
+   "crawledAt": 1797372512276
+  },
+  {
+   "title": "Technical Support Engineer",
+   "url": "https://www.sapphiresolutions.net/careers#technical-support-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "SAPPHIRE SOFTWARE SOLUTIONS INC",
+   "website": "sapphiresolutions.net",
+   "src": "h1b",
+   "crawledAt": 1797372512276
+  },
+  {
+   "title": "Software Engineer",
+   "url": "https://www.sapphiresolutions.net/careers#software-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "SAPPHIRE SOFTWARE SOLUTIONS INC",
+   "website": "sapphiresolutions.net",
+   "src": "h1b",
+   "crawledAt": 1797372512276
+  },
+  {
+   "title": "Team Lead",
+   "url": "https://www.sapphiresolutions.net/careers#team-lead",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "SAPPHIRE SOFTWARE SOLUTIONS INC",
+   "website": "sapphiresolutions.net",
+   "src": "h1b",
+   "crawledAt": 1797372512276
+  },
+  {
+   "title": "Tech Support Lead",
+   "url": "https://www.sapphiresolutions.net/careers#tech-support-lead",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "SAPPHIRE SOFTWARE SOLUTIONS INC",
+   "website": "sapphiresolutions.net",
+   "src": "h1b",
+   "crawledAt": 1797372512276
+  },
+  {
+   "title": "QA Lead",
+   "url": "https://www.sapphiresolutions.net/careers#qa-lead",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "SAPPHIRE SOFTWARE SOLUTIONS INC",
+   "website": "sapphiresolutions.net",
+   "src": "h1b",
+   "crawledAt": 1797372512276
+  },
+  {
+   "title": "Project Lead",
+   "url": "https://www.sapphiresolutions.net/careers#project-lead",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "SAPPHIRE SOFTWARE SOLUTIONS INC",
+   "website": "sapphiresolutions.net",
+   "src": "h1b",
+   "crawledAt": 1797372512276
+  },
+  {
+   "title": "BDR Lead",
+   "url": "https://www.sapphiresolutions.net/careers#bdr-lead",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "SAPPHIRE SOFTWARE SOLUTIONS INC",
+   "website": "sapphiresolutions.net",
+   "src": "h1b",
+   "crawledAt": 1797372512276
+  },
+  {
+   "title": "Senior HR Executive",
+   "url": "https://www.sapphiresolutions.net/careers#senior-hr-executive",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "SAPPHIRE SOFTWARE SOLUTIONS INC",
+   "website": "sapphiresolutions.net",
+   "src": "h1b",
+   "crawledAt": 1797372512276
+  },
+  {
    "title": "Data Architect",
    "url": "https://www.ventois.com/careers#data-architect",
    "datePosted": null,
@@ -163992,6 +164252,58 @@
    "src": "h1b",
    "page": "https://www.atlassian.com/company/careers",
    "crawledAt": 1797309425832
+  },
+  {
+   "title": "Murex Post-Trade & Pre-Trade Specialist",
+   "url": "https://tekleaders.com/jobs/murex-post-trade-pre-trade-specialist/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "TEK LEADERS INC",
+   "website": "tekleaders.com",
+   "src": "h1b",
+   "crawledAt": 1797372522849
+  },
+  {
+   "title": "Murex C2 Specialist (Collateral Management & Credit Risk)",
+   "url": "https://tekleaders.com/jobs/murex-c2-specialist-collateral-management-credit-risk/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "TEK LEADERS INC",
+   "website": "tekleaders.com",
+   "src": "h1b",
+   "crawledAt": 1797372522849
+  },
+  {
+   "title": "Senior Java Full-Stack Developer",
+   "url": "https://tekleaders.com/jobs/senior-java-full-stack-developer/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "TEK LEADERS INC",
+   "website": "tekleaders.com",
+   "src": "h1b",
+   "crawledAt": 1797372522849
+  },
+  {
+   "title": "Sr. ServiceNow Architect",
+   "url": "https://tekleaders.com/jobs/sr-servicenow-architect/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "TEK LEADERS INC",
+   "website": "tekleaders.com",
+   "src": "h1b",
+   "crawledAt": 1797372522849
   },
   {
    "title": "ECS Account Executive, United States",
@@ -166150,6 +166462,45 @@
    "crawledAt": 1797316428755
   },
   {
+   "title": "Cybersecurity Specialist",
+   "url": "https://cognierinc.com/careers-trainings#cybersecurity-specialist",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "COGNIER INC",
+   "website": "cognierinc.com",
+   "src": "h1b",
+   "crawledAt": 1797372599905
+  },
+  {
+   "title": "By Delivery Manager- IT",
+   "url": "https://vasginc.com/index.php/welcome/career/careers#by-delivery-manager-it",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "VISTA APPLIED SOLUTIONS GROUP INC",
+   "website": "vasginc.com",
+   "src": "h1b",
+   "crawledAt": 1797372600484
+  },
+  {
+   "title": "By Mike, Project Manager-IT",
+   "url": "https://vasginc.com/index.php/welcome/career/careers#by-mike-project-manager-it",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "VISTA APPLIED SOLUTIONS GROUP INC",
+   "website": "vasginc.com",
+   "src": "h1b",
+   "crawledAt": 1797372600484
+  },
+  {
    "title": "Water Resources and Stormwater Engineer",
    "url": "https://www.bv.com/en-US/careers#water-resources-and-stormwater-engineer",
    "datePosted": null,
@@ -166218,6 +166569,32 @@
    "src": "h1b",
    "page": "https://sageitinc.com/cnt/plugins/pro-pack-for-wp-job-openings/assets/css/flatpickr.min.css",
    "crawledAt": 1797309341075
+  },
+  {
+   "title": "Validation Engineer",
+   "url": "https://dataqinc.com/jobs/validation-engineer/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "DATAQUAD INC",
+   "website": "dataqinc.com",
+   "src": "h1b",
+   "crawledAt": 1797372611100
+  },
+  {
+   "title": "Software Analyst, Houston, TX",
+   "url": "https://dataqinc.com/jobs/software-analyst-2/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "DATAQUAD INC",
+   "website": "dataqinc.com",
+   "src": "h1b",
+   "crawledAt": 1797372611100
   },
   {
    "title": "On-Site Manager (OSM) Program",
@@ -167942,6 +168319,84 @@
    "crawledAt": 1797309317416
   },
   {
+   "title": "Account Executive",
+   "url": "https://software.strategy.com/careers#account-executive",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "MICROSTRATEGY INCORPORATED",
+   "website": "microstrategy.com",
+   "src": "h1b",
+   "crawledAt": 1797372627829
+  },
+  {
+   "title": "Public Sector Partner Manager",
+   "url": "https://software.strategy.com/careers#public-sector-partner-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "MICROSTRATEGY INCORPORATED",
+   "website": "microstrategy.com",
+   "src": "h1b",
+   "crawledAt": 1797372627829
+  },
+  {
+   "title": "Software Architect",
+   "url": "https://software.strategy.com/careers#software-architect",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "MICROSTRATEGY INCORPORATED",
+   "website": "microstrategy.com",
+   "src": "h1b",
+   "crawledAt": 1797372627829
+  },
+  {
+   "title": "Senior Manager, Accounting and Reporting",
+   "url": "https://software.strategy.com/careers#senior-manager-accounting-and-reporting",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "MICROSTRATEGY INCORPORATED",
+   "website": "microstrategy.com",
+   "src": "h1b",
+   "crawledAt": 1797372627829
+  },
+  {
+   "title": "Senior Sales Engineer",
+   "url": "https://software.strategy.com/careers#senior-sales-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "MICROSTRATEGY INCORPORATED",
+   "website": "microstrategy.com",
+   "src": "h1b",
+   "crawledAt": 1797372627829
+  },
+  {
+   "title": "Cloud Support Engineer",
+   "url": "https://software.strategy.com/careers#cloud-support-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "MICROSTRATEGY INCORPORATED",
+   "website": "microstrategy.com",
+   "src": "h1b",
+   "crawledAt": 1797372627829
+  },
+  {
    "title": "Employer Branding & Internal Communications Associate",
    "url": "https://careers.gspann.com/jobs-for-freshers#employer-branding-internal-communications-associate",
    "datePosted": null,
@@ -169620,6 +170075,45 @@
    "src": "h1b",
    "page": "https://www.mouritech.com/careers/",
    "crawledAt": 1797309316154
+  },
+  {
+   "title": "CLOUD ARCHITECT",
+   "url": "https://aventerpriseinc.com/careers.html#cloud-architect",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "A VENTERPRISEINC",
+   "website": "aventerpriseinc.com",
+   "src": "h1b",
+   "crawledAt": 1797372683520
+  },
+  {
+   "title": "CLOUD DATA ENGINEER",
+   "url": "https://aventerpriseinc.com/careers.html#cloud-data-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "A VENTERPRISEINC",
+   "website": "aventerpriseinc.com",
+   "src": "h1b",
+   "crawledAt": 1797372683520
+  },
+  {
+   "title": "NETWORK SECURITY ENGINEER",
+   "url": "https://aventerpriseinc.com/careers.html#network-security-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "A VENTERPRISEINC",
+   "website": "aventerpriseinc.com",
+   "src": "h1b",
+   "crawledAt": 1797372683520
   },
   {
    "title": "Clinical Data Reporting Specialist",
