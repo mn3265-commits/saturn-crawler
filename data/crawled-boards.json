@@ -1,22 +1,22 @@
 {
- "generated": "2026-12-15T10:36:44.518Z",
+ "generated": "2026-12-15T10:41:26.705Z",
  "companies": 22940,
  "status": {
-  "found": 3212,
-  "no-ats": 11465,
-  "site": 3243,
+  "found": 3215,
+  "no-ats": 11459,
+  "site": 3246,
   "down": 5020
  },
  "byType": {
   "dover": 8,
   "ashby": 701,
-  "workday": 551,
-  "lever": 271,
+  "workday": 552,
+  "lever": 272,
   "gh": 900,
   "gem": 68,
   "rippling": 144,
   "workable": 182,
-  "bamboohr": 164,
+  "bamboohr": 165,
   "smartrecruiters": 56,
   "eightfold": 38,
   "recruitee": 25,
@@ -23536,6 +23536,15 @@
    "src": "h1b"
   },
   {
+   "type": "bamboohr",
+   "token": "tangentservices",
+   "url": "tangentservices.bamboohr.com/jobs",
+   "label": "TANGENT SERVICES CORPORATION",
+   "website": "tangentservices.com",
+   "page": "https://www.tangentservices.com/",
+   "src": "h1b"
+  },
+  {
    "type": "gh",
    "token": "zennify",
    "url": "boards-api.greenhouse.io/v1/boards/zennify",
@@ -23551,6 +23560,15 @@
    "label": "APPTEGY INC",
    "website": "apptegy.com",
    "page": "https://www.apptegy.com/careers/",
+   "src": "h1b"
+  },
+  {
+   "type": "lever",
+   "token": "alector",
+   "url": "jobs.lever.co/alector",
+   "label": "ALECTOR LLC",
+   "website": "alector.com",
+   "page": "https://alector.com/culture-careers/",
    "src": "h1b"
   },
   {
@@ -23578,6 +23596,16 @@
    "label": "BRANCHPATTERN INC",
    "website": "branchpattern.com",
    "page": "https://www.branchpattern.com/careers",
+   "src": "h1b"
+  },
+  {
+   "type": "workday",
+   "token": "cbcrc.wd3.myworkdayjobs.com",
+   "url": "cbcrc.wd3.myworkdayjobs.com/CBC_Radio-Canada_Jobs",
+   "site": "CBC_Radio-Canada_Jobs",
+   "label": "CBC GROUP INC",
+   "website": "cbc.ca",
+   "page": "https://cbc.radio-canada.ca/en/working-with-us/jobs/",
    "src": "h1b"
   },
   {
@@ -223163,6 +223191,48 @@
    "crawledAt": 1797309486360
   },
   {
+   "title": "Use SSH and a text editor",
+   "url": "https://www.zietatech.com/careers#use-ssh-and-a-text-editor",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "ZIETA TECHNOLOGIES LLC",
+   "website": "zietatech.com",
+   "src": "h1b",
+   "page": "https://www.zietatech.com/index.php?page=careers",
+   "crawledAt": 1797331071220
+  },
+  {
+   "title": "File Manager",
+   "url": "https://www.zietatech.com/careers#file-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "ZIETA TECHNOLOGIES LLC",
+   "website": "zietatech.com",
+   "src": "h1b",
+   "page": "https://www.zietatech.com/index.php?page=careers",
+   "crawledAt": 1797331071220
+  },
+  {
+   "title": "Code Editor",
+   "url": "https://www.zietatech.com/careers#code-editor",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "ZIETA TECHNOLOGIES LLC",
+   "website": "zietatech.com",
+   "src": "h1b",
+   "page": "https://www.zietatech.com/index.php?page=careers",
+   "crawledAt": 1797331071220
+  },
+  {
    "title": "AI Engineer",
    "url": "https://careers.firstlinesoftware.com/vacancies/ai-engineer",
    "datePosted": null,
@@ -223665,6 +223735,76 @@
    "src": "h1b",
    "page": "https://www.uptycs.com/about/career",
    "crawledAt": 1797309500162
+  },
+  {
+   "title": "Solution Architect – Gainesville,FL",
+   "url": "https://golokglobal.com/jobs/#solution-architect-gainesville-fl",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "GOLOK GLOBAL INC",
+   "website": "golokglobal.com",
+   "src": "h1b",
+   "page": "https://golokglobal.com/jobs",
+   "crawledAt": 1797331136947
+  },
+  {
+   "title": "Software Developer (Gainesville, FL)",
+   "url": "https://golokglobal.com/jobs/#software-developer-gainesville-fl-",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "GOLOK GLOBAL INC",
+   "website": "golokglobal.com",
+   "src": "h1b",
+   "page": "https://golokglobal.com/jobs",
+   "crawledAt": 1797331136947
+  },
+  {
+   "title": "Product Engineer (Gainesville, FL)​",
+   "url": "https://golokglobal.com/jobs/#product-engineer-gainesville-fl-",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "GOLOK GLOBAL INC",
+   "website": "golokglobal.com",
+   "src": "h1b",
+   "page": "https://golokglobal.com/jobs",
+   "crawledAt": 1797331136947
+  },
+  {
+   "title": "SAP BASIS SENIOR CONSULTANT (Gainesville, FL) – 03/29/2021",
+   "url": "https://golokglobal.com/jobs/#sap-basis-senior-consultant-gainesville-fl-03-29-2021",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "GOLOK GLOBAL INC",
+   "website": "golokglobal.com",
+   "src": "h1b",
+   "page": "https://golokglobal.com/jobs",
+   "crawledAt": 1797331136947
+  },
+  {
+   "title": "SOLUTION ARCHITECT (Gainesville, FL) – 03/29/2021​",
+   "url": "https://golokglobal.com/jobs/#solution-architect-gainesville-fl-03-29-2021-",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "GOLOK GLOBAL INC",
+   "website": "golokglobal.com",
+   "src": "h1b",
+   "page": "https://golokglobal.com/jobs",
+   "crawledAt": 1797331136947
   },
   {
    "title": "Angular Developer",
@@ -224267,6 +224407,48 @@
    "src": "h1b",
    "page": "https://www.captivea.com/jobs?all_countries=1",
    "crawledAt": 1797309502788
+  },
+  {
+   "title": "Salesforce Developer/Architect",
+   "url": "https://cyberinfoinc.com/careers#salesforce-developer-architect",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "CYBERINFO INC",
+   "website": "cyberinfoinc.com",
+   "src": "h1b",
+   "page": "https://cyberinfoinc.com/jobs",
+   "crawledAt": 1797331269361
+  },
+  {
+   "title": "Salesforce Administrator",
+   "url": "https://cyberinfoinc.com/careers#salesforce-administrator",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "CYBERINFO INC",
+   "website": "cyberinfoinc.com",
+   "src": "h1b",
+   "page": "https://cyberinfoinc.com/jobs",
+   "crawledAt": 1797331269361
+  },
+  {
+   "title": "Sr JAVA FULL STACK DEVELOPER",
+   "url": "https://cyberinfoinc.com/careers#sr-java-full-stack-developer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "CYBERINFO INC",
+   "website": "cyberinfoinc.com",
+   "src": "h1b",
+   "page": "https://cyberinfoinc.com/jobs",
+   "crawledAt": 1797331269361
   },
   {
    "title": "HVAC Project Manager",
