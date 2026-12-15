@@ -1,22 +1,22 @@
 {
- "generated": "2026-12-15T18:45:51.694Z",
+ "generated": "2026-12-15T18:49:58.724Z",
  "companies": 22940,
  "status": {
-  "found": 3279,
-  "no-ats": 11189,
-  "site": 3449,
+  "found": 3281,
+  "no-ats": 11182,
+  "site": 3454,
   "down": 5023
  },
  "byType": {
   "dover": 8,
   "ashby": 706,
   "workday": 556,
-  "lever": 286,
+  "lever": 287,
   "gh": 912,
   "gem": 69,
   "rippling": 150,
   "workable": 187,
-  "bamboohr": 178,
+  "bamboohr": 179,
   "smartrecruiters": 58,
   "eightfold": 38,
   "recruitee": 27,
@@ -27829,6 +27829,15 @@
    "src": "h1b"
   },
   {
+   "type": "bamboohr",
+   "token": "hwmedia",
+   "url": "hwmedia.bamboohr.com/jobs",
+   "label": "HW MEDIA LLC",
+   "website": "hwmedia.com",
+   "page": "https://www.housingwire.com/job-openings/",
+   "src": "h1b"
+  },
+  {
    "type": "gh",
    "token": "onepath",
    "url": "boards.greenhouse.io/onepath",
@@ -27871,6 +27880,15 @@
    "label": "INTELLUM INC",
    "website": "intellum.com",
    "page": "https://www.intellum.com/company/careers",
+   "src": "h1b"
+  },
+  {
+   "type": "lever",
+   "token": "jam-loop",
+   "url": "jobs.lever.co/jam-loop",
+   "label": "JAMLOOP LLC",
+   "website": "jamloop.com",
+   "page": "https://jamloop.com/careers",
    "src": "h1b"
   },
   {
@@ -278014,6 +278032,34 @@
    "crawledAt": 1797309661653
   },
   {
+   "title": "Lead Software Engineer – IoT Integration",
+   "url": "https://www.hommagroup.com/careers#lead-software-engineer-iot-integration",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "HOMMA GROUP INC",
+   "website": "hom.ma",
+   "src": "h1b",
+   "page": "https://www.hom.ma/jp/careers",
+   "crawledAt": 1797360414330
+  },
+  {
+   "title": "Lead Software Engineer – End-to-end system development",
+   "url": "https://www.hommagroup.com/careers#lead-software-engineer-end-to-end-system-development",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "HOMMA GROUP INC",
+   "website": "hom.ma",
+   "src": "h1b",
+   "page": "https://www.hom.ma/jp/careers",
+   "crawledAt": 1797360414330
+  },
+  {
    "title": "Customer Operations & Satellite Planning Manager",
    "url": "https://www.iceye.com/careers#customer-operations-satellite-planning-manager",
    "datePosted": null,
@@ -278040,6 +278086,20 @@
    "src": "h1b",
    "page": "https://www.iceye.com/careers",
    "crawledAt": 1797309660180
+  },
+  {
+   "title": "PKI Engineer",
+   "url": "https://infoseccorp.com/careers.html#pki-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "INFORMATION SECURITY XPERTS INC",
+   "website": "infoseccorp.com",
+   "src": "h1b",
+   "page": "https://infoseccorp.com/",
+   "crawledAt": 1797360453899
   },
   {
    "title": "Junior Full Stack Developer (Immediate Joiner)",
@@ -278210,6 +278270,20 @@
    "crawledAt": 1797309656154
   },
   {
+   "title": "Responding to Bad Counsel – CD",
+   "url": "https://insight.org/store/series/job-a-man-of-heroic-endurance#responding-to-bad-counsel-cd",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "INSIGHT FOR LIVING",
+   "website": "insight.org",
+   "src": "h1b",
+   "page": "https://insight.org/store/series/job-a-man-of-heroic-endurance",
+   "crawledAt": 1797360480379
+  },
+  {
    "title": "Inside Sales Representative",
    "url": "https://www.intelligentdirect.com/careers/inside-sales-representative/",
    "datePosted": null,
@@ -278236,6 +278310,104 @@
    "src": "h1b",
    "page": "https://www.ignitho.com/career/",
    "crawledAt": 1797309668824
+  },
+  {
+   "title": "Team Lead",
+   "url": "https://integritassolutions.net/careers/#team-lead",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "INTEGRITAS SOLUTIONS INC",
+   "website": "integritassolutions.net",
+   "src": "h1b",
+   "page": "https://integritassolutions.net/careers/",
+   "crawledAt": 1797360520240
+  },
+  {
+   "title": "IT Recruiter",
+   "url": "https://ivitsolutions.com/careers#it-recruiter",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "IV IT SOLUTIONS LLC",
+   "website": "ivitsolutions.com",
+   "src": "h1b",
+   "page": "https://ivitsolutions.com/jobs",
+   "crawledAt": 1797360526903
+  },
+  {
+   "title": "HR Generalist",
+   "url": "https://ivitsolutions.com/careers#hr-generalist",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "IV IT SOLUTIONS LLC",
+   "website": "ivitsolutions.com",
+   "src": "h1b",
+   "page": "https://ivitsolutions.com/jobs",
+   "crawledAt": 1797360526903
+  },
+  {
+   "title": "Full-Stack Developer (Contract)",
+   "url": "https://ivitsolutions.com/careers#full-stack-developer-contract-",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": "CONTRACTOR",
+   "startDate": null,
+   "via": "text",
+   "company": "IV IT SOLUTIONS LLC",
+   "website": "ivitsolutions.com",
+   "src": "h1b",
+   "page": "https://ivitsolutions.com/jobs",
+   "crawledAt": 1797360526903
+  },
+  {
+   "title": "Real Estate Consultant",
+   "url": "https://ivitsolutions.com/careers#real-estate-consultant",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "IV IT SOLUTIONS LLC",
+   "website": "ivitsolutions.com",
+   "src": "h1b",
+   "page": "https://ivitsolutions.com/jobs",
+   "crawledAt": 1797360526903
+  },
+  {
+   "title": "Workspace Consultant",
+   "url": "https://ivitsolutions.com/careers#workspace-consultant",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "IV IT SOLUTIONS LLC",
+   "website": "ivitsolutions.com",
+   "src": "h1b",
+   "page": "https://ivitsolutions.com/jobs",
+   "crawledAt": 1797360526903
+  },
+  {
+   "title": "Business Development Manager",
+   "url": "https://ivitsolutions.com/careers#business-development-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "IV IT SOLUTIONS LLC",
+   "website": "ivitsolutions.com",
+   "src": "h1b",
+   "page": "https://ivitsolutions.com/jobs",
+   "crawledAt": 1797360526903
   },
   {
    "title": "Naviam Planner",
