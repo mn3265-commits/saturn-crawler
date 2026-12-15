@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-15T17:09:45.838Z",
+ "generated": "2026-12-15T17:14:31.265Z",
  "companies": 22940,
  "status": {
-  "found": 3261,
-  "no-ats": 11256,
-  "site": 3400,
+  "found": 3262,
+  "no-ats": 11254,
+  "site": 3401,
   "down": 5023
  },
  "byType": {
@@ -12,7 +12,7 @@
   "ashby": 704,
   "workday": 554,
   "lever": 284,
-  "gh": 906,
+  "gh": 907,
   "gem": 69,
   "rippling": 149,
   "workable": 186,
@@ -26911,6 +26911,15 @@
    "label": "BASE OPERATIONS INC",
    "website": "baseoperations.com",
    "page": "https://www.baseoperations.com/careers/enterprise-account-executive",
+   "src": "h1b"
+  },
+  {
+   "type": "gh",
+   "token": "awardco",
+   "url": "boards-api.greenhouse.io/v1/boards/awardco",
+   "label": "AWARDCO INC",
+   "website": "awardco.com",
+   "page": "https://www.awardco.com/careers",
    "src": "h1b"
   },
   {
@@ -268524,6 +268533,20 @@
    "src": "h1b",
    "page": "https://www.builtinchicago.org/company/careadvisors/jobs",
    "crawledAt": 1797328331912
+  },
+  {
+   "title": "Marketing Manager",
+   "url": "https://carlsoncaspers.com/join-us/#marketing-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "CARLSON CASPERS VANDENBURGH & LIND",
+   "website": "carlsoncaspers.com",
+   "src": "h1b",
+   "page": "https://carlsoncaspers.com/join-us/",
+   "crawledAt": 1797354831691
   },
   {
    "title": "Research Associate - Analytical Chemistry",
