@@ -1,18 +1,18 @@
 {
- "generated": "2026-12-15T07:19:17.457Z",
+ "generated": "2026-12-15T07:26:26.968Z",
  "companies": 22940,
  "status": {
-  "found": 3156,
-  "no-ats": 11631,
-  "site": 3078,
+  "found": 3159,
+  "no-ats": 11627,
+  "site": 3079,
   "down": 5075
  },
  "byType": {
   "dover": 8,
   "ashby": 701,
   "workday": 544,
-  "lever": 267,
-  "gh": 873,
+  "lever": 269,
+  "gh": 874,
   "gem": 65,
   "rippling": 135,
   "workable": 179,
@@ -19748,6 +19748,15 @@
    "src": "h1b"
   },
   {
+   "type": "gh",
+   "token": "Agilysys",
+   "url": "boards-api.greenhouse.io/v1/boards/Agilysys",
+   "label": "AGILYSYS NV LLC",
+   "website": "agilysys.com",
+   "page": "https://www.agilysys.com/en/careers/",
+   "src": "h1b"
+  },
+  {
    "type": "workday",
    "token": "woodmac.wd3.myworkdayjobs.com",
    "url": "woodmac.wd3.myworkdayjobs.com/woodmaccareers",
@@ -19769,11 +19778,29 @@
   },
   {
    "type": "lever",
+   "token": "thinkahead",
+   "url": "jobs.lever.co/thinkahead",
+   "label": "AHEAD INC",
+   "website": "ahead.com",
+   "page": "https://www.ahead.com/careers/",
+   "src": "h1b"
+  },
+  {
+   "type": "lever",
    "token": "ttecdigital",
    "url": "jobs.lever.co/ttecdigital",
    "label": "TTEC DIGITAL LLC",
    "website": "ttecdigital.com",
    "page": "https://www.ttecdigital.com/careers",
+   "src": "h1b"
+  },
+  {
+   "type": "lever",
+   "token": "sysdig",
+   "url": "jobs.lever.co/sysdig",
+   "label": "SYSDIG INC",
+   "website": "sysdig.com",
+   "page": "https://www.sysdig.com/careers/open-positions",
    "src": "h1b"
   },
   {
@@ -173689,6 +173716,62 @@
    "src": "h1b",
    "page": "https://acadiatechnologies.com/what-to-look-for-when-choosing-it-hiring-agencies-for-software-developers/",
    "crawledAt": 1797309351954
+  },
+  {
+   "title": "Country Manager, Greater China & Korea",
+   "url": "https://pubmatic.com/careers/home/#country-manager-greater-china-korea",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "PUBMATIC INC",
+   "website": "pubmatic.com",
+   "src": "h1b",
+   "page": "https://pubmatic.com/",
+   "crawledAt": 1797319453156
+  },
+  {
+   "title": "Senior Manager, Legal Operations",
+   "url": "https://pubmatic.com/careers/home/#senior-manager-legal-operations",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "PUBMATIC INC",
+   "website": "pubmatic.com",
+   "src": "h1b",
+   "page": "https://pubmatic.com/",
+   "crawledAt": 1797319453156
+  },
+  {
+   "title": "Senior Director, Commerce, EMEA",
+   "url": "https://pubmatic.com/careers/home/#senior-director-commerce-emea",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "PUBMATIC INC",
+   "website": "pubmatic.com",
+   "src": "h1b",
+   "page": "https://pubmatic.com/",
+   "crawledAt": 1797319453156
+  },
+  {
+   "title": "Senior Director, Publisher Development",
+   "url": "https://pubmatic.com/careers/home/#senior-director-publisher-development",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "PUBMATIC INC",
+   "website": "pubmatic.com",
+   "src": "h1b",
+   "page": "https://pubmatic.com/",
+   "crawledAt": 1797319453156
   },
   {
    "title": "Google Tag Manager",
