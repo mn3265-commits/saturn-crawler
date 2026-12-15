@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-15T17:57:31.212Z",
+ "generated": "2026-12-15T18:03:17.819Z",
  "companies": 22940,
  "status": {
-  "found": 3269,
-  "no-ats": 11226,
-  "site": 3422,
+  "found": 3271,
+  "no-ats": 11220,
+  "site": 3426,
   "down": 5023
  },
  "byType": {
@@ -14,9 +14,9 @@
   "lever": 284,
   "gh": 909,
   "gem": 69,
-  "rippling": 149,
+  "rippling": 150,
   "workable": 187,
-  "bamboohr": 177,
+  "bamboohr": 178,
   "smartrecruiters": 58,
   "eightfold": 38,
   "recruitee": 25,
@@ -27288,6 +27288,15 @@
    "src": "h1b"
   },
   {
+   "type": "rippling",
+   "token": "cdn-cgi",
+   "url": "ats.rippling.com/cdn-cgi",
+   "label": "TRUSTLAYER INC",
+   "website": "trustlayer.io",
+   "page": "https://www.trustlayer.io/pages/careers",
+   "src": "h1b"
+  },
+  {
    "type": "workable",
    "token": "yelm-us-associates",
    "url": "apply.workable.com/yelm-us-associates",
@@ -27303,6 +27312,15 @@
    "label": "UNDERWATER MECHANIX SERVICES LLC",
    "website": "underwatermechanix.com",
    "page": "https://underwatermechanix.com/careers/",
+   "src": "h1b"
+  },
+  {
+   "type": "bamboohr",
+   "token": "softerware",
+   "url": "softerware.bamboohr.com/jobs",
+   "label": "SOFTERWARE INC",
+   "website": "softerware.com",
+   "page": "https://www.donorperfect.com/company/careers/",
    "src": "h1b"
   },
   {
@@ -271827,6 +271845,20 @@
    "crawledAt": 1797309662317
   },
   {
+   "title": "Commissioning Project Manager – Greater Detroit",
+   "url": "https://synergy-engineers.com/career/commissionin-project-manager/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "SYNERGY CONSULTING ENGINEERS INC",
+   "website": "synergy-engineers.com",
+   "src": "h1b",
+   "page": "https://synergy-engineers.com/jobs",
+   "crawledAt": 1797357472012
+  },
+  {
    "title": "Flight Software Engineer",
    "url": "https://tietronix.com/careers#flight-software-engineer",
    "datePosted": null,
@@ -272037,6 +272069,76 @@
    "crawledAt": 1797309648337
   },
   {
+   "title": "Senior Data Platform Engineer",
+   "url": "https://www.tookitaki.com/careers#senior-data-platform-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "TOOKITAKI INC",
+   "website": "tookitaki.com",
+   "src": "h1b",
+   "page": "https://www.tookitaki.com/careers",
+   "crawledAt": 1797357523315
+  },
+  {
+   "title": "Data Engineer- Service",
+   "url": "https://www.tookitaki.com/careers#data-engineer-service",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "TOOKITAKI INC",
+   "website": "tookitaki.com",
+   "src": "h1b",
+   "page": "https://www.tookitaki.com/careers",
+   "crawledAt": 1797357523315
+  },
+  {
+   "title": "Cloud Security Engineer",
+   "url": "https://www.tookitaki.com/careers#cloud-security-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "TOOKITAKI INC",
+   "website": "tookitaki.com",
+   "src": "h1b",
+   "page": "https://www.tookitaki.com/careers",
+   "crawledAt": 1797357523315
+  },
+  {
+   "title": "Senior Data Engineer",
+   "url": "https://www.tookitaki.com/careers#senior-data-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "TOOKITAKI INC",
+   "website": "tookitaki.com",
+   "src": "h1b",
+   "page": "https://www.tookitaki.com/careers",
+   "crawledAt": 1797357523315
+  },
+  {
+   "title": "Site Reliability Engineer",
+   "url": "https://www.tookitaki.com/careers#site-reliability-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "TOOKITAKI INC",
+   "website": "tookitaki.com",
+   "src": "h1b",
+   "page": "https://www.tookitaki.com/careers",
+   "crawledAt": 1797357523315
+  },
+  {
    "title": "Sarah MacDonald, Senior Recruiter, TechnoMile",
    "url": "https://technomile.com/careers#sarah-macdonald-senior-recruiter-technomile",
    "datePosted": null,
@@ -272049,6 +272151,62 @@
    "src": "h1b",
    "page": "https://technomile.com/careers",
    "crawledAt": 1797309651359
+  },
+  {
+   "title": "Enterprise Sales Representative",
+   "url": "https://tradesun.com/careers/#enterprise-sales-representative",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "TRADESUN INC",
+   "website": "tradesun.com",
+   "src": "h1b",
+   "page": "https://www.tradesun.ai/",
+   "crawledAt": 1797357593045
+  },
+  {
+   "title": "Principal Software Engineer - Full Stack",
+   "url": "https://tradesun.com/careers/#principal-software-engineer-full-stack",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "TRADESUN INC",
+   "website": "tradesun.com",
+   "src": "h1b",
+   "page": "https://www.tradesun.ai/",
+   "crawledAt": 1797357593045
+  },
+  {
+   "title": "Principal Software Engineer",
+   "url": "https://tradesun.com/careers/#principal-software-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "TRADESUN INC",
+   "website": "tradesun.com",
+   "src": "h1b",
+   "page": "https://www.tradesun.ai/",
+   "crawledAt": 1797357593045
+  },
+  {
+   "title": "AWS Solution Architect",
+   "url": "https://strategisminc.com/dr-sams-executive-career-mentorship-program/#aws-solution-architect",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "STRATEGISM INC",
+   "website": "strategisminc.com",
+   "src": "h1b",
+   "page": "https://strategisminc.com/jobs",
+   "crawledAt": 1797357677098
   },
   {
    "title": "Marketing Manager",
