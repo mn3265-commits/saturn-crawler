@@ -1,22 +1,22 @@
 {
- "generated": "2026-12-15T07:02:48.524Z",
+ "generated": "2026-12-15T07:08:15.281Z",
  "companies": 22940,
  "status": {
-  "found": 3149,
-  "no-ats": 11638,
+  "found": 3152,
+  "no-ats": 11635,
   "site": 3078,
   "down": 5075
  },
  "byType": {
   "dover": 8,
-  "ashby": 700,
+  "ashby": 701,
   "workday": 543,
   "lever": 266,
-  "gh": 870,
+  "gh": 871,
   "gem": 65,
   "rippling": 135,
   "workable": 179,
-  "bamboohr": 160,
+  "bamboohr": 161,
   "smartrecruiters": 56,
   "eightfold": 38,
   "recruitee": 25,
@@ -19150,6 +19150,15 @@
    "src": "h1b"
   },
   {
+   "type": "gh",
+   "token": "verkada",
+   "url": "boards-api.greenhouse.io/v1/boards/verkada",
+   "label": "VERKADA INC",
+   "website": "verkada.com",
+   "page": "https://www.verkada.com/careers/",
+   "src": "h1b"
+  },
+  {
    "type": "lever",
    "token": "houzz",
    "url": "jobs.lever.co/houzz",
@@ -19242,6 +19251,15 @@
    "label": "MICHAEL BAKER INTERNATIONAL INC",
    "website": "mbakerintl.com",
    "page": "https://mbakerintl.com/",
+   "src": "h1b"
+  },
+  {
+   "type": "ashby",
+   "token": "thumbtack",
+   "url": "jobs.ashbyhq.com/thumbtack",
+   "label": "THUMBTACK INC",
+   "website": "thumbtack.com",
+   "page": "https://thumbtack.com/jobs",
    "src": "h1b"
   },
   {
@@ -19356,6 +19374,15 @@
    "label": "HNTB CORPORATION",
    "website": "hntb.com",
    "page": "https://hntb.jobs/",
+   "src": "h1b"
+  },
+  {
+   "type": "bamboohr",
+   "token": "berkshiregrey",
+   "url": "berkshiregrey.bamboohr.com/jobs",
+   "label": "BERKSHIRE GREY INC",
+   "website": "berkshiregrey.com",
+   "page": "https://www.berkshiregrey.com/careers/",
    "src": "h1b"
   },
   {
