@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-15T06:58:18.739Z",
+ "generated": "2026-12-15T07:02:48.524Z",
  "companies": 22940,
  "status": {
-  "found": 3146,
-  "no-ats": 11643,
-  "site": 3076,
+  "found": 3149,
+  "no-ats": 11638,
+  "site": 3078,
   "down": 5075
  },
  "byType": {
@@ -12,10 +12,10 @@
   "ashby": 700,
   "workday": 543,
   "lever": 266,
-  "gh": 868,
+  "gh": 870,
   "gem": 65,
   "rippling": 135,
-  "workable": 178,
+  "workable": 179,
   "bamboohr": 160,
   "smartrecruiters": 56,
   "eightfold": 38,
@@ -19095,6 +19095,15 @@
    "src": "h1b"
   },
   {
+   "type": "gh",
+   "token": "scopely",
+   "url": "job-boards.greenhouse.io/scopely",
+   "label": "NIANTIC INC",
+   "website": "nianticlabs.com",
+   "page": "https://careers.scopely.com/us/en",
+   "src": "h1b"
+  },
+  {
    "type": "icims",
    "token": "teksystems",
    "url": "careers-teksystems.icims.com",
@@ -19120,6 +19129,24 @@
    "label": "CORTEVA AGRISCIENCE LLC",
    "website": "corteva.com",
    "page": "https://careers.corteva.com/",
+   "src": "h1b"
+  },
+  {
+   "type": "gh",
+   "token": "gokenamericallc",
+   "url": "boards-api.greenhouse.io/v1/boards/gokenamericallc",
+   "label": "GOKEN AMERICA LLC",
+   "website": "goken-global.com",
+   "page": "https://www.goken-global.com/careers/",
+   "src": "h1b"
+  },
+  {
+   "type": "workable",
+   "token": "pony-dot-ai",
+   "url": "apply.workable.com/pony-dot-ai",
+   "label": "PONY AI INC",
+   "website": "pony.ai",
+   "page": "https://pony.ai/",
    "src": "h1b"
   },
   {
@@ -156502,6 +156529,48 @@
    "crawledAt": 1797259007362
   },
   {
+   "title": "QA Engineer (LQE24)",
+   "url": "https://lillitechnology.com/careers/#qa-engineer-lqe24-",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "LILLI TECHNOLOGY LLC",
+   "website": "lillitechnology.com",
+   "src": "h1b",
+   "page": "https://lillitechnology.com/wp-content/plugins/wp-job-manager/assets/dist/css/job-listings.css?ver=1c1a8f58321a2cbdf7e6",
+   "crawledAt": 1797317965559
+  },
+  {
+   "title": "Java Developer",
+   "url": "https://lillitechnology.com/careers/#java-developer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "LILLI TECHNOLOGY LLC",
+   "website": "lillitechnology.com",
+   "src": "h1b",
+   "page": "https://lillitechnology.com/wp-content/plugins/wp-job-manager/assets/dist/css/job-listings.css?ver=1c1a8f58321a2cbdf7e6",
+   "crawledAt": 1797317965559
+  },
+  {
+   "title": "QA Engineer (LQE23)",
+   "url": "https://lillitechnology.com/careers/#qa-engineer-lqe23-",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "LILLI TECHNOLOGY LLC",
+   "website": "lillitechnology.com",
+   "src": "h1b",
+   "page": "https://lillitechnology.com/wp-content/plugins/wp-job-manager/assets/dist/css/job-listings.css?ver=1c1a8f58321a2cbdf7e6",
+   "crawledAt": 1797317965559
+  },
+  {
    "title": "Body Closure Lead Engineer",
    "url": "https://hindujatech.com/current-job-openings#body-closure-lead-engineer",
    "datePosted": null,
@@ -159160,6 +159229,34 @@
    "src": "h1b",
    "page": "https://flexontechnologies.com/",
    "crawledAt": 1797316448373
+  },
+  {
+   "title": "Software Developer",
+   "url": "https://americanitinc.com/careers.html#software-developer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "AMERICAN IT SOLUTIONS INC",
+   "website": "americanitinc.com",
+   "src": "h1b",
+   "page": "https://americanitinc.com/",
+   "crawledAt": 1797318095596
+  },
+  {
+   "title": "SAP Software Developer",
+   "url": "https://americanitinc.com/careers.html#sap-software-developer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "AMERICAN IT SOLUTIONS INC",
+   "website": "americanitinc.com",
+   "src": "h1b",
+   "page": "https://americanitinc.com/",
+   "crawledAt": 1797318095596
   },
   {
    "title": "Software Developer",
