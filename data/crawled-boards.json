@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-15T07:13:25.745Z",
+ "generated": "2026-12-15T07:19:17.457Z",
  "companies": 22940,
  "status": {
-  "found": 3155,
-  "no-ats": 11632,
+  "found": 3156,
+  "no-ats": 11631,
   "site": 3078,
   "down": 5075
  },
@@ -12,7 +12,7 @@
   "ashby": 701,
   "workday": 544,
   "lever": 267,
-  "gh": 872,
+  "gh": 873,
   "gem": 65,
   "rippling": 135,
   "workable": 179,
@@ -19586,6 +19586,15 @@
    "label": "APPFOLIO INC",
    "website": "appfolio.com",
    "page": "https://www.appfolio.com/open-roles",
+   "src": "h1b"
+  },
+  {
+   "type": "gh",
+   "token": "applovin",
+   "url": "boards.greenhouse.io/applovin",
+   "label": "APPLOVIN CORPORATION",
+   "website": "applovin.com",
+   "page": "https://applovin.com/en/careers",
    "src": "h1b"
   },
   {
