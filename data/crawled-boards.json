@@ -1,18 +1,18 @@
 {
- "generated": "2026-12-15T18:21:03.134Z",
+ "generated": "2026-12-15T18:25:31.842Z",
  "companies": 22940,
  "status": {
-  "found": 3272,
-  "no-ats": 11208,
-  "site": 3437,
+  "found": 3275,
+  "no-ats": 11201,
+  "site": 3441,
   "down": 5023
  },
  "byType": {
   "dover": 8,
-  "ashby": 705,
+  "ashby": 706,
   "workday": 555,
-  "lever": 284,
-  "gh": 910,
+  "lever": 285,
+  "gh": 911,
   "gem": 69,
   "rippling": 150,
   "workable": 187,
@@ -27583,6 +27583,24 @@
    "src": "h1b"
   },
   {
+   "type": "ashby",
+   "token": "FSH",
+   "url": "jobs.ashbyhq.com/FSH",
+   "label": "CONTENDA INC",
+   "website": "contenda.co",
+   "page": "https://fsh.org/jobs",
+   "src": "h1b"
+  },
+  {
+   "type": "gh",
+   "token": "contentstack",
+   "url": "job-boards.greenhouse.io/embed/job_board?for=contentstack",
+   "label": "CONTENTSTACK LLC",
+   "website": "contentstack.com",
+   "page": "https://www.contentstack.com/company/careers",
+   "src": "h1b"
+  },
+  {
    "type": "oracle",
    "token": "fa-esau-saasfaprod1.fa.ocs.oraclecloud.com",
    "url": "fa-esau-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/crawco",
@@ -27608,6 +27626,15 @@
    "label": "DATASMART SOLUTIONS INC",
    "website": "thinkdatasmart.com",
    "page": "https://chordline.com/careers",
+   "src": "h1b"
+  },
+  {
+   "type": "lever",
+   "token": "coalescence",
+   "url": "jobs.lever.co/coalescence",
+   "label": "COALESCENCE CLOUD CONSULTING LLC",
+   "website": "coalescence.us",
+   "page": "https://coalescence.us/",
    "src": "h1b"
   },
   {
@@ -273704,6 +273731,20 @@
    "crawledAt": 1797309651328
   },
   {
+   "title": "Customer Support Specialist",
+   "url": "https://cloudcall.com/careers/#customer-support-specialist",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "CLOUDCALL INC",
+   "website": "cloudcall.com",
+   "src": "h1b",
+   "page": "https://cloudcall.com/careers/",
+   "crawledAt": 1797358945047
+  },
+  {
    "title": "IFS Technical Consultant",
    "url": "https://www.coopersoftware.com/careers#ifs-technical-consultant",
    "datePosted": null,
@@ -273744,6 +273785,20 @@
    "src": "h1b",
    "page": "https://www.communitiesinschools.org/join-community/",
    "crawledAt": 1797309661704
+  },
+  {
+   "title": "Administrative Coordinator – Accounting",
+   "url": "https://www.mycpasolutions.com/careers#administrative-coordinator-accounting",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "CPA SOLUTIONS INC",
+   "website": "mycpasolutions.com",
+   "src": "h1b",
+   "page": "https://www.mycpasolutions.com/careers",
+   "crawledAt": 1797359028164
   },
   {
    "title": "Civil Design Engineer",
@@ -273856,6 +273911,48 @@
    "src": "h1b",
    "page": "https://www.cosmostechnologiesinc.com/careers-at-cosmos1.html",
    "crawledAt": 1797309659013
+  },
+  {
+   "title": "Associate Account Manager",
+   "url": "https://app.screenloop.com/careers/credicousa#associate-account-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "CREDICO USA LLC",
+   "website": "credico.com",
+   "src": "h1b",
+   "page": "https://app.screenloop.com/careers/credicousa",
+   "crawledAt": 1797359063803
+  },
+  {
+   "title": "Onboarding Specialist",
+   "url": "https://app.screenloop.com/careers/credicousa#onboarding-specialist",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "CREDICO USA LLC",
+   "website": "credico.com",
+   "src": "h1b",
+   "page": "https://app.screenloop.com/careers/credicousa",
+   "crawledAt": 1797359063803
+  },
+  {
+   "title": "Onboarding Specialist (Temporary)",
+   "url": "https://app.screenloop.com/careers/credicousa#onboarding-specialist-temporary-",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": "CONTRACTOR",
+   "startDate": null,
+   "via": "text",
+   "company": "CREDICO USA LLC",
+   "website": "credico.com",
+   "src": "h1b",
+   "page": "https://app.screenloop.com/careers/credicousa",
+   "crawledAt": 1797359063803
   },
   {
    "title": "Human Resources Manager",
@@ -274122,6 +274219,90 @@
    "src": "h1b",
    "page": "https://datacebo.com/careers/",
    "crawledAt": 1797309658018
+  },
+  {
+   "title": "Infrastructure Lead Project Engineer",
+   "url": "https://dcseng-us.com/careers#infrastructure-lead-project-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "DCS ENGINEERING LLC",
+   "website": "dcs-engineering.com",
+   "src": "h1b",
+   "page": "https://dcseng-us.com/jobs",
+   "crawledAt": 1797359130119
+  },
+  {
+   "title": "Infrastructure Senior Project Engineer",
+   "url": "https://dcseng-us.com/careers#infrastructure-senior-project-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "DCS ENGINEERING LLC",
+   "website": "dcs-engineering.com",
+   "src": "h1b",
+   "page": "https://dcseng-us.com/jobs",
+   "crawledAt": 1797359130119
+  },
+  {
+   "title": "Infrastructure Senior Project Manager",
+   "url": "https://dcseng-us.com/careers#infrastructure-senior-project-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "DCS ENGINEERING LLC",
+   "website": "dcs-engineering.com",
+   "src": "h1b",
+   "page": "https://dcseng-us.com/jobs",
+   "crawledAt": 1797359130119
+  },
+  {
+   "title": "Plant Lead Project Engineer",
+   "url": "https://dcseng-us.com/careers#plant-lead-project-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "DCS ENGINEERING LLC",
+   "website": "dcs-engineering.com",
+   "src": "h1b",
+   "page": "https://dcseng-us.com/jobs",
+   "crawledAt": 1797359130119
+  },
+  {
+   "title": "Plant Project Manager",
+   "url": "https://dcseng-us.com/careers#plant-project-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "DCS ENGINEERING LLC",
+   "website": "dcs-engineering.com",
+   "src": "h1b",
+   "page": "https://dcseng-us.com/jobs",
+   "crawledAt": 1797359130119
+  },
+  {
+   "title": "Plant Senior Project Engineer",
+   "url": "https://dcseng-us.com/careers#plant-senior-project-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "DCS ENGINEERING LLC",
+   "website": "dcs-engineering.com",
+   "src": "h1b",
+   "page": "https://dcseng-us.com/jobs",
+   "crawledAt": 1797359130119
   },
   {
    "title": "DevOps Engineer (Experience: 8+ Years)",
