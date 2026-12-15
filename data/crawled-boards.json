@@ -1,28 +1,28 @@
 {
- "generated": "2026-12-15T23:52:45.645Z",
+ "generated": "2026-12-15T23:55:52.961Z",
  "companies": 22940,
  "status": {
-  "found": 3401,
-  "no-ats": 12662,
-  "site": 4014,
-  "down": 2863
+  "found": 3405,
+  "no-ats": 12704,
+  "site": 4028,
+  "down": 2803
  },
  "byType": {
   "dover": 8,
   "ashby": 722,
   "workday": 594,
-  "lever": 298,
+  "lever": 299,
   "gh": 934,
   "gem": 74,
   "rippling": 157,
   "workable": 191,
-  "bamboohr": 189,
-  "smartrecruiters": 60,
+  "bamboohr": 190,
+  "smartrecruiters": 61,
   "recruitee": 29,
   "eightfold": 40,
   "icims": 155,
   "successfactors": 16,
-  "oracle": 91
+  "oracle": 92
  },
  "boards": [
   {
@@ -23708,6 +23708,14 @@
    "src": "h1b"
   },
   {
+   "type": "lever",
+   "token": "lucidworks",
+   "url": "jobs.lever.co/lucidworks",
+   "label": "LUCIDWORKS",
+   "website": "lucidworks.com",
+   "src": "h1b"
+  },
+  {
    "type": "gh",
    "token": "ksqtxcareers",
    "url": "boards.greenhouse.io/ksqtxcareers",
@@ -23732,6 +23740,14 @@
    "label": "NAVHEALTH INC DBA CAREJOURNEY",
    "website": "carejourney.com",
    "page": "https://arcadia.io/carejourney/",
+   "src": "h1b"
+  },
+  {
+   "type": "oracle",
+   "token": "effy.fa.us6.oraclecloud.com",
+   "url": "effy.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX",
+   "label": "OMEROS CORPORATION",
+   "website": "omeros.com",
    "src": "h1b"
   },
   {
@@ -23896,12 +23912,28 @@
    "src": "h1b"
   },
   {
+   "type": "smartrecruiters",
+   "token": "NemetschekSE2",
+   "url": "jobs.smartrecruiters.com/NemetschekSE2",
+   "label": "VECTORWORKS INC",
+   "website": "vectorworks.net",
+   "src": "h1b"
+  },
+  {
    "type": "ashby",
    "token": "Nautilus Biotechnology",
    "url": "jobs.ashbyhq.com/Nautilus%20Biotechnology",
    "label": "NAUTILUS BIOTECHNOLOGY INC",
    "website": "nautilus.bio",
    "page": "https://www.nautilus.bio/careers/",
+   "src": "h1b"
+  },
+  {
+   "type": "bamboohr",
+   "token": "visterrainc",
+   "url": "visterrainc.bamboohr.com/jobs",
+   "label": "VISTERRA INC",
+   "website": "visterrainc.com",
    "src": "h1b"
   },
   {
@@ -249083,6 +249115,32 @@
    "crawledAt": 1797309418974
   },
   {
+   "title": "Customer Support Executive",
+   "url": "https://keyutech.com/careers#customer-support-executive",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "KEYU TECH LLC",
+   "website": "keyutech.com",
+   "src": "h1b",
+   "crawledAt": 1797378788997
+  },
+  {
+   "title": "Marketing Executive",
+   "url": "https://keyutech.com/careers#marketing-executive",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "KEYU TECH LLC",
+   "website": "keyutech.com",
+   "src": "h1b",
+   "crawledAt": 1797378788997
+  },
+  {
    "title": "SOC Analyst Tier 1 (з позмінним графіком)",
    "url": "https://jobs.dou.ua/companies/derzhavne-pidpriyemstvo-infoteh/vacancies/264167/",
    "datePosted": null,
@@ -250203,6 +250261,84 @@
    "crawledAt": 1797309484983
   },
   {
+   "title": "AWS Data engineer",
+   "url": "https://khpsolutions.com/her-jobs/#aws-data-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "KHP SOLUTIONS INC",
+   "website": "khpsolutions.com",
+   "src": "h1b",
+   "crawledAt": 1797378800278
+  },
+  {
+   "title": "Business Analyst",
+   "url": "https://khpsolutions.com/her-jobs/#business-analyst",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "KHP SOLUTIONS INC",
+   "website": "khpsolutions.com",
+   "src": "h1b",
+   "crawledAt": 1797378800278
+  },
+  {
+   "title": "ETL Developer",
+   "url": "https://www.itshoulders.com/jobs/etl-developer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "IT SHOULDERS INC",
+   "website": "itshoulders.com",
+   "src": "h1b",
+   "crawledAt": 1797378806555
+  },
+  {
+   "title": "LIMS Functional Consultant(Technical) – Software Developer",
+   "url": "https://elogicsquare.com/jobs/lims-functional-consultanttechnical-software-developer/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "ELOGICSQUARE INC DBA ECLOUDWORKS",
+   "website": "elogicsquare.com",
+   "src": "h1b",
+   "crawledAt": 1797378814104
+  },
+  {
+   "title": "Software Developer I",
+   "url": "https://elogicsquare.com/jobs/software-developer-i/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "ELOGICSQUARE INC DBA ECLOUDWORKS",
+   "website": "elogicsquare.com",
+   "src": "h1b",
+   "crawledAt": 1797378814104
+  },
+  {
+   "title": "Software Developer",
+   "url": "https://elogicsquare.com/jobs/software-developer/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "ELOGICSQUARE INC DBA ECLOUDWORKS",
+   "website": "elogicsquare.com",
+   "src": "h1b",
+   "crawledAt": 1797378814104
+  },
+  {
    "title": "Database Administrator",
    "url": "https://leelaconsultancy.co.uk/career.html#database-administrator",
    "datePosted": null,
@@ -250693,6 +250829,58 @@
    "crawledAt": 1797330139790
   },
   {
+   "title": "Software Developer",
+   "url": "https://newdreamdatasystems.com/careers.html#software-developer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "NEWDREAM DATA SYSTEMS LLC",
+   "website": "newdreamdatasystems.com",
+   "src": "h1b",
+   "crawledAt": 1797378850175
+  },
+  {
+   "title": "Software Analyst",
+   "url": "https://newdreamdatasystems.com/careers.html#software-analyst",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "NEWDREAM DATA SYSTEMS LLC",
+   "website": "newdreamdatasystems.com",
+   "src": "h1b",
+   "crawledAt": 1797378850175
+  },
+  {
+   "title": "Business Analyst",
+   "url": "https://newdreamdatasystems.com/careers.html#business-analyst",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "NEWDREAM DATA SYSTEMS LLC",
+   "website": "newdreamdatasystems.com",
+   "src": "h1b",
+   "crawledAt": 1797378850175
+  },
+  {
+   "title": "IT Project Manager",
+   "url": "https://newdreamdatasystems.com/careers.html#it-project-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "NEWDREAM DATA SYSTEMS LLC",
+   "website": "newdreamdatasystems.com",
+   "src": "h1b",
+   "crawledAt": 1797378850175
+  },
+  {
    "title": "System/IT Administrator",
    "url": "https://careers.lumendata.com/jobs/Careers/70301000003742235/System-IT-Administrator",
    "datePosted": null,
@@ -251099,6 +251287,32 @@
    "crawledAt": 1797309472341
   },
   {
+   "title": "Junior Territory Manager-Ultrasound",
+   "url": "https://www.probomedical.com/careers/#junior-territory-manager-ultrasound",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "NATIONAL VETERINARY ASSOCIATES INC",
+   "website": "nvetmed.com",
+   "src": "h1b",
+   "crawledAt": 1797378861874
+  },
+  {
+   "title": "First-time fix rate with primary engineer",
+   "url": "https://www.probomedical.com/careers/#first-time-fix-rate-with-primary-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "NATIONAL VETERINARY ASSOCIATES INC",
+   "website": "nvetmed.com",
+   "src": "h1b",
+   "crawledAt": 1797378861874
+  },
+  {
    "title": "Senior Platform Engineer",
    "url": "https://onstak.com/careers/#senior-platform-engineer",
    "datePosted": null,
@@ -251237,6 +251451,19 @@
    "src": "h1b",
    "page": "https://www.niit.com/en/learning-outsourcing/careers/working-at-niit/",
    "crawledAt": 1797309492178
+  },
+  {
+   "title": "Software Developer - Multiple openings",
+   "url": "http://www.rmtechnotree.com/careers.html#software-developer-multiple-openings",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "RM TECHNOTREE INC",
+   "website": "rmtechnotree.com",
+   "src": "h1b",
+   "crawledAt": 1797378865001
   },
   {
    "title": "Oracle Fusion Cloud Payroll Consultant",
@@ -251729,6 +251956,19 @@
    "crawledAt": 1797330327694
   },
   {
+   "title": "Software Engineer",
+   "url": "https://sahbisystems.com/careers.html#software-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "SAHBI SYSTEMS INC",
+   "website": "sahbisystems.com",
+   "src": "h1b",
+   "crawledAt": 1797378873866
+  },
+  {
    "title": "Senior Lead Design Engineer",
    "url": "https://omnirecruit.newgen.co.in/IShareReferral/CareerPortal.aspx#senior-lead-design-engineer",
    "datePosted": null,
@@ -251769,6 +252009,19 @@
    "src": "h1b",
    "page": "https://newgensoft.com/company/careers/",
    "crawledAt": 1797328334146
+  },
+  {
+   "title": "Database Administrator",
+   "url": "https://sahisofttech.com/careers.html#database-administrator",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "SAHI SOFTTECH INC",
+   "website": "sahisofttech.com",
+   "src": "h1b",
+   "crawledAt": 1797378883033
   },
   {
    "title": "GenAI Security Researcher (UK)",
@@ -252359,6 +252612,58 @@
    "crawledAt": 1797309498636
   },
   {
+   "title": "JAVASCRIPT DEVELOPER – COIMBATORE(Full Time)",
+   "url": "https://www.datacaliper.com/career.html#javascript-developer-coimbatore-full-time-",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "DATA CALIPER LLC",
+   "website": "datacaliper.com",
+   "src": "h1b",
+   "crawledAt": 1797378915384
+  },
+  {
+   "title": "TECH LEAD – COIMBATORE(Full Time)",
+   "url": "https://www.datacaliper.com/career.html#tech-lead-coimbatore-full-time-",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "DATA CALIPER LLC",
+   "website": "datacaliper.com",
+   "src": "h1b",
+   "crawledAt": 1797378915384
+  },
+  {
+   "title": "Senior Java Developer – COIMBATORE(Full Time)",
+   "url": "https://www.datacaliper.com/career.html#senior-java-developer-coimbatore-full-time-",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "DATA CALIPER LLC",
+   "website": "datacaliper.com",
+   "src": "h1b",
+   "crawledAt": 1797378915384
+  },
+  {
+   "title": "Technical Business Analyst – COIMBATORE(Full Time)",
+   "url": "https://www.datacaliper.com/career.html#technical-business-analyst-coimbatore-full-time-",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "DATA CALIPER LLC",
+   "website": "datacaliper.com",
+   "src": "h1b",
+   "crawledAt": 1797378915384
+  },
+  {
    "title": "Front-end developer",
    "url": "https://www.soaltech.com/2026-san-antonio-tech-salary-guide-hiring-benchmark-report/#front-end-developer",
    "datePosted": null,
@@ -252737,6 +253042,97 @@
    "crawledAt": 1797309427898
   },
   {
+   "title": "Entry Level to Senior Level Database Administrator (Multiple Positions)",
+   "url": "https://abntechcorp.com/career/career-details/3",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "ABN TECH CORPORATION",
+   "website": "abntechcorp.com",
+   "src": "h1b",
+   "crawledAt": 1797378935769
+  },
+  {
+   "title": "Data Engineer",
+   "url": "https://abntechcorp.com/career/career-details/2",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "ABN TECH CORPORATION",
+   "website": "abntechcorp.com",
+   "src": "h1b",
+   "crawledAt": 1797378935769
+  },
+  {
+   "title": "Software Engineer (Python Developer)",
+   "url": "https://abntechcorp.com/career/career-details/1",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "ABN TECH CORPORATION",
+   "website": "abntechcorp.com",
+   "src": "h1b",
+   "crawledAt": 1797378935769
+  },
+  {
+   "title": "GCC Salesforce Architect",
+   "url": "https://techilaservices.com/careers#gcc-salesforce-architect",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "TECHILA GLOBAL SERVICES LLC",
+   "website": "techilaservices.com",
+   "src": "h1b",
+   "crawledAt": 1797378938796
+  },
+  {
+   "title": "GCC Engagement Lead",
+   "url": "https://techilaservices.com/careers#gcc-engagement-lead",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "TECHILA GLOBAL SERVICES LLC",
+   "website": "techilaservices.com",
+   "src": "h1b",
+   "crawledAt": 1797378938796
+  },
+  {
+   "title": "Agentforce Engineer",
+   "url": "https://techilaservices.com/careers#agentforce-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "TECHILA GLOBAL SERVICES LLC",
+   "website": "techilaservices.com",
+   "src": "h1b",
+   "crawledAt": 1797378938796
+  },
+  {
+   "title": "GCC Governance Analyst",
+   "url": "https://techilaservices.com/careers#gcc-governance-analyst",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "TECHILA GLOBAL SERVICES LLC",
+   "website": "techilaservices.com",
+   "src": "h1b",
+   "crawledAt": 1797378938796
+  },
+  {
    "title": "Oracle Intern – Fresher",
    "url": "https://acsesolutions.com/careers#oracle-intern-fresher",
    "datePosted": null,
@@ -252861,6 +253257,110 @@
    "src": "h1b",
    "page": "https://www.agilepoint.com/careers",
    "crawledAt": 1797309478414
+  },
+  {
+   "title": "Software Developers/DevOps Engineer",
+   "url": "https://digitechlabs.com/careers/#software-developers-devops-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "LASAI TECH LLC DBA DIGITECH LABS",
+   "website": "digitechlabs.com",
+   "src": "h1b",
+   "crawledAt": 1797378948188
+  },
+  {
+   "title": "Computer Systems Analysts/System Engineer – Multiple openings",
+   "url": "https://digitechlabs.com/careers/#computer-systems-analysts-system-engineer-multiple-openings",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "LASAI TECH LLC DBA DIGITECH LABS",
+   "website": "digitechlabs.com",
+   "src": "h1b",
+   "crawledAt": 1797378948188
+  },
+  {
+   "title": "Network and Computer Systems Administrators/Software Developer",
+   "url": "https://digitechlabs.com/careers/#network-and-computer-systems-administrators-software-developer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "LASAI TECH LLC DBA DIGITECH LABS",
+   "website": "digitechlabs.com",
+   "src": "h1b",
+   "crawledAt": 1797378948188
+  },
+  {
+   "title": "Software Developers/Software Engineer",
+   "url": "https://digitechlabs.com/careers/#software-developers-software-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "LASAI TECH LLC DBA DIGITECH LABS",
+   "website": "digitechlabs.com",
+   "src": "h1b",
+   "crawledAt": 1797378948188
+  },
+  {
+   "title": "Senior Software Engineer",
+   "url": "https://arkasolutions.net/careers#senior-software-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "ARKA SOLUTIONS INC",
+   "website": "arkasolutions.net",
+   "src": "h1b",
+   "crawledAt": 1797378952404
+  },
+  {
+   "title": "IT Infrastructure Specialist",
+   "url": "https://arkasolutions.net/careers#it-infrastructure-specialist",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "ARKA SOLUTIONS INC",
+   "website": "arkasolutions.net",
+   "src": "h1b",
+   "crawledAt": 1797378952404
+  },
+  {
+   "title": "Project Manager",
+   "url": "https://arkasolutions.net/careers#project-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "ARKA SOLUTIONS INC",
+   "website": "arkasolutions.net",
+   "src": "h1b",
+   "crawledAt": 1797378952404
+  },
+  {
+   "title": "DevOps Engineer",
+   "url": "https://arkasolutions.net/careers#devops-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "ARKA SOLUTIONS INC",
+   "website": "arkasolutions.net",
+   "src": "h1b",
+   "crawledAt": 1797378952404
   },
   {
    "title": "Project Manager",
