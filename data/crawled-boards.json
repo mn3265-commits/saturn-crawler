@@ -1,22 +1,22 @@
 {
- "generated": "2026-12-15T11:06:49.127Z",
+ "generated": "2026-12-15T11:17:57.645Z",
  "companies": 22940,
  "status": {
-  "found": 3222,
-  "no-ats": 11422,
-  "site": 3277,
+  "found": 3225,
+  "no-ats": 11417,
+  "site": 3279,
   "down": 5019
  },
  "byType": {
   "dover": 8,
-  "ashby": 701,
+  "ashby": 702,
   "workday": 552,
-  "lever": 275,
+  "lever": 276,
   "gh": 901,
   "gem": 68,
   "rippling": 145,
   "workable": 182,
-  "bamboohr": 167,
+  "bamboohr": 168,
   "smartrecruiters": 56,
   "eightfold": 38,
   "recruitee": 25,
@@ -16768,16 +16768,6 @@
   },
   {
    "type": "workday",
-   "token": "freshfields.wd3.myworkdayjobs.com",
-   "url": "freshfields.wd3.myworkdayjobs.com/en-US/FBD_101",
-   "site": "FBD_101",
-   "label": "FRESHFIELDS BRUCKHAUS DERINGER US",
-   "website": "freshfields.com",
-   "page": "https://www.freshfields.com/en/your-career/austria",
-   "src": "h1b"
-  },
-  {
-   "type": "workday",
    "token": "forvismazarsuk.wd107.myworkdayjobs.com",
    "url": "forvismazarsuk.wd107.myworkdayjobs.com/en-GB/FM_1",
    "site": "FM_1",
@@ -24233,12 +24223,39 @@
    "src": "h1b"
   },
   {
+   "type": "bamboohr",
+   "token": "softwearinc",
+   "url": "softwearinc.bamboohr.com/jobs",
+   "label": "SOFTWEAR AUTOMATION INC",
+   "website": "softwearautomation.com",
+   "page": "https://softwearautomation.com/careers/",
+   "src": "h1b"
+  },
+  {
+   "type": "ashby",
+   "token": "totalexpert-careers",
+   "url": "jobs.ashbyhq.com/totalexpert-careers",
+   "label": "TOTAL EXPERT INC",
+   "website": "totalexpert.com",
+   "page": "https://www.totalexpert.com/company/careers",
+   "src": "h1b"
+  },
+  {
    "type": "workable",
    "token": "third-wave-systems",
    "url": "apply.workable.com/third-wave-systems",
    "label": "THIRD WAVE SYSTEMS INC",
    "website": "thirdwavesys.com",
    "page": "https://thirdwavesys.com/careers/",
+   "src": "h1b"
+  },
+  {
+   "type": "lever",
+   "token": "turvo",
+   "url": "jobs.lever.co/turvo",
+   "label": "TURVO INC",
+   "website": "turvo.com",
+   "page": "https://turvo.com/careers/",
    "src": "h1b"
   },
   {
@@ -24284,6 +24301,16 @@
    "label": "WONOLO INC",
    "website": "wonolo.com",
    "page": "https://info.wonolo.com/careers/",
+   "src": "h1b"
+  },
+  {
+   "type": "workday",
+   "token": "veritone.wd1.myworkdayjobs.com",
+   "url": "veritone.wd1.myworkdayjobs.com/Veritone_Career_Site",
+   "site": "Veritone_Career_Site",
+   "label": "VERITONE INC",
+   "website": "veritone.com",
+   "page": "https://www.veritone.com/",
    "src": "h1b"
   },
   {
@@ -235146,6 +235173,76 @@
    "crawledAt": 1797309511835
   },
   {
+   "title": "Chief Systems Architect",
+   "url": "https://swiftglobalsystems.com/jobs#chief-systems-architect",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "SWIFT GLOBAL SYSTEMS INC",
+   "website": "swiftglobalsystems.com",
+   "src": "h1b",
+   "page": "https://swiftglobalsystems.com/jobs",
+   "crawledAt": 1797333345725
+  },
+  {
+   "title": "Principal Cryptographer & Privacy Lead",
+   "url": "https://swiftglobalsystems.com/jobs#principal-cryptographer-privacy-lead",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "SWIFT GLOBAL SYSTEMS INC",
+   "website": "swiftglobalsystems.com",
+   "src": "h1b",
+   "page": "https://swiftglobalsystems.com/jobs",
+   "crawledAt": 1797333345725
+  },
+  {
+   "title": "Certified Kubernetes Architect",
+   "url": "https://swiftglobalsystems.com/jobs#certified-kubernetes-architect",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "SWIFT GLOBAL SYSTEMS INC",
+   "website": "swiftglobalsystems.com",
+   "src": "h1b",
+   "page": "https://swiftglobalsystems.com/jobs",
+   "crawledAt": 1797333345725
+  },
+  {
+   "title": "Chief Technology Officer",
+   "url": "https://swiftglobalsystems.com/jobs#chief-technology-officer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "SWIFT GLOBAL SYSTEMS INC",
+   "website": "swiftglobalsystems.com",
+   "src": "h1b",
+   "page": "https://swiftglobalsystems.com/jobs",
+   "crawledAt": 1797333345725
+  },
+  {
+   "title": "gemini api developer",
+   "url": "https://swiftglobalsystems.com/jobs#gemini-api-developer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "SWIFT GLOBAL SYSTEMS INC",
+   "website": "swiftglobalsystems.com",
+   "src": "h1b",
+   "page": "https://swiftglobalsystems.com/jobs",
+   "crawledAt": 1797333345725
+  },
+  {
    "title": "Automation Test Lead",
    "url": "https://sonsoftinc.com/careers_hotjobs.htm#automation-test-lead",
    "datePosted": null,
@@ -235368,6 +235465,62 @@
    "src": "h1b",
    "page": "https://www.shive-hattery.com/careers/internships/",
    "crawledAt": 1797309517269
+  },
+  {
+   "title": "Assistant Manager-Operations",
+   "url": "https://sifycareer.tallite.com/jobs#assistant-manager-operations",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "SIFY TECHNOLOGIES NORTH AMERICA CO",
+   "website": "sifytechnologies.com",
+   "src": "h1b",
+   "page": "https://sifycareer.tallite.com/",
+   "crawledAt": 1797333403451
+  },
+  {
+   "title": "Network Engineer",
+   "url": "https://sifycareer.tallite.com/jobs#network-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "SIFY TECHNOLOGIES NORTH AMERICA CO",
+   "website": "sifytechnologies.com",
+   "src": "h1b",
+   "page": "https://sifycareer.tallite.com/",
+   "crawledAt": 1797333403451
+  },
+  {
+   "title": "Senior Engineer-Network Projects",
+   "url": "https://sifycareer.tallite.com/jobs#senior-engineer-network-projects",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "SIFY TECHNOLOGIES NORTH AMERICA CO",
+   "website": "sifytechnologies.com",
+   "src": "h1b",
+   "page": "https://sifycareer.tallite.com/",
+   "crawledAt": 1797333403451
+  },
+  {
+   "title": "Operations Manager",
+   "url": "https://sifycareer.tallite.com/jobs#operations-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "SIFY TECHNOLOGIES NORTH AMERICA CO",
+   "website": "sifytechnologies.com",
+   "src": "h1b",
+   "page": "https://sifycareer.tallite.com/",
+   "crawledAt": 1797333403451
   },
   {
    "title": "Data Engineer",
