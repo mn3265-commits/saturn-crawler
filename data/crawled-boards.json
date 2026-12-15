@@ -1,18 +1,18 @@
 {
- "generated": "2026-12-15T09:37:27.459Z",
+ "generated": "2026-12-15T09:41:45.774Z",
  "companies": 22940,
  "status": {
-  "found": 3189,
-  "no-ats": 11554,
-  "site": 3178,
+  "found": 3191,
+  "no-ats": 11547,
+  "site": 3183,
   "down": 5019
  },
  "byType": {
   "dover": 8,
   "ashby": 701,
-  "workday": 548,
+  "workday": 549,
   "lever": 271,
-  "gh": 889,
+  "gh": 890,
   "gem": 68,
   "rippling": 136,
   "workable": 182,
@@ -21735,6 +21735,16 @@
    "src": "h1b"
   },
   {
+   "type": "workday",
+   "token": "synnex.wd5.myworkdayjobs.com",
+   "url": "synnex.wd5.myworkdayjobs.com/en-US/tdsynnexcareers",
+   "site": "tdsynnexcareers",
+   "label": "TECH DATA CORPORATION",
+   "website": "techdata.com",
+   "page": "https://careers.tdsynnex.com/us/en",
+   "src": "h1b"
+  },
+  {
    "type": "bamboohr",
    "token": "arriscomposites",
    "url": "arriscomposites.bamboohr.com/careers",
@@ -21787,6 +21797,15 @@
    "label": "WARGAMING USA INC",
    "website": "wargaming.net",
    "page": "https://wargaming.com/en/careers/",
+   "src": "h1b"
+  },
+  {
+   "type": "gh",
+   "token": "energyexemplarllc",
+   "url": "boards-api.greenhouse.io/v1/boards/energyexemplarllc",
+   "label": "ENERGY EXEMPLAR LLC",
+   "website": "energyexemplar.com",
+   "page": "https://www.energyexemplar.com/careers/",
    "src": "h1b"
   },
   {
@@ -201270,6 +201289,22 @@
    "crawledAt": 1797309463304
   },
   {
+   "title": "Junior Software Engineer",
+   "url": "https://www.betasharp.com/jobs",
+   "datePosted": "2026-08-31",
+   "locations": [
+    "Golden Valley, MN, US"
+   ],
+   "employmentType": "",
+   "startDate": null,
+   "via": "jsonld",
+   "company": "BETASHARP INC",
+   "website": "betasharp.com",
+   "src": "h1b",
+   "page": "https://www.betasharp.com/jobs",
+   "crawledAt": 1797327530741
+  },
+  {
    "title": "Account Executive – Business Applications",
    "url": "https://www.avidsys.com/jobs#account-executive-business-applications",
    "datePosted": null,
@@ -201806,6 +201841,62 @@
    "crawledAt": 1797309416618
   },
   {
+   "title": "Project Manager",
+   "url": "https://www.aevitasit.com/careers/#project-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "AEVITAS IT LLC",
+   "website": "aevitasit.com",
+   "src": "h1b",
+   "page": "https://aevitasit.com/jobs",
+   "crawledAt": 1797327610987
+  },
+  {
+   "title": "SAP S4 Technical Manager",
+   "url": "https://www.aevitasit.com/careers/#sap-s4-technical-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "AEVITAS IT LLC",
+   "website": "aevitasit.com",
+   "src": "h1b",
+   "page": "https://aevitasit.com/jobs",
+   "crawledAt": 1797327610987
+  },
+  {
+   "title": "Chief Operations Manager",
+   "url": "https://www.aevitasit.com/careers/#chief-operations-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "AEVITAS IT LLC",
+   "website": "aevitasit.com",
+   "src": "h1b",
+   "page": "https://aevitasit.com/jobs",
+   "crawledAt": 1797327610987
+  },
+  {
+   "title": "Recruitment Manager",
+   "url": "https://www.aevitasit.com/careers/#recruitment-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "AEVITAS IT LLC",
+   "website": "aevitasit.com",
+   "src": "h1b",
+   "page": "https://aevitasit.com/jobs",
+   "crawledAt": 1797327610987
+  },
+  {
    "title": "SQL DEVELOPER",
    "url": "https://www.logixguru.com/career#sql-developer",
    "datePosted": null,
@@ -201930,6 +202021,104 @@
    "src": "h1b",
    "page": "https://www.logixguru.com/job-posting",
    "crawledAt": 1797309462455
+  },
+  {
+   "title": "Project Lead",
+   "url": "https://nanosofttek.com/work-with-us.php#project-lead",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "NANOSOFT TECHNOLOGIES INC",
+   "website": "nanosofttek.com",
+   "src": "h1b",
+   "page": "https://nanosofttek.com/work-with-us.php",
+   "crawledAt": 1797327611536
+  },
+  {
+   "title": "PR Specialist",
+   "url": "https://nanosofttek.com/work-with-us.php#pr-specialist",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "NANOSOFT TECHNOLOGIES INC",
+   "website": "nanosofttek.com",
+   "src": "h1b",
+   "page": "https://nanosofttek.com/work-with-us.php",
+   "crawledAt": 1797327611536
+  },
+  {
+   "title": "Enter details below and find the right developer(s)",
+   "url": "https://nanosofttek.com/work-with-us.php#enter-details-below-and-find-the-right-developer-s-",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "NANOSOFT TECHNOLOGIES INC",
+   "website": "nanosofttek.com",
+   "src": "h1b",
+   "page": "https://nanosofttek.com/work-with-us.php",
+   "crawledAt": 1797327611536
+  },
+  {
+   "title": "GenAI Engineer",
+   "url": "https://www.optomi.com/job-results#genai-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "OPTOMI LLC",
+   "website": "optomi.com",
+   "src": "h1b",
+   "page": "https://www.optomi.com/internal-careers",
+   "crawledAt": 1797327633671
+  },
+  {
+   "title": "SOC L2 Analyst",
+   "url": "https://www.optomi.com/job-results#soc-l2-analyst",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "OPTOMI LLC",
+   "website": "optomi.com",
+   "src": "h1b",
+   "page": "https://www.optomi.com/internal-careers",
+   "crawledAt": 1797327633671
+  },
+  {
+   "title": "Fiber Engineer",
+   "url": "https://www.optomi.com/job-results#fiber-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "OPTOMI LLC",
+   "website": "optomi.com",
+   "src": "h1b",
+   "page": "https://www.optomi.com/internal-careers",
+   "crawledAt": 1797327633671
+  },
+  {
+   "title": "IT Project Manager",
+   "url": "https://www.optomi.com/job-results#it-project-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "OPTOMI LLC",
+   "website": "optomi.com",
+   "src": "h1b",
+   "page": "https://www.optomi.com/internal-careers",
+   "crawledAt": 1797327633671
   },
   {
    "title": "Technical Sales Representative/Account Manager",
@@ -202126,6 +202315,20 @@
    "src": "h1b",
    "page": "https://www.transform-tech.com/jobs/",
    "crawledAt": 1797309437673
+  },
+  {
+   "title": "Growth opportunities",
+   "url": "https://www.griddynamics.com/careers/growth-opportunities",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "GRID DYNAMICS HOLDINGS INC",
+   "website": "griddynamics.com",
+   "src": "h1b",
+   "page": "https://griddynamics.com/jobs",
+   "crawledAt": 1797327695782
   },
   {
    "title": "Summer Associate Testimonials",
