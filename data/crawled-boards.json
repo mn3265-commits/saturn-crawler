@@ -1,24 +1,24 @@
 {
- "generated": "2026-12-15T20:55:17.800Z",
+ "generated": "2026-12-15T20:59:52.014Z",
  "companies": 22940,
  "status": {
-  "found": 3329,
-  "no-ats": 11162,
-  "site": 3546,
-  "down": 4903
+  "found": 3336,
+  "no-ats": 11205,
+  "site": 3556,
+  "down": 4843
  },
  "byType": {
   "dover": 8,
-  "ashby": 712,
+  "ashby": 717,
   "workday": 567,
   "lever": 291,
   "gh": 923,
-  "gem": 72,
+  "gem": 74,
   "rippling": 154,
   "workable": 191,
   "bamboohr": 183,
   "smartrecruiters": 59,
-  "recruitee": 28,
+  "recruitee": 29,
   "eightfold": 38,
   "icims": 153,
   "successfactors": 16,
@@ -3726,6 +3726,30 @@
   },
   {
    "type": "ashby",
+   "token": "inkeep",
+   "url": "jobs.ashbyhq.com/inkeep",
+   "label": "Inkeep",
+   "website": "inkeep.com",
+   "src": "yc"
+  },
+  {
+   "type": "ashby",
+   "token": "fours",
+   "url": "jobs.ashbyhq.com/fours",
+   "label": "Suger",
+   "website": "suger.io",
+   "src": "yc"
+  },
+  {
+   "type": "recruitee",
+   "token": "careers-analytics",
+   "url": "careers-analytics.recruitee.com",
+   "label": "Flower",
+   "website": "flower.ai",
+   "src": "yc"
+  },
+  {
+   "type": "ashby",
    "token": "extend",
    "url": "jobs.ashbyhq.com/extend",
    "label": "Extend",
@@ -3803,6 +3827,22 @@
    "label": "LiteLLM",
    "website": "litellm.ai",
    "page": "https://www.litellm.ai/",
+   "src": "yc"
+  },
+  {
+   "type": "gem",
+   "token": "gem",
+   "url": "jobs.gem.com/gem",
+   "label": "SpecCheck",
+   "website": "speccheckrx.com",
+   "src": "yc"
+  },
+  {
+   "type": "gem",
+   "token": "speccheck",
+   "url": "jobs.gem.com/speccheck",
+   "label": "SpecCheck",
+   "website": "speccheckrx.com",
    "src": "yc"
   },
   {
@@ -4512,6 +4552,14 @@
   },
   {
    "type": "ashby",
+   "token": "clearly-ai",
+   "url": "jobs.ashbyhq.com/clearly-ai",
+   "label": "Clearly AI",
+   "website": "clearly-ai.com",
+   "src": "yc"
+  },
+  {
+   "type": "ashby",
    "token": "anthrogen",
    "url": "jobs.ashbyhq.com/anthrogen",
    "label": "Anthrogen",
@@ -5167,6 +5215,14 @@
   },
   {
    "type": "ashby",
+   "token": "nox-metals",
+   "url": "jobs.ashbyhq.com/nox-metals",
+   "label": "Nox Metals",
+   "website": "noxmetals.co",
+   "src": "yc"
+  },
+  {
+   "type": "ashby",
    "token": "hypercubic",
    "url": "jobs.ashbyhq.com/hypercubic",
    "label": "Hypercubic",
@@ -5289,6 +5345,14 @@
    "label": "One Robot",
    "website": "onerobot.io",
    "page": "https://www.onerobot.io/jobs",
+   "src": "yc"
+  },
+  {
+   "type": "ashby",
+   "token": "Lance",
+   "url": "jobs.ashbyhq.com/Lance",
+   "label": "Lance",
+   "website": "lance.live",
    "src": "yc"
   },
   {
@@ -51923,6 +51987,45 @@
    "crawledAt": 1797313748710
   },
   {
+   "title": "Founding Software Engineer",
+   "url": "https://www.ycombinator.com/companies/nectar/jobs/ONJ1DOq-founding-software-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Nectar",
+   "website": "nectarclimate.com",
+   "src": "yc",
+   "crawledAt": 1797368248503
+  },
+  {
+   "title": "Sales Development Representative (SDR)",
+   "url": "https://www.ycombinator.com/companies/nectar/jobs/V0LHrvP-sales-development-representative-sdr",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Nectar",
+   "website": "nectarclimate.com",
+   "src": "yc",
+   "crawledAt": 1797368248503
+  },
+  {
+   "title": "Founding Account Executive",
+   "url": "https://www.ycombinator.com/companies/nectar/jobs/reHjnbN-founding-account-executive",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Nectar",
+   "website": "nectarclimate.com",
+   "src": "yc",
+   "crawledAt": 1797368248503
+  },
+  {
    "title": "IDR Filing Specialist",
    "url": "https://clearesthealth.com/careers#idr-filing-specialist",
    "datePosted": null,
@@ -56396,6 +56499,19 @@
    "crawledAt": 1797314065864
   },
   {
+   "title": "Founding ML Engineer",
+   "url": "https://www.ycombinator.com/companies/unsloth-ai/jobs/3RB3eaY-founding-ml-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Unsloth AI",
+   "website": "unsloth.ai",
+   "src": "yc",
+   "crawledAt": 1797368279673
+  },
+  {
    "title": "Business Analyst Brazil",
    "url": "https://www.ycombinator.com/companies/domu-technology-inc/jobs/Hb14wWs-business-analyst-brazil",
    "datePosted": null,
@@ -59504,6 +59620,19 @@
    "crawledAt": 1797314244579
   },
   {
+   "title": "Customer Success Specialist",
+   "url": "https://www.ycombinator.com/companies/draft-the-record/jobs/WN9VSsM-customer-success-specialist",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Draft The Record",
+   "website": "drafttherecord.com",
+   "src": "yc",
+   "crawledAt": 1797368294945
+  },
+  {
    "title": "Electrical Engineer",
    "url": "https://www.ycombinator.com/companies/guardian-rf/jobs/iWpyyX4-electrical-engineer",
    "datePosted": null,
@@ -61432,6 +61561,19 @@
    "crawledAt": 1797314447476
   },
   {
+   "title": "Senior Full-Stack Engineer",
+   "url": "https://www.ycombinator.com/companies/candor-security/jobs/VHLrfOO-senior-full-stack-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Candor",
+   "website": "usecandor.ai",
+   "src": "yc",
+   "crawledAt": 1797368346427
+  },
+  {
    "title": "Customer Success & Delivery Lead — Careforce",
    "url": "https://www.ycombinator.com/companies/careforce/jobs/0YNOnut-customer-success-delivery-lead-careforce",
    "datePosted": null,
@@ -61500,6 +61642,84 @@
    "src": "yc",
    "page": "https://careforce.ai/careers",
    "crawledAt": 1797314452630
+  },
+  {
+   "title": "Systems Engineer",
+   "url": "https://www.ycombinator.com/companies/axiom/jobs/fZ9O8AX-systems-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Axiom",
+   "website": "axiom.trade",
+   "src": "yc",
+   "crawledAt": 1797368353322
+  },
+  {
+   "title": "Frontend Engineer",
+   "url": "https://www.ycombinator.com/companies/axiom/jobs/GNTewkz-frontend-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Axiom",
+   "website": "axiom.trade",
+   "src": "yc",
+   "crawledAt": 1797368353322
+  },
+  {
+   "title": "Backend Engineer",
+   "url": "https://www.ycombinator.com/companies/axiom/jobs/lm7xFvA-backend-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Axiom",
+   "website": "axiom.trade",
+   "src": "yc",
+   "crawledAt": 1797368353322
+  },
+  {
+   "title": "Full Stack Engineer",
+   "url": "https://www.ycombinator.com/companies/axiom/jobs/LhoB2Q3-full-stack-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Axiom",
+   "website": "axiom.trade",
+   "src": "yc",
+   "crawledAt": 1797368353322
+  },
+  {
+   "title": "Rust Engineer",
+   "url": "https://www.ycombinator.com/companies/axiom/jobs/NMcjyK7-rust-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Axiom",
+   "website": "axiom.trade",
+   "src": "yc",
+   "crawledAt": 1797368353322
+  },
+  {
+   "title": "Founding Engineer",
+   "url": "https://www.ycombinator.com/companies/axiom/jobs/PYj0leR-founding-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Axiom",
+   "website": "axiom.trade",
+   "src": "yc",
+   "crawledAt": 1797368353322
   },
   {
    "title": "Revenue Ops Manager",
@@ -62951,6 +63171,19 @@
    "crawledAt": 1797314544246
   },
   {
+   "title": "Software Engineer",
+   "url": "https://www.ycombinator.com/companies/chestnut/jobs/GGNEow8-software-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Chestnut",
+   "website": "chestnutmortgage.com",
+   "src": "yc",
+   "crawledAt": 1797368355748
+  },
+  {
    "title": "Founding Account Executive",
    "url": "https://roark.ai/careers#founding-account-executive",
    "datePosted": null,
@@ -63775,6 +64008,45 @@
    "src": "yc",
    "page": "https://www.voiceos.com/",
    "crawledAt": 1797314663484
+  },
+  {
+   "title": "Distributed Systems Engineer",
+   "url": "https://www.humanbehavior.co/careers#distributed-systems-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Human Behavior",
+   "website": "humanbehavior.co",
+   "src": "yc",
+   "crawledAt": 1797368363847
+  },
+  {
+   "title": "Agentic Systems Engineer",
+   "url": "https://www.humanbehavior.co/careers#agentic-systems-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Human Behavior",
+   "website": "humanbehavior.co",
+   "src": "yc",
+   "crawledAt": 1797368363847
+  },
+  {
+   "title": "Product Engineer",
+   "url": "https://www.humanbehavior.co/careers#product-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Human Behavior",
+   "website": "humanbehavior.co",
+   "src": "yc",
+   "crawledAt": 1797368363847
   },
   {
    "title": "Founding GTM Lead",
@@ -68725,6 +68997,19 @@
    "crawledAt": 1797315233678
   },
   {
+   "title": "Founding Engineer",
+   "url": "https://www.ycombinator.com/companies/10x-science/jobs/FK8wuOk-founding-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "10x Science",
+   "website": "10xscience.com",
+   "src": "yc",
+   "crawledAt": 1797368378911
+  },
+  {
    "title": "Founding full-stack growth Engineer",
    "url": "https://www.ycombinator.com/companies/clara-2/jobs/8snci6k-founding-full-stack-growth-engineer",
    "datePosted": null,
@@ -69581,6 +69866,19 @@
    "crawledAt": 1797315282299
   },
   {
+   "title": "Sales Development Representative",
+   "url": "https://www.parameter.ai/careers#sales-development-representative",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Parameter",
+   "website": "parameter.ai",
+   "src": "yc",
+   "crawledAt": 1797368391681
+  },
+  {
    "title": "Founding Engineer (Full stack)",
    "url": "https://www.ycombinator.com/companies/fenrock-ai/jobs/cjkr5RF-founding-engineer-full-stack",
    "datePosted": null,
@@ -69901,6 +70199,19 @@
    "src": "yc",
    "page": "https://www.caretta.so/careers",
    "crawledAt": 1797315292007
+  },
+  {
+   "title": "Founding Engineer",
+   "url": "https://www.corelayer.com/careers#founding-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Corelayer",
+   "website": "corelayer.com",
+   "src": "yc",
+   "crawledAt": 1797368390291
   },
   {
    "title": "Founding Machine Learning Engineer",
