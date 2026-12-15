@@ -1,18 +1,18 @@
 {
- "generated": "2026-12-15T20:47:41.053Z",
+ "generated": "2026-12-15T20:51:10.354Z",
  "companies": 22940,
  "status": {
-  "found": 3310,
-  "no-ats": 11068,
-  "site": 3539,
-  "down": 5023
+  "found": 3317,
+  "no-ats": 11117,
+  "site": 3543,
+  "down": 4963
  },
  "byType": {
   "dover": 8,
-  "ashby": 706,
+  "ashby": 708,
   "workday": 567,
-  "lever": 289,
-  "gh": 920,
+  "lever": 291,
+  "gh": 923,
   "gem": 69,
   "rippling": 151,
   "workable": 188,
@@ -150,6 +150,14 @@
    "src": "yc"
   },
   {
+   "type": "gh",
+   "token": "submittable",
+   "url": "boards-api.greenhouse.io/v1/boards/submittable",
+   "label": "Submittable",
+   "website": "submittable.com",
+   "src": "yc"
+  },
+  {
    "type": "ashby",
    "token": "ScribdInc",
    "url": "jobs.ashbyhq.com/ScribdInc",
@@ -192,6 +200,14 @@
    "website": "smartasset.com",
    "page": "https://smartasset.com/careers",
    "src": "nyc"
+  },
+  {
+   "type": "lever",
+   "token": "backerkit",
+   "url": "jobs.lever.co/backerkit",
+   "label": "BackerKit",
+   "website": "backerkit.com",
+   "src": "yc"
   },
   {
    "type": "ashby",
@@ -454,6 +470,14 @@
   },
   {
    "type": "gh",
+   "token": "akidolabs",
+   "url": "job-boards.greenhouse.io/akidolabs",
+   "label": "AKIDO LABS INC",
+   "website": "akidolabs.com",
+   "src": "h1b"
+  },
+  {
+   "type": "gh",
    "token": "qventus",
    "url": "boards.greenhouse.io/embed/job_board/js?for=qventus",
    "label": "Qventus",
@@ -586,6 +610,14 @@
    "src": "nyc"
   },
   {
+   "type": "lever",
+   "token": "picktrace",
+   "url": "jobs.lever.co/picktrace",
+   "label": "PICKTRACE INC",
+   "website": "picktrace.com",
+   "src": "h1b"
+  },
+  {
    "type": "ashby",
    "token": "verge-labs",
    "url": "jobs.ashbyhq.com/verge-labs",
@@ -602,6 +634,14 @@
    "website": "tetrascience.com",
    "page": "https://www.tetrascience.com/",
    "src": "h1b"
+  },
+  {
+   "type": "gh",
+   "token": "bitmovin",
+   "url": "boards.greenhouse.io/embed/job_board/js?for=bitmovin",
+   "label": "Bitmovin",
+   "website": "bitmovin.com",
+   "src": "yc"
   },
   {
    "type": "workable",
@@ -1223,6 +1263,14 @@
    "src": "h1b"
   },
   {
+   "type": "ashby",
+   "token": "cointracker",
+   "url": "jobs.ashbyhq.com/cointracker",
+   "label": "CoinTracker",
+   "website": "cointracker.com",
+   "src": "yc"
+  },
+  {
    "type": "gh",
    "token": "modernhealth",
    "url": "boards.greenhouse.io/modernhealth",
@@ -1300,6 +1348,14 @@
    "label": "Shogun",
    "website": "getshogun.com",
    "page": "https://getshogun.com/careers",
+   "src": "yc"
+  },
+  {
+   "type": "ashby",
+   "token": "simetrik",
+   "url": "jobs.ashbyhq.com/simetrik",
+   "label": "Simetrik",
+   "website": "simetrik.com",
    "src": "yc"
   },
   {
@@ -32043,6 +32099,84 @@
    "crawledAt": 1797312359517
   },
   {
+   "title": "Internship - Customer Success",
+   "url": "https://www.ycombinator.com/companies/wefunder/jobs/bA6NF3o-internship-customer-success",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": "INTERN",
+   "startDate": null,
+   "via": "link",
+   "company": "Wefunder",
+   "website": "wefunder.com",
+   "src": "yc",
+   "crawledAt": 1797367726031
+  },
+  {
+   "title": "Visual & Micro-Interaction Designer",
+   "url": "https://www.ycombinator.com/companies/wefunder/jobs/yrzUeCQ-visual-micro-interaction-designer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Wefunder",
+   "website": "wefunder.com",
+   "src": "yc",
+   "crawledAt": 1797367726031
+  },
+  {
+   "title": "Chief Operating Officer",
+   "url": "https://www.ycombinator.com/companies/wefunder/jobs/Th6ZInC-chief-operating-officer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Wefunder",
+   "website": "wefunder.com",
+   "src": "yc",
+   "crawledAt": 1797367726031
+  },
+  {
+   "title": "Head of Sales, Syndicates",
+   "url": "https://www.ycombinator.com/companies/wefunder/jobs/EckBIJl-head-of-sales-syndicates",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Wefunder",
+   "website": "wefunder.com",
+   "src": "yc",
+   "crawledAt": 1797367726031
+  },
+  {
+   "title": "Lead Designer",
+   "url": "https://www.ycombinator.com/companies/wefunder/jobs/d14VZFb-lead-designer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Wefunder",
+   "website": "wefunder.com",
+   "src": "yc",
+   "crawledAt": 1797367726031
+  },
+  {
+   "title": "Full Stack Product Engineer",
+   "url": "https://www.ycombinator.com/companies/wefunder/jobs/oC8Vfe1-full-stack-product-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Wefunder",
+   "website": "wefunder.com",
+   "src": "yc",
+   "crawledAt": 1797367726031
+  },
+  {
    "title": "Chief Product Officer",
    "url": "https://www.goldbelly.com/jobs#chief-product-officer",
    "datePosted": null,
@@ -32293,6 +32427,19 @@
    "src": "yc",
    "page": "https://codenow.org/jobs",
    "crawledAt": 1797312374393
+  },
+  {
+   "title": "Account Executive - Global, Remote",
+   "url": "https://www.ycombinator.com/companies/magic/jobs/R53M6Gp-account-executive-global-remote",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Magic",
+   "website": "getmagic.com",
+   "src": "yc",
+   "crawledAt": 1797367736550
   },
   {
    "title": "Strategic Account Executive",
@@ -32923,6 +33070,32 @@
    "src": "yc",
    "page": "https://www.giveffect.com/jobs",
    "crawledAt": 1797312460374
+  },
+  {
+   "title": "Senior Software Engineer",
+   "url": "https://www.ycombinator.com/companies/assembly-com/jobs/s5keYI3-senior-software-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Assembly",
+   "website": "asm.co",
+   "src": "yc",
+   "crawledAt": 1797367738190
+  },
+  {
+   "title": "Customer Success Manager",
+   "url": "https://www.ycombinator.com/companies/assembly-com/jobs/e6AFh1N-customer-success-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Assembly",
+   "website": "asm.co",
+   "src": "yc",
+   "crawledAt": 1797367738190
   },
   {
    "title": "Head of Operations",
@@ -39980,6 +40153,123 @@
    "src": "yc",
    "page": "https://posthog.com/careers",
    "crawledAt": 1797312902289
+  },
+  {
+   "title": "Senior Technical Product Manager",
+   "url": "https://elysia.co/careers/#senior-technical-product-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Zitara Technologies, Inc.",
+   "website": "zitara.com",
+   "src": "yc",
+   "crawledAt": 1797367869982
+  },
+  {
+   "title": "Senior Data Scientist",
+   "url": "https://elysia.co/careers/#senior-data-scientist",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Zitara Technologies, Inc.",
+   "website": "zitara.com",
+   "src": "yc",
+   "crawledAt": 1797367869982
+  },
+  {
+   "title": "Senior Deployment Strategist",
+   "url": "https://elysia.co/careers/#senior-deployment-strategist",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Zitara Technologies, Inc.",
+   "website": "zitara.com",
+   "src": "yc",
+   "crawledAt": 1797367869982
+  },
+  {
+   "title": "Principal Deployment Strategist",
+   "url": "https://elysia.co/careers/#principal-deployment-strategist",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Zitara Technologies, Inc.",
+   "website": "zitara.com",
+   "src": "yc",
+   "crawledAt": 1797367869982
+  },
+  {
+   "title": "Data Engineer",
+   "url": "https://elysia.co/careers/#data-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Zitara Technologies, Inc.",
+   "website": "zitara.com",
+   "src": "yc",
+   "crawledAt": 1797367869982
+  },
+  {
+   "title": "Battery Systems Engineer",
+   "url": "https://elysia.co/careers/#battery-systems-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Zitara Technologies, Inc.",
+   "website": "zitara.com",
+   "src": "yc",
+   "crawledAt": 1797367869982
+  },
+  {
+   "title": "Senior Field Applications Engineer",
+   "url": "https://elysia.co/careers/#senior-field-applications-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Zitara Technologies, Inc.",
+   "website": "zitara.com",
+   "src": "yc",
+   "crawledAt": 1797367869982
+  },
+  {
+   "title": "Senior Engineer - Electrochemistry",
+   "url": "https://elysia.co/careers/#senior-engineer-electrochemistry",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Zitara Technologies, Inc.",
+   "website": "zitara.com",
+   "src": "yc",
+   "crawledAt": 1797367869982
+  },
+  {
+   "title": "Technical Specialist - Cell Model Delivery",
+   "url": "https://elysia.co/careers/#technical-specialist-cell-model-delivery",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Zitara Technologies, Inc.",
+   "website": "zitara.com",
+   "src": "yc",
+   "crawledAt": 1797367869982
   },
   {
    "title": "Solutions Engineer",
