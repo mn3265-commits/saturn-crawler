@@ -1,18 +1,18 @@
 {
- "generated": "2026-12-15T07:08:15.281Z",
+ "generated": "2026-12-15T07:13:25.745Z",
  "companies": 22940,
  "status": {
-  "found": 3152,
-  "no-ats": 11635,
+  "found": 3155,
+  "no-ats": 11632,
   "site": 3078,
   "down": 5075
  },
  "byType": {
   "dover": 8,
   "ashby": 701,
-  "workday": 543,
-  "lever": 266,
-  "gh": 871,
+  "workday": 544,
+  "lever": 267,
+  "gh": 872,
   "gem": 65,
   "rippling": 135,
   "workable": 179,
@@ -19387,11 +19387,30 @@
   },
   {
    "type": "lever",
+   "token": "modeln",
+   "url": "jobs.lever.co/modeln",
+   "label": "MODEL N INC",
+   "website": "modeln.com",
+   "page": "https://www.modeln.com/company/careers/",
+   "src": "h1b"
+  },
+  {
+   "type": "lever",
    "token": "grailbio",
    "url": "jobs.lever.co/grailbio",
    "label": "GRAIL INC",
    "website": "grail.com",
    "page": "https://grail.com/",
+   "src": "h1b"
+  },
+  {
+   "type": "workday",
+   "token": "idexx.wd115.myworkdayjobs.com",
+   "url": "idexx.wd115.myworkdayjobs.com/en-US/IDEXX",
+   "site": "IDEXX",
+   "label": "IDEXX LABORATORIES INC",
+   "website": "idexx.com",
+   "page": "https://www.idexx.com/en/about-idexx/idexx-stories/idexx-education-supports-continuous-learning-at-every-stage-of-a-veterinary-career/",
    "src": "h1b"
   },
   {
@@ -19549,6 +19568,15 @@
    "label": "NATIONAL INSTRUMENTS CORPORATION",
    "website": "ni.com",
    "page": "https://www.emerson.com/en/corporate/careers",
+   "src": "h1b"
+  },
+  {
+   "type": "gh",
+   "token": "salesloft",
+   "url": "job-boards.greenhouse.io/embed/job_board?for=salesloft",
+   "label": "CLARI INC",
+   "website": "clari.com",
+   "page": "https://www.salesloft.com/company/careers",
    "src": "h1b"
   },
   {
