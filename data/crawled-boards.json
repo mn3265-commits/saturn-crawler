@@ -1,17 +1,17 @@
 {
- "generated": "2026-12-15T10:41:26.705Z",
+ "generated": "2026-12-15T10:46:19.073Z",
  "companies": 22940,
  "status": {
-  "found": 3215,
-  "no-ats": 11459,
-  "site": 3246,
+  "found": 3216,
+  "no-ats": 11451,
+  "site": 3253,
   "down": 5020
  },
  "byType": {
   "dover": 8,
   "ashby": 701,
   "workday": 552,
-  "lever": 272,
+  "lever": 273,
   "gh": 900,
   "gem": 68,
   "rippling": 144,
@@ -23691,6 +23691,15 @@
    "label": "INFOTRUST LLC",
    "website": "infotrust.com",
    "page": "https://infotrust.com/careers/",
+   "src": "h1b"
+  },
+  {
+   "type": "lever",
+   "token": "modeln",
+   "url": "jobs.lever.co/modeln",
+   "label": "KALDEROS INC",
+   "website": "kalderos.com",
+   "page": "https://www.modeln.com/company/careers/",
    "src": "h1b"
   },
   {
@@ -224605,6 +224614,20 @@
    "crawledAt": 1797309505943
   },
   {
+   "title": "Software Engineer",
+   "url": "https://ecerasystem.com/careers#software-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "ECERA SYSTEM LLC",
+   "website": "ecerasystem.com",
+   "src": "h1b",
+   "page": "https://ecerasystem.com/jobs",
+   "crawledAt": 1797331351373
+  },
+  {
    "title": "Senior Software Developer",
    "url": "https://eaiti.com/career-application#senior-software-developer",
    "datePosted": null,
@@ -224787,6 +224810,146 @@
    "crawledAt": 1797309415264
   },
   {
+   "title": "Embedded Software Development Engineer",
+   "url": "https://embedur.com/careers/#embedded-software-development-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "EMBEDUR SYSTEMS INC",
+   "website": "embedur.com",
+   "src": "h1b",
+   "page": "https://embedur.com/jobs",
+   "crawledAt": 1797331396475
+  },
+  {
+   "title": "Quality Assurance Engineer",
+   "url": "https://embedur.com/careers/#quality-assurance-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "EMBEDUR SYSTEMS INC",
+   "website": "embedur.com",
+   "src": "h1b",
+   "page": "https://embedur.com/jobs",
+   "crawledAt": 1797331396475
+  },
+  {
+   "title": "Cloud Development Engineer",
+   "url": "https://embedur.com/careers/#cloud-development-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "EMBEDUR SYSTEMS INC",
+   "website": "embedur.com",
+   "src": "h1b",
+   "page": "https://embedur.com/jobs",
+   "crawledAt": 1797331396475
+  },
+  {
+   "title": "DevOps Engineer",
+   "url": "https://embedur.com/careers/#devops-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "EMBEDUR SYSTEMS INC",
+   "website": "embedur.com",
+   "src": "h1b",
+   "page": "https://embedur.com/jobs",
+   "crawledAt": 1797331396475
+  },
+  {
+   "title": "Technical Lead",
+   "url": "https://embedur.com/careers/#technical-lead",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "EMBEDUR SYSTEMS INC",
+   "website": "embedur.com",
+   "src": "h1b",
+   "page": "https://embedur.com/jobs",
+   "crawledAt": 1797331396475
+  },
+  {
+   "title": "Assistant Manager – Human Resources",
+   "url": "https://embedur.com/careers/#assistant-manager-human-resources",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "EMBEDUR SYSTEMS INC",
+   "website": "embedur.com",
+   "src": "h1b",
+   "page": "https://embedur.com/jobs",
+   "crawledAt": 1797331396475
+  },
+  {
+   "title": "Senior Software Engineer",
+   "url": "https://embedur.com/careers/#senior-software-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "EMBEDUR SYSTEMS INC",
+   "website": "embedur.com",
+   "src": "h1b",
+   "page": "https://embedur.com/jobs",
+   "crawledAt": 1797331396475
+  },
+  {
+   "title": "Software Engineer",
+   "url": "https://embedur.com/careers/#software-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "EMBEDUR SYSTEMS INC",
+   "website": "embedur.com",
+   "src": "h1b",
+   "page": "https://embedur.com/jobs",
+   "crawledAt": 1797331396475
+  },
+  {
+   "title": "Lead Analyst, Prepaid Payments",
+   "url": "https://escalent.co/careers-and-culture/#lead-analyst-prepaid-payments",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "ESCALENT INC",
+   "website": "escalent.co",
+   "src": "h1b",
+   "page": "https://escalent.co/careers-and-culture/",
+   "crawledAt": 1797331394595
+  },
+  {
+   "title": "AI Transformation Developer",
+   "url": "https://escalent.co/careers-and-culture/#ai-transformation-developer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "ESCALENT INC",
+   "website": "escalent.co",
+   "src": "h1b",
+   "page": "https://escalent.co/careers-and-culture/",
+   "crawledAt": 1797331394595
+  },
+  {
    "title": "Senior Designer, User Experience",
    "url": "https://www.dtex.ai/careers#senior-designer-user-experience",
    "datePosted": null,
@@ -224815,6 +224978,48 @@
    "crawledAt": 1797309504852
   },
   {
+   "title": "Marketing & Communications",
+   "url": "https://jobs.thermofisher.com/global/en/c/marketing-communications-jobs",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "COREVITAS LLC",
+   "website": "corevitas.com",
+   "src": "h1b",
+   "page": "https://jobs.thermofisher.com/global/en/clinical-research",
+   "crawledAt": 1797331408903
+  },
+  {
+   "title": "Operations",
+   "url": "https://jobs.thermofisher.com/global/en/manufacturing-production",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "COREVITAS LLC",
+   "website": "corevitas.com",
+   "src": "h1b",
+   "page": "https://jobs.thermofisher.com/global/en/clinical-research",
+   "crawledAt": 1797331408903
+  },
+  {
+   "title": "Sales & Business Development",
+   "url": "https://jobs.thermofisher.com/global/en/sales",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "COREVITAS LLC",
+   "website": "corevitas.com",
+   "src": "h1b",
+   "page": "https://jobs.thermofisher.com/global/en/clinical-research",
+   "crawledAt": 1797331408903
+  },
+  {
    "title": "Software Engineer, Icon Solutions",
    "url": "https://iconsolutions.com/careers#software-engineer-icon-solutions",
    "datePosted": null,
@@ -224827,6 +225032,230 @@
    "src": "h1b",
    "page": "https://iconsolutions.com/careers",
    "crawledAt": 1797309499720
+  },
+  {
+   "title": "Data Architect",
+   "url": "https://corp.infogen-labs.com/careers#data-architect",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "INFOGEN LABS INC",
+   "website": "infogen-labs.com",
+   "src": "h1b",
+   "page": "https://corp.infogen-labs.com/careers",
+   "crawledAt": 1797331454234
+  },
+  {
+   "title": "Product Designer",
+   "url": "https://corp.infogen-labs.com/careers#product-designer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "INFOGEN LABS INC",
+   "website": "infogen-labs.com",
+   "src": "h1b",
+   "page": "https://corp.infogen-labs.com/careers",
+   "crawledAt": 1797331454234
+  },
+  {
+   "title": "Business Analyst",
+   "url": "https://jobs.capstonec.com/jobs/business-analyst/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "CAPSTONE IT INC",
+   "website": "capstonec.com",
+   "src": "h1b",
+   "page": "https://jobs.capstonec.com/",
+   "crawledAt": 1797331453540
+  },
+  {
+   "title": "Integrations Analyst",
+   "url": "https://jobs.capstonec.com/jobs/integrations-analyst/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "CAPSTONE IT INC",
+   "website": "capstonec.com",
+   "src": "h1b",
+   "page": "https://jobs.capstonec.com/",
+   "crawledAt": 1797331453540
+  },
+  {
+   "title": "GRC Analyst",
+   "url": "https://jobs.capstonec.com/jobs/grc-analyst/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "CAPSTONE IT INC",
+   "website": "capstonec.com",
+   "src": "h1b",
+   "page": "https://jobs.capstonec.com/",
+   "crawledAt": 1797331453540
+  },
+  {
+   "title": "Mid-Level Java Engineer",
+   "url": "https://jobs.capstonec.com/jobs/mid-level-java-engineer/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "CAPSTONE IT INC",
+   "website": "capstonec.com",
+   "src": "h1b",
+   "page": "https://jobs.capstonec.com/",
+   "crawledAt": 1797331453540
+  },
+  {
+   "title": "Program Implementation Specialist",
+   "url": "https://jobs.capstonec.com/jobs/program-implementation-specialist/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "CAPSTONE IT INC",
+   "website": "capstonec.com",
+   "src": "h1b",
+   "page": "https://jobs.capstonec.com/",
+   "crawledAt": 1797331453540
+  },
+  {
+   "title": "Technical Program Manager",
+   "url": "https://jobs.capstonec.com/jobs/technical-program-manager/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "CAPSTONE IT INC",
+   "website": "capstonec.com",
+   "src": "h1b",
+   "page": "https://jobs.capstonec.com/",
+   "crawledAt": 1797331453540
+  },
+  {
+   "title": "Data Engineer",
+   "url": "https://jobs.capstonec.com/jobs/data-engineer/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "CAPSTONE IT INC",
+   "website": "capstonec.com",
+   "src": "h1b",
+   "page": "https://jobs.capstonec.com/",
+   "crawledAt": 1797331453540
+  },
+  {
+   "title": "Project Manager",
+   "url": "https://jobs.capstonec.com/jobs/project-manager-3/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "CAPSTONE IT INC",
+   "website": "capstonec.com",
+   "src": "h1b",
+   "page": "https://jobs.capstonec.com/",
+   "crawledAt": 1797331453540
+  },
+  {
+   "title": "Project Manager",
+   "url": "https://jobs.capstonec.com/jobs/project-manager-2/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "CAPSTONE IT INC",
+   "website": "capstonec.com",
+   "src": "h1b",
+   "page": "https://jobs.capstonec.com/",
+   "crawledAt": 1797331453540
+  },
+  {
+   "title": "Sr. GCP Platform Engineer",
+   "url": "https://jobs.capstonec.com/jobs/sr-gcp-platform-engineer/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "CAPSTONE IT INC",
+   "website": "capstonec.com",
+   "src": "h1b",
+   "page": "https://jobs.capstonec.com/",
+   "crawledAt": 1797331453540
+  },
+  {
+   "title": "Sr. Java Developer",
+   "url": "https://jobs.capstonec.com/jobs/sr-java-developer/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "CAPSTONE IT INC",
+   "website": "capstonec.com",
+   "src": "h1b",
+   "page": "https://jobs.capstonec.com/",
+   "crawledAt": 1797331453540
+  },
+  {
+   "title": "DevOps Engineer 2",
+   "url": "https://jobs.capstonec.com/jobs/devops-engineer-2/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "CAPSTONE IT INC",
+   "website": "capstonec.com",
+   "src": "h1b",
+   "page": "https://jobs.capstonec.com/",
+   "crawledAt": 1797331453540
+  },
+  {
+   "title": "Cloud Architect",
+   "url": "https://jobs.capstonec.com/jobs/cloud-architect/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "CAPSTONE IT INC",
+   "website": "capstonec.com",
+   "src": "h1b",
+   "page": "https://jobs.capstonec.com/",
+   "crawledAt": 1797331453540
+  },
+  {
+   "title": "Platform Engineer",
+   "url": "https://jobs.capstonec.com/jobs/platform-engineer/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "CAPSTONE IT INC",
+   "website": "capstonec.com",
+   "src": "h1b",
+   "page": "https://jobs.capstonec.com/",
+   "crawledAt": 1797331453540
   },
   {
    "title": "Chief Data Scientist, DS Box",
@@ -224911,6 +225340,550 @@
    "src": "h1b",
    "page": "https://www.nearearth.aero/careers",
    "crawledAt": 1797309516651
+  },
+  {
+   "title": "OSINT Capabilities Manager",
+   "url": "https://www.nextechsol.com/careers",
+   "datePosted": "2026-12-15",
+   "locations": [
+    "Reston, VA, US"
+   ],
+   "employmentType": "FULL_TIME",
+   "startDate": null,
+   "via": "jsonld",
+   "company": "NEXTECH SOLUTIONS",
+   "website": "nextechsol.com",
+   "src": "h1b",
+   "page": "https://www.nextechsol.com/careers",
+   "crawledAt": 1797331570812
+  },
+  {
+   "title": "Facilities Custodial Specialist",
+   "url": "https://www.nextechsol.com/careers",
+   "datePosted": "2026-12-15",
+   "locations": [
+    "Tampa, FL, US"
+   ],
+   "employmentType": "FULL_TIME",
+   "startDate": null,
+   "via": "jsonld",
+   "company": "NEXTECH SOLUTIONS",
+   "website": "nextechsol.com",
+   "src": "h1b",
+   "page": "https://www.nextechsol.com/careers",
+   "crawledAt": 1797331570812
+  },
+  {
+   "title": "UAS Field Systems Engineer CONUS",
+   "url": "https://www.nextechsol.com/careers",
+   "datePosted": "2026-12-15",
+   "locations": [
+    "Summit Point, WV, US"
+   ],
+   "employmentType": "FULL_TIME",
+   "startDate": null,
+   "via": "jsonld",
+   "company": "NEXTECH SOLUTIONS",
+   "website": "nextechsol.com",
+   "src": "h1b",
+   "page": "https://www.nextechsol.com/careers",
+   "crawledAt": 1797331570812
+  },
+  {
+   "title": "UAS Intelligence Analyst",
+   "url": "https://www.nextechsol.com/careers",
+   "datePosted": "2026-12-15",
+   "locations": [
+    "Sterling, VA, US"
+   ],
+   "employmentType": "FULL_TIME",
+   "startDate": null,
+   "via": "jsonld",
+   "company": "NEXTECH SOLUTIONS",
+   "website": "nextechsol.com",
+   "src": "h1b",
+   "page": "https://www.nextechsol.com/careers",
+   "crawledAt": 1797331570812
+  },
+  {
+   "title": "UAS Field Systems Engineer (Baghdad)",
+   "url": "https://www.nextechsol.com/careers",
+   "datePosted": "2026-12-15",
+   "locations": [
+    "OCONUS, US"
+   ],
+   "employmentType": "FULL_TIME",
+   "startDate": null,
+   "via": "jsonld",
+   "company": "NEXTECH SOLUTIONS",
+   "website": "nextechsol.com",
+   "src": "h1b",
+   "page": "https://www.nextechsol.com/careers",
+   "crawledAt": 1797331570812
+  },
+  {
+   "title": "UAS Engineer",
+   "url": "https://www.nextechsol.com/careers",
+   "datePosted": "2026-12-15",
+   "locations": [
+    "Sterling, VA, US"
+   ],
+   "employmentType": "FULL_TIME",
+   "startDate": null,
+   "via": "jsonld",
+   "company": "NEXTECH SOLUTIONS",
+   "website": "nextechsol.com",
+   "src": "h1b",
+   "page": "https://www.nextechsol.com/careers",
+   "crawledAt": 1797331570812
+  },
+  {
+   "title": "UAS Test Analyst",
+   "url": "https://www.nextechsol.com/careers",
+   "datePosted": "2026-12-15",
+   "locations": [
+    "Summit Point, WV, US"
+   ],
+   "employmentType": "FULL_TIME",
+   "startDate": null,
+   "via": "jsonld",
+   "company": "NEXTECH SOLUTIONS",
+   "website": "nextechsol.com",
+   "src": "h1b",
+   "page": "https://www.nextechsol.com/careers",
+   "crawledAt": 1797331570812
+  },
+  {
+   "title": "UAS Solutions Development Project Manager",
+   "url": "https://www.nextechsol.com/careers",
+   "datePosted": "2026-12-15",
+   "locations": [
+    "Sterling, VA, US"
+   ],
+   "employmentType": "FULL_TIME",
+   "startDate": null,
+   "via": "jsonld",
+   "company": "NEXTECH SOLUTIONS",
+   "website": "nextechsol.com",
+   "src": "h1b",
+   "page": "https://www.nextechsol.com/careers",
+   "crawledAt": 1797331570812
+  },
+  {
+   "title": "Principal Engineer",
+   "url": "https://www.nextechsol.com/careers",
+   "datePosted": "2026-12-15",
+   "locations": [
+    "Sterling, VA, US"
+   ],
+   "employmentType": "FULL_TIME",
+   "startDate": null,
+   "via": "jsonld",
+   "company": "NEXTECH SOLUTIONS",
+   "website": "nextechsol.com",
+   "src": "h1b",
+   "page": "https://www.nextechsol.com/careers",
+   "crawledAt": 1797331570812
+  },
+  {
+   "title": "Network Engineer",
+   "url": "https://www.nextechsol.com/careers",
+   "datePosted": "2026-12-15",
+   "locations": [
+    "Gainesville, VA, US"
+   ],
+   "employmentType": "FULL_TIME",
+   "startDate": null,
+   "via": "jsonld",
+   "company": "NEXTECH SOLUTIONS",
+   "website": "nextechsol.com",
+   "src": "h1b",
+   "page": "https://www.nextechsol.com/careers",
+   "crawledAt": 1797331570812
+  },
+  {
+   "title": "C-UAS Support Technician",
+   "url": "https://www.nextechsol.com/careers",
+   "datePosted": "2026-12-15",
+   "locations": [
+    "Summit Point, WV, US"
+   ],
+   "employmentType": "FULL_TIME",
+   "startDate": null,
+   "via": "jsonld",
+   "company": "NEXTECH SOLUTIONS",
+   "website": "nextechsol.com",
+   "src": "h1b",
+   "page": "https://www.nextechsol.com/careers",
+   "crawledAt": 1797331570812
+  },
+  {
+   "title": "Program Support Specialist",
+   "url": "https://www.nextechsol.com/careers",
+   "datePosted": "2026-12-15",
+   "locations": [
+    "Tampa, FL, US"
+   ],
+   "employmentType": "FULL_TIME",
+   "startDate": null,
+   "via": "jsonld",
+   "company": "NEXTECH SOLUTIONS",
+   "website": "nextechsol.com",
+   "src": "h1b",
+   "page": "https://www.nextechsol.com/careers",
+   "crawledAt": 1797331570812
+  },
+  {
+   "title": "Telecom / OP Technician",
+   "url": "https://www.nextechsol.com/careers",
+   "datePosted": "2026-12-15",
+   "locations": [
+    "Chesapeake, VA, US"
+   ],
+   "employmentType": "FULL_TIME",
+   "startDate": null,
+   "via": "jsonld",
+   "company": "NEXTECH SOLUTIONS",
+   "website": "nextechsol.com",
+   "src": "h1b",
+   "page": "https://www.nextechsol.com/careers",
+   "crawledAt": 1797331570812
+  },
+  {
+   "title": "Security Guard l",
+   "url": "https://www.nextechsol.com/careers",
+   "datePosted": "2026-12-15",
+   "locations": [
+    "Saipan, US"
+   ],
+   "employmentType": "FULL_TIME",
+   "startDate": null,
+   "via": "jsonld",
+   "company": "NEXTECH SOLUTIONS",
+   "website": "nextechsol.com",
+   "src": "h1b",
+   "page": "https://www.nextechsol.com/careers",
+   "crawledAt": 1797331570812
+  },
+  {
+   "title": "Senior RF Engineer",
+   "url": "https://www.nextechsol.com/careers",
+   "datePosted": "2026-12-15",
+   "locations": [
+    "Sterling, VA, US"
+   ],
+   "employmentType": "FULL_TIME",
+   "startDate": null,
+   "via": "jsonld",
+   "company": "NEXTECH SOLUTIONS",
+   "website": "nextechsol.com",
+   "src": "h1b",
+   "page": "https://www.nextechsol.com/careers",
+   "crawledAt": 1797331570812
+  },
+  {
+   "title": "Senior Pipeline Engineer",
+   "url": "https://www.nextechsol.com/careers",
+   "datePosted": "2026-12-15",
+   "locations": [
+    "Tampa, FL, US"
+   ],
+   "employmentType": "FULL_TIME",
+   "startDate": null,
+   "via": "jsonld",
+   "company": "NEXTECH SOLUTIONS",
+   "website": "nextechsol.com",
+   "src": "h1b",
+   "page": "https://www.nextechsol.com/careers",
+   "crawledAt": 1797331570812
+  },
+  {
+   "title": "Sales Fulfillment & Operations Analyst Intern",
+   "url": "https://www.nextechsol.com/careers",
+   "datePosted": "2026-12-15",
+   "locations": [
+    "Gainesville, VA, US"
+   ],
+   "employmentType": "TEMPORARY",
+   "startDate": null,
+   "via": "jsonld",
+   "company": "NEXTECH SOLUTIONS",
+   "website": "nextechsol.com",
+   "src": "h1b",
+   "page": "https://www.nextechsol.com/careers",
+   "crawledAt": 1797331570812
+  },
+  {
+   "title": "HQ NMCI Requirements Support",
+   "url": "https://www.nextechsol.com/careers",
+   "datePosted": "2026-12-15",
+   "locations": [
+    "San Diego, CA, US"
+   ],
+   "employmentType": "FULL_TIME",
+   "startDate": null,
+   "via": "jsonld",
+   "company": "NEXTECH SOLUTIONS",
+   "website": "nextechsol.com",
+   "src": "h1b",
+   "page": "https://www.nextechsol.com/careers",
+   "crawledAt": 1797331570812
+  },
+  {
+   "title": "Customer Success Engineer II",
+   "url": "https://www.nextechsol.com/careers",
+   "datePosted": "2026-12-15",
+   "locations": [
+    "Tampa, FL, US"
+   ],
+   "employmentType": "FULL_TIME",
+   "startDate": null,
+   "via": "jsonld",
+   "company": "NEXTECH SOLUTIONS",
+   "website": "nextechsol.com",
+   "src": "h1b",
+   "page": "https://www.nextechsol.com/careers",
+   "crawledAt": 1797331570812
+  },
+  {
+   "title": "Sales Director - ARMY",
+   "url": "https://www.nextechsol.com/careers",
+   "datePosted": "2026-12-15",
+   "locations": [
+    "Aberdeen Proving Ground, MD, US"
+   ],
+   "employmentType": "FULL_TIME",
+   "startDate": null,
+   "via": "jsonld",
+   "company": "NEXTECH SOLUTIONS",
+   "website": "nextechsol.com",
+   "src": "h1b",
+   "page": "https://www.nextechsol.com/careers",
+   "crawledAt": 1797331570812
+  },
+  {
+   "title": "Systems Integration Engineer",
+   "url": "https://www.nextechsol.com/careers",
+   "datePosted": "2026-12-15",
+   "locations": [
+    "Gainesville, VA, US"
+   ],
+   "employmentType": "FULL_TIME",
+   "startDate": null,
+   "via": "jsonld",
+   "company": "NEXTECH SOLUTIONS",
+   "website": "nextechsol.com",
+   "src": "h1b",
+   "page": "https://www.nextechsol.com/careers",
+   "crawledAt": 1797331570812
+  },
+  {
+   "title": "IT Support Technician",
+   "url": "https://www.nextechsol.com/careers",
+   "datePosted": "2026-12-15",
+   "locations": [
+    "Huntsville, AL, US"
+   ],
+   "employmentType": "FULL_TIME",
+   "startDate": null,
+   "via": "jsonld",
+   "company": "NEXTECH SOLUTIONS",
+   "website": "nextechsol.com",
+   "src": "h1b",
+   "page": "https://www.nextechsol.com/careers",
+   "crawledAt": 1797331570812
+  },
+  {
+   "title": "Program Controller",
+   "url": "https://www.nextechsol.com/careers",
+   "datePosted": "2026-12-15",
+   "locations": [
+    "Huntsville, AL, US"
+   ],
+   "employmentType": "FULL_TIME",
+   "startDate": null,
+   "via": "jsonld",
+   "company": "NEXTECH SOLUTIONS",
+   "website": "nextechsol.com",
+   "src": "h1b",
+   "page": "https://www.nextechsol.com/careers",
+   "crawledAt": 1797331570812
+  },
+  {
+   "title": "Systems Engineer",
+   "url": "https://www.nextechsol.com/careers",
+   "datePosted": "2026-12-15",
+   "locations": [
+    "Gainesville, VA, US"
+   ],
+   "employmentType": "FULL_TIME",
+   "startDate": null,
+   "via": "jsonld",
+   "company": "NEXTECH SOLUTIONS",
+   "website": "nextechsol.com",
+   "src": "h1b",
+   "page": "https://www.nextechsol.com/careers",
+   "crawledAt": 1797331570812
+  },
+  {
+   "title": "Customer Success Manager",
+   "url": "https://www.nextechsol.com/careers",
+   "datePosted": "2026-12-15",
+   "locations": [
+    "Gainesville, VA, US"
+   ],
+   "employmentType": "FULL_TIME",
+   "startDate": null,
+   "via": "jsonld",
+   "company": "NEXTECH SOLUTIONS",
+   "website": "nextechsol.com",
+   "src": "h1b",
+   "page": "https://www.nextechsol.com/careers",
+   "crawledAt": 1797331570812
+  },
+  {
+   "title": "Ashore Enterprise Network and Deployable Type Wing Admin",
+   "url": "https://www.nextechsol.com/careers",
+   "datePosted": "2026-12-15",
+   "locations": [
+    "Lemoore, CA, US"
+   ],
+   "employmentType": "FULL_TIME",
+   "startDate": null,
+   "via": "jsonld",
+   "company": "NEXTECH SOLUTIONS",
+   "website": "nextechsol.com",
+   "src": "h1b",
+   "page": "https://www.nextechsol.com/careers",
+   "crawledAt": 1797331570812
+  },
+  {
+   "title": "Cloud Network Engineer",
+   "url": "https://www.nextechsol.com/careers",
+   "datePosted": "2026-12-15",
+   "locations": [
+    "Tampa, FL, US"
+   ],
+   "employmentType": "FULL_TIME",
+   "startDate": null,
+   "via": "jsonld",
+   "company": "NEXTECH SOLUTIONS",
+   "website": "nextechsol.com",
+   "src": "h1b",
+   "page": "https://www.nextechsol.com/careers",
+   "crawledAt": 1797331570812
+  },
+  {
+   "title": "Director of Customer Engagement",
+   "url": "https://www.nextechsol.com/careers",
+   "datePosted": "2026-12-15",
+   "locations": [
+    "Tampa, FL, US"
+   ],
+   "employmentType": "FULL_TIME",
+   "startDate": null,
+   "via": "jsonld",
+   "company": "NEXTECH SOLUTIONS",
+   "website": "nextechsol.com",
+   "src": "h1b",
+   "page": "https://www.nextechsol.com/careers",
+   "crawledAt": 1797331570812
+  },
+  {
+   "title": "Tactical Communication Systems Engineer",
+   "url": "https://www.nextechsol.com/careers",
+   "datePosted": "2026-12-15",
+   "locations": [
+    "Sterling, VA, US"
+   ],
+   "employmentType": "FULL_TIME",
+   "startDate": null,
+   "via": "jsonld",
+   "company": "NEXTECH SOLUTIONS",
+   "website": "nextechsol.com",
+   "src": "h1b",
+   "page": "https://www.nextechsol.com/careers",
+   "crawledAt": 1797331570812
+  },
+  {
+   "title": "Developer",
+   "url": "https://www.nextechsol.com/careers",
+   "datePosted": "2026-12-15",
+   "locations": [
+    "Tampa, FL, US"
+   ],
+   "employmentType": "FULL_TIME",
+   "startDate": null,
+   "via": "jsonld",
+   "company": "NEXTECH SOLUTIONS",
+   "website": "nextechsol.com",
+   "src": "h1b",
+   "page": "https://www.nextechsol.com/careers",
+   "crawledAt": 1797331570812
+  },
+  {
+   "title": "Business Systems Developer",
+   "url": "https://www.nextechsol.com/careers",
+   "datePosted": "2026-12-15",
+   "locations": [
+    "OCONUS, US"
+   ],
+   "employmentType": "FULL_TIME",
+   "startDate": null,
+   "via": "jsonld",
+   "company": "NEXTECH SOLUTIONS",
+   "website": "nextechsol.com",
+   "src": "h1b",
+   "page": "https://www.nextechsol.com/careers",
+   "crawledAt": 1797331570812
+  },
+  {
+   "title": "TAK Systems Engineer",
+   "url": "https://www.nextechsol.com/careers",
+   "datePosted": "2026-12-15",
+   "locations": [
+    "Gainesville, VA, US"
+   ],
+   "employmentType": "FULL_TIME",
+   "startDate": null,
+   "via": "jsonld",
+   "company": "NEXTECH SOLUTIONS",
+   "website": "nextechsol.com",
+   "src": "h1b",
+   "page": "https://www.nextechsol.com/careers",
+   "crawledAt": 1797331570812
+  },
+  {
+   "title": "Cybersecurity Analyst",
+   "url": "https://www.nextechsol.com/careers",
+   "datePosted": "2026-12-15",
+   "locations": [
+    "OCONUS, US"
+   ],
+   "employmentType": "FULL_TIME",
+   "startDate": null,
+   "via": "jsonld",
+   "company": "NEXTECH SOLUTIONS",
+   "website": "nextechsol.com",
+   "src": "h1b",
+   "page": "https://www.nextechsol.com/careers",
+   "crawledAt": 1797331570812
+  },
+  {
+   "title": "General Application",
+   "url": "https://www.nextechsol.com/careers",
+   "datePosted": "2026-12-15",
+   "locations": [
+    "Tampa, FL, US"
+   ],
+   "employmentType": "FULL_TIME",
+   "startDate": null,
+   "via": "jsonld",
+   "company": "NEXTECH SOLUTIONS",
+   "website": "nextechsol.com",
+   "src": "h1b",
+   "page": "https://www.nextechsol.com/careers",
+   "crawledAt": 1797331570812
   },
   {
    "title": "Performance Digital Marketing Specialist (New Mobile Apps) Remote / Hybrid",
