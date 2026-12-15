@@ -1,17 +1,17 @@
 {
- "generated": "2026-12-15T11:54:40.809Z",
+ "generated": "2026-12-15T11:59:01.157Z",
  "companies": 22940,
  "status": {
-  "found": 3236,
-  "no-ats": 11368,
-  "site": 3323,
+  "found": 3238,
+  "no-ats": 11364,
+  "site": 3325,
   "down": 5013
  },
  "byType": {
   "dover": 8,
   "ashby": 703,
   "workday": 553,
-  "lever": 278,
+  "lever": 280,
   "gh": 904,
   "gem": 68,
   "rippling": 146,
@@ -25286,6 +25286,15 @@
    "src": "h1b"
   },
   {
+   "type": "lever",
+   "token": "cprime",
+   "url": "jobs.lever.co/cprime",
+   "label": "INTEGRHYTHM INC DBA INRY",
+   "website": "inry.com",
+   "page": "https://www.cprime.com/careers/",
+   "src": "h1b"
+  },
+  {
    "type": "workday",
    "token": "lfb.wd3.myworkdayjobs.com",
    "url": "lfb.wd3.myworkdayjobs.com/LFB_External_Careers",
@@ -25311,6 +25320,15 @@
    "label": "METHODS MASTERY LLC",
    "website": "methodsandmastery.com",
    "page": "https://methodsandmastery.com/",
+   "src": "h1b"
+  },
+  {
+   "type": "lever",
+   "token": "mindtickle",
+   "url": "jobs.lever.co/mindtickle",
+   "label": "MINDTICKLE INC",
+   "website": "mindtickle.com",
+   "page": "https://mindtickle.com/jobs",
    "src": "h1b"
   },
   {
@@ -249314,6 +249332,34 @@
    "crawledAt": 1797309544715
   },
   {
+   "title": "Backend Developer",
+   "url": "https://kevadiya.com/careers#backend-developer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "KEVADIYA INC",
+   "website": "kevadiya.com",
+   "src": "h1b",
+   "page": "https://kevadiya.com/jobs",
+   "crawledAt": 1797335792462
+  },
+  {
+   "title": "Platform Engineer",
+   "url": "https://kevadiya.com/careers#platform-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "KEVADIYA INC",
+   "website": "kevadiya.com",
+   "src": "h1b",
+   "page": "https://kevadiya.com/jobs",
+   "crawledAt": 1797335792462
+  },
+  {
    "title": "DESIGN ASSOCIATE",
    "url": "https://www.johnsonfavaro.com/careers#design-associate",
    "datePosted": null,
@@ -249830,6 +249876,20 @@
    "src": "h1b",
    "page": "https://www.kongsbergmaritime.com/a-career-with-kongsberg-maritime/",
    "crawledAt": 1797309539780
+  },
+  {
+   "title": "EIT / Engineering Designer | Multiple Offices",
+   "url": "https://www.leeengineering.com/careers/eit-engineering-designer-multiple/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "LEE ENGINEERING LLC",
+   "website": "leeengineering.com",
+   "src": "h1b",
+   "page": "https://www.leeengineering.com/",
+   "crawledAt": 1797335873342
   },
   {
    "title": "Implementation Consultant",
