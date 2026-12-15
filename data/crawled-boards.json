@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-15T10:02:50.981Z",
+ "generated": "2026-12-15T10:07:54.259Z",
  "companies": 22940,
  "status": {
-  "found": 3198,
-  "no-ats": 11527,
-  "site": 3195,
+  "found": 3200,
+  "no-ats": 11523,
+  "site": 3197,
   "down": 5020
  },
  "byType": {
@@ -12,9 +12,9 @@
   "ashby": 701,
   "workday": 550,
   "lever": 271,
-  "gh": 892,
+  "gh": 893,
   "gem": 68,
-  "rippling": 138,
+  "rippling": 139,
   "workable": 182,
   "bamboohr": 164,
   "smartrecruiters": 56,
@@ -22285,6 +22285,15 @@
    "src": "h1b"
   },
   {
+   "type": "rippling",
+   "token": "cdn-cgi",
+   "url": "ats.rippling.com/cdn-cgi",
+   "label": "ANALOG BITS INC",
+   "website": "analogbits.com",
+   "page": "https://www.analogbits.com/career/",
+   "src": "h1b"
+  },
+  {
    "type": "recruitee",
    "token": "careers-analytics",
    "url": "careers-analytics.recruitee.com",
@@ -22327,6 +22336,15 @@
    "label": "PINGER INC",
    "website": "pinger.com",
    "page": "https://www.pinger.com/careers/",
+   "src": "h1b"
+  },
+  {
+   "type": "gh",
+   "token": "tebra",
+   "url": "boards-api.greenhouse.io/v1/boards/tebra",
+   "label": "PATIENTPOP INC",
+   "website": "patientpop.com",
+   "page": "https://www.tebra.com/jobs",
    "src": "h1b"
   },
   {
@@ -57097,7 +57115,7 @@
    "website": "substrate.cc",
    "src": "yc",
    "page": "https://www.ycombinator.com/companies/substrate/jobs/",
-   "crawledAt": 1797245808588
+   "crawledAt": 1797328996267
   },
   {
    "title": "Founding Account Executive",
@@ -57111,7 +57129,7 @@
    "website": "paxai.com",
    "src": "yc",
    "page": "https://www.paxai.com/",
-   "crawledAt": 1797245809967
+   "crawledAt": 1797328994199
   },
   {
    "title": "Software Engineer (Senior)",
@@ -57125,7 +57143,7 @@
    "website": "paxai.com",
    "src": "yc",
    "page": "https://www.paxai.com/",
-   "crawledAt": 1797245809967
+   "crawledAt": 1797328994199
   },
   {
    "title": "Software Engineer (Early Career)",
@@ -57139,7 +57157,7 @@
    "website": "paxai.com",
    "src": "yc",
    "page": "https://www.paxai.com/",
-   "crawledAt": 1797245809967
+   "crawledAt": 1797328994199
   },
   {
    "title": "Forward Deployed Engineer",
@@ -58049,7 +58067,7 @@
    "website": "moretapay.com",
    "src": "yc",
    "page": "https://moretapay.com/",
-   "crawledAt": 1797245819166
+   "crawledAt": 1797329004151
   },
   {
    "title": "Founding Operations Lead",
@@ -60096,7 +60114,7 @@
    "website": "carecycle.ai",
    "src": "yc",
    "page": "https://www.workatastartup.com/companies/carecycle",
-   "crawledAt": 1797245814600
+   "crawledAt": 1797329001121
   },
   {
    "title": "Product Manager Jobs in San Francisco",
@@ -60110,7 +60128,7 @@
    "website": "carecycle.ai",
    "src": "yc",
    "page": "https://www.workatastartup.com/companies/carecycle",
-   "crawledAt": 1797245814600
+   "crawledAt": 1797329001121
   },
   {
    "title": "Software Engineer Jobs in New York",
@@ -60124,7 +60142,7 @@
    "website": "carecycle.ai",
    "src": "yc",
    "page": "https://www.workatastartup.com/companies/carecycle",
-   "crawledAt": 1797245814600
+   "crawledAt": 1797329001121
   },
   {
    "title": "Product Manager Jobs in New York",
@@ -60138,7 +60156,7 @@
    "website": "carecycle.ai",
    "src": "yc",
    "page": "https://www.workatastartup.com/companies/carecycle",
-   "crawledAt": 1797245814600
+   "crawledAt": 1797329001121
   },
   {
    "title": "Software Engineer Jobs in Los Angeles",
@@ -60152,7 +60170,7 @@
    "website": "carecycle.ai",
    "src": "yc",
    "page": "https://www.workatastartup.com/companies/carecycle",
-   "crawledAt": 1797245814600
+   "crawledAt": 1797329001121
   },
   {
    "title": "Product Manager Jobs in Los Angeles",
@@ -60166,7 +60184,7 @@
    "website": "carecycle.ai",
    "src": "yc",
    "page": "https://www.workatastartup.com/companies/carecycle",
-   "crawledAt": 1797245814600
+   "crawledAt": 1797329001121
   },
   {
    "title": "Founding Forward-Deployed Engineer",
@@ -63427,7 +63445,7 @@
    "website": "slashy.com",
    "src": "yc",
    "page": "https://www.slashy.com/jobs",
-   "crawledAt": 1797245820377
+   "crawledAt": 1797329009002
   },
   {
    "title": "Founding Design Engineer San Francisco Bay Area · Hybrid ·",
@@ -63441,7 +63459,7 @@
    "website": "slashy.com",
    "src": "yc",
    "page": "https://www.slashy.com/jobs",
-   "crawledAt": 1797245820377
+   "crawledAt": 1797329009002
   },
   {
    "title": "Founding Designer San Francisco Bay Area · Hybrid ·",
@@ -63455,7 +63473,7 @@
    "website": "slashy.com",
    "src": "yc",
    "page": "https://www.slashy.com/jobs",
-   "crawledAt": 1797245820377
+   "crawledAt": 1797329009002
   },
   {
    "title": "Generalist San Francisco Bay Area · Hybrid ·",
@@ -63469,7 +63487,7 @@
    "website": "slashy.com",
    "src": "yc",
    "page": "https://www.slashy.com/jobs",
-   "crawledAt": 1797245820377
+   "crawledAt": 1797329009002
   },
   {
    "title": "Generalist Engineer, AI Advertising Infra",
@@ -63679,7 +63697,7 @@
    "website": "rimba.ai",
    "src": "yc",
    "page": "https://www.rimba.ai/",
-   "crawledAt": 1797245828164
+   "crawledAt": 1797329012912
   },
   {
    "title": "ISCC Sustainability Certification Manager",
@@ -63693,7 +63711,7 @@
    "website": "rimba.ai",
    "src": "yc",
    "page": "https://www.rimba.ai/",
-   "crawledAt": 1797245828164
+   "crawledAt": 1797329012912
   },
   {
    "title": "IT/OT Integration Engineer",
@@ -63707,7 +63725,7 @@
    "website": "rimba.ai",
    "src": "yc",
    "page": "https://www.rimba.ai/",
-   "crawledAt": 1797245828164
+   "crawledAt": 1797329012912
   },
   {
    "title": "Senior Software Engineer, Core Team",
@@ -63721,7 +63739,7 @@
    "website": "rimba.ai",
    "src": "yc",
    "page": "https://www.rimba.ai/",
-   "crawledAt": 1797245828164
+   "crawledAt": 1797329012912
   },
   {
    "title": "Founding GTM",
@@ -65511,7 +65529,7 @@
    "website": "getlexi.io",
    "src": "yc",
    "page": "https://www.getlexi.io/careers",
-   "crawledAt": 1797245911041
+   "crawledAt": 1797328988321
   },
   {
    "title": "Technical Sales Lead — Chennai",
@@ -65525,7 +65543,7 @@
    "website": "getlexi.io",
    "src": "yc",
    "page": "https://www.getlexi.io/careers",
-   "crawledAt": 1797245911041
+   "crawledAt": 1797328988321
   },
   {
    "title": "Technical Project Manager — Chennai",
@@ -65539,7 +65557,7 @@
    "website": "getlexi.io",
    "src": "yc",
    "page": "https://www.getlexi.io/careers",
-   "crawledAt": 1797245911041
+   "crawledAt": 1797328988321
   },
   {
    "title": "Sales Lead — Delhi",
@@ -65553,7 +65571,7 @@
    "website": "getlexi.io",
    "src": "yc",
    "page": "https://www.getlexi.io/careers",
-   "crawledAt": 1797245911041
+   "crawledAt": 1797328988321
   },
   {
    "title": "B2B Marketing Manager — Chennai",
@@ -65567,7 +65585,7 @@
    "website": "getlexi.io",
    "src": "yc",
    "page": "https://www.getlexi.io/careers",
-   "crawledAt": 1797245911041
+   "crawledAt": 1797328988321
   },
   {
    "title": "AI Engineer",
@@ -67188,7 +67206,7 @@
    "website": "luel.ai",
    "src": "yc",
    "page": "https://www.luel.ai/",
-   "crawledAt": 1797245824620
+   "crawledAt": 1797329012681
   },
   {
    "title": "Research Engineer, Evaluations",
@@ -67202,7 +67220,7 @@
    "website": "luel.ai",
    "src": "yc",
    "page": "https://www.luel.ai/",
-   "crawledAt": 1797245824620
+   "crawledAt": 1797329012681
   },
   {
    "title": "Lead Adversarial Engineer, Data Integrity",
@@ -67216,7 +67234,7 @@
    "website": "luel.ai",
    "src": "yc",
    "page": "https://www.luel.ai/",
-   "crawledAt": 1797245824620
+   "crawledAt": 1797329012681
   },
   {
    "title": "Forward Deployed Engineer, Frontier Labs",
@@ -67230,7 +67248,7 @@
    "website": "luel.ai",
    "src": "yc",
    "page": "https://www.luel.ai/",
-   "crawledAt": 1797245824620
+   "crawledAt": 1797329012681
   },
   {
    "title": "Human Data Architect",
@@ -67244,7 +67262,7 @@
    "website": "luel.ai",
    "src": "yc",
    "page": "https://www.luel.ai/",
-   "crawledAt": 1797245824620
+   "crawledAt": 1797329012681
   },
   {
    "title": "Product Manager, Real-World Data",
@@ -67258,7 +67276,7 @@
    "website": "luel.ai",
    "src": "yc",
    "page": "https://www.luel.ai/",
-   "crawledAt": 1797245824620
+   "crawledAt": 1797329012681
   },
   {
    "title": "Founding Engagement Manager",
@@ -67272,7 +67290,7 @@
    "website": "luel.ai",
    "src": "yc",
    "page": "https://www.luel.ai/",
-   "crawledAt": 1797245824620
+   "crawledAt": 1797329012681
   },
   {
    "title": "Founding AI/ML Engineer",
@@ -67384,7 +67402,7 @@
    "website": "opalitehealth.com",
    "src": "yc",
    "page": "https://opalitehealth.com/",
-   "crawledAt": 1797245827258
+   "crawledAt": 1797329015851
   },
   {
    "title": "Founding GTM Engineer",
@@ -67944,7 +67962,7 @@
    "website": "datoric.com",
    "src": "yc",
    "page": "https://www.datoric.com/careers",
-   "crawledAt": 1797245831205
+   "crawledAt": 1797329017018
   },
   {
    "title": "Founding Engineer",
@@ -68070,7 +68088,7 @@
    "website": "atlia.com",
    "src": "yc",
    "page": "https://www.atlia.com/",
-   "crawledAt": 1797245835424
+   "crawledAt": 1797329022866
   },
   {
    "title": "Growth Lead (X / Twitter)",
@@ -69308,7 +69326,7 @@
    "website": "reasonmachines.com",
    "src": "yc",
    "page": "https://folsom.ai/careers",
-   "crawledAt": 1797245835688
+   "crawledAt": 1797329023331
   },
   {
    "title": "Software Engineer — Platform",
@@ -208603,6 +208621,20 @@
    "crawledAt": 1797309464894
   },
   {
+   "title": "Head of Brand & Marketing",
+   "url": "https://again.teamtailor.com/jobs/8742856-head-of-brand-marketing",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "GENOMATICA INC",
+   "website": "genomatica.com",
+   "src": "h1b",
+   "page": "https://again.bio/careers/",
+   "crawledAt": 1797329057921
+  },
+  {
    "title": "Graphic Designer",
    "url": "https://www.creativesystems.com/career-opportunities/#graphic-designer",
    "datePosted": null,
@@ -209757,6 +209789,48 @@
    "src": "h1b",
    "page": "https://neo4j.com/careers/",
    "crawledAt": 1797309470405
+  },
+  {
+   "title": "Elaine, Managing Director, CF&O - Risk, Dallas",
+   "url": "https://www.goldmansachs.com/careers#elaine-managing-director-cf-o-risk-dallas",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "NEXTCAPITAL GROUP INC",
+   "website": "nextcapital.com",
+   "src": "h1b",
+   "page": "https://am.gs.com/en-us/advisors/products/defined-contribution",
+   "crawledAt": 1797329143230
+  },
+  {
+   "title": "Stephanie, Managing Director, Global Compliance, Hong Kong",
+   "url": "https://www.goldmansachs.com/careers#stephanie-managing-director-global-compliance-hong-kong",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "NEXTCAPITAL GROUP INC",
+   "website": "nextcapital.com",
+   "src": "h1b",
+   "page": "https://am.gs.com/en-us/advisors/products/defined-contribution",
+   "crawledAt": 1797329143230
+  },
+  {
+   "title": "Joanna, Associate, Wealth Management, Shenzhen",
+   "url": "https://www.goldmansachs.com/careers#joanna-associate-wealth-management-shenzhen",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "NEXTCAPITAL GROUP INC",
+   "website": "nextcapital.com",
+   "src": "h1b",
+   "page": "https://am.gs.com/en-us/advisors/products/defined-contribution",
+   "crawledAt": 1797329143230
   },
   {
    "title": "EAP Clinical Consultant",
