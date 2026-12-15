@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-15T06:48:19.978Z",
+ "generated": "2026-12-15T06:54:26.252Z",
  "companies": 22940,
  "status": {
-  "found": 3141,
-  "no-ats": 11651,
-  "site": 3073,
+  "found": 3143,
+  "no-ats": 11648,
+  "site": 3074,
   "down": 5075
  },
  "byType": {
@@ -17,8 +17,8 @@
   "rippling": 135,
   "workable": 178,
   "bamboohr": 160,
-  "smartrecruiters": 55,
-  "eightfold": 36,
+  "smartrecruiters": 56,
+  "eightfold": 37,
   "recruitee": 25,
   "icims": 152,
   "successfactors": 14,
@@ -18493,6 +18493,15 @@
    "src": "h1b"
   },
   {
+   "type": "eightfold",
+   "token": "vs-errors",
+   "url": "vs-errors.eightfold.ai",
+   "label": "TWILIO INC",
+   "website": "twilio.com",
+   "page": "https://jobs.twilio.com/careers",
+   "src": "h1b"
+  },
+  {
    "type": "workday",
    "token": "nttglobaldatacenters.wd501.myworkdayjobs.com",
    "url": "nttglobaldatacenters.wd501.myworkdayjobs.com/External",
@@ -18632,6 +18641,15 @@
    "label": "BDO USA LLP",
    "website": "bdo.com",
    "page": "https://www.bdo.com/careers",
+   "src": "h1b"
+  },
+  {
+   "type": "smartrecruiters",
+   "token": "AristaNetworks",
+   "url": "jobs.smartrecruiters.com/AristaNetworks",
+   "label": "ARISTA NETWORKS INC",
+   "website": "arista.com",
+   "page": "https://www.arista.com/en/",
    "src": "h1b"
   },
   {
@@ -149426,6 +149444,34 @@
    "src": "h1b",
    "page": "https://jobs.slalom.com/en_US/careersmarketplace",
    "crawledAt": 1797316389527
+  },
+  {
+   "title": "Ops & Supply Chain",
+   "url": "https://careers.withwaymo.com/operations-supply-chain",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "WAYMO LLC",
+   "website": "waymo.com",
+   "src": "h1b",
+   "page": "https://careers.withwaymo.com/working-at-waymo",
+   "crawledAt": 1797317519122
+  },
+  {
+   "title": "Product & Design",
+   "url": "https://careers.withwaymo.com/product-design",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "WAYMO LLC",
+   "website": "waymo.com",
+   "src": "h1b",
+   "page": "https://careers.withwaymo.com/working-at-waymo",
+   "crawledAt": 1797317519122
   },
   {
    "title": "Sr. Executive Assistant San Francisco, California",
