@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-15T09:07:03.943Z",
+ "generated": "2026-12-15T09:10:36.842Z",
  "companies": 22940,
  "status": {
-  "found": 3173,
-  "no-ats": 11608,
-  "site": 3093,
+  "found": 3176,
+  "no-ats": 11603,
+  "site": 3095,
   "down": 5066
  },
  "byType": {
@@ -12,11 +12,11 @@
   "ashby": 701,
   "workday": 546,
   "lever": 269,
-  "gh": 883,
+  "gh": 884,
   "gem": 68,
-  "rippling": 135,
+  "rippling": 136,
   "workable": 180,
-  "bamboohr": 161,
+  "bamboohr": 162,
   "smartrecruiters": 56,
   "eightfold": 38,
   "recruitee": 25,
@@ -20916,6 +20916,24 @@
   },
   {
    "type": "gh",
+   "token": "workato",
+   "url": "boards-api.greenhouse.io/v1/boards/workato",
+   "label": "WORKATO INC",
+   "website": "workato.com",
+   "page": "https://www.workato.com/careers",
+   "src": "h1b"
+  },
+  {
+   "type": "rippling",
+   "token": "cdn-cgi",
+   "url": "ats.rippling.com/cdn-cgi",
+   "label": "ASHLING PARTNERS LLC",
+   "website": "ashlingpartners.com",
+   "page": "https://ashling.ai/careers",
+   "src": "h1b"
+  },
+  {
+   "type": "gh",
    "token": "accela",
    "url": "boards.greenhouse.io/accela",
    "label": "ACCELA INC",
@@ -20966,6 +20984,15 @@
    "label": "NARVAR INC",
    "website": "narvar.com",
    "page": "https://corp.narvar.com/careers/all",
+   "src": "h1b"
+  },
+  {
+   "type": "bamboohr",
+   "token": "polar",
+   "url": "polar.bamboohr.com/jobs",
+   "label": "POLAR IT SERVICES INC",
+   "website": "polarits.com",
+   "page": "https://polarits.com/polar-careers/",
    "src": "h1b"
   },
   {
@@ -188117,6 +188144,20 @@
    "crawledAt": 1797309341081
   },
   {
+   "title": "Google Tag Manager",
+   "url": "https://www.seeburger.com/about-us/career#google-tag-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "SEEBURGER INC",
+   "website": "seeburger.com",
+   "src": "h1b",
+   "page": "https://www.seeburger.com/about-us/career",
+   "crawledAt": 1797325674794
+  },
+  {
    "title": "Use SSH and a text editor",
    "url": "https://itface.us/careers#use-ssh-and-a-text-editor",
    "datePosted": null,
@@ -189375,6 +189416,20 @@
    "src": "h1b",
    "page": "https://buxtonconsulting.com/careers/current-job-opportunities/",
    "crawledAt": 1797309458815
+  },
+  {
+   "title": "SOFTWARE DEVELOPER (ANALYTICS)- REF# ANL–1221 KC",
+   "url": "https://kcsynergy.com/career.html#software-developer-analytics-ref-anl-1221-kc",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "KC SYNERGY SOLUTIONS INC",
+   "website": "kcsynergy.com",
+   "src": "h1b",
+   "page": "https://kcsynergy.com/jobs",
+   "crawledAt": 1797325801313
   },
   {
    "title": "Talent Acquisition Manager",
