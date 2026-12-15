@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-15T20:51:10.354Z",
+ "generated": "2026-12-15T20:55:17.800Z",
  "companies": 22940,
  "status": {
-  "found": 3317,
-  "no-ats": 11117,
-  "site": 3543,
-  "down": 4963
+  "found": 3329,
+  "no-ats": 11162,
+  "site": 3546,
+  "down": 4903
  },
  "byType": {
   "dover": 8,
-  "ashby": 708,
+  "ashby": 712,
   "workday": 567,
   "lever": 291,
   "gh": 923,
-  "gem": 69,
-  "rippling": 151,
-  "workable": 188,
+  "gem": 72,
+  "rippling": 154,
+  "workable": 191,
   "bamboohr": 183,
   "smartrecruiters": 59,
+  "recruitee": 28,
   "eightfold": 38,
-  "recruitee": 27,
   "icims": 153,
   "successfactors": 16,
   "oracle": 86
@@ -2828,6 +2828,14 @@
   },
   {
    "type": "ashby",
+   "token": "REGENT",
+   "url": "jobs.ashbyhq.com/REGENT",
+   "label": "REGENT",
+   "website": "regentcraft.com",
+   "src": "yc"
+  },
+  {
+   "type": "ashby",
    "token": "ollama",
    "url": "jobs.ashbyhq.com/ollama",
    "label": "Ollama",
@@ -2899,6 +2907,22 @@
    "src": "yc"
   },
   {
+   "type": "rippling",
+   "token": "mindstate-design-labs",
+   "url": "ats.rippling.com/mindstate-design-labs",
+   "label": "Mindstate Design Labs",
+   "website": "mindstate.design",
+   "src": "yc"
+  },
+  {
+   "type": "gem",
+   "token": "rootly",
+   "url": "jobs.gem.com/rootly",
+   "label": "Rootly",
+   "website": "rootly.com",
+   "src": "yc"
+  },
+  {
    "type": "ashby",
    "token": "confido",
    "url": "jobs.ashbyhq.com/confido",
@@ -2914,6 +2938,14 @@
    "label": "Replo",
    "website": "replo.app",
    "page": "https://www.replo.app/careers",
+   "src": "yc"
+  },
+  {
+   "type": "workable",
+   "token": "union54",
+   "url": "apply.workable.com/union54",
+   "label": "Union54",
+   "website": "union54.com",
    "src": "yc"
   },
   {
@@ -2960,12 +2992,68 @@
    "src": "yc"
   },
   {
+   "type": "rippling",
+   "token": "cdn-cgi",
+   "url": "ats.rippling.com/cdn-cgi",
+   "label": "Govly",
+   "website": "govly.com",
+   "src": "yc"
+  },
+  {
+   "type": "rippling",
+   "token": "govly-inc",
+   "url": "ats.rippling.com/govly-inc",
+   "label": "Govly",
+   "website": "govly.com",
+   "src": "yc"
+  },
+  {
+   "type": "ashby",
+   "token": "onebrief",
+   "url": "jobs.ashbyhq.com/onebrief",
+   "label": "Onebrief",
+   "website": "onebrief.com",
+   "src": "yc"
+  },
+  {
+   "type": "workable",
+   "token": "testrigor",
+   "url": "apply.workable.com/testrigor",
+   "label": "testRigor",
+   "website": "testrigor.com",
+   "src": "yc"
+  },
+  {
+   "type": "workable",
+   "token": "cdn-cgi",
+   "url": "apply.workable.com/cdn-cgi",
+   "label": "testRigor",
+   "website": "testrigor.com",
+   "src": "yc"
+  },
+  {
+   "type": "gem",
+   "token": "cloudanix-com",
+   "url": "jobs.gem.com/cloudanix-com",
+   "label": "Cloudanix",
+   "website": "cloudanix.com",
+   "src": "yc"
+  },
+  {
    "type": "ashby",
    "token": "truss",
    "url": "jobs.ashbyhq.com/truss",
    "label": "Truss",
    "website": "trusspayments.com",
    "page": "https://trusspayments.com/careers",
+   "src": "yc"
+  },
+  {
+   "type": "recruitee",
+   "token": "momomedicalbv",
+   "url": "momomedicalbv.recruitee.com",
+   "label": "Momo Medical",
+   "website": "momomedical.com",
    "src": "yc"
   },
   {
@@ -3245,6 +3333,14 @@
    "website": "cinder.ai",
    "page": "https://cinder.ai/careers",
    "src": "nyc"
+  },
+  {
+   "type": "gem",
+   "token": "lunajoy",
+   "url": "jobs.gem.com/lunajoy",
+   "label": "LunaJoy Health",
+   "website": "hellolunajoy.com",
+   "src": "yc"
   },
   {
    "type": "ashby",
@@ -3542,6 +3638,14 @@
   },
   {
    "type": "ashby",
+   "token": "depot",
+   "url": "jobs.ashbyhq.com/depot",
+   "label": "Depot",
+   "website": "depot.dev",
+   "src": "yc"
+  },
+  {
+   "type": "ashby",
    "token": "latent",
    "url": "jobs.ashbyhq.com/latent",
    "label": "Latent",
@@ -3584,6 +3688,14 @@
    "website": "tennr.com",
    "page": "https://www.tennr.com/careers",
    "src": "nyc"
+  },
+  {
+   "type": "ashby",
+   "token": "Coperniq",
+   "url": "jobs.ashbyhq.com/Coperniq",
+   "label": "Coperniq",
+   "website": "coperniq.io",
+   "src": "yc"
   },
   {
    "type": "ashby",
@@ -41672,6 +41784,19 @@
    "crawledAt": 1797313043927
   },
   {
+   "title": "Senior Software Engineer",
+   "url": "https://getpesto.com/careers/#senior-software-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Pesto",
+   "website": "getpesto.com",
+   "src": "yc",
+   "crawledAt": 1797367943994
+  },
+  {
    "title": "Customer Success Manager",
    "url": "https://cyble.com/careers/#customer-success-manager",
    "datePosted": null,
@@ -47566,6 +47691,58 @@
    "crawledAt": 1797313478039
   },
   {
+   "title": "Performance Engineer - Customer Success Team",
+   "url": "https://smarthelio.com/careers/#performance-engineer-customer-success-team",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "SmartHelio",
+   "website": "smarthelio.com",
+   "src": "yc",
+   "crawledAt": 1797368045920
+  },
+  {
+   "title": "Business Development Manager (only EU citizen)",
+   "url": "https://smarthelio.com/careers/#business-development-manager-only-eu-citizen-",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "SmartHelio",
+   "website": "smarthelio.com",
+   "src": "yc",
+   "crawledAt": 1797368045920
+  },
+  {
+   "title": "Business Development Manager",
+   "url": "https://smarthelio.com/careers/#business-development-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "SmartHelio",
+   "website": "smarthelio.com",
+   "src": "yc",
+   "crawledAt": 1797368045920
+  },
+  {
+   "title": "Junior AI Solutions Sales Representative Intern (English & German)",
+   "url": "https://smarthelio.com/careers/#junior-ai-solutions-sales-representative-intern-english-german-",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": "INTERN",
+   "startDate": null,
+   "via": "text",
+   "company": "SmartHelio",
+   "website": "smarthelio.com",
+   "src": "yc",
+   "crawledAt": 1797368045920
+  },
+  {
    "title": "VP of Data Center Development / Chief Development Officer",
    "url": "https://www.ycombinator.com/companies/posh/jobs/GPdEKa5-vp-of-data-center-development-chief-development-officer",
    "datePosted": null,
@@ -50469,6 +50646,19 @@
    "src": "yc",
    "page": "https://getfinn.us/careers/",
    "crawledAt": 1797313601402
+  },
+  {
+   "title": "Applied AI Engineer",
+   "url": "https://www.ycombinator.com/companies/magic-patterns/jobs/6ZfXM2D-applied-ai-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Magic Patterns",
+   "website": "magicpatterns.com",
+   "src": "yc",
+   "crawledAt": 1797368106380
   },
   {
    "title": "Founding Sales Development Representative (SDR)",
