@@ -1,18 +1,18 @@
 {
- "generated": "2026-12-15T07:32:41.949Z",
+ "generated": "2026-12-15T07:38:10.247Z",
  "companies": 22940,
  "status": {
-  "found": 3162,
-  "no-ats": 11622,
-  "site": 3081,
+  "found": 3166,
+  "no-ats": 11616,
+  "site": 3083,
   "down": 5075
  },
  "byType": {
   "dover": 8,
   "ashby": 701,
-  "workday": 544,
+  "workday": 545,
   "lever": 269,
-  "gh": 876,
+  "gh": 879,
   "gem": 65,
   "rippling": 135,
   "workable": 180,
@@ -20217,6 +20217,15 @@
   },
   {
    "type": "gh",
+   "token": "sanabiotech",
+   "url": "boards-api.greenhouse.io/v1/boards/sanabiotech",
+   "label": "SANA BIOTECHNOLOGY INC",
+   "website": "sana.com",
+   "page": "https://sana.com/join-us/",
+   "src": "h1b"
+  },
+  {
+   "type": "gh",
    "token": "cambridgemobiletelematics",
    "url": "boards-api.greenhouse.io/v1/boards/cambridgemobiletelematics",
    "label": "CAMBRIDGE MOBILE TELEMATICS INC",
@@ -20253,6 +20262,24 @@
    "src": "h1b"
   },
   {
+   "type": "gh",
+   "token": "dominodatalab",
+   "url": "job-boards.greenhouse.io/embed/job_board?for=dominodatalab",
+   "label": "DOMINO DATA LAB INC",
+   "website": "domino.ai",
+   "page": "https://domino.ai/jobs",
+   "src": "h1b"
+  },
+  {
+   "type": "gh",
+   "token": "newrelic",
+   "url": "job-boards.greenhouse.io/newrelic",
+   "label": "NEW RELIC INC",
+   "website": "newrelic.com",
+   "page": "https://newrelic.com/careers",
+   "src": "h1b"
+  },
+  {
    "type": "oracle",
    "token": "hbbq.fa.us2.oraclecloud.com",
    "url": "hbbq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1",
@@ -20278,6 +20305,16 @@
    "label": "AGILIAD LLC",
    "website": "agiliad.com",
    "page": "https://agiliad.com/careers/",
+   "src": "h1b"
+  },
+  {
+   "type": "workday",
+   "token": "bakerhughes.wd5.myworkdayjobs.com",
+   "url": "bakerhughes.wd5.myworkdayjobs.com/BakerHughes",
+   "site": "BakerHughes",
+   "label": "BAKER HUGHES COMPANY",
+   "website": "bakerhughes.com",
+   "page": "https://www.bakerhughes.com/jobs",
    "src": "h1b"
   },
   {
@@ -178393,6 +178430,34 @@
    "crawledAt": 1797316658001
   },
   {
+   "title": "Software Engineer",
+   "url": "https://simarn.com/job-openings/#software-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "SIMARN LLC",
+   "website": "simarn.com",
+   "src": "h1b",
+   "page": "https://simarn.com/wp-content/plugins/wp-job-openings/assets/css/style.min.css?ver=3.6.0",
+   "crawledAt": 1797320023679
+  },
+  {
+   "title": "Mechanical Engineer",
+   "url": "https://simarn.com/job-openings/#mechanical-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "SIMARN LLC",
+   "website": "simarn.com",
+   "src": "h1b",
+   "page": "https://simarn.com/wp-content/plugins/wp-job-openings/assets/css/style.min.css?ver=3.6.0",
+   "crawledAt": 1797320023679
+  },
+  {
    "title": "Chief Marketing Officer",
    "url": "https://clickup.com/careers#chief-marketing-officer",
    "datePosted": null,
@@ -180631,6 +180696,20 @@
    "src": "h1b",
    "page": "https://www.taurusig.com/engineering-testing",
    "crawledAt": 1797316680741
+  },
+  {
+   "title": "IT Project Manager",
+   "url": "https://www.themesoft.com/jobs/#it-project-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "THEMESOFT INC",
+   "website": "themesoft.com",
+   "src": "h1b",
+   "page": "https://www.themesoft.com/jobs/",
+   "crawledAt": 1797320168411
   },
   {
    "title": "Program Manager 2+years Experience",
