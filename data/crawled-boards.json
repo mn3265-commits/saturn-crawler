@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-15T07:58:04.116Z",
+ "generated": "2026-12-15T08:03:22.507Z",
  "companies": 22940,
  "status": {
-  "found": 3172,
-  "no-ats": 11609,
-  "site": 3084,
+  "found": 3173,
+  "no-ats": 11607,
+  "site": 3085,
   "down": 5075
  },
  "byType": {
   "dover": 8,
   "ashby": 701,
-  "workday": 545,
+  "workday": 546,
   "lever": 269,
   "gh": 883,
   "gem": 68,
@@ -20800,6 +20800,16 @@
    "label": "MERIDIANLINK INC",
    "website": "meridianlink.com",
    "page": "https://www.meridianlink.com/careers/",
+   "src": "h1b"
+  },
+  {
+   "type": "workday",
+   "token": "jd.wd103.myworkdayjobs.com",
+   "url": "jd.wd103.myworkdayjobs.com/Campus_Career_Site",
+   "site": "Campus_Career_Site",
+   "label": "JD COM AMERICAN TECHNOLOGIES CORP",
+   "website": "jd.com",
+   "page": "https://corporate.jd.com/jobs",
    "src": "h1b"
   },
   {
@@ -185663,6 +185673,54 @@
    "src": "h1b",
    "page": "https://www.sparinfosys.com/careers/",
    "crawledAt": 1797309358728
+  },
+  {
+   "title": "Level 3 Technician",
+   "url": "https://datum-consulting.com/careers",
+   "datePosted": "2026-12-02",
+   "locations": [
+    "Milwaukee, WI, US"
+   ],
+   "employmentType": "",
+   "startDate": null,
+   "via": "jsonld",
+   "company": "DATUM CONSULTING GROUP",
+   "website": "datum-consulting.com",
+   "src": "h1b",
+   "page": "https://datum-consulting.com/careers",
+   "crawledAt": 1797321655206
+  },
+  {
+   "title": "Level 1 Technician",
+   "url": "https://datum-consulting.com/careers",
+   "datePosted": "2026-12-02",
+   "locations": [
+    "Milwaukee, WI, US"
+   ],
+   "employmentType": "",
+   "startDate": null,
+   "via": "jsonld",
+   "company": "DATUM CONSULTING GROUP",
+   "website": "datum-consulting.com",
+   "src": "h1b",
+   "page": "https://datum-consulting.com/careers",
+   "crawledAt": 1797321655206
+  },
+  {
+   "title": "Office Manager",
+   "url": "https://datum-consulting.com/careers",
+   "datePosted": "2026-12-02",
+   "locations": [
+    "Milwaukee, WI, US"
+   ],
+   "employmentType": "",
+   "startDate": null,
+   "via": "jsonld",
+   "company": "DATUM CONSULTING GROUP",
+   "website": "datum-consulting.com",
+   "src": "h1b",
+   "page": "https://datum-consulting.com/careers",
+   "crawledAt": 1797321655206
   },
   {
    "title": "Enterprise Infrastructure Consultant",
