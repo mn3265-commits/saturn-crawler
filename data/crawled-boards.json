@@ -1,21 +1,21 @@
 {
- "generated": "2026-12-15T16:27:58.370Z",
+ "generated": "2026-12-15T16:32:56.277Z",
  "companies": 22940,
  "status": {
-  "found": 3249,
-  "no-ats": 11301,
-  "site": 3364,
+  "found": 3252,
+  "no-ats": 11294,
+  "site": 3368,
   "down": 5026
  },
  "byType": {
   "dover": 8,
   "ashby": 704,
   "workday": 554,
-  "lever": 281,
+  "lever": 282,
   "gh": 905,
-  "gem": 68,
+  "gem": 69,
   "rippling": 148,
-  "workable": 184,
+  "workable": 185,
   "bamboohr": 173,
   "smartrecruiters": 57,
   "eightfold": 38,
@@ -26230,6 +26230,15 @@
    "src": "h1b"
   },
   {
+   "type": "lever",
+   "token": "purchasingplatform",
+   "url": "jobs.lever.co/purchasingplatform",
+   "label": "PURCHASING PLATFORM INC",
+   "website": "purchasingplatform.com",
+   "page": "https://home.purchasingplatform.com/",
+   "src": "h1b"
+  },
+  {
    "type": "smartrecruiters",
    "token": "LGCGroup",
    "url": "careers.smartrecruiters.com/LGCGroup",
@@ -26245,6 +26254,24 @@
    "label": "PUNCHCUT LLC",
    "website": "punchcut.com",
    "page": "https://punchcut.com/company/",
+   "src": "h1b"
+  },
+  {
+   "type": "gem",
+   "token": "actabl",
+   "url": "jobs.gem.com/actabl",
+   "label": "PROFITSWORD LLC",
+   "website": "profitsword.com",
+   "page": "https://actabl.com/careers/",
+   "src": "h1b"
+  },
+  {
+   "type": "workable",
+   "token": "j",
+   "url": "apply.workable.com/j",
+   "label": "OPENSYMMETRY LLC",
+   "website": "opensymmetry.com",
+   "page": "https://www.opensymmetry.com/about/careers/",
    "src": "h1b"
   },
   {
@@ -261272,6 +261299,20 @@
    "crawledAt": 1797328334183
   },
   {
+   "title": "Manager, Software Engineer",
+   "url": "https://careers.pointb.com/job/24146589/manager-software-engineer/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "POINT B INC",
+   "website": "pointb.com",
+   "src": "h1b",
+   "page": "https://careers.pointb.com/",
+   "crawledAt": 1797352206366
+  },
+  {
    "title": "Design or Associate Structural Engineer",
    "url": "https://pacrimengineering.com/careers/#design-or-associate-structural-engineer",
    "datePosted": null,
@@ -261354,6 +261395,104 @@
    "src": "h1b",
    "page": "https://www.safetraces.com/careers",
    "crawledAt": 1797328326175
+  },
+  {
+   "title": "UX Designer",
+   "url": "https://qcentum.com/jobs/ux-designer/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "QCENTUM TECHNOLOGIES LLC",
+   "website": "qcentum.com",
+   "src": "h1b",
+   "page": "https://qcentum.com/wp-content/plugins/pro-pack-for-wp-job-openings/assets/css/style.min.css?ver=2.1.0",
+   "crawledAt": 1797352304582
+  },
+  {
+   "title": "Front End/Angular Developer (Mid-Level)",
+   "url": "https://qcentum.com/jobs/front-end-angular-developer-mid-level/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "QCENTUM TECHNOLOGIES LLC",
+   "website": "qcentum.com",
+   "src": "h1b",
+   "page": "https://qcentum.com/wp-content/plugins/pro-pack-for-wp-job-openings/assets/css/style.min.css?ver=2.1.0",
+   "crawledAt": 1797352304582
+  },
+  {
+   "title": "Front End/Angular Developer",
+   "url": "https://qcentum.com/jobs/senior-ui-front-end-developer/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "QCENTUM TECHNOLOGIES LLC",
+   "website": "qcentum.com",
+   "src": "h1b",
+   "page": "https://qcentum.com/wp-content/plugins/pro-pack-for-wp-job-openings/assets/css/style.min.css?ver=2.1.0",
+   "crawledAt": 1797352304582
+  },
+  {
+   "title": "UI Developer (Fresher)",
+   "url": "https://qcentum.com/jobs/intern/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "QCENTUM TECHNOLOGIES LLC",
+   "website": "qcentum.com",
+   "src": "h1b",
+   "page": "https://qcentum.com/wp-content/plugins/pro-pack-for-wp-job-openings/assets/css/style.min.css?ver=2.1.0",
+   "crawledAt": 1797352304582
+  },
+  {
+   "title": "Senior software engineer- Java",
+   "url": "https://qcentum.com/jobs/java-senior-software-engineer/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "QCENTUM TECHNOLOGIES LLC",
+   "website": "qcentum.com",
+   "src": "h1b",
+   "page": "https://qcentum.com/wp-content/plugins/pro-pack-for-wp-job-openings/assets/css/style.min.css?ver=2.1.0",
+   "crawledAt": 1797352304582
+  },
+  {
+   "title": "Warehouse Manager",
+   "url": "https://www.shipout.com/careers#warehouse-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "SHIPOUT INC",
+   "website": "shipout.com",
+   "src": "h1b",
+   "page": "https://www.shipout.com/",
+   "crawledAt": 1797352347713
+  },
+  {
+   "title": "District Outreach & Account Specialist",
+   "url": "https://schoolfamilymedia.com/jobs/#district-outreach-account-specialist",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "SCHOOL FAMILY MEDIA LLC",
+   "website": "schoolfamilymedia.com",
+   "src": "h1b",
+   "page": "https://schoolfamilymedia.com/",
+   "crawledAt": 1797352368155
   },
   {
    "title": "Marketing and Sales Coordinator",
