@@ -1,18 +1,18 @@
 {
- "generated": "2026-12-16T11:16:50.374Z",
+ "generated": "2026-12-16T11:22:43.481Z",
  "companies": 22940,
  "status": {
-  "found": 3476,
-  "no-ats": 14638,
-  "site": 4445,
-  "down": 381
+  "found": 3484,
+  "no-ats": 14673,
+  "site": 4454,
+  "down": 329
  },
  "byType": {
   "dover": 8,
   "ashby": 729,
-  "workday": 603,
+  "workday": 606,
   "lever": 306,
-  "gh": 947,
+  "gh": 950,
   "gem": 75,
   "rippling": 162,
   "workable": 196,
@@ -22,7 +22,7 @@
   "eightfold": 41,
   "icims": 162,
   "successfactors": 17,
-  "oracle": 97
+  "oracle": 99
  },
  "boards": [
   {
@@ -30013,6 +30013,14 @@
    "src": "h1b"
   },
   {
+   "type": "oracle",
+   "token": "eppr.fa.us2.oraclecloud.com",
+   "url": "eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2",
+   "label": "NORTHWELL HEALTH",
+   "website": "northwell.edu",
+   "src": "h1b"
+  },
+  {
    "type": "icims",
    "token": "bronxcare",
    "url": "careers-bronxcare.icims.com",
@@ -30082,6 +30090,24 @@
   },
   {
    "type": "workday",
+   "token": "jj.wd5.myworkdayjobs.com",
+   "url": "jj.wd5.myworkdayjobs.com/JJ",
+   "site": "JJ",
+   "label": "AURIS HEALTH INC",
+   "website": "aurishealth.com",
+   "src": "h1b"
+  },
+  {
+   "type": "workday",
+   "token": "blackstone.wd1.myworkdayjobs.com",
+   "url": "blackstone.wd1.myworkdayjobs.com/en-US/Blackstone_Careers",
+   "site": "Blackstone_Careers",
+   "label": "THE BLACKSTONE GROUP",
+   "website": "blackstone.com",
+   "src": "h1b"
+  },
+  {
+   "type": "workday",
    "token": "njit.wd108.myworkdayjobs.com",
    "url": "njit.wd108.myworkdayjobs.com/NJIT_Careers",
    "site": "NJIT_Careers",
@@ -30108,6 +30134,14 @@
    "label": "INTERNATIONAL RESCUE COMMITTEE INC",
    "website": "rescue.org",
    "page": "https://careers.rescue.org/",
+   "src": "h1b"
+  },
+  {
+   "type": "gh",
+   "token": "viagogo",
+   "url": "job-boards.eu.greenhouse.io/viagogo",
+   "label": "VIAGOGO INC",
+   "website": "viagogo.com",
    "src": "h1b"
   },
   {
@@ -30238,6 +30272,14 @@
    "src": "h1b"
   },
   {
+   "type": "oracle",
+   "token": "hdow.fa.us6.oraclecloud.com",
+   "url": "hdow.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003",
+   "label": "CANTOR FITZGERALD LP",
+   "website": "cantor.com",
+   "src": "h1b"
+  },
+  {
    "type": "workday",
    "token": "unioncollege.wd5.myworkdayjobs.com",
    "url": "unioncollege.wd5.myworkdayjobs.com/UnionCollegeCareers",
@@ -30277,12 +30319,29 @@
    "src": "h1b"
   },
   {
+   "type": "workday",
+   "token": "sbdinc.wd1.myworkdayjobs.com",
+   "url": "sbdinc.wd1.myworkdayjobs.com/Stanley_Black_Decker_Career_Site",
+   "site": "Stanley_Black_Decker_Career_Site",
+   "label": "STANLEY BLACK & DECKER INC",
+   "website": "stanleyblackanddecker.com",
+   "src": "h1b"
+  },
+  {
    "type": "gh",
    "token": "nasdaq",
    "url": "job-boards.greenhouse.io/embed/job_board?for=nasdaq",
    "label": "NASDAQ INC",
    "website": "nasdaq.com",
    "page": "https://www.nasdaq.com/about/careers",
+   "src": "h1b"
+  },
+  {
+   "type": "gh",
+   "token": "stubhubinc",
+   "url": "job-boards.greenhouse.io/stubhubinc",
+   "label": "STUBHUB INC",
+   "website": "stubhub.com",
    "src": "h1b"
   },
   {
@@ -30319,6 +30378,14 @@
    "label": "AMNEAL PHARMACEUTICALS LLC",
    "website": "amneal.com",
    "page": "https://amneal.com/",
+   "src": "h1b"
+  },
+  {
+   "type": "gh",
+   "token": "bark",
+   "url": "boards.greenhouse.io/embed/job_board/js?for=bark",
+   "label": "BARKBOX INC",
+   "website": "barkbox.com",
    "src": "h1b"
   },
   {
@@ -291982,7 +292049,7 @@
    "website": "jayestech.com",
    "src": "h1b",
    "page": "https://jayestech.com/",
-   "crawledAt": 1797336843138
+   "crawledAt": 1797419840115
   },
   {
    "title": "Software Engineer",
@@ -291996,7 +292063,7 @@
    "website": "jayestech.com",
    "src": "h1b",
    "page": "https://jayestech.com/",
-   "crawledAt": 1797336843138
+   "crawledAt": 1797419840115
   },
   {
    "title": "Software Developer",
@@ -292010,7 +292077,7 @@
    "website": "jayestech.com",
    "src": "h1b",
    "page": "https://jayestech.com/",
-   "crawledAt": 1797336843138
+   "crawledAt": 1797419840115
   },
   {
    "title": "Solution Architect/Proposal Engineer",
@@ -292118,7 +292185,7 @@
    "website": "mescada.com",
    "src": "h1b",
    "page": "https://mescada.com/jobs",
-   "crawledAt": 1797336867337
+   "crawledAt": 1797419839912
   },
   {
    "title": "CIVIL/ENVIRONMENTAL ENGINEER",
@@ -293390,7 +293457,7 @@
    "website": "revelado.com.br",
    "src": "h1b",
    "page": "https://www.revelado.com.br/",
-   "crawledAt": 1797336949053
+   "crawledAt": 1797419846988
   },
   {
    "title": "Freyssinet’s Human Resources Director",
@@ -293586,7 +293653,7 @@
    "website": "revamp-eng.com",
    "src": "h1b",
    "page": "https://www.revamp-eng.com/",
-   "crawledAt": 1797336959736
+   "crawledAt": 1797419852586
   },
   {
    "title": "Talent Acquisition and Development Manager",
@@ -293600,7 +293667,7 @@
    "website": "revamp-eng.com",
    "src": "h1b",
    "page": "https://www.revamp-eng.com/",
-   "crawledAt": 1797336959736
+   "crawledAt": 1797419852586
   },
   {
    "title": "Alex Declama, Associate Principal Design Engineer",
@@ -293614,7 +293681,7 @@
    "website": "revamp-eng.com",
    "src": "h1b",
    "page": "https://www.revamp-eng.com/",
-   "crawledAt": 1797336959736
+   "crawledAt": 1797419852586
   },
   {
    "title": "Sam Peach, Associate Principal Electrical Engineer",
@@ -293628,7 +293695,7 @@
    "website": "revamp-eng.com",
    "src": "h1b",
    "page": "https://www.revamp-eng.com/",
-   "crawledAt": 1797336959736
+   "crawledAt": 1797419852586
   },
   {
    "title": "Associate Principal Electrical Engineer – BESS Design",
@@ -293642,7 +293709,7 @@
    "website": "revamp-eng.com",
    "src": "h1b",
    "page": "https://www.revamp-eng.com/",
-   "crawledAt": 1797336959736
+   "crawledAt": 1797419852586
   },
   {
    "title": "Associate Principal Electrical Engineer – Interconnection Studies",
@@ -293656,7 +293723,7 @@
    "website": "revamp-eng.com",
    "src": "h1b",
    "page": "https://www.revamp-eng.com/",
-   "crawledAt": 1797336959736
+   "crawledAt": 1797419852586
   },
   {
    "title": "Associate Principal Project Manager - Developer Services",
@@ -293670,7 +293737,7 @@
    "website": "revamp-eng.com",
    "src": "h1b",
    "page": "https://www.revamp-eng.com/",
-   "crawledAt": 1797336959736
+   "crawledAt": 1797419852586
   },
   {
    "title": "Electrical Engineer – Power System Studies",
@@ -293684,7 +293751,7 @@
    "website": "revamp-eng.com",
    "src": "h1b",
    "page": "https://www.revamp-eng.com/",
-   "crawledAt": 1797336959736
+   "crawledAt": 1797419852586
   },
   {
    "title": "Engineering Project Manager - Developer Services",
@@ -293698,7 +293765,7 @@
    "website": "revamp-eng.com",
    "src": "h1b",
    "page": "https://www.revamp-eng.com/",
-   "crawledAt": 1797336959736
+   "crawledAt": 1797419852586
   },
   {
    "title": "Engineering Project Manager - EPC Services",
@@ -293712,7 +293779,7 @@
    "website": "revamp-eng.com",
    "src": "h1b",
    "page": "https://www.revamp-eng.com/",
-   "crawledAt": 1797336959736
+   "crawledAt": 1797419852586
   },
   {
    "title": "Program Manager",
@@ -293726,7 +293793,7 @@
    "website": "revamp-eng.com",
    "src": "h1b",
    "page": "https://www.revamp-eng.com/",
-   "crawledAt": 1797336959736
+   "crawledAt": 1797419852586
   },
   {
    "title": "Senior Electrical Engineer - Power System Studies",
@@ -293740,7 +293807,7 @@
    "website": "revamp-eng.com",
    "src": "h1b",
    "page": "https://www.revamp-eng.com/",
-   "crawledAt": 1797336959736
+   "crawledAt": 1797419852586
   },
   {
    "title": "Senior Engineering Project Manager",
@@ -293754,7 +293821,7 @@
    "website": "revamp-eng.com",
    "src": "h1b",
    "page": "https://www.revamp-eng.com/",
-   "crawledAt": 1797336959736
+   "crawledAt": 1797419852586
   },
   {
    "title": "Senior Substation Engineer",
@@ -293768,7 +293835,7 @@
    "website": "revamp-eng.com",
    "src": "h1b",
    "page": "https://www.revamp-eng.com/",
-   "crawledAt": 1797336959736
+   "crawledAt": 1797419852586
   },
   {
    "title": "Implementation Consultant - Enforcement Mobile",
@@ -293782,7 +293849,7 @@
    "website": "arinspect.com",
    "src": "h1b",
    "page": "https://www.tylertech.com/careers/job-openings",
-   "crawledAt": 1797336972642
+   "crawledAt": 1797419863312
   },
   {
    "title": "Software Support Specialist - Data & Insights Solutions",
@@ -293796,7 +293863,7 @@
    "website": "arinspect.com",
    "src": "h1b",
    "page": "https://www.tylertech.com/careers/job-openings",
-   "crawledAt": 1797336972642
+   "crawledAt": 1797419863312
   },
   {
    "title": "Benefits Enrollment Specialist",
@@ -293810,7 +293877,7 @@
    "website": "arinspect.com",
    "src": "h1b",
    "page": "https://www.tylertech.com/careers/job-openings",
-   "crawledAt": 1797336972642
+   "crawledAt": 1797419863312
   },
   {
    "title": "Solution Consultant",
@@ -293824,7 +293891,7 @@
    "website": "arinspect.com",
    "src": "h1b",
    "page": "https://www.tylertech.com/careers/job-openings",
-   "crawledAt": 1797336972642
+   "crawledAt": 1797419863312
   },
   {
    "title": "Software Engineer",
@@ -293838,11 +293905,25 @@
    "website": "arinspect.com",
    "src": "h1b",
    "page": "https://www.tylertech.com/careers/job-openings",
-   "crawledAt": 1797336972642
+   "crawledAt": 1797419863312
+  },
+  {
+   "title": "Payment Sales Analyst",
+   "url": "https://www.tylertech.com/careers/job-listings/payment-sales-analyst-26-26053-01",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "ARINSPECT INC",
+   "website": "arinspect.com",
+   "src": "h1b",
+   "page": "https://www.tylertech.com/careers/job-openings",
+   "crawledAt": 1797419863312
   },
   {
    "title": "Account Executive",
-   "url": "https://www.tylertech.com/careers/job-listings/account-executive-26-oqsdbfwq-01",
+   "url": "https://www.tylertech.com/careers/job-listings/account-executive-26-o3tgafww-01",
    "datePosted": null,
    "locations": [],
    "employmentType": null,
@@ -293852,11 +293933,11 @@
    "website": "arinspect.com",
    "src": "h1b",
    "page": "https://www.tylertech.com/careers/job-openings",
-   "crawledAt": 1797336972642
+   "crawledAt": 1797419863312
   },
   {
-   "title": "QA Automation Engineer",
-   "url": "https://www.tylertech.com/careers/job-listings/qa-automation-engineer-26-25625-01",
+   "title": "Account Executive",
+   "url": "https://www.tylertech.com/careers/job-listings/account-executive-26-oylwafwz-01",
    "datePosted": null,
    "locations": [],
    "employmentType": null,
@@ -293866,11 +293947,11 @@
    "website": "arinspect.com",
    "src": "h1b",
    "page": "https://www.tylertech.com/careers/job-openings",
-   "crawledAt": 1797336972642
+   "crawledAt": 1797419863312
   },
   {
-   "title": "Senior Product Analyst, Payments",
-   "url": "https://www.tylertech.com/careers/job-listings/senior-product-analyst-payments-26-26203-01",
+   "title": "Business Analyst",
+   "url": "https://www.tylertech.com/careers/job-listings/business-analyst-26-26146-01",
    "datePosted": null,
    "locations": [],
    "employmentType": null,
@@ -293880,7 +293961,21 @@
    "website": "arinspect.com",
    "src": "h1b",
    "page": "https://www.tylertech.com/careers/job-openings",
-   "crawledAt": 1797336972642
+   "crawledAt": 1797419863312
+  },
+  {
+   "title": "Associate Account Executive",
+   "url": "https://www.tylertech.com/careers/job-listings/associate-account-executive-26-26173-01",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "ARINSPECT INC",
+   "website": "arinspect.com",
+   "src": "h1b",
+   "page": "https://www.tylertech.com/careers/job-openings",
+   "crawledAt": 1797419863312
   },
   {
    "title": "Senior Electrical Engineer",
@@ -293894,7 +293989,7 @@
    "website": "rlc-eng.com",
    "src": "h1b",
    "page": "https://www.rlc-eng.com/",
-   "crawledAt": 1797336985738
+   "crawledAt": 1797419867270
   },
   {
    "title": "Principal Civil Engineer",
@@ -293908,7 +294003,7 @@
    "website": "rlc-eng.com",
    "src": "h1b",
    "page": "https://www.rlc-eng.com/",
-   "crawledAt": 1797336985738
+   "crawledAt": 1797419867270
   },
   {
    "title": "Senior Structural Engineer",
@@ -293922,7 +294017,7 @@
    "website": "rlc-eng.com",
    "src": "h1b",
    "page": "https://www.rlc-eng.com/",
-   "crawledAt": 1797336985738
+   "crawledAt": 1797419867270
   },
   {
    "title": "Automation Engineer",
@@ -294268,7 +294363,7 @@
    "website": "srimatech.com",
    "src": "h1b",
    "page": "https://srimatech.com/jobs",
-   "crawledAt": 1797336994672
+   "crawledAt": 1797419867966
   },
   {
    "title": "Cloud Solutions Architect",
@@ -294282,7 +294377,7 @@
    "website": "srimatech.com",
    "src": "h1b",
    "page": "https://srimatech.com/jobs",
-   "crawledAt": 1797336994672
+   "crawledAt": 1797419867966
   },
   {
    "title": "Data Scientist",
@@ -294296,7 +294391,7 @@
    "website": "srimatech.com",
    "src": "h1b",
    "page": "https://srimatech.com/jobs",
-   "crawledAt": 1797336994672
+   "crawledAt": 1797419867966
   },
   {
    "title": "Delivery Manager",
@@ -294310,7 +294405,7 @@
    "website": "saracasolutions.com",
    "src": "h1b",
    "page": "https://www.saracasolutions.com/careers",
-   "crawledAt": 1797337015870
+   "crawledAt": 1797419882595
   },
   {
    "title": "Assistant TA Manager",
@@ -294324,7 +294419,7 @@
    "website": "saracasolutions.com",
    "src": "h1b",
    "page": "https://www.saracasolutions.com/careers",
-   "crawledAt": 1797337015870
+   "crawledAt": 1797419882595
   },
   {
    "title": "Assistant Software Engineer",
@@ -294338,7 +294433,7 @@
    "website": "saracasolutions.com",
    "src": "h1b",
    "page": "https://www.saracasolutions.com/careers",
-   "crawledAt": 1797337015870
+   "crawledAt": 1797419882595
   },
   {
    "title": "Assistant Account Manager",
@@ -294352,7 +294447,7 @@
    "website": "saracasolutions.com",
    "src": "h1b",
    "page": "https://www.saracasolutions.com/careers",
-   "crawledAt": 1797337015870
+   "crawledAt": 1797419882595
   },
   {
    "title": "Assistant Marketing Manager",
@@ -294366,7 +294461,7 @@
    "website": "saracasolutions.com",
    "src": "h1b",
    "page": "https://www.saracasolutions.com/careers",
-   "crawledAt": 1797337015870
+   "crawledAt": 1797419882595
   },
   {
    "title": "MarTech Engineer – Staff Augmentation Consultant",
@@ -341731,6 +341826,45 @@
    "crawledAt": 1797403814793
   },
   {
+   "title": "Corporate careers Experience personal and professional growth at a purpose-driven company",
+   "url": "https://www.newyorklife.com/careers/corporate",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "NEW YORK LIFE INSURANCE COMPANY",
+   "website": "newyorklife.com",
+   "src": "h1b",
+   "crawledAt": 1797419906001
+  },
+  {
+   "title": "Connect with a recruiter",
+   "url": "https://www.newyorklife.com/careers/financial-professionals/connect-with-a-recruiter",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "NEW YORK LIFE INSURANCE COMPANY",
+   "website": "newyorklife.com",
+   "src": "h1b",
+   "crawledAt": 1797419906001
+  },
+  {
+   "title": "Recruiter directory",
+   "url": "https://www.newyorklife.com/careers/financial-professionals/find-a-recruiter",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "NEW YORK LIFE INSURANCE COMPANY",
+   "website": "newyorklife.com",
+   "src": "h1b",
+   "crawledAt": 1797419906001
+  },
+  {
    "title": "Business Support Coordinator",
    "url": "https://www.bridgewater.com/working-at-bridgewater/job-openings#business-support-coordinator",
    "datePosted": null,
@@ -341757,6 +341891,71 @@
    "src": "h1b",
    "page": "https://www.santandercareers.com/",
    "crawledAt": 1797365165197
+  },
+  {
+   "title": "Marketing & Communications",
+   "url": "https://careers.etsy.com/marketing-communications",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "ETSY INC",
+   "website": "etsy.com",
+   "src": "h1b",
+   "crawledAt": 1797419921851
+  },
+  {
+   "title": "Product, Design & Research",
+   "url": "https://careers.etsy.com/product-design-research",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "ETSY INC",
+   "website": "etsy.com",
+   "src": "h1b",
+   "crawledAt": 1797419921851
+  },
+  {
+   "title": "Strategy & Operations",
+   "url": "https://careers.etsy.com/strategy-operations",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "ETSY INC",
+   "website": "etsy.com",
+   "src": "h1b",
+   "crawledAt": 1797419921851
+  },
+  {
+   "title": "Quality Engineer",
+   "url": "https://careers.corning.com/us/en/job/78961/Quality-Engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "CORNING INCORPORATED",
+   "website": "corning.com",
+   "src": "h1b",
+   "crawledAt": 1797419942417
+  },
+  {
+   "title": "Quality Engineer",
+   "url": "https://careers.corning.com/us/en/job/78413/Quality-Engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "CORNING INCORPORATED",
+   "website": "corning.com",
+   "src": "h1b",
+   "crawledAt": 1797419942417
   },
   {
    "title": "Staff Scientist, Cleanroom",
@@ -343873,6 +344072,71 @@
    "crawledAt": 1797403860544
   },
   {
+   "title": "Equipment Engineer",
+   "url": "https://sciegenpharm.com/careers/#equipment-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "SCIEGEN PHARMACEUTICALS INC",
+   "website": "sciegenpharm.com",
+   "src": "h1b",
+   "crawledAt": 1797419966989
+  },
+  {
+   "title": "Digital Designer",
+   "url": "https://sciegenpharm.com/careers/#digital-designer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "SCIEGEN PHARMACEUTICALS INC",
+   "website": "sciegenpharm.com",
+   "src": "h1b",
+   "crawledAt": 1797419966989
+  },
+  {
+   "title": "Digital Marketer",
+   "url": "https://sciegenpharm.com/careers/#digital-marketer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "SCIEGEN PHARMACEUTICALS INC",
+   "website": "sciegenpharm.com",
+   "src": "h1b",
+   "crawledAt": 1797419966989
+  },
+  {
+   "title": "Web Designer",
+   "url": "https://sciegenpharm.com/careers/#web-designer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "SCIEGEN PHARMACEUTICALS INC",
+   "website": "sciegenpharm.com",
+   "src": "h1b",
+   "crawledAt": 1797419966989
+  },
+  {
+   "title": "Web Developer",
+   "url": "https://sciegenpharm.com/careers/#web-developer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "SCIEGEN PHARMACEUTICALS INC",
+   "website": "sciegenpharm.com",
+   "src": "h1b",
+   "crawledAt": 1797419966989
+  },
+  {
    "title": "Create Account",
    "url": "https://careers.claritev.com/en/sites/CX_1/my-profile/sign-in",
    "datePosted": null,
@@ -344643,6 +344907,32 @@
    "crawledAt": 1797365332194
   },
   {
+   "title": "Chief Financial Officer (CFO)",
+   "url": "https://rkpharmainc.com/careers.html#chief-financial-officer-cfo-",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "RK PHARMA INC",
+   "website": "rkpharmainc.com",
+   "src": "h1b",
+   "crawledAt": 1797419986496
+  },
+  {
+   "title": "Chief Financial Officer",
+   "url": "https://rkpharmainc.com/careers.html#chief-financial-officer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "RK PHARMA INC",
+   "website": "rkpharmainc.com",
+   "src": "h1b",
+   "crawledAt": 1797419986496
+  },
+  {
    "title": "Assistant Import Coordinator",
    "url": "https://careers.scan-group.com/en/postings/aa1fd1a7-2208-4f88-b326-93d4bc1eea17",
    "datePosted": null,
@@ -345329,6 +345619,71 @@
    "crawledAt": 1797403862194
   },
   {
+   "title": "Production Operator Line Lead",
+   "url": "https://www.usbevpack.com/careers#production-operator-line-lead",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "US BEVERAGE PACKERS LLC",
+   "website": "usbevpack.com",
+   "src": "h1b",
+   "crawledAt": 1797420030812
+  },
+  {
+   "title": "Process Engineer",
+   "url": "https://www.usbevpack.com/careers#process-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "US BEVERAGE PACKERS LLC",
+   "website": "usbevpack.com",
+   "src": "h1b",
+   "crawledAt": 1797420030812
+  },
+  {
+   "title": "Automation Controls Engineer",
+   "url": "https://www.usbevpack.com/careers#automation-controls-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "US BEVERAGE PACKERS LLC",
+   "website": "usbevpack.com",
+   "src": "h1b",
+   "crawledAt": 1797420030812
+  },
+  {
+   "title": "Senior PLC & Controls Engineer",
+   "url": "https://www.usbevpack.com/careers#senior-plc-controls-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "US BEVERAGE PACKERS LLC",
+   "website": "usbevpack.com",
+   "src": "h1b",
+   "crawledAt": 1797420030812
+  },
+  {
+   "title": "Accounts Payable Specialist",
+   "url": "https://www.usbevpack.com/careers#accounts-payable-specialist",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "US BEVERAGE PACKERS LLC",
+   "website": "usbevpack.com",
+   "src": "h1b",
+   "crawledAt": 1797420030812
+  },
+  {
    "title": "REHAB COORDINATOR | Prime Health Care USA",
    "url": "https://primehealthcareusa.com/jobs/rehab-coordinator/",
    "datePosted": null,
@@ -345355,6 +345710,45 @@
    "src": "h1b",
    "page": "https://primehealthcareusa.com/wp-content/plugins/simple-job-board/public/css/simple-job-board-public.css?ver=3.0.0",
    "crawledAt": 1797403866271
+  },
+  {
+   "title": "Business Development Manager",
+   "url": "https://www.evonik.com/en/careers.html#business-development-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "EVONIK CORPORATION",
+   "website": "evonik.com",
+   "src": "h1b",
+   "crawledAt": 1797420117573
+  },
+  {
+   "title": "Material Analyst",
+   "url": "https://www.evonik.com/en/careers.html#material-analyst",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "EVONIK CORPORATION",
+   "website": "evonik.com",
+   "src": "h1b",
+   "crawledAt": 1797420117573
+  },
+  {
+   "title": "Plant Engineer",
+   "url": "https://www.evonik.com/en/careers.html#plant-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "EVONIK CORPORATION",
+   "website": "evonik.com",
+   "src": "h1b",
+   "crawledAt": 1797420117573
   },
   {
    "title": "Preventive Maintenance & Surveillance Coordinator",
@@ -345593,6 +345987,97 @@
    "src": "h1b",
    "page": "https://holtec.jobs.hr.cloud.sap/",
    "crawledAt": 1797403862223
+  },
+  {
+   "title": "Airport Operations",
+   "url": "https://careers.jetblue.com/go/Airport-Operations/8044300/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "JETBLUE AIRWAYS CORPORATION",
+   "website": "jetblue.com",
+   "src": "h1b",
+   "crawledAt": 1797420130325
+  },
+  {
+   "title": "First Officer",
+   "url": "https://careers.jetblue.com/go/First-Officer/8044500/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "JETBLUE AIRWAYS CORPORATION",
+   "website": "jetblue.com",
+   "src": "h1b",
+   "crawledAt": 1797420130325
+  },
+  {
+   "title": "Ground Operations",
+   "url": "https://careers.jetblue.com/go/Ground-Operations/8044600/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "JETBLUE AIRWAYS CORPORATION",
+   "website": "jetblue.com",
+   "src": "h1b",
+   "crawledAt": 1797420130325
+  },
+  {
+   "title": "System Operations",
+   "url": "https://careers.jetblue.com/go/Systems-Operations/8045000/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "JETBLUE AIRWAYS CORPORATION",
+   "website": "jetblue.com",
+   "src": "h1b",
+   "crawledAt": 1797420130325
+  },
+  {
+   "title": "Technical Operations",
+   "url": "https://careers.jetblue.com/go/Technical-Operations/8044800/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "JETBLUE AIRWAYS CORPORATION",
+   "website": "jetblue.com",
+   "src": "h1b",
+   "crawledAt": 1797420130325
+  },
+  {
+   "title": "Customer Service Representative (CSR)",
+   "url": "https://www.loganinstruments.com/jobs/customer-service-representative-csr/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "LOGAN INSTRUMENTS CORP",
+   "website": "loganinstruments.com",
+   "src": "h1b",
+   "crawledAt": 1797420138191
+  },
+  {
+   "title": "Office Administrator",
+   "url": "https://www.loganinstruments.com/jobs/office-administrator/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "LOGAN INSTRUMENTS CORP",
+   "website": "loganinstruments.com",
+   "src": "h1b",
+   "crawledAt": 1797420138191
   },
   {
    "title": "Ask a Career Strategist",
