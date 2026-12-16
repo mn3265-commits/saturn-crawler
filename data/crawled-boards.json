@@ -1,28 +1,28 @@
 {
- "generated": "2026-12-16T12:18:03.887Z",
+ "generated": "2026-12-16T12:21:03.965Z",
  "companies": 22940,
  "status": {
-  "found": 3516,
-  "no-ats": 14890,
-  "site": 4497,
-  "down": 37
+  "found": 3525,
+  "no-ats": 14907,
+  "site": 4500,
+  "down": 8
  },
  "byType": {
   "dover": 8,
-  "ashby": 730,
-  "workday": 626,
+  "ashby": 731,
+  "workday": 632,
   "lever": 306,
   "gh": 953,
   "gem": 75,
   "rippling": 162,
   "workable": 196,
   "bamboohr": 205,
-  "smartrecruiters": 61,
+  "smartrecruiters": 62,
   "recruitee": 29,
   "eightfold": 41,
-  "icims": 163,
+  "icims": 164,
   "successfactors": 17,
-  "oracle": 105
+  "oracle": 106
  },
  "boards": [
   {
@@ -33069,6 +33069,15 @@
    "src": "h1b"
   },
   {
+   "type": "workday",
+   "token": "corpay.wd103.myworkdayjobs.com",
+   "url": "corpay.wd103.myworkdayjobs.com/Ext_001",
+   "site": "Ext_001",
+   "label": "FLEETCOR TECHNOLOGIES INC",
+   "website": "fleetcor.com",
+   "src": "h1b"
+  },
+  {
    "type": "lever",
    "token": "dten",
    "url": "jobs.lever.co/dten",
@@ -33085,6 +33094,74 @@
    "label": "ELAVON INC",
    "website": "elavon.com",
    "page": "https://careers.usbank.com/global/en",
+   "src": "h1b"
+  },
+  {
+   "type": "workday",
+   "token": "guilford.wd1.myworkdayjobs.com",
+   "url": "guilford.wd1.myworkdayjobs.com/Guilford_Careers",
+   "site": "Guilford_Careers",
+   "label": "GUILFORD COLLEGE",
+   "website": "guilford.edu",
+   "src": "h1b"
+  },
+  {
+   "type": "icims",
+   "token": "healthpro-rehab",
+   "url": "careers-healthpro-rehab.icims.com",
+   "label": "HEALTHPRO HERITAGE LLC",
+   "website": "healthpro-heritage.com",
+   "src": "h1b"
+  },
+  {
+   "type": "oracle",
+   "token": "eduu.fa.us2.oraclecloud.com",
+   "url": "eduu.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1",
+   "label": "ICU MEDICAL INC",
+   "website": "icumed.com",
+   "src": "h1b"
+  },
+  {
+   "type": "workday",
+   "token": "hypertherm.wd5.myworkdayjobs.com",
+   "url": "hypertherm.wd5.myworkdayjobs.com/hypertherm-careers",
+   "site": "hypertherm-careers",
+   "label": "HYPERTHERM INC",
+   "website": "hypertherm.com",
+   "src": "h1b"
+  },
+  {
+   "type": "workday",
+   "token": "hypertherm.wd503.myworkdayjobs.com",
+   "url": "hypertherm.wd503.myworkdayjobs.com/hypertherm-careers",
+   "site": "hypertherm-careers",
+   "label": "HYPERTHERM INC",
+   "website": "hypertherm.com",
+   "src": "h1b"
+  },
+  {
+   "type": "smartrecruiters",
+   "token": "HagieManufacturingCompany",
+   "url": "careers.smartrecruiters.com/HagieManufacturingCompany",
+   "label": "HAGIE MANUFACTURING",
+   "website": "hagie.com",
+   "src": "h1b"
+  },
+  {
+   "type": "ashby",
+   "token": "miovision",
+   "url": "jobs.ashbyhq.com/miovision",
+   "label": "GLOBAL TRAFFIC TECHNOLOGIES LLC",
+   "website": "gtt.com",
+   "src": "h1b"
+  },
+  {
+   "type": "workday",
+   "token": "dover.wd103.myworkdayjobs.com",
+   "url": "dover.wd103.myworkdayjobs.com/Dover",
+   "site": "Dover",
+   "label": "MARKEM-IMAJE CORPORATION",
+   "website": "markem-imaje.com",
    "src": "h1b"
   },
   {
@@ -33161,6 +33238,15 @@
    "label": "PARKLAND HEALTH CENTER",
    "website": "parklandhealthcenter.org",
    "page": "https://www.bjccareers.org/",
+   "src": "h1b"
+  },
+  {
+   "type": "workday",
+   "token": "rockwellautomation.wd1.myworkdayjobs.com",
+   "url": "rockwellautomation.wd1.myworkdayjobs.com/en-US/External_Rockwell_Automation",
+   "site": "External_Rockwell_Automation",
+   "label": "SENSIA LLC",
+   "website": "sensiaglobal.com",
    "src": "h1b"
   },
   {
@@ -357909,6 +357995,19 @@
    "crawledAt": 1797403985685
   },
   {
+   "title": "Advanced Engineer, Additive Process",
+   "url": "https://www.hyliion.com/careers/position/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "HYLIION INC",
+   "website": "hyliion.com",
+   "src": "h1b",
+   "crawledAt": 1797423559835
+  },
+  {
    "title": "Rejuvenate Coordinator",
    "url": "https://www.gonzaleshealthcare.com/about-ghs/careers/#rejuvenate-coordinator",
    "datePosted": null,
@@ -358637,6 +358736,19 @@
    "crawledAt": 1797403990806
   },
   {
+   "title": "Senior Scientist (Research Scientist III)",
+   "url": "https://researchdx.com/careers/#senior-scientist-research-scientist-iii-",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "RESEARCHDX",
+   "website": "researchdx.com",
+   "src": "h1b",
+   "crawledAt": 1797423597199
+  },
+  {
    "title": "Campus Operations",
    "url": "https://jobs.pepperdine.edu/jobs/search/campus-operations",
    "datePosted": null,
@@ -358719,6 +358831,45 @@
    "src": "h1b",
    "page": "https://www.schooljobs.com/careers/lamar",
    "crawledAt": 1797419719083
+  },
+  {
+   "title": "Cloud Engineer",
+   "url": "https://spteks.com/jobs/cloud-engineer/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "SP TEKS INC",
+   "website": "spteks.com",
+   "src": "h1b",
+   "crawledAt": 1797423626923
+  },
+  {
+   "title": "Backend Developer",
+   "url": "https://spteks.com/jobs/backend-developer/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "SP TEKS INC",
+   "website": "spteks.com",
+   "src": "h1b",
+   "crawledAt": 1797423626923
+  },
+  {
+   "title": "Frontend Developer",
+   "url": "https://spteks.com/jobs/frontend-developer/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "SP TEKS INC",
+   "website": "spteks.com",
+   "src": "h1b",
+   "crawledAt": 1797423626923
   },
   {
    "title": "Senior Trial Success Manager Remote - US",
