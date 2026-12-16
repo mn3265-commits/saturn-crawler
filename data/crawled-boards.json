@@ -1,22 +1,22 @@
 {
- "generated": "2026-12-16T11:54:41.392Z",
+ "generated": "2026-12-16T12:00:41.086Z",
  "companies": 22940,
  "status": {
-  "found": 3493,
-  "no-ats": 14709,
-  "site": 4461,
-  "down": 277
+  "found": 3501,
+  "no-ats": 14758,
+  "site": 4464,
+  "down": 217
  },
  "byType": {
   "dover": 8,
   "ashby": 729,
-  "workday": 612,
+  "workday": 619,
   "lever": 306,
   "gh": 950,
   "gem": 75,
   "rippling": 162,
   "workable": 196,
-  "bamboohr": 203,
+  "bamboohr": 205,
   "smartrecruiters": 61,
   "recruitee": 29,
   "eightfold": 41,
@@ -31164,6 +31164,24 @@
   },
   {
    "type": "workday",
+   "token": "rockwellautomation.wd1.myworkdayjobs.com",
+   "url": "rockwellautomation.wd1.myworkdayjobs.com/en-US/External_Rockwell_Automation",
+   "site": "External_Rockwell_Automation",
+   "label": "ROCKWELL AUTOMATION INC",
+   "website": "rockwellautomation.com",
+   "src": "h1b"
+  },
+  {
+   "type": "workday",
+   "token": "agilent.wd5.myworkdayjobs.com",
+   "url": "agilent.wd5.myworkdayjobs.com/Agilent_Student_Careers",
+   "site": "Agilent_Student_Careers",
+   "label": "AGILENT TECHNOLOGIES INC",
+   "website": "agilent.com",
+   "src": "h1b"
+  },
+  {
+   "type": "workday",
    "token": "avagotech.wd1.myworkdayjobs.com",
    "url": "avagotech.wd1.myworkdayjobs.com",
    "label": "BROADCOM CORPORATION",
@@ -31287,6 +31305,15 @@
   },
   {
    "type": "workday",
+   "token": "quickenloans.wd5.myworkdayjobs.com",
+   "url": "quickenloans.wd5.myworkdayjobs.com/rocket_careers",
+   "site": "rocket_careers",
+   "label": "REDFIN CORPORATION",
+   "website": "redfin.com",
+   "src": "h1b"
+  },
+  {
+   "type": "workday",
    "token": "overstock.wd5.myworkdayjobs.com",
    "url": "overstock.wd5.myworkdayjobs.com/BedBathandBeyond_Careers",
    "site": "BedBathandBeyond_Careers",
@@ -31330,6 +31357,31 @@
    "label": "TRIPALINK CORP",
    "website": "tripalink.com",
    "page": "https://tripalink.com/careers",
+   "src": "h1b"
+  },
+  {
+   "type": "workday",
+   "token": "danaher.wd1.myworkdayjobs.com",
+   "url": "danaher.wd1.myworkdayjobs.com/DanaherJobs",
+   "site": "DanaherJobs",
+   "label": "BECKMAN COULTER INC",
+   "website": "beckman.com",
+   "src": "h1b"
+  },
+  {
+   "type": "bamboohr",
+   "token": "doveschoolsoklahoma",
+   "url": "doveschoolsoklahoma.bamboohr.com/careers",
+   "label": "DOVE SCHOOLS INC",
+   "website": "doveschools.org",
+   "src": "h1b"
+  },
+  {
+   "type": "bamboohr",
+   "token": "doveschoolstulsa",
+   "url": "doveschoolstulsa.bamboohr.com/careers",
+   "label": "DOVE SCHOOLS INC",
+   "website": "doveschools.org",
    "src": "h1b"
   },
   {
@@ -31478,6 +31530,15 @@
   },
   {
    "type": "workday",
+   "token": "bannerhealth.wd108.myworkdayjobs.com",
+   "url": "bannerhealth.wd108.myworkdayjobs.com/Careers",
+   "site": "Careers",
+   "label": "BANNER HEALTH",
+   "website": "bannerhealth.com",
+   "src": "h1b"
+  },
+  {
+   "type": "workday",
    "token": "beyondmeat.wd1.myworkdayjobs.com",
    "url": "beyondmeat.wd1.myworkdayjobs.com/External_Careers",
    "site": "External_Careers",
@@ -31545,6 +31606,15 @@
    "src": "h1b"
   },
   {
+   "type": "workday",
+   "token": "ecolab.wd1.myworkdayjobs.com",
+   "url": "ecolab.wd1.myworkdayjobs.com/en-US/Ecolab_External",
+   "site": "Ecolab_External",
+   "label": "ECOLAB INC",
+   "website": "ecolab.com",
+   "src": "h1b"
+  },
+  {
    "type": "oracle",
    "token": "fa-evyu-saasfaprod1.fa.ocs.oraclecloud.com",
    "url": "fa-evyu-saasfaprod1.fa.ocs.oraclecloud.com",
@@ -31597,6 +31667,15 @@
    "label": "ALLEGRO MICROSYSTEMS LLC",
    "website": "allegromicro.com",
    "page": "https://www.allegromicro.com/en/careers",
+   "src": "h1b"
+  },
+  {
+   "type": "workday",
+   "token": "wynd.wd5.myworkdayjobs.com",
+   "url": "wynd.wd5.myworkdayjobs.com/External",
+   "site": "External",
+   "label": "RCI LLC",
+   "website": "rci.com",
    "src": "h1b"
   },
   {
@@ -348936,6 +349015,19 @@
    "crawledAt": 1797403895353
   },
   {
+   "title": "Executive Director",
+   "url": "https://www.washk12.org/district/district-jobs/#executive-director",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "WASHINGTON COUNTY SCHOOL DISTRICT",
+   "website": "washk12.org",
+   "src": "h1b",
+   "crawledAt": 1797422204300
+  },
+  {
    "title": "Executive",
    "url": "https://careers.christushealth.org/career-areas/executive-jobs",
    "datePosted": null,
@@ -350446,6 +350538,84 @@
    "src": "h1b",
    "page": "https://www.naztecgroup.com/careers/",
    "crawledAt": 1797403924265
+  },
+  {
+   "title": "Meetings & Events Coordinator, Event Design - (req74018)",
+   "url": "https://www.kohlercompany.com/careers/search-careers/?positionlocation=United%20States&brand=KOHLER*Kohler%20Co.#meetings-events-coordinator-event-design-req74018-",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "KOHLER CO",
+   "website": "kohler.com",
+   "src": "h1b",
+   "crawledAt": 1797422393208
+  },
+  {
+   "title": "Meetings & Events Coordinator, Weddings - (req74017)",
+   "url": "https://www.kohlercompany.com/careers/search-careers/?positionlocation=United%20States&brand=KOHLER*Kohler%20Co.#meetings-events-coordinator-weddings-req74017-",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "KOHLER CO",
+   "website": "kohler.com",
+   "src": "h1b",
+   "crawledAt": 1797422393208
+  },
+  {
+   "title": "PAYROLL SPECIALIST",
+   "url": "https://secure7.saashr.com/ta/6012801.careers?CareersSearch=&%3FInFrameset=1&HostedBy=www.gfschools.org&lang=en-US#payroll-specialist",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "GRAND FORKS PUBLIC SCHOOLS",
+   "website": "gfschools.org",
+   "src": "h1b",
+   "crawledAt": 1797422399619
+  },
+  {
+   "title": "CLASSROOM SPECIALIST -Ruth Meier Adolescent Center",
+   "url": "https://secure7.saashr.com/ta/6012801.careers?CareersSearch=&%3FInFrameset=1&HostedBy=www.gfschools.org&lang=en-US#classroom-specialist-ruth-meier-adolescent-center",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "GRAND FORKS PUBLIC SCHOOLS",
+   "website": "gfschools.org",
+   "src": "h1b",
+   "crawledAt": 1797422399619
+  },
+  {
+   "title": "PART-TIME CLASSROOM SPECIALIST- NATHAN TWINING SCHOOL",
+   "url": "https://secure7.saashr.com/ta/6012801.careers?CareersSearch=&%3FInFrameset=1&HostedBy=www.gfschools.org&lang=en-US#part-time-classroom-specialist-nathan-twining-school",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": "PART_TIME",
+   "startDate": null,
+   "via": "text",
+   "company": "GRAND FORKS PUBLIC SCHOOLS",
+   "website": "gfschools.org",
+   "src": "h1b",
+   "crawledAt": 1797422399619
+  },
+  {
+   "title": "CUSTODIAN - HEAD - VALLEY MIDDLE SCHOOL",
+   "url": "https://secure7.saashr.com/ta/6012801.careers?CareersSearch=&%3FInFrameset=1&HostedBy=www.gfschools.org&lang=en-US#custodian-head-valley-middle-school",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "GRAND FORKS PUBLIC SCHOOLS",
+   "website": "gfschools.org",
+   "src": "h1b",
+   "crawledAt": 1797422399619
   },
   {
    "title": "From Intern to Full-Time Engineer",
