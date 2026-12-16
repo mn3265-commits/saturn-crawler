@@ -1,22 +1,22 @@
 {
- "generated": "2026-12-16T09:23:37.755Z",
+ "generated": "2026-12-16T09:28:45.738Z",
  "companies": 22940,
  "status": {
-  "found": 3459,
-  "no-ats": 14251,
-  "site": 4360,
-  "down": 870
+  "found": 3461,
+  "no-ats": 14276,
+  "site": 4388,
+  "down": 815
  },
  "byType": {
   "dover": 8,
   "ashby": 729,
-  "workday": 597,
+  "workday": 598,
   "lever": 304,
   "gh": 947,
   "gem": 75,
   "rippling": 162,
   "workable": 195,
-  "bamboohr": 199,
+  "bamboohr": 200,
   "smartrecruiters": 61,
   "recruitee": 29,
   "eightfold": 40,
@@ -28668,6 +28668,14 @@
    "src": "h1b"
   },
   {
+   "type": "bamboohr",
+   "token": "optimum7",
+   "url": "optimum7.bamboohr.com/careers",
+   "label": "ZEN MEDIA LLC",
+   "website": "zenmedia.com",
+   "src": "h1b"
+  },
+  {
    "type": "gh",
    "token": "jamf",
    "url": "boards.greenhouse.io/embed/job_board/js?for=jamf",
@@ -28995,6 +29003,14 @@
    "label": "ENTEFY INC",
    "website": "entefy.com",
    "page": "https://www.entefy.com/careers/",
+   "src": "h1b"
+  },
+  {
+   "type": "workday",
+   "token": "enzazaden.wd103.myworkdayjobs.com",
+   "url": "enzazaden.wd103.myworkdayjobs.com",
+   "label": "ENZA ZADEN RESEARCH USA INC",
+   "website": "enzazaden.com",
    "src": "h1b"
   },
   {
@@ -194576,6 +194592,45 @@
    "crawledAt": 1797374719003
   },
   {
+   "title": "Technical Recruiter",
+   "url": "https://www.veritis.com/careers/technical-recruiter/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "VERITIS GROUP INC",
+   "website": "veritis.com",
+   "src": "h1b",
+   "crawledAt": 1797413101307
+  },
+  {
+   "title": "System Engineer",
+   "url": "https://www.veritis.com/careers/system-engineers/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "VERITIS GROUP INC",
+   "website": "veritis.com",
+   "src": "h1b",
+   "crawledAt": 1797413101307
+  },
+  {
+   "title": "Software Developer",
+   "url": "https://www.veritis.com/careers/software-developer/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "VERITIS GROUP INC",
+   "website": "veritis.com",
+   "src": "h1b",
+   "crawledAt": 1797413101307
+  },
+  {
    "title": "Lead Designer",
    "url": "https://arvsystems.net/careers.html#lead-designer",
    "datePosted": null,
@@ -205780,6 +205835,19 @@
    "src": "h1b",
    "page": "https://itcrats.com/careers/itcrats-usa-jobs/",
    "crawledAt": 1797351163841
+  },
+  {
+   "title": "Ask A Scientist",
+   "url": "https://www.medpharm.com/about-us/careers/#ask-a-scientist",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "TERGUS PHARMA LLC",
+   "website": "terguspharma.com",
+   "src": "h1b",
+   "crawledAt": 1797413106299
   },
   {
    "title": "Senior Business Consultant",
@@ -233791,6 +233859,97 @@
    "crawledAt": 1797412767578
   },
   {
+   "title": "Field Service Engineer",
+   "url": "https://www.ultimagenomics.com/careers/#field-service-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "ULTIMA GENOMICS INC",
+   "website": "ultimagenomics.com",
+   "src": "h1b",
+   "crawledAt": 1797413124824
+  },
+  {
+   "title": "Senior Field Application Scientist",
+   "url": "https://www.ultimagenomics.com/careers/#senior-field-application-scientist",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "ULTIMA GENOMICS INC",
+   "website": "ultimagenomics.com",
+   "src": "h1b",
+   "crawledAt": 1797413124824
+  },
+  {
+   "title": "Senior Business Administrative Associate",
+   "url": "https://www.ultimagenomics.com/careers/#senior-business-administrative-associate",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "ULTIMA GENOMICS INC",
+   "website": "ultimagenomics.com",
+   "src": "h1b",
+   "crawledAt": 1797413124824
+  },
+  {
+   "title": "Senior Research Associate, Chemistry",
+   "url": "https://www.ultimagenomics.com/careers/#senior-research-associate-chemistry",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "ULTIMA GENOMICS INC",
+   "website": "ultimagenomics.com",
+   "src": "h1b",
+   "crawledAt": 1797413124824
+  },
+  {
+   "title": "Senior Scientist, Surface Chemistry",
+   "url": "https://www.ultimagenomics.com/careers/#senior-scientist-surface-chemistry",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "ULTIMA GENOMICS INC",
+   "website": "ultimagenomics.com",
+   "src": "h1b",
+   "crawledAt": 1797413124824
+  },
+  {
+   "title": "Senior Electrical Engineer",
+   "url": "https://www.ultimagenomics.com/careers/#senior-electrical-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "ULTIMA GENOMICS INC",
+   "website": "ultimagenomics.com",
+   "src": "h1b",
+   "crawledAt": 1797413124824
+  },
+  {
+   "title": "Senior Product Quality Engineer",
+   "url": "https://www.ultimagenomics.com/careers/#senior-product-quality-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "ULTIMA GENOMICS INC",
+   "website": "ultimagenomics.com",
+   "src": "h1b",
+   "crawledAt": 1797413124824
+  },
+  {
    "title": "Salesforce Platform Business Analyst",
    "url": "https://perfaware.com/jobs/salesforce-platform-business-analyst/",
    "datePosted": null,
@@ -236914,6 +237073,227 @@
    "src": "h1b",
    "page": "https://www.jumio.com/careers/",
    "crawledAt": 1797404046785
+  },
+  {
+   "title": "Sales Account Manager",
+   "url": "https://www.comsol.com/company/careers#sales-account-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "COMSOL INC",
+   "website": "comsol.com",
+   "src": "h1b",
+   "crawledAt": 1797413130367
+  },
+  {
+   "title": "Software Developer – Numerical Algorithms",
+   "url": "https://www.comsol.com/company/careers#software-developer-numerical-algorithms",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "COMSOL INC",
+   "website": "comsol.com",
+   "src": "h1b",
+   "crawledAt": 1797413130367
+  },
+  {
+   "title": "Software Developer - Optimization Algorithms",
+   "url": "https://www.comsol.com/company/careers#software-developer-optimization-algorithms",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "COMSOL INC",
+   "website": "comsol.com",
+   "src": "h1b",
+   "crawledAt": 1797413130367
+  },
+  {
+   "title": "Academic Applications Engineer",
+   "url": "https://www.comsol.com/company/careers#academic-applications-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "COMSOL INC",
+   "website": "comsol.com",
+   "src": "h1b",
+   "crawledAt": 1797413130367
+  },
+  {
+   "title": "Applications Engineer - CFD",
+   "url": "https://www.comsol.com/company/careers#applications-engineer-cfd",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "COMSOL INC",
+   "website": "comsol.com",
+   "src": "h1b",
+   "crawledAt": 1797413130367
+  },
+  {
+   "title": "Market Research and Intelligence Specialist",
+   "url": "https://www.comsol.com/company/careers#market-research-and-intelligence-specialist",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "COMSOL INC",
+   "website": "comsol.com",
+   "src": "h1b",
+   "crawledAt": 1797413130367
+  },
+  {
+   "title": "Marketing Executive",
+   "url": "https://www.comsol.com/company/careers#marketing-executive",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "COMSOL INC",
+   "website": "comsol.com",
+   "src": "h1b",
+   "crawledAt": 1797413130367
+  },
+  {
+   "title": "Technical Adoption Engineer",
+   "url": "https://www.comsol.com/company/careers#technical-adoption-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "COMSOL INC",
+   "website": "comsol.com",
+   "src": "h1b",
+   "crawledAt": 1797413130367
+  },
+  {
+   "title": "Technical Sales Engineer",
+   "url": "https://www.comsol.com/company/careers#technical-sales-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "COMSOL INC",
+   "website": "comsol.com",
+   "src": "h1b",
+   "crawledAt": 1797413130367
+  },
+  {
+   "title": "Technical Sales Engineer - Academics",
+   "url": "https://www.comsol.com/company/careers#technical-sales-engineer-academics",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "COMSOL INC",
+   "website": "comsol.com",
+   "src": "h1b",
+   "crawledAt": 1797413130367
+  },
+  {
+   "title": "Sales Development Representative",
+   "url": "https://www.comsol.com/company/careers#sales-development-representative",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "COMSOL INC",
+   "website": "comsol.com",
+   "src": "h1b",
+   "crawledAt": 1797413130367
+  },
+  {
+   "title": "Chemical Engineering Developer",
+   "url": "https://www.comsol.com/company/careers#chemical-engineering-developer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "COMSOL INC",
+   "website": "comsol.com",
+   "src": "h1b",
+   "crawledAt": 1797413130367
+  },
+  {
+   "title": "Computational Fluid Dynamics Developer",
+   "url": "https://www.comsol.com/company/careers#computational-fluid-dynamics-developer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "COMSOL INC",
+   "website": "comsol.com",
+   "src": "h1b",
+   "crawledAt": 1797413130367
+  },
+  {
+   "title": "Electromagnetics Developer",
+   "url": "https://www.comsol.com/company/careers#electromagnetics-developer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "COMSOL INC",
+   "website": "comsol.com",
+   "src": "h1b",
+   "crawledAt": 1797413130367
+  },
+  {
+   "title": "Structural Mechanics Developer",
+   "url": "https://www.comsol.com/company/careers#structural-mechanics-developer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "COMSOL INC",
+   "website": "comsol.com",
+   "src": "h1b",
+   "crawledAt": 1797413130367
+  },
+  {
+   "title": "Marketing & Sales Development Executive (80–100 %)",
+   "url": "https://www.comsol.com/company/careers#marketing-sales-development-executive-80-100-",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "COMSOL INC",
+   "website": "comsol.com",
+   "src": "h1b",
+   "crawledAt": 1797413130367
+  },
+  {
+   "title": "Applications Manager",
+   "url": "https://www.comsol.com/company/careers#applications-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "COMSOL INC",
+   "website": "comsol.com",
+   "src": "h1b",
+   "crawledAt": 1797413130367
   },
   {
    "title": "Account Manager",
@@ -244999,7 +245379,7 @@
    "website": "radiantinnovative.com",
    "src": "h1b",
    "page": "https://www.radiantinnovative.com/careers/",
-   "crawledAt": 1797329962208
+   "crawledAt": 1797413077446
   },
   {
    "title": "Software Developer",
@@ -245013,7 +245393,7 @@
    "website": "radiantinnovative.com",
    "src": "h1b",
    "page": "https://www.radiantinnovative.com/careers/",
-   "crawledAt": 1797329962208
+   "crawledAt": 1797413077446
   },
   {
    "title": "Senior Project Manager",
@@ -245027,7 +245407,7 @@
    "website": "radiantinnovative.com",
    "src": "h1b",
    "page": "https://www.radiantinnovative.com/careers/",
-   "crawledAt": 1797329962208
+   "crawledAt": 1797413077446
   },
   {
    "title": "EHS Specialist",
@@ -245438,7 +245818,7 @@
    "website": "equinoxys.com",
    "src": "h1b",
    "page": "https://equinoxys.com/jobs",
-   "crawledAt": 1797329999241
+   "crawledAt": 1797413075723
   },
   {
    "title": "Business Analyst",
@@ -245452,7 +245832,7 @@
    "website": "equinoxys.com",
    "src": "h1b",
    "page": "https://equinoxys.com/jobs",
-   "crawledAt": 1797329999241
+   "crawledAt": 1797413075723
   },
   {
    "title": "Helpdesk Tier 1 Analyst",
@@ -245466,7 +245846,7 @@
    "website": "equinoxys.com",
    "src": "h1b",
    "page": "https://equinoxys.com/jobs",
-   "crawledAt": 1797329999241
+   "crawledAt": 1797413075723
   },
   {
    "title": "Senior Software Developer",
@@ -245480,7 +245860,7 @@
    "website": "equinoxys.com",
    "src": "h1b",
    "page": "https://equinoxys.com/jobs",
-   "crawledAt": 1797329999241
+   "crawledAt": 1797413075723
   },
   {
    "title": "Project Manager",
@@ -245962,7 +246342,7 @@
    "website": "itcommence.com",
    "src": "h1b",
    "page": "https://itcommence.com/careers/",
-   "crawledAt": 1797330115038
+   "crawledAt": 1797413092424
   },
   {
    "title": "SharePoint Developer",
@@ -245976,7 +246356,7 @@
    "website": "itcommence.com",
    "src": "h1b",
    "page": "https://itcommence.com/careers/",
-   "crawledAt": 1797330115038
+   "crawledAt": 1797413092424
   },
   {
    "title": "Data & Analytics Engineer",
@@ -245990,7 +246370,7 @@
    "website": "itcommence.com",
    "src": "h1b",
    "page": "https://itcommence.com/careers/",
-   "crawledAt": 1797330115038
+   "crawledAt": 1797413092424
   },
   {
    "title": "Cloud Solutions Architect",
@@ -246004,7 +246384,7 @@
    "website": "itcommence.com",
    "src": "h1b",
    "page": "https://itcommence.com/careers/",
-   "crawledAt": 1797330115038
+   "crawledAt": 1797413092424
   },
   {
    "title": "Plant Manager, ITW Deltar Fasteners, USA",
@@ -247284,7 +247664,7 @@
    "website": "leelaconsultancy.co.uk",
    "src": "h1b",
    "page": "https://leelaconsultancy.co.uk/jobs",
-   "crawledAt": 1797330139790
+   "crawledAt": 1797413081978
   },
   {
    "title": "Database Engineer",
@@ -247298,7 +247678,7 @@
    "website": "leelaconsultancy.co.uk",
    "src": "h1b",
    "page": "https://leelaconsultancy.co.uk/jobs",
-   "crawledAt": 1797330139790
+   "crawledAt": 1797413081978
   },
   {
    "title": "Software Test Engineer",
@@ -247312,7 +247692,7 @@
    "website": "leelaconsultancy.co.uk",
    "src": "h1b",
    "page": "https://leelaconsultancy.co.uk/jobs",
-   "crawledAt": 1797330139790
+   "crawledAt": 1797413081978
   },
   {
    "title": "Full-Stack Application Developer",
@@ -247326,7 +247706,7 @@
    "website": "leelaconsultancy.co.uk",
    "src": "h1b",
    "page": "https://leelaconsultancy.co.uk/jobs",
-   "crawledAt": 1797330139790
+   "crawledAt": 1797413081978
   },
   {
    "title": "Business Development Manager",
@@ -247340,7 +247720,7 @@
    "website": "leelaconsultancy.co.uk",
    "src": "h1b",
    "page": "https://leelaconsultancy.co.uk/jobs",
-   "crawledAt": 1797330139790
+   "crawledAt": 1797413081978
   },
   {
    "title": "Software Engineer",
@@ -247354,7 +247734,7 @@
    "website": "leelaconsultancy.co.uk",
    "src": "h1b",
    "page": "https://leelaconsultancy.co.uk/jobs",
-   "crawledAt": 1797330139790
+   "crawledAt": 1797413081978
   },
   {
    "title": "Sales and Business Development Executive",
@@ -247368,7 +247748,7 @@
    "website": "leelaconsultancy.co.uk",
    "src": "h1b",
    "page": "https://leelaconsultancy.co.uk/jobs",
-   "crawledAt": 1797330139790
+   "crawledAt": 1797413081978
   },
   {
    "title": "Azure & M365 Security Engineer",
@@ -247382,7 +247762,7 @@
    "website": "leelaconsultancy.co.uk",
    "src": "h1b",
    "page": "https://leelaconsultancy.co.uk/jobs",
-   "crawledAt": 1797330139790
+   "crawledAt": 1797413081978
   },
   {
    "title": "Solutions Consultant",
@@ -247396,7 +247776,7 @@
    "website": "leelaconsultancy.co.uk",
    "src": "h1b",
    "page": "https://leelaconsultancy.co.uk/jobs",
-   "crawledAt": 1797330139790
+   "crawledAt": 1797413081978
   },
   {
    "title": "Performance Test Lead",
@@ -247410,7 +247790,7 @@
    "website": "leelaconsultancy.co.uk",
    "src": "h1b",
    "page": "https://leelaconsultancy.co.uk/jobs",
-   "crawledAt": 1797330139790
+   "crawledAt": 1797413081978
   },
   {
    "title": "Agile Delivery Manager",
@@ -247424,7 +247804,7 @@
    "website": "leelaconsultancy.co.uk",
    "src": "h1b",
    "page": "https://leelaconsultancy.co.uk/jobs",
-   "crawledAt": 1797330139790
+   "crawledAt": 1797413081978
   },
   {
    "title": "Mulesoft Engineer",
@@ -247438,7 +247818,7 @@
    "website": "leelaconsultancy.co.uk",
    "src": "h1b",
    "page": "https://leelaconsultancy.co.uk/jobs",
-   "crawledAt": 1797330139790
+   "crawledAt": 1797413081978
   },
   {
    "title": "Senior Mulesoft Developer",
@@ -247452,7 +247832,7 @@
    "website": "leelaconsultancy.co.uk",
    "src": "h1b",
    "page": "https://leelaconsultancy.co.uk/jobs",
-   "crawledAt": 1797330139790
+   "crawledAt": 1797413081978
   },
   {
    "title": "Dynamics Developer",
@@ -247466,7 +247846,7 @@
    "website": "leelaconsultancy.co.uk",
    "src": "h1b",
    "page": "https://leelaconsultancy.co.uk/jobs",
-   "crawledAt": 1797330139790
+   "crawledAt": 1797413081978
   },
   {
    "title": "Data Science Developer",
@@ -247480,7 +247860,7 @@
    "website": "leelaconsultancy.co.uk",
    "src": "h1b",
    "page": "https://leelaconsultancy.co.uk/jobs",
-   "crawledAt": 1797330139790
+   "crawledAt": 1797413081978
   },
   {
    "title": "Data Scientist",
@@ -247494,7 +247874,7 @@
    "website": "leelaconsultancy.co.uk",
    "src": "h1b",
    "page": "https://leelaconsultancy.co.uk/jobs",
-   "crawledAt": 1797330139790
+   "crawledAt": 1797413081978
   },
   {
    "title": "ABAP Developer",
@@ -247508,7 +247888,7 @@
    "website": "leelaconsultancy.co.uk",
    "src": "h1b",
    "page": "https://leelaconsultancy.co.uk/jobs",
-   "crawledAt": 1797330139790
+   "crawledAt": 1797413081978
   },
   {
    "title": "Workday Developer",
@@ -247522,7 +247902,7 @@
    "website": "leelaconsultancy.co.uk",
    "src": "h1b",
    "page": "https://leelaconsultancy.co.uk/jobs",
-   "crawledAt": 1797330139790
+   "crawledAt": 1797413081978
   },
   {
    "title": "Testing Lead",
@@ -247536,7 +247916,7 @@
    "website": "leelaconsultancy.co.uk",
    "src": "h1b",
    "page": "https://leelaconsultancy.co.uk/jobs",
-   "crawledAt": 1797330139790
+   "crawledAt": 1797413081978
   },
   {
    "title": "Senior Data Engineer",
@@ -247550,7 +247930,7 @@
    "website": "leelaconsultancy.co.uk",
    "src": "h1b",
    "page": "https://leelaconsultancy.co.uk/jobs",
-   "crawledAt": 1797330139790
+   "crawledAt": 1797413081978
   },
   {
    "title": "Java Google Cloud Developer",
@@ -247564,7 +247944,7 @@
    "website": "leelaconsultancy.co.uk",
    "src": "h1b",
    "page": "https://leelaconsultancy.co.uk/jobs",
-   "crawledAt": 1797330139790
+   "crawledAt": 1797413081978
   },
   {
    "title": "PySpark AWS Developer",
@@ -247578,7 +247958,7 @@
    "website": "leelaconsultancy.co.uk",
    "src": "h1b",
    "page": "https://leelaconsultancy.co.uk/jobs",
-   "crawledAt": 1797330139790
+   "crawledAt": 1797413081978
   },
   {
    "title": "Net Lead Developer",
@@ -247592,7 +247972,7 @@
    "website": "leelaconsultancy.co.uk",
    "src": "h1b",
    "page": "https://leelaconsultancy.co.uk/jobs",
-   "crawledAt": 1797330139790
+   "crawledAt": 1797413081978
   },
   {
    "title": "DevOps Engineer",
@@ -247606,7 +247986,7 @@
    "website": "leelaconsultancy.co.uk",
    "src": "h1b",
    "page": "https://leelaconsultancy.co.uk/jobs",
-   "crawledAt": 1797330139790
+   "crawledAt": 1797413081978
   },
   {
    "title": "Senior Java Developer Lead",
@@ -247620,7 +248000,7 @@
    "website": "leelaconsultancy.co.uk",
    "src": "h1b",
    "page": "https://leelaconsultancy.co.uk/jobs",
-   "crawledAt": 1797330139790
+   "crawledAt": 1797413081978
   },
   {
    "title": "Software Architect",
@@ -247634,7 +248014,7 @@
    "website": "leelaconsultancy.co.uk",
    "src": "h1b",
    "page": "https://leelaconsultancy.co.uk/jobs",
-   "crawledAt": 1797330139790
+   "crawledAt": 1797413081978
   },
   {
    "title": "Mid-Level Developer (Java_AWS_Microservices)",
@@ -247648,7 +248028,7 @@
    "website": "leelaconsultancy.co.uk",
    "src": "h1b",
    "page": "https://leelaconsultancy.co.uk/jobs",
-   "crawledAt": 1797330139790
+   "crawledAt": 1797413081978
   },
   {
    "title": "Senior Backend Developer",
@@ -247662,7 +248042,7 @@
    "website": "leelaconsultancy.co.uk",
    "src": "h1b",
    "page": "https://leelaconsultancy.co.uk/jobs",
-   "crawledAt": 1797330139790
+   "crawledAt": 1797413081978
   },
   {
    "title": "Data Architect",
@@ -247676,7 +248056,7 @@
    "website": "leelaconsultancy.co.uk",
    "src": "h1b",
    "page": "https://leelaconsultancy.co.uk/jobs",
-   "crawledAt": 1797330139790
+   "crawledAt": 1797413081978
   },
   {
    "title": "Senior Kafka Developer",
@@ -247690,7 +248070,7 @@
    "website": "leelaconsultancy.co.uk",
    "src": "h1b",
    "page": "https://leelaconsultancy.co.uk/jobs",
-   "crawledAt": 1797330139790
+   "crawledAt": 1797413081978
   },
   {
    "title": "Senior Salesforce Developer",
@@ -247704,7 +248084,7 @@
    "website": "leelaconsultancy.co.uk",
    "src": "h1b",
    "page": "https://leelaconsultancy.co.uk/jobs",
-   "crawledAt": 1797330139790
+   "crawledAt": 1797413081978
   },
   {
    "title": "Cyber Security Engineer",
@@ -247718,7 +248098,7 @@
    "website": "leelaconsultancy.co.uk",
    "src": "h1b",
    "page": "https://leelaconsultancy.co.uk/jobs",
-   "crawledAt": 1797330139790
+   "crawledAt": 1797413081978
   },
   {
    "title": "Tableau Developer",
@@ -247732,7 +248112,7 @@
    "website": "leelaconsultancy.co.uk",
    "src": "h1b",
    "page": "https://leelaconsultancy.co.uk/jobs",
-   "crawledAt": 1797330139790
+   "crawledAt": 1797413081978
   },
   {
    "title": "Software Cloud Developer",
@@ -247746,7 +248126,7 @@
    "website": "leelaconsultancy.co.uk",
    "src": "h1b",
    "page": "https://leelaconsultancy.co.uk/jobs",
-   "crawledAt": 1797330139790
+   "crawledAt": 1797413081978
   },
   {
    "title": "Cloud Operations Engineer",
@@ -247760,7 +248140,7 @@
    "website": "leelaconsultancy.co.uk",
    "src": "h1b",
    "page": "https://leelaconsultancy.co.uk/jobs",
-   "crawledAt": 1797330139790
+   "crawledAt": 1797413081978
   },
   {
    "title": "Software Developer",
@@ -247966,7 +248346,7 @@
    "website": "logrhythm.com",
    "src": "h1b",
    "page": "https://www.exabeam.com/company/careers/",
-   "crawledAt": 1797330249158
+   "crawledAt": 1797413087866
   },
   {
    "title": "Field Marketing Manager Saudi Arabia",
@@ -247980,7 +248360,7 @@
    "website": "logrhythm.com",
    "src": "h1b",
    "page": "https://www.exabeam.com/company/careers/",
-   "crawledAt": 1797330249158
+   "crawledAt": 1797413087866
   },
   {
    "title": "Channel Account Manager Singapore",
@@ -247994,7 +248374,7 @@
    "website": "logrhythm.com",
    "src": "h1b",
    "page": "https://www.exabeam.com/company/careers/",
-   "crawledAt": 1797330249158
+   "crawledAt": 1797413087866
   },
   {
    "title": "Channel Account Manager West Region",
@@ -248008,7 +248388,7 @@
    "website": "logrhythm.com",
    "src": "h1b",
    "page": "https://www.exabeam.com/company/careers/",
-   "crawledAt": 1797330249158
+   "crawledAt": 1797413087866
   },
   {
    "title": "Channel Account Manager (KSA) Saudi Arabia",
@@ -248022,7 +248402,7 @@
    "website": "logrhythm.com",
    "src": "h1b",
    "page": "https://www.exabeam.com/company/careers/",
-   "crawledAt": 1797330249158
+   "crawledAt": 1797413087866
   },
   {
    "title": "Regional Sales Manager Frankfurt, Germany",
@@ -248036,7 +248416,7 @@
    "website": "logrhythm.com",
    "src": "h1b",
    "page": "https://www.exabeam.com/company/careers/",
-   "crawledAt": 1797330249158
+   "crawledAt": 1797413087866
   },
   {
    "title": "Senior Sales Engineer Schiphol, Netherlands",
@@ -248050,7 +248430,7 @@
    "website": "logrhythm.com",
    "src": "h1b",
    "page": "https://www.exabeam.com/company/careers/",
-   "crawledAt": 1797330249158
+   "crawledAt": 1797413087866
   },
   {
    "title": "Director of Technical Support",
@@ -275604,6 +275984,32 @@
    "src": "h1b",
    "page": "https://pensoftinc.com/html/careers.html",
    "crawledAt": 1797404121656
+  },
+  {
+   "title": "Senior Business Analyst",
+   "url": "https://opsveda.com/careers/#senior-business-analyst",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "OPSVEDA INC",
+   "website": "opsveda.com",
+   "src": "h1b",
+   "crawledAt": 1797413142593
+  },
+  {
+   "title": "Product Development Engineer – UI",
+   "url": "https://opsveda.com/careers/#product-development-engineer-ui",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "OPSVEDA INC",
+   "website": "opsveda.com",
+   "src": "h1b",
+   "crawledAt": 1797413142593
   },
   {
    "title": "Frontend Developer (Drupal)",
@@ -319588,6 +319994,45 @@
    "crawledAt": 1797388238728
   },
   {
+   "title": "Marketing Manager",
+   "url": "https://retailsuccess.com/careers/#marketing-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "RETAIL SUCCESS LLC",
+   "website": "retailsuccess.com",
+   "src": "h1b",
+   "crawledAt": 1797413146485
+  },
+  {
+   "title": "Client Solutions Representative",
+   "url": "https://retailsuccess.com/careers/#client-solutions-representative",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "RETAIL SUCCESS LLC",
+   "website": "retailsuccess.com",
+   "src": "h1b",
+   "crawledAt": 1797413146485
+  },
+  {
+   "title": "Human Resources Director",
+   "url": "https://retailsuccess.com/careers/#human-resources-director",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "RETAIL SUCCESS LLC",
+   "website": "retailsuccess.com",
+   "src": "h1b",
+   "crawledAt": 1797413146485
+  },
+  {
    "title": "UGC Video Editor (Part-time Contractor)",
    "url": "https://careers.soona.co/jobs/694292-ugc-video-editor-part-time-contractor",
    "datePosted": null,
@@ -320740,6 +321185,19 @@
    "crawledAt": 1797357523315
   },
   {
+   "title": "Sarah MacDonald, Senior Recruiter, TechnoMile",
+   "url": "https://technomile.com/careers#sarah-macdonald-senior-recruiter-technomile",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "TECHNOMILE LLC",
+   "website": "technomile.com",
+   "src": "h1b",
+   "crawledAt": 1797413153446
+  },
+  {
    "title": "Enterprise Sales Representative",
    "url": "https://tradesun.com/careers/#enterprise-sales-representative",
    "datePosted": null,
@@ -321069,6 +321527,32 @@
    "crawledAt": 1797388581038
   },
   {
+   "title": "Marketing Manager",
+   "url": "https://www.zartico.com/careers#marketing-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "ZARTICO INC",
+   "website": "zartico.com",
+   "src": "h1b",
+   "crawledAt": 1797413156778
+  },
+  {
+   "title": "SaaS Ops Director",
+   "url": "https://www.zartico.com/careers#saas-ops-director",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "ZARTICO INC",
+   "website": "zartico.com",
+   "src": "h1b",
+   "crawledAt": 1797413156778
+  },
+  {
    "title": "Staffing Success Manager",
    "url": "https://www.uriux.com/careers/#staffing-success-manager",
    "datePosted": null,
@@ -321274,6 +321758,32 @@
    "crawledAt": 1797357980805
   },
   {
+   "title": "Product Manager",
+   "url": "https://accushield.com/company/were-hiring/#product-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "ACCUSHIELD LLC",
+   "website": "accushield.com",
+   "src": "h1b",
+   "crawledAt": 1797413163865
+  },
+  {
+   "title": "Salesforce Administrator",
+   "url": "https://accushield.com/company/were-hiring/#salesforce-administrator",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "ACCUSHIELD LLC",
+   "website": "accushield.com",
+   "src": "h1b",
+   "crawledAt": 1797413163865
+  },
+  {
    "title": "Senior Software Engineer",
    "url": "https://www.addiguru.com/careers#senior-software-engineer",
    "datePosted": null,
@@ -321339,6 +321849,58 @@
    "website": "agileinfoways.com",
    "src": "h1b",
    "crawledAt": 1797388726566
+  },
+  {
+   "title": "Project Manager",
+   "url": "https://adi-analytics.com/about/careers/#project-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "ADI ANALYTICS LLC",
+   "website": "adi-analytics.com",
+   "src": "h1b",
+   "crawledAt": 1797413160393
+  },
+  {
+   "title": "Senior Analyst",
+   "url": "https://adi-analytics.com/about/careers/#senior-analyst",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "ADI ANALYTICS LLC",
+   "website": "adi-analytics.com",
+   "src": "h1b",
+   "crawledAt": 1797413160393
+  },
+  {
+   "title": "Senior / Principal Analyst",
+   "url": "https://adi-analytics.com/about/careers/#senior-principal-analyst",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "ADI ANALYTICS LLC",
+   "website": "adi-analytics.com",
+   "src": "h1b",
+   "crawledAt": 1797413160393
+  },
+  {
+   "title": "Sales and Business Development Manager",
+   "url": "https://adi-analytics.com/about/careers/#sales-and-business-development-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "ADI ANALYTICS LLC",
+   "website": "adi-analytics.com",
+   "src": "h1b",
+   "crawledAt": 1797413160393
   },
   {
    "title": "Management Information System (MIS) Manager (Abuja, Nigeria)",
@@ -323640,6 +324202,19 @@
    "crawledAt": 1797389008046
   },
   {
+   "title": "Title IX Coordinator",
+   "url": "https://canton.edu/career/#title-ix-coordinator",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "CANTON & COMPANY LLC",
+   "website": "canton.edu",
+   "src": "h1b",
+   "crawledAt": 1797413170036
+  },
+  {
    "title": "2027 Epidemiology Intern (PhD)",
    "url": "https://careers.abbvie.com/en/job/2027-epidemiology-intern-phd-in-north-chicago-il-jid-37173",
    "datePosted": null,
@@ -324173,6 +324748,19 @@
    "crawledAt": 1797389034553
   },
   {
+   "title": "Career Services Specialist",
+   "url": "https://www.cecil.edu/student-resources/career-services#career-services-specialist",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "CECIL & CECIL ENTERPRISES INC",
+   "website": "cecil.edu",
+   "src": "h1b",
+   "crawledAt": 1797413174591
+  },
+  {
    "title": "Client Services Manager",
    "url": "https://chameleoncollective.com/career/#client-services-manager",
    "datePosted": null,
@@ -324298,6 +324886,19 @@
    "crawledAt": 1797389035176
   },
   {
+   "title": "Clinical Abstraction Manager",
+   "url": "https://www.carta.healthcare/careers/#clinical-abstraction-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "CARTA HEALTHCARE INC",
+   "website": "carta.healthcare",
+   "src": "h1b",
+   "crawledAt": 1797413186109
+  },
+  {
    "title": "Software Engineer",
    "url": "https://www.cloudmosa.com/jobs#software-engineer",
    "datePosted": null,
@@ -324310,6 +324911,32 @@
    "src": "h1b",
    "page": "https://www.cloudmosa.com/",
    "crawledAt": 1797412978646
+  },
+  {
+   "title": "Cost Control Engineer",
+   "url": "https://www.aslpm.com/careers/#cost-control-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "ABADJIS SYSTEMS LTD DBA ASLPM",
+   "website": "aslpm.com",
+   "src": "h1b",
+   "crawledAt": 1797413192125
+  },
+  {
+   "title": "Project Manager",
+   "url": "https://www.aslpm.com/careers/#project-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "ABADJIS SYSTEMS LTD DBA ASLPM",
+   "website": "aslpm.com",
+   "src": "h1b",
+   "crawledAt": 1797413192125
   },
   {
    "title": "Cristian Anca, Software Development Manager",
@@ -324368,6 +324995,19 @@
    "crawledAt": 1797358945047
   },
   {
+   "title": "IFS Technical Consultant",
+   "url": "https://www.coopersoftware.com/careers#ifs-technical-consultant",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "COOPER SOFTWARE INC",
+   "website": "coopersoftware.com",
+   "src": "h1b",
+   "crawledAt": 1797413197546
+  },
+  {
    "title": "Connect with a Recruiter",
    "url": "https://continuumcloud.com/careers/#connect-with-a-recruiter",
    "datePosted": null,
@@ -324382,6 +325022,19 @@
    "crawledAt": 1797404248075
   },
   {
+   "title": "Program Manager, Tribal Communities In Schools",
+   "url": "https://www.communitiesinschools.org/careers/#program-manager-tribal-communities-in-schools",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "COMMUNITIES IN SCHOOLS INC",
+   "website": "communitiesinschools.org",
+   "src": "h1b",
+   "crawledAt": 1797413206560
+  },
+  {
    "title": "Administrative Coordinator – Accounting",
    "url": "https://www.mycpasolutions.com/careers#administrative-coordinator-accounting",
    "datePosted": null,
@@ -324394,6 +325047,71 @@
    "src": "h1b",
    "page": "https://www.mycpasolutions.com/careers",
    "crawledAt": 1797359028164
+  },
+  {
+   "title": "Civil Design Engineer",
+   "url": "https://www.cosmostechnologiesinc.com/careers.html#civil-design-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "COSMOS TECHNOLOGIES INC",
+   "website": "cosmostechnologiesinc.com",
+   "src": "h1b",
+   "crawledAt": 1797413210638
+  },
+  {
+   "title": "Safety Specialist",
+   "url": "https://www.cosmostechnologiesinc.com/careers.html#safety-specialist",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "COSMOS TECHNOLOGIES INC",
+   "website": "cosmostechnologiesinc.com",
+   "src": "h1b",
+   "crawledAt": 1797413210638
+  },
+  {
+   "title": "Civil engineer",
+   "url": "https://www.cosmostechnologiesinc.com/careers.html#civil-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "COSMOS TECHNOLOGIES INC",
+   "website": "cosmostechnologiesinc.com",
+   "src": "h1b",
+   "crawledAt": 1797413210638
+  },
+  {
+   "title": "senior civil design engineer",
+   "url": "https://www.cosmostechnologiesinc.com/careers.html#senior-civil-design-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "COSMOS TECHNOLOGIES INC",
+   "website": "cosmostechnologiesinc.com",
+   "src": "h1b",
+   "crawledAt": 1797413210638
+  },
+  {
+   "title": "environmental engineer",
+   "url": "https://www.cosmostechnologiesinc.com/careers.html#environmental-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "COSMOS TECHNOLOGIES INC",
+   "website": "cosmostechnologiesinc.com",
+   "src": "h1b",
+   "crawledAt": 1797413210638
   },
   {
    "title": "Associate Account Manager",
@@ -324760,6 +325478,84 @@
    "crawledAt": 1797359130119
   },
   {
+   "title": "DevOps Engineer (Experience: 8+ Years)",
+   "url": "https://www.datadynamicsinc.com/careers/#devops-engineer-experience-8-years-",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "DATA DYNAMICS SYSTEMS INC",
+   "website": "datadynamicsinc.com",
+   "src": "h1b",
+   "crawledAt": 1797413219868
+  },
+  {
+   "title": "Senior AI/ML Specialist (Experience: 5+ Years)",
+   "url": "https://www.datadynamicsinc.com/careers/#senior-ai-ml-specialist-experience-5-years-",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "DATA DYNAMICS SYSTEMS INC",
+   "website": "datadynamicsinc.com",
+   "src": "h1b",
+   "crawledAt": 1797413219868
+  },
+  {
+   "title": "Senior UI Developer (Experience: 5+ Years)",
+   "url": "https://www.datadynamicsinc.com/careers/#senior-ui-developer-experience-5-years-",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "DATA DYNAMICS SYSTEMS INC",
+   "website": "datadynamicsinc.com",
+   "src": "h1b",
+   "crawledAt": 1797413219868
+  },
+  {
+   "title": "Senior UI Developer",
+   "url": "https://www.datadynamicsinc.com/careers/#senior-ui-developer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "DATA DYNAMICS SYSTEMS INC",
+   "website": "datadynamicsinc.com",
+   "src": "h1b",
+   "crawledAt": 1797413219868
+  },
+  {
+   "title": "IT Administrator (Experience: 5+ Years)",
+   "url": "https://www.datadynamicsinc.com/careers/#it-administrator-experience-5-years-",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "DATA DYNAMICS SYSTEMS INC",
+   "website": "datadynamicsinc.com",
+   "src": "h1b",
+   "crawledAt": 1797413219868
+  },
+  {
+   "title": "Project Manager",
+   "url": "https://www.datadynamicsinc.com/careers/#project-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "DATA DYNAMICS SYSTEMS INC",
+   "website": "datadynamicsinc.com",
+   "src": "h1b",
+   "crawledAt": 1797413219868
+  },
+  {
    "title": "Pipeline Engineer",
    "url": "https://deepmotion.com/careers#pipeline-engineer",
    "datePosted": null,
@@ -324970,6 +325766,45 @@
    "crawledAt": 1797411331013
   },
   {
+   "title": "AWS Data Engineer / ETL Developer",
+   "url": "https://digitalbiz.tech/careers#aws-data-engineer-etl-developer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "DIGITAL BIZ TECH LLC",
+   "website": "digitalbiz.tech",
+   "src": "h1b",
+   "crawledAt": 1797413223627
+  },
+  {
+   "title": "Produce Sales Representative",
+   "url": "https://www.difeilogistics.com/career#produce-sales-representative",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "DIFEI LOGISTICS INC",
+   "website": "difeilogistics.com",
+   "src": "h1b",
+   "crawledAt": 1797413227170
+  },
+  {
+   "title": "Warehouse Manager",
+   "url": "https://www.difeilogistics.com/career#warehouse-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "DIFEI LOGISTICS INC",
+   "website": "difeilogistics.com",
+   "src": "h1b",
+   "crawledAt": 1797413227170
+  },
+  {
    "title": "Client Services Specialist",
    "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4335998",
    "datePosted": null,
@@ -325038,6 +325873,19 @@
    "src": "h1b",
    "page": "https://dhin.org/who-we-are/careers/",
    "crawledAt": 1797359262684
+  },
+  {
+   "title": "Associate QA Automation Engineer (Contract Role)",
+   "url": "https://www.diamondkinetics.com/careers#associate-qa-automation-engineer-contract-role-",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": "CONTRACTOR",
+   "startDate": null,
+   "via": "text",
+   "company": "DIAMOND KINETICS INC",
+   "website": "diamondkinetics.com",
+   "src": "h1b",
+   "crawledAt": 1797413228732
   },
   {
    "title": "Physical Design Engineer",
@@ -325408,6 +326256,227 @@
    "crawledAt": 1797359345275
   },
   {
+   "title": "Sales Executive – North Americas",
+   "url": "https://ecomchain.com/join-our-team#sales-executive-north-americas",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "ECOMCHAIN INC",
+   "website": "ecomchain.com",
+   "src": "h1b",
+   "crawledAt": 1797413289712
+  },
+  {
+   "title": "Sales Executive - Europe",
+   "url": "https://ecomchain.com/join-our-team#sales-executive-europe",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "ECOMCHAIN INC",
+   "website": "ecomchain.com",
+   "src": "h1b",
+   "crawledAt": 1797413289712
+  },
+  {
+   "title": "Sales Executive -APAC",
+   "url": "https://ecomchain.com/join-our-team#sales-executive-apac",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "ECOMCHAIN INC",
+   "website": "ecomchain.com",
+   "src": "h1b",
+   "crawledAt": 1797413289712
+  },
+  {
+   "title": "Sales Consultant",
+   "url": "https://ecomchain.com/join-our-team#sales-consultant",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "ECOMCHAIN INC",
+   "website": "ecomchain.com",
+   "src": "h1b",
+   "crawledAt": 1797413289712
+  },
+  {
+   "title": "Account Manager",
+   "url": "https://eastdaley.com/careers#account-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "EAST DALEY CAPITAL ADVISORS INC",
+   "website": "eastdaley.com",
+   "src": "h1b",
+   "crawledAt": 1797413295753
+  },
+  {
+   "title": "Senior Sales Director",
+   "url": "https://eastdaley.com/careers#senior-sales-director",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "EAST DALEY CAPITAL ADVISORS INC",
+   "website": "eastdaley.com",
+   "src": "h1b",
+   "crawledAt": 1797413295753
+  },
+  {
+   "title": "Demand Generation Marketing Manager",
+   "url": "https://eastdaley.com/careers#demand-generation-marketing-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "EAST DALEY CAPITAL ADVISORS INC",
+   "website": "eastdaley.com",
+   "src": "h1b",
+   "crawledAt": 1797413295753
+  },
+  {
+   "title": "Sales Director",
+   "url": "https://eastdaley.com/careers#sales-director",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "EAST DALEY CAPITAL ADVISORS INC",
+   "website": "eastdaley.com",
+   "src": "h1b",
+   "crawledAt": 1797413295753
+  },
+  {
+   "title": "Senior Natural Gas Analyst",
+   "url": "https://eastdaley.com/careers#senior-natural-gas-analyst",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "EAST DALEY CAPITAL ADVISORS INC",
+   "website": "eastdaley.com",
+   "src": "h1b",
+   "crawledAt": 1797413295753
+  },
+  {
+   "title": "Senior Account Executive",
+   "url": "https://eastdaley.com/careers#senior-account-executive",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "EAST DALEY CAPITAL ADVISORS INC",
+   "website": "eastdaley.com",
+   "src": "h1b",
+   "crawledAt": 1797413295753
+  },
+  {
+   "title": "Business Development Representative",
+   "url": "https://eastdaley.com/careers#business-development-representative",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "EAST DALEY CAPITAL ADVISORS INC",
+   "website": "eastdaley.com",
+   "src": "h1b",
+   "crawledAt": 1797413295753
+  },
+  {
+   "title": "Engineering Manager",
+   "url": "https://ekcelsystems.com/careers.php#engineering-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "EKCEL SYSTEMS INC",
+   "website": "ekcelsystems.com",
+   "src": "h1b",
+   "crawledAt": 1797413299279
+  },
+  {
+   "title": "Senior Application Developer",
+   "url": "https://ekcelsystems.com/careers.php#senior-application-developer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "EKCEL SYSTEMS INC",
+   "website": "ekcelsystems.com",
+   "src": "h1b",
+   "crawledAt": 1797413299279
+  },
+  {
+   "title": "Visual Designer",
+   "url": "https://ekcelsystems.com/careers.php#visual-designer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "EKCEL SYSTEMS INC",
+   "website": "ekcelsystems.com",
+   "src": "h1b",
+   "crawledAt": 1797413299279
+  },
+  {
+   "title": "UI/UX Designer",
+   "url": "https://ekcelsystems.com/careers.php#ui-ux-designer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "EKCEL SYSTEMS INC",
+   "website": "ekcelsystems.com",
+   "src": "h1b",
+   "crawledAt": 1797413299279
+  },
+  {
+   "title": "Project Manager",
+   "url": "https://ekcelsystems.com/careers.php#project-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "EKCEL SYSTEMS INC",
+   "website": "ekcelsystems.com",
+   "src": "h1b",
+   "crawledAt": 1797413299279
+  },
+  {
+   "title": "Software Engineer",
+   "url": "https://ekcelsystems.com/careers.php#software-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "EKCEL SYSTEMS INC",
+   "website": "ekcelsystems.com",
+   "src": "h1b",
+   "crawledAt": 1797413299279
+  },
+  {
    "title": "QA Automation Engineer",
    "url": "https://dmvtek.com/careers/#qa-automation-engineer",
    "datePosted": null,
@@ -325537,6 +326606,110 @@
    "crawledAt": 1797404248160
   },
   {
+   "title": "ENTRY-LEVEL ACCOUNT MANAGER",
+   "url": "https://www.emperiumgroupinc.com/careers#entry-level-account-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "EMPERIUM GROUP INC",
+   "website": "emperiumgroupinc.com",
+   "src": "h1b",
+   "crawledAt": 1797413302360
+  },
+  {
+   "title": "Technology Manager",
+   "url": "https://empoweredmargins.com/career/#technology-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "EMPOWERED MARGINS INC",
+   "website": "empoweredmargins.com",
+   "src": "h1b",
+   "crawledAt": 1797413313857
+  },
+  {
+   "title": "QA Lead",
+   "url": "https://empoweredmargins.com/career/#qa-lead",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "EMPOWERED MARGINS INC",
+   "website": "empoweredmargins.com",
+   "src": "h1b",
+   "crawledAt": 1797413313857
+  },
+  {
+   "title": "DevOps Engineer",
+   "url": "https://empoweredmargins.com/career/#devops-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "EMPOWERED MARGINS INC",
+   "website": "empoweredmargins.com",
+   "src": "h1b",
+   "crawledAt": 1797413313857
+  },
+  {
+   "title": "Business Analyst",
+   "url": "https://empoweredmargins.com/career/#business-analyst",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "EMPOWERED MARGINS INC",
+   "website": "empoweredmargins.com",
+   "src": "h1b",
+   "crawledAt": 1797413313857
+  },
+  {
+   "title": "Software Engineer – Full Stack",
+   "url": "https://empoweredmargins.com/career/#software-engineer-full-stack",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "EMPOWERED MARGINS INC",
+   "website": "empoweredmargins.com",
+   "src": "h1b",
+   "crawledAt": 1797413313857
+  },
+  {
+   "title": "Database Administrator",
+   "url": "https://empoweredmargins.com/career/#database-administrator",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "EMPOWERED MARGINS INC",
+   "website": "empoweredmargins.com",
+   "src": "h1b",
+   "crawledAt": 1797413313857
+  },
+  {
+   "title": "Customer Service Associate",
+   "url": "https://empoweredmargins.com/career/#customer-service-associate",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "EMPOWERED MARGINS INC",
+   "website": "empoweredmargins.com",
+   "src": "h1b",
+   "crawledAt": 1797413313857
+  },
+  {
    "title": "Account Manager",
    "url": "https://www.encoreglass.com/assets/images/people/careers/SALES-AD-Account-Manager-01.29.26.pdf",
    "datePosted": null,
@@ -325563,6 +326736,32 @@
    "src": "h1b",
    "page": "https://epigraph.us/company",
    "crawledAt": 1797404245747
+  },
+  {
+   "title": "Research Engineer",
+   "url": "https://www.epinex.com/job-internship#research-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "EPINEX DIAGNOSTICS INC",
+   "website": "epinex.com",
+   "src": "h1b",
+   "crawledAt": 1797413312974
+  },
+  {
+   "title": "Research Ops",
+   "url": "https://ethn.io/roles/reops-managers",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "ETHNIO INC",
+   "website": "ethn.io",
+   "src": "h1b",
+   "crawledAt": 1797413318766
   },
   {
    "title": "Connect with an ELEKS specialist",
