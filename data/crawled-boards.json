@@ -1,20 +1,20 @@
 {
- "generated": "2026-12-16T01:09:25.355Z",
+ "generated": "2026-12-16T01:15:59.691Z",
  "companies": 22940,
  "status": {
-  "found": 3428,
-  "no-ats": 13433,
-  "site": 4176,
-  "down": 1903
+  "found": 3431,
+  "no-ats": 13483,
+  "site": 4183,
+  "down": 1843
  },
  "byType": {
   "dover": 8,
   "ashby": 726,
   "workday": 596,
   "lever": 303,
-  "gh": 937,
+  "gh": 939,
   "gem": 74,
-  "rippling": 157,
+  "rippling": 158,
   "workable": 194,
   "bamboohr": 192,
   "smartrecruiters": 61,
@@ -26994,6 +26994,22 @@
    "src": "h1b"
   },
   {
+   "type": "gh",
+   "token": "armissecurity",
+   "url": "boards-api.greenhouse.io/v1/boards/armissecurity",
+   "label": "ARMIS INC",
+   "website": "armis.com",
+   "src": "h1b"
+  },
+  {
+   "type": "gh",
+   "token": "appliedcontrolengineering",
+   "url": "boards-api.greenhouse.io/v1/boards/appliedcontrolengineering",
+   "label": "APPLIED CONTROL ENGINEERING INC",
+   "website": "ace-net.com",
+   "src": "h1b"
+  },
+  {
    "type": "smartrecruiters",
    "token": "AshburnConsulting",
    "url": "careers.smartrecruiters.com/AshburnConsulting",
@@ -27045,6 +27061,14 @@
    "label": "BRAVE SOFTWARE INC",
    "website": "brave.com",
    "page": "https://brave.com/careers/",
+   "src": "h1b"
+  },
+  {
+   "type": "rippling",
+   "token": "cdata-software",
+   "url": "ats.rippling.com/cdata-software",
+   "label": "CDATA SOFTWARE INC",
+   "website": "cdata.com",
    "src": "h1b"
   },
   {
@@ -300309,6 +300333,19 @@
    "crawledAt": 1797337431080
   },
   {
+   "title": "Art Anderson is hiring an Electrical Engineer",
+   "url": "https://artanderson.com/news/hiring-electrical-engineer-2/#art-anderson-is-hiring-an-electrical-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "ART ANDERSON ASSOCIATES INC",
+   "website": "artanderson.com",
+   "src": "h1b",
+   "crawledAt": 1797383450404
+  },
+  {
    "title": "Staff Engineer, Powertrain Test Systems",
    "url": "https://www.ampaire.com/careers#staff-engineer-powertrain-test-systems",
    "datePosted": null,
@@ -300349,6 +300386,45 @@
    "src": "h1b",
    "page": "https://www.ampaire.com/",
    "crawledAt": 1797337504591
+  },
+  {
+   "title": "DevOps Engineer - UK",
+   "url": "https://www.anratechnologies.com/home/careers/#devops-engineer-uk",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "ANRA TECHNOLOGIES INC",
+   "website": "anratechnologies.com",
+   "src": "h1b",
+   "crawledAt": 1797383464890
+  },
+  {
+   "title": "Field Application Engineer",
+   "url": "https://assetlinkglobal.com/careers/#field-application-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "ASSETLINK GLOBAL LLC",
+   "website": "assetlinkglobal.com",
+   "src": "h1b",
+   "crawledAt": 1797383498012
+  },
+  {
+   "title": "Website Designer",
+   "url": "https://www.austinarchitects.org/careers/#website-designer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "AUSTIN ARCHITECTS LLC",
+   "website": "austinarchitects.org",
+   "src": "h1b",
+   "crawledAt": 1797383533553
   },
   {
    "title": "Room Alert Manager",
@@ -300547,6 +300623,19 @@
    "crawledAt": 1797328328300
   },
   {
+   "title": "Scientific Account Manager – Biopharma",
+   "url": "https://www.avancebio.com/about/career/#scientific-account-manager-biopharma",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "AVANCE BIOSCIENCES INC",
+   "website": "avancebio.com",
+   "src": "h1b",
+   "crawledAt": 1797383613650
+  },
+  {
    "title": "Environmental Planner",
    "url": "https://ascent.inc/careers/open-positions/",
    "datePosted": null,
@@ -300573,6 +300662,19 @@
    "src": "h1b",
    "page": "https://www.beroeinc.com/",
    "crawledAt": 1797337545200
+  },
+  {
+   "title": "Building Services Manager",
+   "url": "https://www.auratechnicalservices.co.uk/careers/#building-services-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "AURA TECHNICAL SERVICES INC",
+   "website": "auratechnicalservices.co.uk",
+   "src": "h1b",
+   "crawledAt": 1797383616977
   },
   {
    "title": "Territory Manager - Boston",
@@ -300643,6 +300745,123 @@
    "src": "h1b",
    "page": "https://build-it-yourself.com/p-join/join.html",
    "crawledAt": 1797309543084
+  },
+  {
+   "title": "Senior Software Developer – Dynamics 365 Finance",
+   "url": "https://www.ascent365.com/company/careers/senior-software-developer-dynamics-365-finance/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "ASCENT INNOVATIONS LLC",
+   "website": "ascent365.com",
+   "src": "h1b",
+   "crawledAt": 1797383634632
+  },
+  {
+   "title": "Sales Lead",
+   "url": "https://www.ascent365.com/company/careers/sales-lead/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "ASCENT INNOVATIONS LLC",
+   "website": "ascent365.com",
+   "src": "h1b",
+   "crawledAt": 1797383634632
+  },
+  {
+   "title": "Dynamics 365 Finance & Operation Development Lead",
+   "url": "https://www.ascent365.com/company/careers/dynamics-365-finance-operations-development-lead/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "ASCENT INNOVATIONS LLC",
+   "website": "ascent365.com",
+   "src": "h1b",
+   "crawledAt": 1797383634632
+  },
+  {
+   "title": "Dynamics Functional Architect",
+   "url": "https://www.ascent365.com/company/careers/dynamics-functional-architect/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "ASCENT INNOVATIONS LLC",
+   "website": "ascent365.com",
+   "src": "h1b",
+   "crawledAt": 1797383634632
+  },
+  {
+   "title": "Microsoft 365 Dynamics Development Specialist",
+   "url": "https://www.ascent365.com/company/careers/microsoft-dynamics-365-development-specialist/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "ASCENT INNOVATIONS LLC",
+   "website": "ascent365.com",
+   "src": "h1b",
+   "crawledAt": 1797383634632
+  },
+  {
+   "title": "Sales & Marketing Associate",
+   "url": "https://www.ascent365.com/company/careers/sales-marketing-associate/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "ASCENT INNOVATIONS LLC",
+   "website": "ascent365.com",
+   "src": "h1b",
+   "crawledAt": 1797383634632
+  },
+  {
+   "title": "Marketing Executive",
+   "url": "https://www.ascent365.com/company/careers/marketing-executive/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "ASCENT INNOVATIONS LLC",
+   "website": "ascent365.com",
+   "src": "h1b",
+   "crawledAt": 1797383634632
+  },
+  {
+   "title": "Regional Sales Executive",
+   "url": "https://www.ascent365.com/company/careers/regional-sales-executive/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "ASCENT INNOVATIONS LLC",
+   "website": "ascent365.com",
+   "src": "h1b",
+   "crawledAt": 1797383634632
+  },
+  {
+   "title": "Dynamics 365 Business Central Functional Consultant (Manufacturing)",
+   "url": "https://www.ascent365.com/company/careers/dynamics-365-business-central-functional-consultant-manufacturing/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "ASCENT INNOVATIONS LLC",
+   "website": "ascent365.com",
+   "src": "h1b",
+   "crawledAt": 1797383634632
   },
   {
    "title": "AI Agent Engineer",
