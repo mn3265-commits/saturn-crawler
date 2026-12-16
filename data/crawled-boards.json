@@ -1,17 +1,17 @@
 {
- "generated": "2026-12-16T11:11:02.285Z",
+ "generated": "2026-12-16T11:16:50.374Z",
  "companies": 22940,
  "status": {
-  "found": 3469,
-  "no-ats": 14637,
-  "site": 4441,
-  "down": 393
+  "found": 3476,
+  "no-ats": 14638,
+  "site": 4445,
+  "down": 381
  },
  "byType": {
   "dover": 8,
   "ashby": 729,
-  "workday": 600,
-  "lever": 305,
+  "workday": 603,
+  "lever": 306,
   "gh": 947,
   "gem": 75,
   "rippling": 162,
@@ -19,10 +19,10 @@
   "bamboohr": 203,
   "smartrecruiters": 61,
   "recruitee": 29,
-  "eightfold": 40,
+  "eightfold": 41,
   "icims": 162,
   "successfactors": 17,
-  "oracle": 93
+  "oracle": 97
  },
  "boards": [
   {
@@ -16319,6 +16319,15 @@
   },
   {
    "type": "workday",
+   "token": "abglobal.wd1.myworkdayjobs.com",
+   "url": "abglobal.wd1.myworkdayjobs.com/alliancebernsteincareers",
+   "site": "alliancebernsteincareers",
+   "label": "ALLIANCEBERNSTEIN LP",
+   "website": "alliancebernstein.com",
+   "src": "h1b"
+  },
+  {
+   "type": "workday",
    "token": "ag.wd3.myworkdayjobs.com",
    "url": "ag.wd3.myworkdayjobs.com/Airbus",
    "site": "Airbus",
@@ -16351,6 +16360,15 @@
    "label": "Ares Management",
    "website": "aresmgmt.com",
    "src": "chrome-only"
+  },
+  {
+   "type": "workday",
+   "token": "cat.wd5.myworkdayjobs.com",
+   "url": "cat.wd5.myworkdayjobs.com/CaterpillarCareers",
+   "site": "CaterpillarCareers",
+   "label": "CATERPILLAR INC",
+   "website": "cat.com",
+   "src": "h1b"
   },
   {
    "type": "successfactors",
@@ -16639,6 +16657,22 @@
    "src": "chrome-only"
   },
   {
+   "type": "oracle",
+   "token": "ehac.fa.us6.oraclecloud.com",
+   "url": "ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1",
+   "label": "WILLIAMS SONOMA INC",
+   "website": "williams-sonoma.com",
+   "src": "h1b"
+  },
+  {
+   "type": "oracle",
+   "token": "u002Fehac.fa.us6.oraclecloud.com",
+   "url": "u002Fehac.fa.us6.oraclecloud.com",
+   "label": "WILLIAMS SONOMA INC",
+   "website": "williams-sonoma.com",
+   "src": "h1b"
+  },
+  {
    "type": "smartrecruiters",
    "token": "WesternDigital",
    "url": "careers.smartrecruiters.com/WesternDigital",
@@ -16663,6 +16697,14 @@
    "label": "MASS GENERAL BRIGHAM INCORPORATED",
    "website": "massgeneralbrigham.org",
    "page": "https://www.massgeneralbrigham.org/en/about/careers",
+   "src": "h1b"
+  },
+  {
+   "type": "eightfold",
+   "token": "eaton",
+   "url": "eaton.eightfold.ai",
+   "label": "EATON CORPORATION",
+   "website": "eaton.com",
    "src": "h1b"
   },
   {
@@ -29955,6 +29997,22 @@
    "src": "h1b"
   },
   {
+   "type": "oracle",
+   "token": "ejis.fa.us6.oraclecloud.com",
+   "url": "ejis.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX",
+   "label": "ICAHN SCHOOL OF MEDICINE AT MOUNT SINAI",
+   "website": "mssm.edu",
+   "src": "h1b"
+  },
+  {
+   "type": "oracle",
+   "token": "fa-ejis-dev13-saasfaprod1.fa.ocs.oraclecloud.com",
+   "url": "fa-ejis-dev13-saasfaprod1.fa.ocs.oraclecloud.com",
+   "label": "ICAHN SCHOOL OF MEDICINE AT MOUNT SINAI",
+   "website": "mssm.edu",
+   "src": "h1b"
+  },
+  {
    "type": "icims",
    "token": "bronxcare",
    "url": "careers-bronxcare.icims.com",
@@ -32660,6 +32718,15 @@
    "src": "h1b"
   },
   {
+   "type": "lever",
+   "token": "dten",
+   "url": "jobs.lever.co/dten",
+   "label": "DTEN INC",
+   "website": "dten.com",
+   "page": "https://www.dten.com/",
+   "src": "h1b"
+  },
+  {
    "type": "workday",
    "token": "usbank.wd1.myworkdayjobs.com",
    "url": "usbank.wd1.myworkdayjobs.com/US_Bank_Careers",
@@ -32685,6 +32752,16 @@
    "label": "MISO ROBOTICS INC",
    "website": "misorobotics.com",
    "page": "https://www.misorobotics.com/careers",
+   "src": "h1b"
+  },
+  {
+   "type": "workday",
+   "token": "danaher.wd1.myworkdayjobs.com",
+   "url": "danaher.wd1.myworkdayjobs.com/DanaherJobs",
+   "site": "DanaherJobs",
+   "label": "LEICA MICROSYSTEMS INC",
+   "website": "leica-microsystems.com",
+   "page": "https://www.leica-microsystems.com/en/company/careers",
    "src": "h1b"
   },
   {
@@ -121945,6 +122022,58 @@
    "src": "chrome-only",
    "page": "https://group.mercedes-benz.com/careers/",
    "crawledAt": 1797403753847
+  },
+  {
+   "title": "Sales & Marketing",
+   "url": "https://jobs.colgate.com/go/Sales-&amp;-Marketing/8517100/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "COLGATE-PALMOLIVE COMPANY",
+   "website": "colgatepalmolive.com",
+   "src": "h1b",
+   "crawledAt": 1797419737066
+  },
+  {
+   "title": "Account management",
+   "url": "https://www.ericsson.com/en/careers/account-management",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "ERICSSON INC",
+   "website": "ericsson.com",
+   "src": "h1b",
+   "crawledAt": 1797419740916
+  },
+  {
+   "title": "Find account management jobs.",
+   "url": "https://jobs.ericsson.com/careers",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "ERICSSON INC",
+   "website": "ericsson.com",
+   "src": "h1b",
+   "crawledAt": 1797419740916
+  },
+  {
+   "title": "Marketing and communications",
+   "url": "https://www.ericsson.com/en/careers/marketing-and-communications",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "ERICSSON INC",
+   "website": "ericsson.com",
+   "src": "h1b",
+   "crawledAt": 1797419740916
   },
   {
    "title": "Gross to Net Program-Managing Director",
@@ -289494,7 +289623,7 @@
    "website": "wellsengineering.com",
    "src": "h1b",
    "page": "https://elliotengineeringinc.com/jobs",
-   "crawledAt": 1797336394029
+   "crawledAt": 1797419528479
   },
   {
    "title": "Lead Power Engineer – Lexington, KY",
@@ -289508,7 +289637,7 @@
    "website": "wellsengineering.com",
    "src": "h1b",
    "page": "https://elliotengineeringinc.com/jobs",
-   "crawledAt": 1797336394029
+   "crawledAt": 1797419528479
   },
   {
    "title": "Lead Power Engineer – Florence, KY",
@@ -289522,7 +289651,7 @@
    "website": "wellsengineering.com",
    "src": "h1b",
    "page": "https://elliotengineeringinc.com/jobs",
-   "crawledAt": 1797336394029
+   "crawledAt": 1797419528479
   },
   {
    "title": "Associate Commercialization Manager",
@@ -289536,7 +289665,7 @@
    "website": "zymoresearch.com",
    "src": "h1b",
    "page": "https://www.zymoresearch.com/",
-   "crawledAt": 1797336427141
+   "crawledAt": 1797419538527
   },
   {
    "title": "Technical Product/Commercialization Manager - Sample Collection",
@@ -289550,7 +289679,7 @@
    "website": "zymoresearch.com",
    "src": "h1b",
    "page": "https://www.zymoresearch.com/",
-   "crawledAt": 1797336427141
+   "crawledAt": 1797419538527
   },
   {
    "title": "Commercialization Manager",
@@ -289564,7 +289693,7 @@
    "website": "zymoresearch.com",
    "src": "h1b",
    "page": "https://www.zymoresearch.com/",
-   "crawledAt": 1797336427141
+   "crawledAt": 1797419538527
   },
   {
    "title": "Partnership Manager, Business Development",
@@ -289578,7 +289707,7 @@
    "website": "zymoresearch.com",
    "src": "h1b",
    "page": "https://www.zymoresearch.com/",
-   "crawledAt": 1797336427141
+   "crawledAt": 1797419538527
   },
   {
    "title": "Technical Marketing Associate – Sample Prep",
@@ -289592,7 +289721,7 @@
    "website": "zymoresearch.com",
    "src": "h1b",
    "page": "https://www.zymoresearch.com/",
-   "crawledAt": 1797336427141
+   "crawledAt": 1797419538527
   },
   {
    "title": "Scientific Collaboration Manager (Business Development)",
@@ -289606,7 +289735,7 @@
    "website": "zymoresearch.com",
    "src": "h1b",
    "page": "https://www.zymoresearch.com/",
-   "crawledAt": 1797336427141
+   "crawledAt": 1797419538527
   },
   {
    "title": "Commercial and Innovation Strategist (Sr. Portfolio Manager)",
@@ -289620,7 +289749,7 @@
    "website": "zymoresearch.com",
    "src": "h1b",
    "page": "https://www.zymoresearch.com/",
-   "crawledAt": 1797336427141
+   "crawledAt": 1797419538527
   },
   {
    "title": "Technical Product/Commercialization Manager- NGS",
@@ -289634,7 +289763,7 @@
    "website": "zymoresearch.com",
    "src": "h1b",
    "page": "https://www.zymoresearch.com/",
-   "crawledAt": 1797336427141
+   "crawledAt": 1797419538527
   },
   {
    "title": "Product Assembler / Manufacturing Associate",
@@ -289648,7 +289777,7 @@
    "website": "zymoresearch.com",
    "src": "h1b",
    "page": "https://www.zymoresearch.com/",
-   "crawledAt": 1797336427141
+   "crawledAt": 1797419538527
   },
   {
    "title": "Digital Channel Manager",
@@ -289662,7 +289791,7 @@
    "website": "zymoresearch.com",
    "src": "h1b",
    "page": "https://www.zymoresearch.com/",
-   "crawledAt": 1797336427141
+   "crawledAt": 1797419538527
   },
   {
    "title": "Graphic Designer (Contract)",
@@ -289676,7 +289805,7 @@
    "website": "zymoresearch.com",
    "src": "h1b",
    "page": "https://www.zymoresearch.com/",
-   "crawledAt": 1797336427141
+   "crawledAt": 1797419538527
   },
   {
    "title": "Marketing Manager",
@@ -289690,7 +289819,7 @@
    "website": "zymoresearch.com",
    "src": "h1b",
    "page": "https://www.zymoresearch.com/",
-   "crawledAt": 1797336427141
+   "crawledAt": 1797419538527
   },
   {
    "title": "Veterinary Sales Representative",
@@ -289704,7 +289833,7 @@
    "website": "zymoresearch.com",
    "src": "h1b",
    "page": "https://www.zymoresearch.com/",
-   "crawledAt": 1797336427141
+   "crawledAt": 1797419538527
   },
   {
    "title": "Research Associate - Chemistry (Contract)",
@@ -289718,7 +289847,7 @@
    "website": "zymoresearch.com",
    "src": "h1b",
    "page": "https://www.zymoresearch.com/",
-   "crawledAt": 1797336427141
+   "crawledAt": 1797419538527
   },
   {
    "title": "Lead Fircosoft Java Developer",
@@ -289979,7 +290108,7 @@
    "website": "ancoretraining.com",
    "src": "h1b",
    "page": "https://ancoretraining.com/",
-   "crawledAt": 1797336459095
+   "crawledAt": 1797419552832
   },
   {
    "title": "Salesforce Business Analyst — Revenue Cloud / CPQ Expertise",
@@ -290049,7 +290178,7 @@
    "website": "castillope.com",
    "src": "h1b",
    "page": "https://www.castillope.com/",
-   "crawledAt": 1797336554882
+   "crawledAt": 1797419555679
   },
   {
    "title": "Civil Engineering Intern – Solar & Energy Storage",
@@ -290063,7 +290192,7 @@
    "website": "castillope.com",
    "src": "h1b",
    "page": "https://www.castillope.com/",
-   "crawledAt": 1797336554882
+   "crawledAt": 1797419555679
   },
   {
    "title": "Engineering Automation and Data Analyst",
@@ -290077,7 +290206,7 @@
    "website": "castillope.com",
    "src": "h1b",
    "page": "https://www.castillope.com/",
-   "crawledAt": 1797336554882
+   "crawledAt": 1797419555679
   },
   {
    "title": "Project Manager",
@@ -290091,7 +290220,7 @@
    "website": "castillope.com",
    "src": "h1b",
    "page": "https://www.castillope.com/",
-   "crawledAt": 1797336554882
+   "crawledAt": 1797419555679
   },
   {
    "title": "Lead Engineer",
@@ -290105,7 +290234,7 @@
    "website": "castillope.com",
    "src": "h1b",
    "page": "https://www.castillope.com/",
-   "crawledAt": 1797336554882
+   "crawledAt": 1797419555679
   },
   {
    "title": "Sales Operations Coordinator",
@@ -290119,7 +290248,7 @@
    "website": "castillope.com",
    "src": "h1b",
    "page": "https://www.castillope.com/",
-   "crawledAt": 1797336554882
+   "crawledAt": 1797419555679
   },
   {
    "title": "Create account",
@@ -290469,7 +290598,7 @@
    "website": "betaeight.com",
    "src": "h1b",
    "page": "https://betaeight.com/jobs",
-   "crawledAt": 1797336578069
+   "crawledAt": 1797419562652
   },
   {
    "title": "Network Engineer",
@@ -290483,7 +290612,7 @@
    "website": "betaeight.com",
    "src": "h1b",
    "page": "https://betaeight.com/jobs",
-   "crawledAt": 1797336578069
+   "crawledAt": 1797419562652
   },
   {
    "title": "RPA Developer",
@@ -290497,7 +290626,7 @@
    "website": "betaeight.com",
    "src": "h1b",
    "page": "https://betaeight.com/jobs",
-   "crawledAt": 1797336578069
+   "crawledAt": 1797419562652
   },
   {
    "title": "QA Automation Test Engineer",
@@ -290511,7 +290640,7 @@
    "website": "betaeight.com",
    "src": "h1b",
    "page": "https://betaeight.com/jobs",
-   "crawledAt": 1797336578069
+   "crawledAt": 1797419562652
   },
   {
    "title": "Microsoft Dynamics Consultant",
@@ -290525,7 +290654,7 @@
    "website": "betaeight.com",
    "src": "h1b",
    "page": "https://betaeight.com/jobs",
-   "crawledAt": 1797336578069
+   "crawledAt": 1797419562652
   },
   {
    "title": "Senior SAP MM Functional Consultant",
@@ -290539,7 +290668,7 @@
    "website": "betaeight.com",
    "src": "h1b",
    "page": "https://betaeight.com/jobs",
-   "crawledAt": 1797336578069
+   "crawledAt": 1797419562652
   },
   {
    "title": "SAP ABAP Consultant",
@@ -290553,7 +290682,7 @@
    "website": "betaeight.com",
    "src": "h1b",
    "page": "https://betaeight.com/jobs",
-   "crawledAt": 1797336578069
+   "crawledAt": 1797419562652
   },
   {
    "title": "Junior Software Developer",
@@ -290567,7 +290696,7 @@
    "website": "betaeight.com",
    "src": "h1b",
    "page": "https://betaeight.com/jobs",
-   "crawledAt": 1797336578069
+   "crawledAt": 1797419562652
   },
   {
    "title": "Test Engineer – LabVIEW",
@@ -290581,7 +290710,7 @@
    "website": "betaeight.com",
    "src": "h1b",
    "page": "https://betaeight.com/jobs",
-   "crawledAt": 1797336578069
+   "crawledAt": 1797419562652
   },
   {
    "title": "Java Developer",
@@ -290595,7 +290724,7 @@
    "website": "betaeight.com",
    "src": "h1b",
    "page": "https://betaeight.com/jobs",
-   "crawledAt": 1797336578069
+   "crawledAt": 1797419562652
   },
   {
    "title": "Embedded Software Engineer",
@@ -290609,7 +290738,7 @@
    "website": "betaeight.com",
    "src": "h1b",
    "page": "https://betaeight.com/jobs",
-   "crawledAt": 1797336578069
+   "crawledAt": 1797419562652
   },
   {
    "title": "Product Marketing and Technology Manager",
@@ -291435,7 +291564,7 @@
    "website": "equilar.com",
    "src": "h1b",
    "page": "https://www.equilar.com/careers.html",
-   "crawledAt": 1797336687831
+   "crawledAt": 1797419565854
   },
   {
    "title": "Account Manager",
@@ -291449,7 +291578,7 @@
    "website": "equilar.com",
    "src": "h1b",
    "page": "https://www.equilar.com/careers.html",
-   "crawledAt": 1797336687831
+   "crawledAt": 1797419565854
   },
   {
    "title": "Demand Generation Manager",
@@ -291463,7 +291592,7 @@
    "website": "equilar.com",
    "src": "h1b",
    "page": "https://www.equilar.com/careers.html",
-   "crawledAt": 1797336687831
+   "crawledAt": 1797419565854
   },
   {
    "title": "Data Science Lead - Operations Research",
@@ -291477,7 +291606,7 @@
    "website": "impactanalytics.co",
    "src": "h1b",
    "page": "https://www.impactanalytics.ai/",
-   "crawledAt": 1797336710653
+   "crawledAt": 1797419578621
   },
   {
    "title": "Devops Architect",
@@ -291491,7 +291620,7 @@
    "website": "impactanalytics.co",
    "src": "h1b",
    "page": "https://www.impactanalytics.ai/",
-   "crawledAt": 1797336710653
+   "crawledAt": 1797419578621
   },
   {
    "title": "Senior DevOps Engineer",
@@ -291505,7 +291634,7 @@
    "website": "impactanalytics.co",
    "src": "h1b",
    "page": "https://www.impactanalytics.ai/",
-   "crawledAt": 1797336710653
+   "crawledAt": 1797419578621
   },
   {
    "title": "Solution Consultant",
@@ -291519,7 +291648,7 @@
    "website": "impactanalytics.co",
    "src": "h1b",
    "page": "https://www.impactanalytics.ai/",
-   "crawledAt": 1797336710653
+   "crawledAt": 1797419578621
   },
   {
    "title": "Principal QA Automation Engineer",
@@ -291533,7 +291662,7 @@
    "website": "impactanalytics.co",
    "src": "h1b",
    "page": "https://www.impactanalytics.ai/",
-   "crawledAt": 1797336710653
+   "crawledAt": 1797419578621
   },
   {
    "title": "Senior QA Engineer - Mobile Automation & SDET",
@@ -291547,7 +291676,7 @@
    "website": "impactanalytics.co",
    "src": "h1b",
    "page": "https://www.impactanalytics.ai/",
-   "crawledAt": 1797336710653
+   "crawledAt": 1797419578621
   },
   {
    "title": "Senior QA Automation Engineer",
@@ -291561,7 +291690,7 @@
    "website": "impactanalytics.co",
    "src": "h1b",
    "page": "https://www.impactanalytics.ai/",
-   "crawledAt": 1797336710653
+   "crawledAt": 1797419578621
   },
   {
    "title": "Engineering Manager - Devops",
@@ -291575,7 +291704,7 @@
    "website": "impactanalytics.co",
    "src": "h1b",
    "page": "https://www.impactanalytics.ai/",
-   "crawledAt": 1797336710653
+   "crawledAt": 1797419578621
   },
   {
    "title": "Lead Software Engineer (Backend - Python)",
@@ -291589,7 +291718,7 @@
    "website": "impactanalytics.co",
    "src": "h1b",
    "page": "https://www.impactanalytics.ai/",
-   "crawledAt": 1797336710653
+   "crawledAt": 1797419578621
   },
   {
    "title": "Senior Software Engineer - Mobile (Android)",
@@ -291603,7 +291732,7 @@
    "website": "impactanalytics.co",
    "src": "h1b",
    "page": "https://www.impactanalytics.ai/",
-   "crawledAt": 1797336710653
+   "crawledAt": 1797419578621
   },
   {
    "title": "Performance QA Lead",
@@ -291617,7 +291746,7 @@
    "website": "impactanalytics.co",
    "src": "h1b",
    "page": "https://www.impactanalytics.ai/",
-   "crawledAt": 1797336710653
+   "crawledAt": 1797419578621
   },
   {
    "title": "Lead Software Engineer - C++",
@@ -291631,7 +291760,7 @@
    "website": "impactanalytics.co",
    "src": "h1b",
    "page": "https://www.impactanalytics.ai/",
-   "crawledAt": 1797336710653
+   "crawledAt": 1797419578621
   },
   {
    "title": "Lead Software Engineer - Golang",
@@ -291645,7 +291774,7 @@
    "website": "impactanalytics.co",
    "src": "h1b",
    "page": "https://www.impactanalytics.ai/",
-   "crawledAt": 1797336710653
+   "crawledAt": 1797419578621
   },
   {
    "title": "Senior Software Engineer - Backend - Python",
@@ -291659,7 +291788,7 @@
    "website": "impactanalytics.co",
    "src": "h1b",
    "page": "https://www.impactanalytics.ai/",
-   "crawledAt": 1797336710653
+   "crawledAt": 1797419578621
   },
   {
    "title": "Lead Software Engineer",
@@ -291673,7 +291802,7 @@
    "website": "impactanalytics.co",
    "src": "h1b",
    "page": "https://www.impactanalytics.ai/",
-   "crawledAt": 1797336710653
+   "crawledAt": 1797419578621
   },
   {
    "title": "Chief Product Architect",
@@ -291687,7 +291816,7 @@
    "website": "impactanalytics.co",
    "src": "h1b",
    "page": "https://www.impactanalytics.ai/",
-   "crawledAt": 1797336710653
+   "crawledAt": 1797419578621
   },
   {
    "title": "Principal Data Scientist",
@@ -291701,7 +291830,7 @@
    "website": "impactanalytics.co",
    "src": "h1b",
    "page": "https://www.impactanalytics.ai/",
-   "crawledAt": 1797336710653
+   "crawledAt": 1797419578621
   },
   {
    "title": "Senior Product Manager",
@@ -291715,7 +291844,7 @@
    "website": "impactanalytics.co",
    "src": "h1b",
    "page": "https://www.impactanalytics.ai/",
-   "crawledAt": 1797336710653
+   "crawledAt": 1797419578621
   },
   {
    "title": "Senior Quality Assurance Automation Specialist",
@@ -355284,6 +355413,118 @@
    "crawledAt": 1797403990761
   },
   {
+   "title": "Intake Specialist (Bilingual, Spanish) - Marion",
+   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4731011",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "INDIANA HEALTH CENTERS INC",
+   "website": "indianahealthonline.org",
+   "src": "h1b",
+   "page": "https://recruiting.paylocity.com/recruiting/jobs/All/0062c37f-a34c-479c-978c-bd800d23f223/Indiana-Health-Centers-Inc",
+   "crawledAt": 1797419599918
+  },
+  {
+   "title": "Mobile Unit Support Specialist - Indianapolis",
+   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4723593",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "INDIANA HEALTH CENTERS INC",
+   "website": "indianahealthonline.org",
+   "src": "h1b",
+   "page": "https://recruiting.paylocity.com/recruiting/jobs/All/0062c37f-a34c-479c-978c-bd800d23f223/Indiana-Health-Centers-Inc",
+   "crawledAt": 1797419599918
+  },
+  {
+   "title": "Intake Specialist - Western Ave Clinic, South Bend",
+   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4553323",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "INDIANA HEALTH CENTERS INC",
+   "website": "indianahealthonline.org",
+   "src": "h1b",
+   "page": "https://recruiting.paylocity.com/recruiting/jobs/All/0062c37f-a34c-479c-978c-bd800d23f223/Indiana-Health-Centers-Inc",
+   "crawledAt": 1797419599918
+  },
+  {
+   "title": "Quality Care Manager - Remote in Indiana",
+   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4711197",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "INDIANA HEALTH CENTERS INC",
+   "website": "indianahealthonline.org",
+   "src": "h1b",
+   "page": "https://recruiting.paylocity.com/recruiting/jobs/All/0062c37f-a34c-479c-978c-bd800d23f223/Indiana-Health-Centers-Inc",
+   "crawledAt": 1797419599918
+  },
+  {
+   "title": "Patient Service Representative Non-Clinical (Bilingual, Spanish) - Remote in Indiana",
+   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4701532",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "INDIANA HEALTH CENTERS INC",
+   "website": "indianahealthonline.org",
+   "src": "h1b",
+   "page": "https://recruiting.paylocity.com/recruiting/jobs/All/0062c37f-a34c-479c-978c-bd800d23f223/Indiana-Health-Centers-Inc",
+   "crawledAt": 1797419599918
+  },
+  {
+   "title": "Intake Specialist (Bilingual, Spanish) - Seymour",
+   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4694174",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "INDIANA HEALTH CENTERS INC",
+   "website": "indianahealthonline.org",
+   "src": "h1b",
+   "page": "https://recruiting.paylocity.com/recruiting/jobs/All/0062c37f-a34c-479c-978c-bd800d23f223/Indiana-Health-Centers-Inc",
+   "crawledAt": 1797419599918
+  },
+  {
+   "title": "Intake Specialist - Seymour",
+   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4330159",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "INDIANA HEALTH CENTERS INC",
+   "website": "indianahealthonline.org",
+   "src": "h1b",
+   "page": "https://recruiting.paylocity.com/recruiting/jobs/All/0062c37f-a34c-479c-978c-bd800d23f223/Indiana-Health-Centers-Inc",
+   "crawledAt": 1797419599918
+  },
+  {
+   "title": "Case Manager - Bedford",
+   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4689984",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "INDIANA HEALTH CENTERS INC",
+   "website": "indianahealthonline.org",
+   "src": "h1b",
+   "page": "https://recruiting.paylocity.com/recruiting/jobs/All/0062c37f-a34c-479c-978c-bd800d23f223/Indiana-Health-Centers-Inc",
+   "crawledAt": 1797419599918
+  },
+  {
    "title": "Automotive Engineer",
    "url": "https://www.kettering.edu/co-op-career-design#automotive-engineer",
    "datePosted": null,
@@ -355926,6 +356167,34 @@
    "src": "h1b",
    "page": "https://jobs.pepperdine.edu/",
    "crawledAt": 1797403994536
+  },
+  {
+   "title": "Academic Coordinator",
+   "url": "https://www.schooljobs.com/careers/lamar/jobs/5571903/academic-coordinator",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "LAMAR UNIVERSITY",
+   "website": "lamar.edu",
+   "src": "h1b",
+   "page": "https://www.schooljobs.com/careers/lamar",
+   "crawledAt": 1797419719083
+  },
+  {
+   "title": "Access Control Specialist",
+   "url": "https://www.schooljobs.com/careers/lamar/jobs/5571868/access-control-specialist",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "LAMAR UNIVERSITY",
+   "website": "lamar.edu",
+   "src": "h1b",
+   "page": "https://www.schooljobs.com/careers/lamar",
+   "crawledAt": 1797419719083
   },
   {
    "title": "Senior Trial Success Manager Remote - US",
