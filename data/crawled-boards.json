@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-16T11:49:34.095Z",
+ "generated": "2026-12-16T11:54:41.392Z",
  "companies": 22940,
  "status": {
-  "found": 3484,
-  "no-ats": 14673,
-  "site": 4454,
-  "down": 329
+  "found": 3493,
+  "no-ats": 14709,
+  "site": 4461,
+  "down": 277
  },
  "byType": {
   "dover": 8,
   "ashby": 729,
-  "workday": 606,
+  "workday": 612,
   "lever": 306,
   "gh": 950,
   "gem": 75,
@@ -20,9 +20,9 @@
   "smartrecruiters": 61,
   "recruitee": 29,
   "eightfold": 41,
-  "icims": 162,
+  "icims": 163,
   "successfactors": 17,
-  "oracle": 99
+  "oracle": 101
  },
  "boards": [
   {
@@ -30496,6 +30496,14 @@
   },
   {
    "type": "oracle",
+   "token": "eljs.fa.us2.oraclecloud.com",
+   "url": "eljs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX",
+   "label": "TIFFANY CO",
+   "website": "tiffany.com",
+   "src": "h1b"
+  },
+  {
+   "type": "oracle",
    "token": "jpmc.fa.oraclecloud.com",
    "url": "jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001",
    "label": "JPMORGAN CHASE CO",
@@ -30510,6 +30518,14 @@
    "label": "PERISHIP LLC",
    "website": "periship.com",
    "page": "https://periship.com/hr-careers/",
+   "src": "h1b"
+  },
+  {
+   "type": "oracle",
+   "token": "fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com",
+   "url": "fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003",
+   "label": "MAYO CLINIC",
+   "website": "mayoclinic.org",
    "src": "h1b"
   },
   {
@@ -30905,6 +30921,15 @@
   },
   {
    "type": "workday",
+   "token": "sanford.wd5.myworkdayjobs.com",
+   "url": "sanford.wd5.myworkdayjobs.com/SanfordHealth",
+   "site": "SanfordHealth",
+   "label": "MARSHFIELD CLINIC",
+   "website": "marshfieldclinic.org",
+   "src": "h1b"
+  },
+  {
+   "type": "workday",
    "token": "phsorg.wd1.myworkdayjobs.com",
    "url": "phsorg.wd1.myworkdayjobs.com/en-US/Careers",
    "site": "Careers",
@@ -30920,6 +30945,15 @@
    "label": "AKUNA CAPITAL LLC",
    "website": "akunacapital.com",
    "page": "https://akunacapital.com/careers/",
+   "src": "h1b"
+  },
+  {
+   "type": "workday",
+   "token": "hpe.wd5.myworkdayjobs.com",
+   "url": "hpe.wd5.myworkdayjobs.com/Jobsathpe",
+   "site": "Jobsathpe",
+   "label": "JUNIPER NETWORKS INC",
+   "website": "juniper.net",
    "src": "h1b"
   },
   {
@@ -30963,6 +30997,14 @@
    "src": "h1b"
   },
   {
+   "type": "icims",
+   "token": "keysight",
+   "url": "careers-keysight.icims.com",
+   "label": "KEYSIGHT TECHNOLOGIES INC",
+   "website": "keysight.com",
+   "src": "h1b"
+  },
+  {
    "type": "workday",
    "token": "seamar.wd12.myworkdayjobs.com",
    "url": "seamar.wd12.myworkdayjobs.com/sea_mar",
@@ -30973,12 +31015,30 @@
    "src": "h1b"
   },
   {
+   "type": "workday",
+   "token": "wpi.wd5.myworkdayjobs.com",
+   "url": "wpi.wd5.myworkdayjobs.com/WPI_External_Career_Site",
+   "site": "WPI_External_Career_Site",
+   "label": "WORCESTER POLYTECHNIC INSTITUTE",
+   "website": "wpi.edu",
+   "src": "h1b"
+  },
+  {
    "type": "eightfold",
    "token": "chevron",
    "url": "chevron.eightfold.ai",
    "label": "CHEVRON CORP",
    "website": "chevron.com",
    "page": "https://careers.chevron.com/",
+   "src": "h1b"
+  },
+  {
+   "type": "workday",
+   "token": "analogdevices.wd1.myworkdayjobs.com",
+   "url": "analogdevices.wd1.myworkdayjobs.com/External",
+   "site": "External",
+   "label": "ANALOG DEVICES INC",
+   "website": "analog.com",
    "src": "h1b"
   },
   {
@@ -30997,6 +31057,15 @@
    "label": "HOULIHAN LOKEY INC",
    "website": "hl.com",
    "page": "https://hl.com/",
+   "src": "h1b"
+  },
+  {
+   "type": "workday",
+   "token": "silabs.wd1.myworkdayjobs.com",
+   "url": "silabs.wd1.myworkdayjobs.com/SiliconlabsCareers",
+   "site": "SiliconlabsCareers",
+   "label": "SILICON LABORATORIES INC",
+   "website": "silabs.com",
    "src": "h1b"
   },
   {
@@ -31036,6 +31105,15 @@
    "label": "INSULET CORPORATION",
    "website": "insulet.com",
    "page": "https://www.insulet.com/",
+   "src": "h1b"
+  },
+  {
+   "type": "workday",
+   "token": "cvshealth.wd1.myworkdayjobs.com",
+   "url": "cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers",
+   "site": "CVS_Health_Careers",
+   "label": "CVS PHARMACY INC",
+   "website": "cvs.com",
    "src": "h1b"
   },
   {
@@ -297124,7 +297202,7 @@
    "website": "borisfx.com",
    "src": "h1b",
    "page": "https://borisfx.com/",
-   "crawledAt": 1797337431080
+   "crawledAt": 1797421802558
   },
   {
    "title": "Software Engineer",
@@ -297138,7 +297216,7 @@
    "website": "borisfx.com",
    "src": "h1b",
    "page": "https://borisfx.com/",
-   "crawledAt": 1797337431080
+   "crawledAt": 1797421802558
   },
   {
    "title": "Art Anderson is hiring an Electrical Engineer",
@@ -297165,7 +297243,7 @@
    "website": "ampaire.com",
    "src": "h1b",
    "page": "https://www.ampaire.com/",
-   "crawledAt": 1797337504591
+   "crawledAt": 1797421797811
   },
   {
    "title": "Staff/Senior Engineer, Flight Test",
@@ -297179,7 +297257,7 @@
    "website": "ampaire.com",
    "src": "h1b",
    "page": "https://www.ampaire.com/",
-   "crawledAt": 1797337504591
+   "crawledAt": 1797421797811
   },
   {
    "title": "Senior/Principal Engineer, Aircraft Controls",
@@ -297193,7 +297271,7 @@
    "website": "ampaire.com",
    "src": "h1b",
    "page": "https://www.ampaire.com/",
-   "crawledAt": 1797337504591
+   "crawledAt": 1797421797811
   },
   {
    "title": "DevOps Engineer - UK",
@@ -297260,7 +297338,7 @@
    "website": "beacondata.com",
    "src": "h1b",
    "page": "https://www.beacondata.com/",
-   "crawledAt": 1797337515459
+   "crawledAt": 1797421805947
   },
   {
    "title": "Business Development Manager",
@@ -297274,7 +297352,7 @@
    "website": "beacondata.com",
    "src": "h1b",
    "page": "https://www.beacondata.com/",
-   "crawledAt": 1797337515459
+   "crawledAt": 1797421805947
   },
   {
    "title": "Business Development Associate",
@@ -297288,7 +297366,7 @@
    "website": "beacondata.com",
    "src": "h1b",
    "page": "https://www.beacondata.com/",
-   "crawledAt": 1797337515459
+   "crawledAt": 1797421805947
   },
   {
    "title": "Solutions Architect",
@@ -297302,7 +297380,7 @@
    "website": "beacondata.com",
    "src": "h1b",
    "page": "https://www.beacondata.com/",
-   "crawledAt": 1797337515459
+   "crawledAt": 1797421805947
   },
   {
    "title": "Senior Data Analyst",
@@ -297316,7 +297394,7 @@
    "website": "beacondata.com",
    "src": "h1b",
    "page": "https://www.beacondata.com/",
-   "crawledAt": 1797337515459
+   "crawledAt": 1797421805947
   },
   {
    "title": "Technical Project Manager",
@@ -297330,7 +297408,7 @@
    "website": "beacondata.com",
    "src": "h1b",
    "page": "https://www.beacondata.com/",
-   "crawledAt": 1797337515459
+   "crawledAt": 1797421805947
   },
   {
    "title": "BI Analyst",
@@ -297344,7 +297422,7 @@
    "website": "beacondata.com",
    "src": "h1b",
    "page": "https://www.beacondata.com/",
-   "crawledAt": 1797337515459
+   "crawledAt": 1797421805947
   },
   {
    "title": "Chief Data Scientist",
@@ -297358,7 +297436,7 @@
    "website": "beacondata.com",
    "src": "h1b",
    "page": "https://www.beacondata.com/",
-   "crawledAt": 1797337515459
+   "crawledAt": 1797421805947
   },
   {
    "title": "SF Badger Intern",
@@ -297469,7 +297547,7 @@
    "website": "beroeinc.com",
    "src": "h1b",
    "page": "https://www.beroeinc.com/",
-   "crawledAt": 1797337545200
+   "crawledAt": 1797421809044
   },
   {
    "title": "Building Services Manager",
@@ -297683,7 +297761,7 @@
    "website": "chaione.com",
    "src": "h1b",
    "page": "https://www.chaione.com/careers",
-   "crawledAt": 1797337595376
+   "crawledAt": 1797421814089
   },
   {
    "title": "Quality Manager",
@@ -297697,7 +297775,7 @@
    "website": "ceresnano.com",
    "src": "h1b",
    "page": "https://www.ceresnano.com/",
-   "crawledAt": 1797337623284
+   "crawledAt": 1797421818694
   },
   {
    "title": "Applications Scientist",
@@ -297711,7 +297789,7 @@
    "website": "ceresnano.com",
    "src": "h1b",
    "page": "https://www.ceresnano.com/",
-   "crawledAt": 1797337623284
+   "crawledAt": 1797421818694
   },
   {
    "title": "Production Associate",
@@ -297725,7 +297803,7 @@
    "website": "ceresnano.com",
    "src": "h1b",
    "page": "https://www.ceresnano.com/",
-   "crawledAt": 1797337623284
+   "crawledAt": 1797421818694
   },
   {
    "title": "Design Director",
@@ -297739,21 +297817,7 @@
    "website": "carrierjohnson.com",
    "src": "h1b",
    "page": "https://carrierjohnson.com/",
-   "crawledAt": 1797337638867
-  },
-  {
-   "title": "Senior Interior Designer",
-   "url": "https://carrier-johnson-culture.careers-page.com/jobs/fdf55215-087e-436b-aaa4-0967fc4fab71",
-   "datePosted": null,
-   "locations": [],
-   "employmentType": null,
-   "startDate": null,
-   "via": "link",
-   "company": "CARRIER JOHNSON",
-   "website": "carrierjohnson.com",
-   "src": "h1b",
-   "page": "https://carrierjohnson.com/",
-   "crawledAt": 1797337638867
+   "crawledAt": 1797421821287
   },
   {
    "title": "Project Architect – Multifamily / Mixed-Use",
@@ -297767,7 +297831,7 @@
    "website": "carrierjohnson.com",
    "src": "h1b",
    "page": "https://carrierjohnson.com/",
-   "crawledAt": 1797337638867
+   "crawledAt": 1797421821287
   },
   {
    "title": "Senior Project Manager - Civic + Higher Education",
@@ -297781,7 +297845,7 @@
    "website": "carrierjohnson.com",
    "src": "h1b",
    "page": "https://carrierjohnson.com/",
-   "crawledAt": 1797337638867
+   "crawledAt": 1797421821287
   },
   {
    "title": "Senior Project Manager - Multifamily/Mixed Use",
@@ -297795,7 +297859,7 @@
    "website": "carrierjohnson.com",
    "src": "h1b",
    "page": "https://carrierjohnson.com/",
-   "crawledAt": 1797337638867
+   "crawledAt": 1797421821287
   },
   {
    "title": "BIM Manager",
@@ -297809,7 +297873,7 @@
    "website": "carrierjohnson.com",
    "src": "h1b",
    "page": "https://carrierjohnson.com/",
-   "crawledAt": 1797337638867
+   "crawledAt": 1797421821287
   },
   {
    "title": "Senior Project Architect",
@@ -297823,7 +297887,7 @@
    "website": "carrierjohnson.com",
    "src": "h1b",
    "page": "https://carrierjohnson.com/",
-   "crawledAt": 1797337638867
+   "crawledAt": 1797421821287
   },
   {
    "title": "Senior Project Architect",
@@ -297837,7 +297901,7 @@
    "website": "carrierjohnson.com",
    "src": "h1b",
    "page": "https://carrierjohnson.com/",
-   "crawledAt": 1797337638867
+   "crawledAt": 1797421821287
   },
   {
    "title": "Senior Project Manager",
@@ -297851,7 +297915,21 @@
    "website": "carrierjohnson.com",
    "src": "h1b",
    "page": "https://carrierjohnson.com/",
-   "crawledAt": 1797337638867
+   "crawledAt": 1797421821287
+  },
+  {
+   "title": "Project Architect",
+   "url": "https://carrier-johnson-culture.careers-page.com/jobs/88e67023-a04e-4c39-898b-9141f537e366",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "CARRIER JOHNSON",
+   "website": "carrierjohnson.com",
+   "src": "h1b",
+   "page": "https://carrierjohnson.com/",
+   "crawledAt": 1797421821287
   },
   {
    "title": "Software Engineer",
@@ -297865,7 +297943,7 @@
    "website": "compgeom.com",
    "src": "h1b",
    "page": "https://compgeom.com/",
-   "crawledAt": 1797337646778
+   "crawledAt": 1797421821834
   },
   {
    "title": "WCS Developer",
@@ -346626,6 +346704,19 @@
    "crawledAt": 1797365713659
   },
   {
+   "title": "IT Recruiter",
+   "url": "https://irionline.com/career/#it-recruiter",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "INTEGRATED RESOURCES INC",
+   "website": "irionline.com",
+   "src": "h1b",
+   "crawledAt": 1797421896103
+  },
+  {
    "title": "U Career Success Leadership",
    "url": "https://careers.utah.edu/leadership/",
    "datePosted": null,
@@ -346638,6 +346729,19 @@
    "src": "h1b",
    "page": "https://careers.utah.edu/",
    "crawledAt": 1797351100873
+  },
+  {
+   "title": "Intern and Grads",
+   "url": "https://www.cadence.com/content/cadence-www/global/en_US/home/company/careers/interns-and-new-grads.html",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": "INTERN",
+   "startDate": null,
+   "via": "link",
+   "company": "CADENCE DESIGN SYSTEMS INC",
+   "website": "cadence.com",
+   "src": "h1b",
+   "crawledAt": 1797421905867
   },
   {
    "title": "Career Growth",
@@ -347242,6 +347346,58 @@
    "crawledAt": 1797365908536
   },
   {
+   "title": "Cookie consent manager",
+   "url": "https://www.coinbase.com/careers#cookie-consent-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "COINBASE INC",
+   "website": "coinbase.com",
+   "src": "h1b",
+   "crawledAt": 1797421942912
+  },
+  {
+   "title": "Fulfillment Center Operations",
+   "url": "https://careers.chewy.com/us/en/footer-FulfillmentCenterOperationsPathLink",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "CHEWY INC",
+   "website": "chewy.com",
+   "src": "h1b",
+   "crawledAt": 1797421963206
+  },
+  {
+   "title": "Tech Ops & Maintenance",
+   "url": "https://jobs.aa.com/go/Technical-Operations-&amp;-Maintenance/2538100/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "AMERICAN AIRLINES INC",
+   "website": "aa.com",
+   "src": "h1b",
+   "crawledAt": 1797421973694
+  },
+  {
+   "title": "Sales & Marketing",
+   "url": "https://jobs.aa.com/go/Sales-&amp;-Marketing/2538000/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "AMERICAN AIRLINES INC",
+   "website": "aa.com",
+   "src": "h1b",
+   "crawledAt": 1797421973694
+  },
+  {
    "title": "Marketing",
    "url": "https://careers.nutanix.com/en/teams/marketing/",
    "datePosted": null,
@@ -347422,6 +347578,19 @@
    "src": "h1b",
    "page": "https://hr.ucr.edu/jobs",
    "crawledAt": 1797403868068
+  },
+  {
+   "title": "Data analyst, SEPTA",
+   "url": "https://admissions.temple.edu/academics/careers-and-student-spotlights#data-analyst-septa",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "TEMPLE UNIVERSITY",
+   "website": "temple.edu",
+   "src": "h1b",
+   "crawledAt": 1797421992065
   },
   {
    "title": "Sign in or Create Account",
@@ -348150,6 +348319,19 @@
    "src": "h1b",
    "page": "https://talent.lowes.com/us/en",
    "crawledAt": 1797366244692
+  },
+  {
+   "title": "Consent manager",
+   "url": "https://www.iit.edu/careers#consent-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "ILLINOIS INSTITUTE OF TECHNOLOGY",
+   "website": "iit.edu",
+   "src": "h1b",
+   "crawledAt": 1797422080953
   },
   {
    "title": "Sales & Partnerships",
