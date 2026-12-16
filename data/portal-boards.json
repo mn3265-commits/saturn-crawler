@@ -1,11 +1,11 @@
 {
  "_doc": "Enterprise career portals src-portals.mjs polls (built by scripts/discover-portals.mjs; types phenom, jibe, successfactors, avature, oracle, eightfold, tiktok, tencent). Companies here are NOT in chrome-only-sites.json.",
- "generated": "2026-12-15T06:16:08.358Z",
+ "generated": "2026-12-16T06:16:01.727Z",
  "counts": {
   "successfactors": 66,
-  "phenom": 27,
-  "jibe": 52,
-  "oracle": 116,
+  "phenom": 28,
+  "jibe": 54,
+  "oracle": 119,
   "avature": 3,
   "tiktok": 1,
   "tencent": 1,
@@ -15,8 +15,8 @@
   "apple": 1,
   "goldman": 1,
   "eightfold": 27,
-  "icims": 103,
-  "radancy": 19,
+  "icims": 104,
+  "radancy": 20,
   "ibm": 1
  },
  "boards": [
@@ -4450,6 +4450,98 @@
    "site": "CX_3",
    "jobs": 7,
    "verified": "oracle portal answers (7 jobs)"
+  },
+  {
+   "_was": "ABM INDUSTRIES INCORPORATED",
+   "company": "ABM INDUSTRIES INCORPORATED",
+   "group": "crawl",
+   "tier": 2,
+   "industry": "crawl h1b",
+   "type": "oracle",
+   "host": "eiqg.fa.us2.oraclecloud.com",
+   "site": "CX_1001",
+   "jobs": 2230,
+   "verified": "oracle portal answers (2230 jobs)"
+  },
+  {
+   "_was": "YELP INC",
+   "company": "YELP INC",
+   "group": "crawl",
+   "tier": 2,
+   "industry": "crawl h1b",
+   "type": "phenom",
+   "base": "https://www.yelp.careers",
+   "locale": "us/en",
+   "jobs": 44,
+   "verified": "phenom portal answers (44 jobs)"
+  },
+  {
+   "_was": "MCAFEE LLC",
+   "company": "MCAFEE LLC",
+   "group": "crawl",
+   "tier": 2,
+   "industry": "crawl h1b",
+   "type": "jibe",
+   "base": "https://careers.mcafee.com",
+   "jobs": 52,
+   "verified": "jibe portal answers (52 jobs)"
+  },
+  {
+   "_was": "NETAPP INC",
+   "company": "NETAPP INC",
+   "group": "crawl",
+   "tier": 2,
+   "industry": "crawl h1b",
+   "type": "radancy",
+   "base": "https://careers.netapp.com",
+   "jobs": 100,
+   "verified": "radancy portal answers (100 jobs)"
+  },
+  {
+   "_was": "UNITEDLEX CORPORATION",
+   "company": "UNITEDLEX CORPORATION",
+   "group": "crawl",
+   "tier": 2,
+   "industry": "crawl h1b",
+   "type": "oracle",
+   "host": "ekkk.fa.us6.oraclecloud.com",
+   "site": "CX_1",
+   "jobs": 15,
+   "verified": "oracle portal answers (15 jobs)"
+  },
+  {
+   "_was": "OMEROS CORPORATION",
+   "company": "OMEROS CORPORATION",
+   "group": "crawl",
+   "tier": 2,
+   "industry": "crawl h1b",
+   "type": "oracle",
+   "host": "effy.fa.us6.oraclecloud.com",
+   "site": "CX",
+   "jobs": 15,
+   "verified": "oracle portal answers (15 jobs)"
+  },
+  {
+   "_was": "JAGGAER",
+   "company": "JAGGAER",
+   "group": "crawl",
+   "tier": 2,
+   "industry": "crawl h1b",
+   "type": "icims",
+   "base": "https://careers-jaggaer.icims.com",
+   "jobs": 7,
+   "verified": "icims portal answers (7 jobs)"
+  },
+  {
+   "_was": "MEAD HUNT INC",
+   "company": "MEAD HUNT INC",
+   "group": "crawl",
+   "tier": 2,
+   "industry": "crawl h1b",
+   "type": "jibe",
+   "base": "https://careers.meadhunt.com",
+   "jobs": 111,
+   "verified": "jibe portal answers (111 jobs)"
   }
  ]
 }
