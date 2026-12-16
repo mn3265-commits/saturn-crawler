@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-16T00:14:24.426Z",
+ "generated": "2026-12-16T00:20:03.137Z",
  "companies": 22940,
  "status": {
-  "found": 3406,
-  "no-ats": 12898,
-  "site": 4073,
-  "down": 2563
+  "found": 3408,
+  "no-ats": 12949,
+  "site": 4080,
+  "down": 2503
  },
  "byType": {
   "dover": 8,
@@ -16,11 +16,11 @@
   "gem": 74,
   "rippling": 157,
   "workable": 192,
-  "bamboohr": 190,
+  "bamboohr": 191,
   "smartrecruiters": 61,
   "recruitee": 29,
   "eightfold": 40,
-  "icims": 155,
+  "icims": 156,
   "successfactors": 16,
   "oracle": 92
  },
@@ -24890,6 +24890,14 @@
    "src": "h1b"
   },
   {
+   "type": "bamboohr",
+   "token": "coventek",
+   "url": "coventek.bamboohr.com/jobs",
+   "label": "COVENTEK INC",
+   "website": "coventek.com",
+   "src": "h1b"
+  },
+  {
    "type": "gh",
    "token": "fuseglobalpartners",
    "url": "boards.greenhouse.io/embed/job_board/js?for=fuseglobalpartners",
@@ -24933,6 +24941,14 @@
    "label": "IP PATHWAYS LLC",
    "website": "ippathways.com",
    "page": "https://www.ippathways.com/",
+   "src": "h1b"
+  },
+  {
+   "type": "icims",
+   "token": "jaggaer",
+   "url": "careers-jaggaer.icims.com",
+   "label": "JAGGAER",
+   "website": "jaggaer.com",
    "src": "h1b"
   },
   {
@@ -267954,6 +267970,45 @@
    "crawledAt": 1797309508582
   },
   {
+   "title": "Lukas Maksimiak, Senior Software Developer, Lithuania",
+   "url": "https://digital.ai/why-digital-ai/careers/#lukas-maksimiak-senior-software-developer-lithuania",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "DIGITAL AI SOFTWARE INC",
+   "website": "digital.ai",
+   "src": "h1b",
+   "crawledAt": 1797380102529
+  },
+  {
+   "title": "Nikitha, HR & Admin Executive, Bengaluru",
+   "url": "https://digital.ai/why-digital-ai/careers/#nikitha-hr-admin-executive-bengaluru",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "DIGITAL AI SOFTWARE INC",
+   "website": "digital.ai",
+   "src": "h1b",
+   "crawledAt": 1797380102529
+  },
+  {
+   "title": "Varsha S, Associate Quality Engineer,",
+   "url": "https://digital.ai/why-digital-ai/careers/#varsha-s-associate-quality-engineer-",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "DIGITAL AI SOFTWARE INC",
+   "website": "digital.ai",
+   "src": "h1b",
+   "crawledAt": 1797380102529
+  },
+  {
    "title": "Business Systems Analyst",
    "url": "https://www.dvbeconnect.com/available-positions#business-systems-analyst",
    "datePosted": null,
@@ -267994,6 +268049,32 @@
    "src": "h1b",
    "page": "https://www.datadigmus.com/career",
    "crawledAt": 1797309518491
+  },
+  {
+   "title": "Chief Operating Officer",
+   "url": "https://dynideas.com/job/chief-operating-officer-dynamic-ideas-llc/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "DYNAMIC IDEAS LLC",
+   "website": "dynideas.com",
+   "src": "h1b",
+   "crawledAt": 1797380132963
+  },
+  {
+   "title": "Customer Success Manager",
+   "url": "https://dynideas.com/job/customer-success-manager/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "DYNAMIC IDEAS LLC",
+   "website": "dynideas.com",
+   "src": "h1b",
+   "crawledAt": 1797380132963
   },
   {
    "title": "Product Manager",
@@ -268794,6 +268875,32 @@
    "crawledAt": 1797309423143
   },
   {
+   "title": "Computer and Information Systems Manager (Multiple Openings)",
+   "url": "https://www.excers.com/excers-careers/#computer-and-information-systems-manager-multiple-openings-",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "EXCERS INC",
+   "website": "excers.com",
+   "src": "h1b",
+   "crawledAt": 1797380163356
+  },
+  {
+   "title": "PRINCIPAL SOFTWARE ENGINEER",
+   "url": "https://www.excers.com/excers-careers/#principal-software-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "EXCERS INC",
+   "website": "excers.com",
+   "src": "h1b",
+   "crawledAt": 1797380163356
+  },
+  {
    "title": "Director of Product Strategy and Data Scientist",
    "url": "https://www.heliocampus.com/company/careers#director-of-product-strategy-and-data-scientist",
    "datePosted": null,
@@ -268862,6 +268969,71 @@
    "src": "h1b",
    "page": "https://infoyogi.com/career.html",
    "crawledAt": 1797309508494
+  },
+  {
+   "title": "System Architect – Puyallup, WA",
+   "url": "https://www.gocoolinc.com/careers/#system-architect-puyallup-wa",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "GOCOOL INC",
+   "website": "gocoolinc.com",
+   "src": "h1b",
+   "crawledAt": 1797380203733
+  },
+  {
+   "title": "Software Developer - Puyallup, WA",
+   "url": "https://www.gocoolinc.com/careers/#software-developer-puyallup-wa",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "GOCOOL INC",
+   "website": "gocoolinc.com",
+   "src": "h1b",
+   "crawledAt": 1797380203733
+  },
+  {
+   "title": "Software Developer",
+   "url": "https://www.gocoolinc.com/careers/#software-developer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "GOCOOL INC",
+   "website": "gocoolinc.com",
+   "src": "h1b",
+   "crawledAt": 1797380203733
+  },
+  {
+   "title": "Programming Analyst",
+   "url": "https://www.gocoolinc.com/careers/#programming-analyst",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "GOCOOL INC",
+   "website": "gocoolinc.com",
+   "src": "h1b",
+   "crawledAt": 1797380203733
+  },
+  {
+   "title": "ogisticians/Logistics Analyst",
+   "url": "https://www.gocoolinc.com/careers/#ogisticians-logistics-analyst",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "GOCOOL INC",
+   "website": "gocoolinc.com",
+   "src": "h1b",
+   "crawledAt": 1797380203733
   },
   {
    "title": "Facility Engineer & Safety Officer",
@@ -269424,6 +269596,19 @@
    "crawledAt": 1797332666299
   },
   {
+   "title": "Enterprise Architect",
+   "url": "https://lingatech.com/careers#enterprise-architect",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "LINGATECH INC",
+   "website": "lingatech.com",
+   "src": "h1b",
+   "crawledAt": 1797380237914
+  },
+  {
    "title": "Metro Trip Planner",
    "url": "https://www.jcvi.org/careers#metro-trip-planner",
    "datePosted": null,
@@ -269450,6 +269635,84 @@
    "src": "h1b",
    "page": "https://www.jcvi.org/careers",
    "crawledAt": 1797309509854
+  },
+  {
+   "title": "Informatica Developer More Details",
+   "url": "https://keycubetech.com/jobs/informatica-developer/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "KEY CUBE CONSULTING LLC",
+   "website": "keycubetech.com",
+   "src": "h1b",
+   "crawledAt": 1797380236982
+  },
+  {
+   "title": "Systems Administrator More Details",
+   "url": "https://keycubetech.com/jobs/systems-administrator/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "KEY CUBE CONSULTING LLC",
+   "website": "keycubetech.com",
+   "src": "h1b",
+   "crawledAt": 1797380236982
+  },
+  {
+   "title": "Sr. Recruiter More Details",
+   "url": "https://keycubetech.com/jobs/sr-recruiter/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "KEY CUBE CONSULTING LLC",
+   "website": "keycubetech.com",
+   "src": "h1b",
+   "crawledAt": 1797380236982
+  },
+  {
+   "title": "Java Developer More Details",
+   "url": "https://keycubetech.com/jobs/java-developer-2/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "KEY CUBE CONSULTING LLC",
+   "website": "keycubetech.com",
+   "src": "h1b",
+   "crawledAt": 1797380236982
+  },
+  {
+   "title": "Recruiter More Details",
+   "url": "https://keycubetech.com/jobs/recruiter/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "KEY CUBE CONSULTING LLC",
+   "website": "keycubetech.com",
+   "src": "h1b",
+   "crawledAt": 1797380236982
+  },
+  {
+   "title": "Java Developer More Details",
+   "url": "https://keycubetech.com/jobs/java-developer/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "KEY CUBE CONSULTING LLC",
+   "website": "keycubetech.com",
+   "src": "h1b",
+   "crawledAt": 1797380236982
   },
   {
    "title": "Customer Operations & Services",
@@ -269534,6 +269797,84 @@
    "src": "h1b",
    "page": "https://www.rqmplus.com/about-us/careers/",
    "crawledAt": 1797332697372
+  },
+  {
+   "title": "SOFTWARE DEVELOPER",
+   "url": "https://mcmqs.com/careers.html#software-developer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "MCM QUALITY SYSTEMS INC",
+   "website": "mcmqs.com",
+   "src": "h1b",
+   "crawledAt": 1797380252057
+  },
+  {
+   "title": "ServiceNow Senior Developer (ITSM / CMDB / Integrations)",
+   "url": "https://mcmqs.com/careers.html#servicenow-senior-developer-itsm-cmdb-integrations-",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "MCM QUALITY SYSTEMS INC",
+   "website": "mcmqs.com",
+   "src": "h1b",
+   "crawledAt": 1797380252057
+  },
+  {
+   "title": "ServiceNow IRM/GRC Consultant",
+   "url": "https://mcmqs.com/careers.html#servicenow-irm-grc-consultant",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "MCM QUALITY SYSTEMS INC",
+   "website": "mcmqs.com",
+   "src": "h1b",
+   "crawledAt": 1797380252057
+  },
+  {
+   "title": "ServiceNow HRSD (Human Resources Service Delivery) Specialist",
+   "url": "https://mcmqs.com/careers.html#servicenow-hrsd-human-resources-service-delivery-specialist",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "MCM QUALITY SYSTEMS INC",
+   "website": "mcmqs.com",
+   "src": "h1b",
+   "crawledAt": 1797380252057
+  },
+  {
+   "title": "ServiceNow Platform Architect",
+   "url": "https://mcmqs.com/careers.html#servicenow-platform-architect",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "MCM QUALITY SYSTEMS INC",
+   "website": "mcmqs.com",
+   "src": "h1b",
+   "crawledAt": 1797380252057
+  },
+  {
+   "title": "Systems Analyst (Computer Systems Analyst)",
+   "url": "https://mcmqs.com/careers.html#systems-analyst-computer-systems-analyst-",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "MCM QUALITY SYSTEMS INC",
+   "website": "mcmqs.com",
+   "src": "h1b",
+   "crawledAt": 1797380252057
   },
   {
    "title": "Pre-Sales Solution Engineer",
