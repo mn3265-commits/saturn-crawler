@@ -1,11 +1,11 @@
 {
  "_doc": "Enterprise career portals src-portals.mjs polls (built by scripts/discover-portals.mjs; types phenom, jibe, successfactors, avature, oracle, eightfold, tiktok, tencent). Companies here are NOT in chrome-only-sites.json.",
- "generated": "2026-12-17T06:17:37.744Z",
+ "generated": "2026-12-17T14:17:49.323Z",
  "counts": {
   "successfactors": 66,
   "phenom": 28,
   "jibe": 54,
-  "oracle": 125,
+  "oracle": 126,
   "avature": 3,
   "tiktok": 1,
   "tencent": 1,
@@ -4614,6 +4614,18 @@
    "site": "CX_3001",
    "jobs": 883,
    "verified": "oracle portal answers (883 jobs)"
+  },
+  {
+   "_was": "NATIONAL INSTRUMENTS CORPORATION",
+   "company": "NATIONAL INSTRUMENTS CORPORATION",
+   "group": "crawl",
+   "tier": 2,
+   "industry": "crawl h1b",
+   "type": "oracle",
+   "host": "hdjq.fa.us2.oraclecloud.com",
+   "site": "CX_2001",
+   "jobs": 1312,
+   "verified": "oracle portal answers (1312 jobs)"
   }
  ]
 }
