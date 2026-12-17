@@ -1,20 +1,20 @@
 {
- "generated": "2026-12-17T08:46:04.270Z",
+ "generated": "2026-12-17T08:49:00.964Z",
  "companies": 22940,
  "status": {
-  "found": 3523,
-  "no-ats": 15282,
-  "site": 4104,
-  "down": 31
+  "found": 3525,
+  "no-ats": 15285,
+  "site": 4120,
+  "down": 10
  },
  "byType": {
   "dover": 8,
   "ashby": 730,
   "workday": 631,
   "lever": 306,
-  "gh": 953,
+  "gh": 954,
   "gem": 75,
-  "rippling": 162,
+  "rippling": 163,
   "workable": 196,
   "bamboohr": 205,
   "smartrecruiters": 62,
@@ -29091,6 +29091,14 @@
    "src": "h1b"
   },
   {
+   "type": "rippling",
+   "token": "cdn-cgi",
+   "url": "ats.rippling.com/cdn-cgi",
+   "label": "GLOBAL OVERVIEW LLC",
+   "website": "globaloverview.com",
+   "src": "h1b"
+  },
+  {
    "type": "workable",
    "token": "geo-technology-associates-inc",
    "url": "apply.workable.com/geo-technology-associates-inc",
@@ -29142,6 +29150,14 @@
    "label": "HANNIS T BOURGEOIS LLP",
    "website": "htbcpa.com",
    "page": "https://htbcpa.com/openings/",
+   "src": "h1b"
+  },
+  {
+   "type": "gh",
+   "token": "globalizationpartners",
+   "url": "boards-api.greenhouse.io/v1/boards/globalizationpartners",
+   "label": "GLOBALIZATION PARTNERS INTERNATION",
+   "website": "globalization-partners.com",
    "src": "h1b"
   },
   {
@@ -238675,6 +238691,34 @@
    "crawledAt": 1797496835835
   },
   {
+   "title": "Commercial Account Manager, Buy-Side",
+   "url": "https://tradingtechnologies.com/about-us/careers/#commercial-account-manager-buy-side",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "TRADING TECHNOLOGIES INTL INC",
+   "website": "tradingtechnologies.com",
+   "src": "h1b",
+   "page": "https://tradingtechnologies.com/about-us/careers/",
+   "crawledAt": 1797497221533
+  },
+  {
+   "title": "Commercial Account Manager, Sell-Side",
+   "url": "https://tradingtechnologies.com/about-us/careers/#commercial-account-manager-sell-side",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "TRADING TECHNOLOGIES INTL INC",
+   "website": "tradingtechnologies.com",
+   "src": "h1b",
+   "page": "https://tradingtechnologies.com/about-us/careers/",
+   "crawledAt": 1797497221533
+  },
+  {
    "title": "Data Engineer",
    "url": "https://tradingtechnologies.com/about-us/careers/#data-engineer",
    "datePosted": null,
@@ -238686,7 +238730,21 @@
    "website": "tradingtechnologies.com",
    "src": "h1b",
    "page": "https://tradingtechnologies.com/about-us/careers/",
-   "crawledAt": 1797414225704
+   "crawledAt": 1797497221533
+  },
+  {
+   "title": "Global Payroll Manager",
+   "url": "https://tradingtechnologies.com/about-us/careers/#global-payroll-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "TRADING TECHNOLOGIES INTL INC",
+   "website": "tradingtechnologies.com",
+   "src": "h1b",
+   "page": "https://tradingtechnologies.com/about-us/careers/",
+   "crawledAt": 1797497221533
   },
   {
    "title": "IT Support Specialist",
@@ -238700,7 +238758,7 @@
    "website": "tradingtechnologies.com",
    "src": "h1b",
    "page": "https://tradingtechnologies.com/about-us/careers/",
-   "crawledAt": 1797414225704
+   "crawledAt": 1797497221533
   },
   {
    "title": "Market Data Engineer",
@@ -238714,7 +238772,7 @@
    "website": "tradingtechnologies.com",
    "src": "h1b",
    "page": "https://tradingtechnologies.com/about-us/careers/",
-   "crawledAt": 1797414225704
+   "crawledAt": 1797497221533
   },
   {
    "title": "Offensive Security Manager",
@@ -238728,7 +238786,7 @@
    "website": "tradingtechnologies.com",
    "src": "h1b",
    "page": "https://tradingtechnologies.com/about-us/careers/",
-   "crawledAt": 1797414225704
+   "crawledAt": 1797497221533
   },
   {
    "title": "Platform Engineer",
@@ -238742,11 +238800,11 @@
    "website": "tradingtechnologies.com",
    "src": "h1b",
    "page": "https://tradingtechnologies.com/about-us/careers/",
-   "crawledAt": 1797414225704
+   "crawledAt": 1797497221533
   },
   {
-   "title": "Sales Executive – OEMS",
-   "url": "https://tradingtechnologies.com/about-us/careers/#sales-executive-oems",
+   "title": "Principal Finance Systems Administrator",
+   "url": "https://tradingtechnologies.com/about-us/careers/#principal-finance-systems-administrator",
    "datePosted": null,
    "locations": [],
    "employmentType": null,
@@ -238756,7 +238814,35 @@
    "website": "tradingtechnologies.com",
    "src": "h1b",
    "page": "https://tradingtechnologies.com/about-us/careers/",
-   "crawledAt": 1797414225704
+   "crawledAt": 1797497221533
+  },
+  {
+   "title": "Sales Director, Buy Side",
+   "url": "https://tradingtechnologies.com/about-us/careers/#sales-director-buy-side",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "TRADING TECHNOLOGIES INTL INC",
+   "website": "tradingtechnologies.com",
+   "src": "h1b",
+   "page": "https://tradingtechnologies.com/about-us/careers/",
+   "crawledAt": 1797497221533
+  },
+  {
+   "title": "Sales Executive, Sell-Side",
+   "url": "https://tradingtechnologies.com/about-us/careers/#sales-executive-sell-side",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "TRADING TECHNOLOGIES INTL INC",
+   "website": "tradingtechnologies.com",
+   "src": "h1b",
+   "page": "https://tradingtechnologies.com/about-us/careers/",
+   "crawledAt": 1797497221533
   },
   {
    "title": "Security Due Diligence Analyst",
@@ -238770,7 +238856,7 @@
    "website": "tradingtechnologies.com",
    "src": "h1b",
    "page": "https://tradingtechnologies.com/about-us/careers/",
-   "crawledAt": 1797414225704
+   "crawledAt": 1797497221533
   },
   {
    "title": "Senior AI Engineer – TCA Teammate",
@@ -238784,7 +238870,7 @@
    "website": "tradingtechnologies.com",
    "src": "h1b",
    "page": "https://tradingtechnologies.com/about-us/careers/",
-   "crawledAt": 1797414225704
+   "crawledAt": 1797497221533
   },
   {
    "title": "Senior Automation Engineer",
@@ -238798,7 +238884,21 @@
    "website": "tradingtechnologies.com",
    "src": "h1b",
    "page": "https://tradingtechnologies.com/about-us/careers/",
-   "crawledAt": 1797414225704
+   "crawledAt": 1797497221533
+  },
+  {
+   "title": "Senior Manager, Finance Transformation",
+   "url": "https://tradingtechnologies.com/about-us/careers/#senior-manager-finance-transformation",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "TRADING TECHNOLOGIES INTL INC",
+   "website": "tradingtechnologies.com",
+   "src": "h1b",
+   "page": "https://tradingtechnologies.com/about-us/careers/",
+   "crawledAt": 1797497221533
   },
   {
    "title": "Senior Manager, FP&A Business Partner",
@@ -238812,7 +238912,7 @@
    "website": "tradingtechnologies.com",
    "src": "h1b",
    "page": "https://tradingtechnologies.com/about-us/careers/",
-   "crawledAt": 1797414225704
+   "crawledAt": 1797497221533
   },
   {
    "title": "Senior Network Engineer – EMEA Coverage",
@@ -238826,49 +238926,7 @@
    "website": "tradingtechnologies.com",
    "src": "h1b",
    "page": "https://tradingtechnologies.com/about-us/careers/",
-   "crawledAt": 1797414225704
-  },
-  {
-   "title": "Senior Platform Engineer (AWS/Python/Snowflake)",
-   "url": "https://tradingtechnologies.com/about-us/careers/#senior-platform-engineer-aws-python-snowflake-",
-   "datePosted": null,
-   "locations": [],
-   "employmentType": null,
-   "startDate": null,
-   "via": "text",
-   "company": "TRADING TECHNOLOGIES INTL INC",
-   "website": "tradingtechnologies.com",
-   "src": "h1b",
-   "page": "https://tradingtechnologies.com/about-us/careers/",
-   "crawledAt": 1797414225704
-  },
-  {
-   "title": "Senior Software Engineer – Service Reliability",
-   "url": "https://tradingtechnologies.com/about-us/careers/#senior-software-engineer-service-reliability",
-   "datePosted": null,
-   "locations": [],
-   "employmentType": null,
-   "startDate": null,
-   "via": "text",
-   "company": "TRADING TECHNOLOGIES INTL INC",
-   "website": "tradingtechnologies.com",
-   "src": "h1b",
-   "page": "https://tradingtechnologies.com/about-us/careers/",
-   "crawledAt": 1797414225704
-  },
-  {
-   "title": "Site Reliability Engineer",
-   "url": "https://tradingtechnologies.com/about-us/careers/#site-reliability-engineer",
-   "datePosted": null,
-   "locations": [],
-   "employmentType": null,
-   "startDate": null,
-   "via": "text",
-   "company": "TRADING TECHNOLOGIES INTL INC",
-   "website": "tradingtechnologies.com",
-   "src": "h1b",
-   "page": "https://tradingtechnologies.com/about-us/careers/",
-   "crawledAt": 1797414225704
+   "crawledAt": 1797497221533
   },
   {
    "title": "MERN STACK DEVELOPER",
@@ -238924,7 +238982,7 @@
    "website": "ad.net",
    "src": "h1b",
    "page": "https://ad.net/jobs",
-   "crawledAt": 1797414226697
+   "crawledAt": 1797497223139
   },
   {
    "title": "Senior Executive",
@@ -238938,7 +238996,7 @@
    "website": "ad.net",
    "src": "h1b",
    "page": "https://ad.net/jobs",
-   "crawledAt": 1797414226697
+   "crawledAt": 1797497223139
   },
   {
    "title": "Client Services Manager",
@@ -238952,7 +239010,7 @@
    "website": "ad.net",
    "src": "h1b",
    "page": "https://ad.net/jobs",
-   "crawledAt": 1797414226697
+   "crawledAt": 1797497223139
   },
   {
    "title": "Senior Ad Operations Manager",
@@ -238966,7 +239024,7 @@
    "website": "ad.net",
    "src": "h1b",
    "page": "https://ad.net/jobs",
-   "crawledAt": 1797414226697
+   "crawledAt": 1797497223139
   },
   {
    "title": "Publisher Operations Manager",
@@ -238980,7 +239038,7 @@
    "website": "ad.net",
    "src": "h1b",
    "page": "https://ad.net/jobs",
-   "crawledAt": 1797414226697
+   "crawledAt": 1797497223139
   },
   {
    "title": "Java Engineer (Mid-Level)",
@@ -238994,7 +239052,7 @@
    "website": "ad.net",
    "src": "h1b",
    "page": "https://ad.net/jobs",
-   "crawledAt": 1797414226697
+   "crawledAt": 1797497223139
   },
   {
    "title": "Business Intelligence Analyst",
@@ -239008,7 +239066,7 @@
    "website": "ad.net",
    "src": "h1b",
    "page": "https://ad.net/jobs",
-   "crawledAt": 1797414226697
+   "crawledAt": 1797497223139
   },
   {
    "title": "Sales Director",
@@ -239022,7 +239080,7 @@
    "website": "ad.net",
    "src": "h1b",
    "page": "https://ad.net/jobs",
-   "crawledAt": 1797414226697
+   "crawledAt": 1797497223139
   },
   {
    "title": "Creative Director - Innovations, UST",
@@ -240212,7 +240270,7 @@
    "website": "zietatech.com",
    "src": "h1b",
    "page": "https://www.zietatech.com/index.php?page=careers",
-   "crawledAt": 1797414230540
+   "crawledAt": 1797497227121
   },
   {
    "title": "File Manager",
@@ -240226,7 +240284,7 @@
    "website": "zietatech.com",
    "src": "h1b",
    "page": "https://www.zietatech.com/index.php?page=careers",
-   "crawledAt": 1797414230540
+   "crawledAt": 1797497227121
   },
   {
    "title": "Code Editor",
@@ -240240,7 +240298,7 @@
    "website": "zietatech.com",
    "src": "h1b",
    "page": "https://www.zietatech.com/index.php?page=careers",
-   "crawledAt": 1797414230540
+   "crawledAt": 1797497227121
   },
   {
    "title": "AI Engineer",
@@ -240660,7 +240718,7 @@
    "website": "golokglobal.com",
    "src": "h1b",
    "page": "https://golokglobal.com/jobs",
-   "crawledAt": 1797414232203
+   "crawledAt": 1797497232354
   },
   {
    "title": "Software Developer (Gainesville, FL)",
@@ -240674,7 +240732,7 @@
    "website": "golokglobal.com",
    "src": "h1b",
    "page": "https://golokglobal.com/jobs",
-   "crawledAt": 1797414232203
+   "crawledAt": 1797497232354
   },
   {
    "title": "Product Engineer (Gainesville, FL)​",
@@ -240688,7 +240746,7 @@
    "website": "golokglobal.com",
    "src": "h1b",
    "page": "https://golokglobal.com/jobs",
-   "crawledAt": 1797414232203
+   "crawledAt": 1797497232354
   },
   {
    "title": "SAP BASIS SENIOR CONSULTANT (Gainesville, FL) – 03/29/2021",
@@ -240702,7 +240760,7 @@
    "website": "golokglobal.com",
    "src": "h1b",
    "page": "https://golokglobal.com/jobs",
-   "crawledAt": 1797414232203
+   "crawledAt": 1797497232354
   },
   {
    "title": "SOLUTION ARCHITECT (Gainesville, FL) – 03/29/2021​",
@@ -240716,7 +240774,7 @@
    "website": "golokglobal.com",
    "src": "h1b",
    "page": "https://golokglobal.com/jobs",
-   "crawledAt": 1797414232203
+   "crawledAt": 1797497232354
   },
   {
    "title": "Angular Developer",
@@ -241385,7 +241443,7 @@
    "website": "cyberinfoinc.com",
    "src": "h1b",
    "page": "https://cyberinfoinc.com/jobs",
-   "crawledAt": 1797414241280
+   "crawledAt": 1797497237801
   },
   {
    "title": "Salesforce Administrator",
@@ -241399,7 +241457,7 @@
    "website": "cyberinfoinc.com",
    "src": "h1b",
    "page": "https://cyberinfoinc.com/jobs",
-   "crawledAt": 1797414241280
+   "crawledAt": 1797497237801
   },
   {
    "title": "Sr JAVA FULL STACK DEVELOPER",
@@ -241413,7 +241471,7 @@
    "website": "cyberinfoinc.com",
    "src": "h1b",
    "page": "https://cyberinfoinc.com/jobs",
-   "crawledAt": 1797414241280
+   "crawledAt": 1797497237801
   },
   {
    "title": "HVAC Project Manager",
@@ -241581,7 +241639,7 @@
    "website": "ecerasystem.com",
    "src": "h1b",
    "page": "https://ecerasystem.com/jobs",
-   "crawledAt": 1797414235281
+   "crawledAt": 1797497235950
   },
   {
    "title": "Senior Software Developer",
@@ -241777,7 +241835,7 @@
    "website": "embedur.com",
    "src": "h1b",
    "page": "https://embedur.com/jobs",
-   "crawledAt": 1797414250869
+   "crawledAt": 1797497250553
   },
   {
    "title": "Quality Assurance Engineer",
@@ -241791,7 +241849,7 @@
    "website": "embedur.com",
    "src": "h1b",
    "page": "https://embedur.com/jobs",
-   "crawledAt": 1797414250869
+   "crawledAt": 1797497250553
   },
   {
    "title": "Cloud Development Engineer",
@@ -241805,7 +241863,7 @@
    "website": "embedur.com",
    "src": "h1b",
    "page": "https://embedur.com/jobs",
-   "crawledAt": 1797414250869
+   "crawledAt": 1797497250553
   },
   {
    "title": "DevOps Engineer",
@@ -241819,7 +241877,7 @@
    "website": "embedur.com",
    "src": "h1b",
    "page": "https://embedur.com/jobs",
-   "crawledAt": 1797414250869
+   "crawledAt": 1797497250553
   },
   {
    "title": "Technical Lead",
@@ -241833,7 +241891,7 @@
    "website": "embedur.com",
    "src": "h1b",
    "page": "https://embedur.com/jobs",
-   "crawledAt": 1797414250869
+   "crawledAt": 1797497250553
   },
   {
    "title": "Assistant Manager – Human Resources",
@@ -241847,7 +241905,7 @@
    "website": "embedur.com",
    "src": "h1b",
    "page": "https://embedur.com/jobs",
-   "crawledAt": 1797414250869
+   "crawledAt": 1797497250553
   },
   {
    "title": "Senior Software Engineer",
@@ -241861,7 +241919,7 @@
    "website": "embedur.com",
    "src": "h1b",
    "page": "https://embedur.com/jobs",
-   "crawledAt": 1797414250869
+   "crawledAt": 1797497250553
   },
   {
    "title": "Software Engineer",
@@ -241875,7 +241933,7 @@
    "website": "embedur.com",
    "src": "h1b",
    "page": "https://embedur.com/jobs",
-   "crawledAt": 1797414250869
+   "crawledAt": 1797497250553
   },
   {
    "title": "Senior Designer, User Experience",
@@ -241917,7 +241975,7 @@
    "website": "corevitas.com",
    "src": "h1b",
    "page": "https://jobs.thermofisher.com/global/en/clinical-research",
-   "crawledAt": 1797414264441
+   "crawledAt": 1797497253162
   },
   {
    "title": "Operations",
@@ -241931,7 +241989,7 @@
    "website": "corevitas.com",
    "src": "h1b",
    "page": "https://jobs.thermofisher.com/global/en/clinical-research",
-   "crawledAt": 1797414264441
+   "crawledAt": 1797497253162
   },
   {
    "title": "Sales & Business Development",
@@ -241945,7 +242003,7 @@
    "website": "corevitas.com",
    "src": "h1b",
    "page": "https://jobs.thermofisher.com/global/en/clinical-research",
-   "crawledAt": 1797414264441
+   "crawledAt": 1797497253162
   },
   {
    "title": "Intern and Grads",
@@ -306255,6 +306313,97 @@
    "crawledAt": 1797497060046
   },
   {
+   "title": "Entry Level Electrical Engineer (Lake Forest, CA)",
+   "url": "https://www.gmepe.com/join-our-team#entry-level-electrical-engineer-lake-forest-ca-",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "GMEP ENGINEERS",
+   "website": "gmepe.com",
+   "src": "h1b",
+   "crawledAt": 1797497269925
+  },
+  {
+   "title": "Entry Level Mechanical Engineer (Lake Forest, CA)",
+   "url": "https://www.gmepe.com/join-our-team#entry-level-mechanical-engineer-lake-forest-ca-",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "GMEP ENGINEERS",
+   "website": "gmepe.com",
+   "src": "h1b",
+   "crawledAt": 1797497269925
+  },
+  {
+   "title": "Office Administrator (Huntington Beach, CA)",
+   "url": "https://www.gmepe.com/join-our-team#office-administrator-huntington-beach-ca-",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "GMEP ENGINEERS",
+   "website": "gmepe.com",
+   "src": "h1b",
+   "crawledAt": 1797497269925
+  },
+  {
+   "title": "Senior/Mid-Level Plumbing Engineer (Lake Forest, CA)",
+   "url": "https://www.gmepe.com/join-our-team#senior-mid-level-plumbing-engineer-lake-forest-ca-",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "GMEP ENGINEERS",
+   "website": "gmepe.com",
+   "src": "h1b",
+   "crawledAt": 1797497269925
+  },
+  {
+   "title": "Senior/Mid-Level Electrical Engineer (Lake Forest, CA)",
+   "url": "https://www.gmepe.com/join-our-team#senior-mid-level-electrical-engineer-lake-forest-ca-",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "GMEP ENGINEERS",
+   "website": "gmepe.com",
+   "src": "h1b",
+   "crawledAt": 1797497269925
+  },
+  {
+   "title": "Senior/Mid-Level Mechanical Engineer (Lake Forest, CA)",
+   "url": "https://www.gmepe.com/join-our-team#senior-mid-level-mechanical-engineer-lake-forest-ca-",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "GMEP ENGINEERS",
+   "website": "gmepe.com",
+   "src": "h1b",
+   "crawledAt": 1797497269925
+  },
+  {
+   "title": "Senior/Mid-Level Structural Engineer (Lake Forest, CA)",
+   "url": "https://www.gmepe.com/join-our-team#senior-mid-level-structural-engineer-lake-forest-ca-",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "GMEP ENGINEERS",
+   "website": "gmepe.com",
+   "src": "h1b",
+   "crawledAt": 1797497269925
+  },
+  {
    "title": "MARKETING & PEOPLE COORDINATOR",
    "url": "https://www.georgefyoung.com/careers/#marketing-people-coordinator",
    "datePosted": null,
@@ -306545,6 +306694,71 @@
    "crawledAt": 1797497066157
   },
   {
+   "title": "General Manager",
+   "url": "https://www.greatwolf.com/jobs#general-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "GREAT WOLF EXPRESS INC",
+   "website": "greatwolf.com",
+   "src": "h1b",
+   "crawledAt": 1797497274830
+  },
+  {
+   "title": "Chief Executive Officer",
+   "url": "https://www.greatwolf.com/jobs#chief-executive-officer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "GREAT WOLF EXPRESS INC",
+   "website": "greatwolf.com",
+   "src": "h1b",
+   "crawledAt": 1797497274830
+  },
+  {
+   "title": "Chief Digital & IT Officer",
+   "url": "https://www.greatwolf.com/jobs#chief-digital-it-officer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "GREAT WOLF EXPRESS INC",
+   "website": "greatwolf.com",
+   "src": "h1b",
+   "crawledAt": 1797497274830
+  },
+  {
+   "title": "Chief Brand Officer",
+   "url": "https://www.greatwolf.com/jobs#chief-brand-officer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "GREAT WOLF EXPRESS INC",
+   "website": "greatwolf.com",
+   "src": "h1b",
+   "crawledAt": 1797497274830
+  },
+  {
+   "title": "Chief Digital and Information Officer",
+   "url": "https://www.greatwolf.com/jobs#chief-digital-and-information-officer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "GREAT WOLF EXPRESS INC",
+   "website": "greatwolf.com",
+   "src": "h1b",
+   "crawledAt": 1797497274830
+  },
+  {
    "title": "Art Director, Print / Sr. Art Director",
    "url": "https://grandsonla.com/careers/#art-director-print-sr-art-director",
    "datePosted": null,
@@ -306569,6 +306783,84 @@
    "website": "grandsonla.com",
    "src": "h1b",
    "crawledAt": 1797497069248
+  },
+  {
+   "title": "Test Engineer",
+   "url": "https://www.graniteriverlabs.com/en-us/careers-overview#test-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "GRANITE RIVER LABS INC",
+   "website": "graniteriverlabs.com",
+   "src": "h1b",
+   "crawledAt": 1797497277551
+  },
+  {
+   "title": "Staff Engineer",
+   "url": "https://www.graniteriverlabs.com/en-us/careers-overview#staff-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "GRANITE RIVER LABS INC",
+   "website": "graniteriverlabs.com",
+   "src": "h1b",
+   "crawledAt": 1797497277551
+  },
+  {
+   "title": "Lab Director",
+   "url": "https://www.graniteriverlabs.com/en-us/careers-overview#lab-director",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "GRANITE RIVER LABS INC",
+   "website": "graniteriverlabs.com",
+   "src": "h1b",
+   "crawledAt": 1797497277551
+  },
+  {
+   "title": "Senior Program Manager",
+   "url": "https://www.graniteriverlabs.com/en-us/careers-overview#senior-program-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "GRANITE RIVER LABS INC",
+   "website": "graniteriverlabs.com",
+   "src": "h1b",
+   "crawledAt": 1797497277551
+  },
+  {
+   "title": "Senior Marketing Manager",
+   "url": "https://www.graniteriverlabs.com/en-us/careers-overview#senior-marketing-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "GRANITE RIVER LABS INC",
+   "website": "graniteriverlabs.com",
+   "src": "h1b",
+   "crawledAt": 1797497277551
+  },
+  {
+   "title": "Mechanical Engineer – Product Development",
+   "url": "https://www.grcooling.com/careers/#mechanical-engineer-product-development",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "GREEN REVOLUTION COOLING INC",
+   "website": "grcooling.com",
+   "src": "h1b",
+   "crawledAt": 1797497282374
   },
   {
    "title": "AI Developer",
@@ -306959,6 +307251,19 @@
    "crawledAt": 1797488399249
   },
   {
+   "title": "Senior Assembler Specialist",
+   "url": "https://www.gudel.com/careers#senior-assembler-specialist",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "GUDEL INC",
+   "website": "gudel.com",
+   "src": "h1b",
+   "crawledAt": 1797497290247
+  },
+  {
    "title": "Lead Software Engineer – IoT Integration",
    "url": "https://www.hommagroup.com/careers#lead-software-engineer-iot-integration",
    "datePosted": null,
@@ -306987,6 +307292,32 @@
    "crawledAt": 1797445638027
   },
   {
+   "title": "Customer Operations & Satellite Planning Manager",
+   "url": "https://www.iceye.com/careers#customer-operations-satellite-planning-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "ICEYE US INC",
+   "website": "iceye.com",
+   "src": "h1b",
+   "crawledAt": 1797497288291
+  },
+  {
+   "title": "Software Engineer",
+   "url": "https://www.iceye.com/careers#software-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "ICEYE US INC",
+   "website": "iceye.com",
+   "src": "h1b",
+   "crawledAt": 1797497288291
+  },
+  {
    "title": "PKI Engineer",
    "url": "https://infoseccorp.com/careers.html#pki-engineer",
    "datePosted": null,
@@ -307001,6 +307332,149 @@
    "crawledAt": 1797445636098
   },
   {
+   "title": "Junior Full Stack Developer (Immediate Joiner)",
+   "url": "https://www.ibntech.com/current-job-opening/#junior-full-stack-developer-immediate-joiner-",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "IBN TECH LLC",
+   "website": "ibntech.com",
+   "src": "h1b",
+   "crawledAt": 1797497297376
+  },
+  {
+   "title": "Run executive-level sales conversations",
+   "url": "https://www.ibntech.com/current-job-opening/#run-executive-level-sales-conversations",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "IBN TECH LLC",
+   "website": "ibntech.com",
+   "src": "h1b",
+   "crawledAt": 1797497297376
+  },
+  {
+   "title": "AI Developer",
+   "url": "https://www.ibntech.com/current-job-opening/#ai-developer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "IBN TECH LLC",
+   "website": "ibntech.com",
+   "src": "h1b",
+   "crawledAt": 1797497297376
+  },
+  {
+   "title": "Cost Engineer",
+   "url": "https://www.ibntech.com/current-job-opening/#cost-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "IBN TECH LLC",
+   "website": "ibntech.com",
+   "src": "h1b",
+   "crawledAt": 1797497297376
+  },
+  {
+   "title": "Product Operations Coordinator – Fintech",
+   "url": "https://www.ibntech.com/current-job-opening/#product-operations-coordinator-fintech",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "IBN TECH LLC",
+   "website": "ibntech.com",
+   "src": "h1b",
+   "crawledAt": 1797497297376
+  },
+  {
+   "title": "highly driven Senior Sales Executive",
+   "url": "https://www.ibntech.com/current-job-opening/#highly-driven-senior-sales-executive",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "IBN TECH LLC",
+   "website": "ibntech.com",
+   "src": "h1b",
+   "crawledAt": 1797497297376
+  },
+  {
+   "title": "Virtual simulation engineer",
+   "url": "https://www.innovativenumerics.com/careers#virtual-simulation-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "INNOVATIVE NUMERICS LLC",
+   "website": "innovativenumerics.com",
+   "src": "h1b",
+   "crawledAt": 1797497292919
+  },
+  {
+   "title": "Associate Scientist, Target Discovery",
+   "url": "https://www.indivumed.com/about-us/career/#associate-scientist-target-discovery",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "INDIVUMED INC",
+   "website": "indivumed.com",
+   "src": "h1b",
+   "crawledAt": 1797497300325
+  },
+  {
+   "title": "Senior Scientist, Target Discovery",
+   "url": "https://www.indivumed.com/about-us/career/#senior-scientist-target-discovery",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "INDIVUMED INC",
+   "website": "indivumed.com",
+   "src": "h1b",
+   "crawledAt": 1797497300325
+  },
+  {
+   "title": "Enterprise Applications Solutions Manager",
+   "url": "https://www.indivumed.com/about-us/career/#enterprise-applications-solutions-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "INDIVUMED INC",
+   "website": "indivumed.com",
+   "src": "h1b",
+   "crawledAt": 1797497300325
+  },
+  {
+   "title": "Sabine Meinecke Human Resources Recruiting Manager",
+   "url": "https://www.indivumed.com/about-us/career/#sabine-meinecke-human-resources-recruiting-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "INDIVUMED INC",
+   "website": "indivumed.com",
+   "src": "h1b",
+   "crawledAt": 1797497300325
+  },
+  {
    "title": "Responding to Bad Counsel – CD",
    "url": "https://insight.org/store/series/job-a-man-of-heroic-endurance#responding-to-bad-counsel-cd",
    "datePosted": null,
@@ -307013,6 +307487,19 @@
    "src": "h1b",
    "page": "https://insight.org/store/series/job-a-man-of-heroic-endurance",
    "crawledAt": 1797445647252
+  },
+  {
+   "title": "actually need - as a Specialist",
+   "url": "https://www.ignitho.com/career/#actually-need-as-a-specialist",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "IGNITHO TECHNOLOGIES INC",
+   "website": "ignitho.com",
+   "src": "h1b",
+   "crawledAt": 1797497308901
   },
   {
    "title": "Team Lead",
@@ -307139,6 +307626,19 @@
    "crawledAt": 1797497080734
   },
   {
+   "title": "Naviam Planner",
+   "url": "https://www.naviam.io/company/careers#naviam-planner",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "INTERPRO SOLUTIONS LLC",
+   "website": "interprosoft.com",
+   "src": "h1b",
+   "crawledAt": 1797497312243
+  },
+  {
    "title": "WordPress WooCommerce Developer",
    "url": "https://inverseparadox.com/careers/#wordpress-woocommerce-developer",
    "datePosted": null,
@@ -307248,6 +307748,58 @@
    "crawledAt": 1797488396479
   },
   {
+   "title": "Project Manager - Civil/Site Land Development",
+   "url": "https://careers.colliersengineering.com/careers-home#project-manager-civil-site-land-development",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "HILGARTWILSON LLC",
+   "website": "hilgartwilson.com",
+   "src": "h1b",
+   "crawledAt": 1797497322119
+  },
+  {
+   "title": "Senior Designer",
+   "url": "https://www.kimberleyharrison.com/careers#senior-designer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "KIMBERLEY HARRISON INTERIORS LLC",
+   "website": "kimberleyharrison.com",
+   "src": "h1b",
+   "crawledAt": 1797497319219
+  },
+  {
+   "title": "Associate Designer",
+   "url": "https://www.kimberleyharrison.com/careers#associate-designer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "KIMBERLEY HARRISON INTERIORS LLC",
+   "website": "kimberleyharrison.com",
+   "src": "h1b",
+   "crawledAt": 1797497319219
+  },
+  {
+   "title": "Junior Designer",
+   "url": "https://www.kimberleyharrison.com/careers#junior-designer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "KIMBERLEY HARRISON INTERIORS LLC",
+   "website": "kimberleyharrison.com",
+   "src": "h1b",
+   "crawledAt": 1797497319219
+  },
+  {
    "title": "Use SSH and a text editor",
    "url": "https://koarch.com/careers#use-ssh-and-a-text-editor",
    "datePosted": null,
@@ -307288,6 +307840,32 @@
    "src": "h1b",
    "page": "https://koarch.com/",
    "crawledAt": 1797445655932
+  },
+  {
+   "title": "Forward Deployed Engineer",
+   "url": "https://www.kinetechcloud.com/career#forward-deployed-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "KINETECH CLOUD LLC",
+   "website": "kinetechcloud.com",
+   "src": "h1b",
+   "crawledAt": 1797497324407
+  },
+  {
+   "title": "Qualitative & Quantitative Research Intern",
+   "url": "https://www.knowclick.com/careers#qualitative-quantitative-research-intern",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": "INTERN",
+   "startDate": null,
+   "via": "text",
+   "company": "KNOWCLICK LLC",
+   "website": "knowclick.com",
+   "src": "h1b",
+   "crawledAt": 1797497332364
   },
   {
    "title": "Senior Site Development Engineer",
@@ -308039,6 +308617,97 @@
    "crawledAt": 1797445664462
   },
   {
+   "title": "Estimating Associate",
+   "url": "https://kmiintl.com/careers/#estimating-associate",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "KRAUS-MANNING INC DBA KMI INTL",
+   "website": "kmiintl.com",
+   "src": "h1b",
+   "crawledAt": 1797497335056
+  },
+  {
+   "title": "Facilities Design Manager",
+   "url": "https://kmiintl.com/careers/#facilities-design-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "KRAUS-MANNING INC DBA KMI INTL",
+   "website": "kmiintl.com",
+   "src": "h1b",
+   "crawledAt": 1797497335056
+  },
+  {
+   "title": "Project Coordinator",
+   "url": "https://kmiintl.com/careers/#project-coordinator",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "KRAUS-MANNING INC DBA KMI INTL",
+   "website": "kmiintl.com",
+   "src": "h1b",
+   "crawledAt": 1797497335056
+  },
+  {
+   "title": "Senior Project Manager",
+   "url": "https://kmiintl.com/careers/#senior-project-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "KRAUS-MANNING INC DBA KMI INTL",
+   "website": "kmiintl.com",
+   "src": "h1b",
+   "crawledAt": 1797497335056
+  },
+  {
+   "title": "Project Manager",
+   "url": "https://kmiintl.com/careers/#project-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "KRAUS-MANNING INC DBA KMI INTL",
+   "website": "kmiintl.com",
+   "src": "h1b",
+   "crawledAt": 1797497335056
+  },
+  {
+   "title": "Senior Construction Manager",
+   "url": "https://kmiintl.com/careers/#senior-construction-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "KRAUS-MANNING INC DBA KMI INTL",
+   "website": "kmiintl.com",
+   "src": "h1b",
+   "crawledAt": 1797497335056
+  },
+  {
+   "title": "Construction Manager",
+   "url": "https://kmiintl.com/careers/#construction-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "KRAUS-MANNING INC DBA KMI INTL",
+   "website": "kmiintl.com",
+   "src": "h1b",
+   "crawledAt": 1797497335056
+  },
+  {
    "title": "Staff / Lead Data Engineer",
    "url": "https://macrox.ai/careers#staff-lead-data-engineer",
    "datePosted": null,
@@ -308077,7 +308746,7 @@
    "company": "LUDLOW KINGSLEY LLC",
    "website": "ludlowkingsley.com",
    "src": "h1b",
-   "crawledAt": 1797414265371
+   "crawledAt": 1797497253772
   },
   {
    "title": "Visual Merchandising Lead- (CA) Melrose",
@@ -308664,7 +309333,7 @@
    "company": "MANAGEMENT INSIGHT TECHNOLOGIES INC",
    "website": "mgtinsight.com",
    "src": "h1b",
-   "crawledAt": 1797414273858
+   "crawledAt": 1797497261159
   },
   {
    "title": "Senior Manager, Marketing Research",
@@ -308677,7 +309346,7 @@
    "company": "MANAGEMENT INSIGHT TECHNOLOGIES INC",
    "website": "mgtinsight.com",
    "src": "h1b",
-   "crawledAt": 1797414273858
+   "crawledAt": 1797497261159
   },
   {
    "title": "Global Marketing Manager",
@@ -308690,7 +309359,7 @@
    "company": "MANAGEMENT INSIGHT TECHNOLOGIES INC",
    "website": "mgtinsight.com",
    "src": "h1b",
-   "crawledAt": 1797414273858
+   "crawledAt": 1797497261159
   },
   {
    "title": "Outbound Sales Development Representative",
@@ -308815,7 +309484,7 @@
    "company": "MARVEL TECH GROUPS INC",
    "website": "marveltechgroups.com",
    "src": "h1b",
-   "crawledAt": 1797414288668
+   "crawledAt": 1797497266067
   },
   {
    "title": "Senior Java Developer - North Carolina",
@@ -308828,7 +309497,7 @@
    "company": "MARVEL TECH GROUPS INC",
    "website": "marveltechgroups.com",
    "src": "h1b",
-   "crawledAt": 1797414288668
+   "crawledAt": 1797497266067
   },
   {
    "title": "Master Data Management Developer - Minneapolis",
@@ -308841,7 +309510,7 @@
    "company": "MARVEL TECH GROUPS INC",
    "website": "marveltechgroups.com",
    "src": "h1b",
-   "crawledAt": 1797414288668
+   "crawledAt": 1797497266067
   },
   {
    "title": "Oracle Identity and Access Management Developer - North Carolina",
@@ -308854,7 +309523,7 @@
    "company": "MARVEL TECH GROUPS INC",
    "website": "marveltechgroups.com",
    "src": "h1b",
-   "crawledAt": 1797414288668
+   "crawledAt": 1797497266067
   },
   {
    "title": "Oracle Applications Developer - Oklahoma",
@@ -308867,7 +309536,7 @@
    "company": "MARVEL TECH GROUPS INC",
    "website": "marveltechgroups.com",
    "src": "h1b",
-   "crawledAt": 1797414288668
+   "crawledAt": 1797497266067
   },
   {
    "title": "Oracle OBIEE and PL/SQL Developer - Oklahoma",
@@ -308880,7 +309549,7 @@
    "company": "MARVEL TECH GROUPS INC",
    "website": "marveltechgroups.com",
    "src": "h1b",
-   "crawledAt": 1797414288668
+   "crawledAt": 1797497266067
   },
   {
    "title": "iOS Mobile Developer - Remote",
@@ -308893,7 +309562,7 @@
    "company": "MARVEL TECH GROUPS INC",
    "website": "marveltechgroups.com",
    "src": "h1b",
-   "crawledAt": 1797414288668
+   "crawledAt": 1797497266067
   },
   {
    "title": "Oracle PL/SQL Developer - Oklahoma",
@@ -308906,7 +309575,7 @@
    "company": "MARVEL TECH GROUPS INC",
    "website": "marveltechgroups.com",
    "src": "h1b",
-   "crawledAt": 1797414288668
+   "crawledAt": 1797497266067
   },
   {
    "title": "Azure Cloud Developer - Remote",
@@ -308919,7 +309588,7 @@
    "company": "MARVEL TECH GROUPS INC",
    "website": "marveltechgroups.com",
    "src": "h1b",
-   "crawledAt": 1797414288668
+   "crawledAt": 1797497266067
   },
   {
    "title": "AWS Data Engineer - Remote",
@@ -308932,7 +309601,7 @@
    "company": "MARVEL TECH GROUPS INC",
    "website": "marveltechgroups.com",
    "src": "h1b",
-   "crawledAt": 1797414288668
+   "crawledAt": 1797497266067
   },
   {
    "title": "ELECTRICAL ENGINEER",
