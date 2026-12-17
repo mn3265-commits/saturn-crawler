@@ -1,22 +1,22 @@
 {
- "generated": "2026-12-16T18:30:25.665Z",
+ "generated": "2026-12-17T00:25:42.839Z",
  "companies": 22940,
  "status": {
-  "found": 3525,
-  "no-ats": 14908,
-  "site": 4499,
-  "down": 8
+  "found": 3522,
+  "no-ats": 14902,
+  "site": 4506,
+  "down": 10
  },
  "byType": {
   "dover": 8,
-  "ashby": 731,
-  "workday": 632,
+  "ashby": 730,
+  "workday": 631,
   "lever": 306,
   "gh": 953,
   "gem": 75,
   "rippling": 162,
   "workable": 196,
-  "bamboohr": 205,
+  "bamboohr": 204,
   "smartrecruiters": 62,
   "recruitee": 29,
   "eightfold": 41,
@@ -6890,10 +6890,10 @@
   {
    "type": "gh",
    "token": "altanaai",
-   "url": "boards-api.greenhouse.io/v1/boards/altanaai",
+   "url": "job-boards.greenhouse.io/altanaai",
    "label": "Altana",
    "website": "altana.ai",
-   "page": "https://altana.ai/",
+   "page": "https://altana.ai/careers",
    "src": "nyc"
   },
   {
@@ -8421,16 +8421,6 @@
    "website": "abfacilityservice.com",
    "page": "https://www.abfacilityservice.com/careers/",
    "src": "nyc"
-  },
-  {
-   "type": "workday",
-   "token": "pixar.wd501.myworkdayjobs.com",
-   "url": "pixar.wd501.myworkdayjobs.com/Pixar_External_Career_Site",
-   "site": "Pixar_External_Career_Site",
-   "label": "Disney",
-   "website": "disneycareers.com",
-   "page": "https://cdn.phenompeople.com/CareerConnectResources/TWNTWDUS/en_global/desktop/assets/images/favicon.ico?v=1780490173769",
-   "src": "seed"
   },
   {
    "type": "gh",
@@ -10830,7 +10820,7 @@
    "site": "DocGo",
    "label": "DocGo",
    "website": "docgo.com",
-   "page": "https://docgo.com/career/paramedic-14/",
+   "page": "https://docgo.com/career/ems-driver-2/",
    "src": "nyc"
   },
   {
@@ -12685,15 +12675,6 @@
    "src": "nyc"
   },
   {
-   "type": "ashby",
-   "token": "merge",
-   "url": "jobs.ashbyhq.com/merge",
-   "label": "Merge",
-   "website": "merge.dev",
-   "page": "https://www.merge.dev/",
-   "src": "nyc"
-  },
-  {
    "type": "lever",
    "token": "liveauctioneers",
    "url": "jobs.lever.co/liveauctioneers",
@@ -12808,15 +12789,6 @@
    "label": "MoonPay",
    "website": "moonpay.com",
    "page": "https://www.moonpay.com/business",
-   "src": "nyc"
-  },
-  {
-   "type": "bamboohr",
-   "token": "montoux",
-   "url": "montoux.bamboohr.com/jobs",
-   "label": "Montoux",
-   "website": "montoux.com",
-   "page": "https://www.montoux.com/",
    "src": "nyc"
   },
   {
@@ -58922,6 +58894,20 @@
    "crawledAt": 1797409208667
   },
   {
+   "title": "Forward Deployed Robotics Engineer",
+   "url": "https://www.ycombinator.com/companies/azalea-robotics-corporation/jobs/eIjr1km-forward-deployed-robotics-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Azalea Robotics Corporation",
+   "website": "azalearobotics.com",
+   "src": "yc",
+   "page": "https://www.ycombinator.com/companies/azalea-robotics-corporation/jobs",
+   "crawledAt": 1797467126399
+  },
+  {
    "title": "Machine Learning Research Engineer / Scientist",
    "url": "https://www.ycombinator.com/companies/silurian/jobs/eexfBWN-machine-learning-research-engineer-scientist",
    "datePosted": null,
@@ -99542,6 +99528,22 @@
    "crawledAt": 1797405394210
   },
   {
+   "title": "Demand Planning Manager",
+   "url": "https://dsdurga.applytojob.com/apply/DId0d13xDX/Demand-Planning-Manager",
+   "datePosted": "2026-11-08",
+   "locations": [
+    "Brooklyn, NY"
+   ],
+   "employmentType": "FULL_TIME",
+   "startDate": null,
+   "via": "jsonld",
+   "company": "D.S. & Durga",
+   "website": "dsanddurga.com",
+   "src": "nyc",
+   "page": "https://dsdurga.applytojob.com/apply",
+   "crawledAt": 1797467127116
+  },
+  {
    "title": "Senior Manager, Solutions Engineering",
    "url": "https://cypresscreekenergy.com/careers/#senior-manager-solutions-engineering",
    "datePosted": null,
@@ -107959,6 +107961,118 @@
    "crawledAt": 1797405856149
   },
   {
+   "title": "Senior Product Manager",
+   "url": "https://www.merge.dev/careers#senior-product-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Merge",
+   "website": "merge.dev",
+   "src": "nyc",
+   "page": "https://www.merge.dev/careers",
+   "crawledAt": 1797467125328
+  },
+  {
+   "title": "Senior Software Engineer",
+   "url": "https://www.merge.dev/careers#senior-software-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Merge",
+   "website": "merge.dev",
+   "src": "nyc",
+   "page": "https://www.merge.dev/careers",
+   "crawledAt": 1797467125328
+  },
+  {
+   "title": "Partner Engineer",
+   "url": "https://www.merge.dev/careers#partner-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Merge",
+   "website": "merge.dev",
+   "src": "nyc",
+   "page": "https://www.merge.dev/careers",
+   "crawledAt": 1797467125328
+  },
+  {
+   "title": "Account Executive",
+   "url": "https://www.merge.dev/careers#account-executive",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Merge",
+   "website": "merge.dev",
+   "src": "nyc",
+   "page": "https://www.merge.dev/careers",
+   "crawledAt": 1797467125328
+  },
+  {
+   "title": "Technical Program Manager",
+   "url": "https://www.merge.dev/careers#technical-program-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Merge",
+   "website": "merge.dev",
+   "src": "nyc",
+   "page": "https://www.merge.dev/careers",
+   "crawledAt": 1797467125328
+  },
+  {
+   "title": "Software Engineer",
+   "url": "https://www.merge.dev/careers#software-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Merge",
+   "website": "merge.dev",
+   "src": "nyc",
+   "page": "https://www.merge.dev/careers",
+   "crawledAt": 1797467125328
+  },
+  {
+   "title": "Solutions Architect",
+   "url": "https://www.merge.dev/careers#solutions-architect",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Merge",
+   "website": "merge.dev",
+   "src": "nyc",
+   "page": "https://www.merge.dev/careers",
+   "crawledAt": 1797467125328
+  },
+  {
+   "title": "Customer Success Manager",
+   "url": "https://www.merge.dev/careers#customer-success-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Merge",
+   "website": "merge.dev",
+   "src": "nyc",
+   "page": "https://www.merge.dev/careers",
+   "crawledAt": 1797467125328
+  },
+  {
    "title": "Finance Manager, International Retail Chain",
    "url": "https://metaprisebanking.com/jobs#finance-manager-international-retail-chain",
    "datePosted": null,
@@ -108646,6 +108760,20 @@
    "crawledAt": 1797405943851
   },
   {
+   "title": "Senior Software Engineer",
+   "url": "https://www.montoux.com/careers#senior-software-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Montoux",
+   "website": "montoux.com",
+   "src": "nyc",
+   "page": "https://www.montoux.com/careers",
+   "crawledAt": 1797467125167
+  },
+  {
    "title": "Sales Support Engineer",
    "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4705574",
    "datePosted": null,
@@ -108658,6 +108786,20 @@
    "src": "nyc",
    "page": "https://recruiting.paylocity.com/recruiting/jobs/All/eb61f754-c6d9-43cd-9cd7-3f01428ede26/Monsen-Engineering",
    "crawledAt": 1797405946607
+  },
+  {
+   "title": "Managing Editor",
+   "url": "https://www.marketsmedia.com/jobs-act-generates-jitters/#managing-editor",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Markets Media",
+   "website": "marketsmedia.com",
+   "src": "nyc",
+   "page": "https://www.marketsmediagroup.com/careers/",
+   "crawledAt": 1797467142593
   },
   {
    "title": "Healthcare and Therapy Careers at Myodetox",
@@ -117821,6 +117963,38 @@
    "src": "nyc",
    "page": "https://sundaysky.com/careers/",
    "crawledAt": 1797406481916
+  },
+  {
+   "title": "Analista de Inbound & CRM Sênior | Mídias",
+   "url": "https://gruposunojobs.gupy.io/jobs/12822753?jobBoardSource=gupy_public_page",
+   "datePosted": "2026-11-02",
+   "locations": [
+    "São Paulo, São Paulo, Brasil"
+   ],
+   "employmentType": "FULL_TIME",
+   "startDate": null,
+   "via": "jsonld",
+   "company": "suno",
+   "website": "suno.com.br",
+   "src": "nyc",
+   "page": "https://gruposunojobs.gupy.io/",
+   "crawledAt": 1797467126921
+  },
+  {
+   "title": "Analista de Middle Office Júnior (Asset) - Crédito Imobiliário",
+   "url": "https://gruposunojobs.gupy.io/jobs/12981283?jobBoardSource=gupy_public_page",
+   "datePosted": "2026-12-03",
+   "locations": [
+    "São Paulo, São Paulo, Brasil"
+   ],
+   "employmentType": "OTHER",
+   "startDate": null,
+   "via": "jsonld",
+   "company": "suno",
+   "website": "suno.com.br",
+   "src": "nyc",
+   "page": "https://gruposunojobs.gupy.io/",
+   "crawledAt": 1797467126921
   },
   {
    "title": "Senior Software Engineer | Product",
@@ -202945,6 +203119,62 @@
    "website": "c9xperts.com",
    "src": "h1b",
    "crawledAt": 1797375215925
+  },
+  {
+   "title": "Qlikview Developer",
+   "url": "https://ekthasol.com/careers/#qlikview-developer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "EKTHA SOLUTIONS INC",
+   "website": "ekthasol.com",
+   "src": "h1b",
+   "page": "https://ekthasol.com/careers/",
+   "crawledAt": 1797467130057
+  },
+  {
+   "title": "Systems Analyst",
+   "url": "https://ekthasol.com/careers/#systems-analyst",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "EKTHA SOLUTIONS INC",
+   "website": "ekthasol.com",
+   "src": "h1b",
+   "page": "https://ekthasol.com/careers/",
+   "crawledAt": 1797467130057
+  },
+  {
+   "title": "Software Developer",
+   "url": "https://ekthasol.com/careers/#software-developer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "EKTHA SOLUTIONS INC",
+   "website": "ekthasol.com",
+   "src": "h1b",
+   "page": "https://ekthasol.com/careers/",
+   "crawledAt": 1797467130057
+  },
+  {
+   "title": "BI Developer",
+   "url": "https://ekthasol.com/careers/#bi-developer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "EKTHA SOLUTIONS INC",
+   "website": "ekthasol.com",
+   "src": "h1b",
+   "page": "https://ekthasol.com/careers/",
+   "crawledAt": 1797467130057
   },
   {
    "title": "ROBERT WITT, GENERAL COUNSEL",
