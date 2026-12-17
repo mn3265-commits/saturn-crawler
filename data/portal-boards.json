@@ -1,11 +1,11 @@
 {
  "_doc": "Enterprise career portals src-portals.mjs polls (built by scripts/discover-portals.mjs; types phenom, jibe, successfactors, avature, oracle, eightfold, tiktok, tencent). Companies here are NOT in chrome-only-sites.json.",
- "generated": "2026-12-16T06:16:01.727Z",
+ "generated": "2026-12-17T06:17:37.744Z",
  "counts": {
   "successfactors": 66,
   "phenom": 28,
   "jibe": 54,
-  "oracle": 119,
+  "oracle": 125,
   "avature": 3,
   "tiktok": 1,
   "tencent": 1,
@@ -4542,6 +4542,78 @@
    "base": "https://careers.meadhunt.com",
    "jobs": 111,
    "verified": "jibe portal answers (111 jobs)"
+  },
+  {
+   "_was": "ICAHN SCHOOL OF MEDICINE AT MOUNT SINAI",
+   "company": "ICAHN SCHOOL OF MEDICINE AT MOUNT SINAI",
+   "group": "crawl",
+   "tier": 2,
+   "industry": "crawl h1b",
+   "type": "oracle",
+   "host": "ejis.fa.us6.oraclecloud.com",
+   "site": "CX",
+   "jobs": 1613,
+   "verified": "oracle portal answers (1613 jobs)"
+  },
+  {
+   "_was": "CANTOR FITZGERALD LP",
+   "company": "CANTOR FITZGERALD LP",
+   "group": "crawl",
+   "tier": 2,
+   "industry": "crawl h1b",
+   "type": "oracle",
+   "host": "hdow.fa.us6.oraclecloud.com",
+   "site": "CX_1003",
+   "jobs": 112,
+   "verified": "oracle portal answers (112 jobs)"
+  },
+  {
+   "_was": "TIFFANY CO",
+   "company": "TIFFANY CO",
+   "group": "crawl",
+   "tier": 2,
+   "industry": "crawl h1b",
+   "type": "oracle",
+   "host": "eljs.fa.us2.oraclecloud.com",
+   "site": "CX",
+   "jobs": 400,
+   "verified": "oracle portal answers (400 jobs)"
+  },
+  {
+   "_was": "MAYO CLINIC",
+   "company": "MAYO CLINIC",
+   "group": "crawl",
+   "tier": 2,
+   "industry": "crawl h1b",
+   "type": "oracle",
+   "host": "fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com",
+   "site": "CX_1",
+   "jobs": 1514,
+   "verified": "oracle portal answers (1514 jobs)"
+  },
+  {
+   "_was": "INTEGRIS HEALTH INC",
+   "company": "INTEGRIS HEALTH INC",
+   "group": "crawl",
+   "tier": 2,
+   "industry": "crawl h1b",
+   "type": "oracle",
+   "host": "ertr.fa.us2.oraclecloud.com",
+   "site": "CX_3001",
+   "jobs": 653,
+   "verified": "oracle portal answers (653 jobs)"
+  },
+  {
+   "_was": "FRANCISCAN MISSIONARIES OF OUR LADY HEALTH SYSTEM INC",
+   "company": "FRANCISCAN MISSIONARIES OF OUR LADY HEALTH SYSTEM INC",
+   "group": "crawl",
+   "tier": 2,
+   "industry": "crawl h1b",
+   "type": "oracle",
+   "host": "eqtm.fa.us2.oraclecloud.com",
+   "site": "CX_3001",
+   "jobs": 883,
+   "verified": "oracle portal answers (883 jobs)"
   }
  ]
 }
