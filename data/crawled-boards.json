@@ -1,18 +1,18 @@
 {
- "generated": "2026-12-18T09:15:47.956Z",
+ "generated": "2026-12-18T09:20:55.184Z",
  "companies": 22940,
  "status": {
-  "found": 3441,
-  "no-ats": 15351,
+  "found": 3446,
+  "no-ats": 15346,
   "site": 4039,
   "down": 109
  },
  "byType": {
   "dover": 7,
-  "ashby": 687,
+  "ashby": 690,
   "workday": 631,
-  "lever": 298,
-  "gh": 933,
+  "lever": 299,
+  "gh": 934,
   "gem": 72,
   "rippling": 159,
   "workable": 191,
@@ -1699,6 +1699,15 @@
    "src": "yc"
   },
   {
+   "type": "lever",
+   "token": "h1",
+   "url": "jobs.lever.co/h1",
+   "label": "H1",
+   "website": "h1.co",
+   "page": "https://h1.com/",
+   "src": "nyc"
+  },
+  {
    "type": "ashby",
    "token": "benepass",
    "url": "jobs.ashbyhq.com/benepass",
@@ -2392,6 +2401,15 @@
    "label": "Svix",
    "website": "svix.com",
    "page": "https://www.svix.com/careers/",
+   "src": "nyc"
+  },
+  {
+   "type": "ashby",
+   "token": "navattic",
+   "url": "jobs.ashbyhq.com/navattic",
+   "label": "Navattic",
+   "website": "navattic.com",
+   "page": "https://www.navattic.com/company/careers",
    "src": "nyc"
   },
   {
@@ -5735,6 +5753,15 @@
   },
   {
    "type": "ashby",
+   "token": "imprint",
+   "url": "jobs.ashbyhq.com/imprint",
+   "label": "Imprint",
+   "website": "imprint.co",
+   "page": "https://imprint.co/",
+   "src": "nyc"
+  },
+  {
+   "type": "ashby",
    "token": "checkout.com",
    "url": "jobs.ashbyhq.com/checkout.com",
    "label": "Checkout.com",
@@ -5862,6 +5889,15 @@
    "label": "Clerk",
    "website": "clerk.com",
    "page": "https://clerk.com/careers",
+   "src": "nyc"
+  },
+  {
+   "type": "gh",
+   "token": "hippo70",
+   "url": "boards.greenhouse.io/hippo70",
+   "label": "Hippo",
+   "website": "hippo.com",
+   "page": "https://www.hippo.com/",
    "src": "nyc"
   },
   {
@@ -15085,6 +15121,15 @@
    "label": "World Economic Forum",
    "website": "weforum.org",
    "page": "https://www.weforum.org/careers",
+   "src": "nyc"
+  },
+  {
+   "type": "ashby",
+   "token": "telus-digital",
+   "url": "jobs.ashbyhq.com/telus-digital",
+   "label": "WillowTree",
+   "website": "willowtreeapps.com",
+   "page": "https://www.telusdigital.com/careers",
    "src": "nyc"
   },
   {
@@ -122459,6 +122504,20 @@
    "src": "nyc",
    "page": "https://vienna.earth/",
    "crawledAt": 1797575658768
+  },
+  {
+   "title": "Sales Engineer - EMEA & North America",
+   "url": "https://www.vicarius.io/career#sales-engineer-emea-north-america",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Vicarius",
+   "website": "vicarius.io",
+   "src": "nyc",
+   "page": "https://www.vicarius.io/career",
+   "crawledAt": 1797585626052
   },
   {
    "title": "Director of Data & Analytics (m/f/d)",
@@ -301266,7 +301325,7 @@
    "company": "EMPERIUM GROUP INC",
    "website": "emperiumgroupinc.com",
    "src": "h1b",
-   "crawledAt": 1797497027285
+   "crawledAt": 1797585413642
   },
   {
    "title": "Technology Manager",
@@ -301279,7 +301338,7 @@
    "company": "EMPOWERED MARGINS INC",
    "website": "empoweredmargins.com",
    "src": "h1b",
-   "crawledAt": 1797497037708
+   "crawledAt": 1797585420302
   },
   {
    "title": "QA Lead",
@@ -301292,7 +301351,7 @@
    "company": "EMPOWERED MARGINS INC",
    "website": "empoweredmargins.com",
    "src": "h1b",
-   "crawledAt": 1797497037708
+   "crawledAt": 1797585420302
   },
   {
    "title": "DevOps Engineer",
@@ -301305,7 +301364,7 @@
    "company": "EMPOWERED MARGINS INC",
    "website": "empoweredmargins.com",
    "src": "h1b",
-   "crawledAt": 1797497037708
+   "crawledAt": 1797585420302
   },
   {
    "title": "Business Analyst",
@@ -301318,7 +301377,7 @@
    "company": "EMPOWERED MARGINS INC",
    "website": "empoweredmargins.com",
    "src": "h1b",
-   "crawledAt": 1797497037708
+   "crawledAt": 1797585420302
   },
   {
    "title": "Software Engineer – Full Stack",
@@ -301331,7 +301390,7 @@
    "company": "EMPOWERED MARGINS INC",
    "website": "empoweredmargins.com",
    "src": "h1b",
-   "crawledAt": 1797497037708
+   "crawledAt": 1797585420302
   },
   {
    "title": "Database Administrator",
@@ -301344,7 +301403,7 @@
    "company": "EMPOWERED MARGINS INC",
    "website": "empoweredmargins.com",
    "src": "h1b",
-   "crawledAt": 1797497037708
+   "crawledAt": 1797585420302
   },
   {
    "title": "Customer Service Associate",
@@ -301357,7 +301416,7 @@
    "company": "EMPOWERED MARGINS INC",
    "website": "empoweredmargins.com",
    "src": "h1b",
-   "crawledAt": 1797497037708
+   "crawledAt": 1797585420302
   },
   {
    "title": "Research Engineer",
@@ -301370,7 +301429,7 @@
    "company": "EPINEX DIAGNOSTICS INC",
    "website": "epinex.com",
    "src": "h1b",
-   "crawledAt": 1797497032831
+   "crawledAt": 1797585419405
   },
   {
    "title": "Research Ops",
@@ -301383,7 +301442,7 @@
    "company": "ETHNIO INC",
    "website": "ethn.io",
    "src": "h1b",
-   "crawledAt": 1797497036577
+   "crawledAt": 1797585424445
   },
   {
    "title": "Product Specialist",
@@ -301396,7 +301455,7 @@
    "company": "EVENTNEXT INC",
    "website": "eventnext.com",
    "src": "h1b",
-   "crawledAt": 1797497047006
+   "crawledAt": 1797585432160
   },
   {
    "title": "Onsite Manager",
@@ -301409,7 +301468,7 @@
    "company": "EVENTNEXT INC",
    "website": "eventnext.com",
    "src": "h1b",
-   "crawledAt": 1797497047006
+   "crawledAt": 1797585432160
   },
   {
    "title": "Associate Technical Designer, Home Office",
@@ -301422,7 +301481,7 @@
    "company": "EVEREVE INCORPORATED",
    "website": "evereve.com",
    "src": "h1b",
-   "crawledAt": 1797497049667
+   "crawledAt": 1797585437167
   },
   {
    "title": "Warehouse Director",
@@ -301435,7 +301494,7 @@
    "company": "EVEREVE INCORPORATED",
    "website": "evereve.com",
    "src": "h1b",
-   "crawledAt": 1797497049667
+   "crawledAt": 1797585437167
   },
   {
    "title": "Stylist Part Time Lead, Naperville, IL",
@@ -301448,7 +301507,7 @@
    "company": "EVEREVE INCORPORATED",
    "website": "evereve.com",
    "src": "h1b",
-   "crawledAt": 1797497049667
+   "crawledAt": 1797585437167
   },
   {
    "title": "HR Generalist, Home Office",
@@ -301461,7 +301520,7 @@
    "company": "EVEREVE INCORPORATED",
    "website": "evereve.com",
    "src": "h1b",
-   "crawledAt": 1797497049667
+   "crawledAt": 1797585437167
   },
   {
    "title": "Market Manager, Scottsdale, AZ",
@@ -301474,7 +301533,7 @@
    "company": "EVEREVE INCORPORATED",
    "website": "evereve.com",
    "src": "h1b",
-   "crawledAt": 1797497049667
+   "crawledAt": 1797585437167
   },
   {
    "title": "Connect with an ELEKS specialist",
@@ -301491,8 +301550,8 @@
    "crawledAt": 1797582182698
   },
   {
-   "title": "Business Operations Manager-Insurance",
-   "url": "https://www.careers.ford.com/en/job/united-states/business-operations-manager-insurance/48560/104703288080",
+   "title": "Data Scientist",
+   "url": "https://www.careers.ford.com/en/job/chennai/data-scientist/48560/104755412096",
    "datePosted": null,
    "locations": [],
    "employmentType": null,
@@ -301501,11 +301560,11 @@
    "company": "FORD MOTOR COMPANY",
    "website": "ford.com",
    "src": "h1b",
-   "crawledAt": 1797497059126
+   "crawledAt": 1797585443259
   },
   {
-   "title": "Technical Consultant",
-   "url": "https://www.careers.ford.com/en/job/belgium/technical-consultant/48560/104674249440",
+   "title": "Service Zone Manager",
+   "url": "https://www.careers.ford.com/en/job/ha-noi/service-zone-manager/48560/102764063776",
    "datePosted": null,
    "locations": [],
    "employmentType": null,
@@ -301514,11 +301573,11 @@
    "company": "FORD MOTOR COMPANY",
    "website": "ford.com",
    "src": "h1b",
-   "crawledAt": 1797497059126
+   "crawledAt": 1797585443259
   },
   {
-   "title": "Senior Finance Analyst",
-   "url": "https://www.careers.ford.com/en/job/szentendre/senior-finance-analyst/48560/104685366720",
+   "title": "Data Scientist",
+   "url": "https://www.careers.ford.com/en/job/chennai/data-scientist/48560/102625573248",
    "datePosted": null,
    "locations": [],
    "employmentType": null,
@@ -301527,7 +301586,7 @@
    "company": "FORD MOTOR COMPANY",
    "website": "ford.com",
    "src": "h1b",
-   "crawledAt": 1797497059126
+   "crawledAt": 1797585443259
   },
   {
    "title": "Controls Engineer",
@@ -301540,7 +301599,7 @@
    "company": "FORWARD TECHNOLOGY GROUP INC",
    "website": "forwardtech.com",
    "src": "h1b",
-   "crawledAt": 1797497054893
+   "crawledAt": 1797585440759
   },
   {
    "title": "Procurement Manager",
@@ -301553,7 +301612,7 @@
    "company": "FOUNT BIO, INC.",
    "website": "fountbio.com",
    "src": "h1b",
-   "crawledAt": 1797497060046
+   "crawledAt": 1797585445811
   },
   {
    "title": "Entry Level Electrical Engineer (Lake Forest, CA)",
@@ -301566,7 +301625,7 @@
    "company": "GMEP ENGINEERS",
    "website": "gmepe.com",
    "src": "h1b",
-   "crawledAt": 1797497269925
+   "crawledAt": 1797585449181
   },
   {
    "title": "Entry Level Mechanical Engineer (Lake Forest, CA)",
@@ -301579,7 +301638,7 @@
    "company": "GMEP ENGINEERS",
    "website": "gmepe.com",
    "src": "h1b",
-   "crawledAt": 1797497269925
+   "crawledAt": 1797585449181
   },
   {
    "title": "Office Administrator (Huntington Beach, CA)",
@@ -301592,7 +301651,7 @@
    "company": "GMEP ENGINEERS",
    "website": "gmepe.com",
    "src": "h1b",
-   "crawledAt": 1797497269925
+   "crawledAt": 1797585449181
   },
   {
    "title": "Senior/Mid-Level Plumbing Engineer (Lake Forest, CA)",
@@ -301605,7 +301664,7 @@
    "company": "GMEP ENGINEERS",
    "website": "gmepe.com",
    "src": "h1b",
-   "crawledAt": 1797497269925
+   "crawledAt": 1797585449181
   },
   {
    "title": "Senior/Mid-Level Electrical Engineer (Lake Forest, CA)",
@@ -301618,7 +301677,7 @@
    "company": "GMEP ENGINEERS",
    "website": "gmepe.com",
    "src": "h1b",
-   "crawledAt": 1797497269925
+   "crawledAt": 1797585449181
   },
   {
    "title": "Senior/Mid-Level Mechanical Engineer (Lake Forest, CA)",
@@ -301631,7 +301690,7 @@
    "company": "GMEP ENGINEERS",
    "website": "gmepe.com",
    "src": "h1b",
-   "crawledAt": 1797497269925
+   "crawledAt": 1797585449181
   },
   {
    "title": "Senior/Mid-Level Structural Engineer (Lake Forest, CA)",
@@ -301644,7 +301703,7 @@
    "company": "GMEP ENGINEERS",
    "website": "gmepe.com",
    "src": "h1b",
-   "crawledAt": 1797497269925
+   "crawledAt": 1797585449181
   },
   {
    "title": "MARKETING & PEOPLE COORDINATOR",
@@ -301657,7 +301716,7 @@
    "company": "GEORGE F YOUNG INC",
    "website": "georgefyoung.com",
    "src": "h1b",
-   "crawledAt": 1797497066312
+   "crawledAt": 1797585455223
   },
   {
    "title": "become an associate",
@@ -301670,7 +301729,7 @@
    "company": "GRACE & NAEEM UDDIN, INC.",
    "website": "gnuinc.com",
    "src": "h1b",
-   "crawledAt": 1797497066157
+   "crawledAt": 1797585452365
   },
   {
    "title": "Project Manager",
@@ -301683,7 +301742,7 @@
    "company": "GRACE & NAEEM UDDIN, INC.",
    "website": "gnuinc.com",
    "src": "h1b",
-   "crawledAt": 1797497066157
+   "crawledAt": 1797585452365
   },
   {
    "title": "Project Engineer",
@@ -301696,7 +301755,7 @@
    "company": "GRACE & NAEEM UDDIN, INC.",
    "website": "gnuinc.com",
    "src": "h1b",
-   "crawledAt": 1797497066157
+   "crawledAt": 1797585452365
   },
   {
    "title": "General Manager",
@@ -301709,7 +301768,7 @@
    "company": "GREAT WOLF EXPRESS INC",
    "website": "greatwolf.com",
    "src": "h1b",
-   "crawledAt": 1797497274830
+   "crawledAt": 1797585460693
   },
   {
    "title": "Chief Executive Officer",
@@ -301722,7 +301781,7 @@
    "company": "GREAT WOLF EXPRESS INC",
    "website": "greatwolf.com",
    "src": "h1b",
-   "crawledAt": 1797497274830
+   "crawledAt": 1797585460693
   },
   {
    "title": "Chief Digital & IT Officer",
@@ -301735,7 +301794,7 @@
    "company": "GREAT WOLF EXPRESS INC",
    "website": "greatwolf.com",
    "src": "h1b",
-   "crawledAt": 1797497274830
+   "crawledAt": 1797585460693
   },
   {
    "title": "Chief Brand Officer",
@@ -301748,7 +301807,7 @@
    "company": "GREAT WOLF EXPRESS INC",
    "website": "greatwolf.com",
    "src": "h1b",
-   "crawledAt": 1797497274830
+   "crawledAt": 1797585460693
   },
   {
    "title": "Chief Digital and Information Officer",
@@ -301761,7 +301820,7 @@
    "company": "GREAT WOLF EXPRESS INC",
    "website": "greatwolf.com",
    "src": "h1b",
-   "crawledAt": 1797497274830
+   "crawledAt": 1797585460693
   },
   {
    "title": "Art Director, Print / Sr. Art Director",
@@ -301774,7 +301833,7 @@
    "company": "GRANDSON LLC",
    "website": "grandsonla.com",
    "src": "h1b",
-   "crawledAt": 1797497069248
+   "crawledAt": 1797585459671
   },
   {
    "title": "Billing Coordinator (part-time)",
@@ -301787,7 +301846,7 @@
    "company": "GRANDSON LLC",
    "website": "grandsonla.com",
    "src": "h1b",
-   "crawledAt": 1797497069248
+   "crawledAt": 1797585459671
   },
   {
    "title": "Test Engineer",
@@ -301800,7 +301859,7 @@
    "company": "GRANITE RIVER LABS INC",
    "website": "graniteriverlabs.com",
    "src": "h1b",
-   "crawledAt": 1797497277551
+   "crawledAt": 1797585467703
   },
   {
    "title": "Staff Engineer",
@@ -301813,7 +301872,7 @@
    "company": "GRANITE RIVER LABS INC",
    "website": "graniteriverlabs.com",
    "src": "h1b",
-   "crawledAt": 1797497277551
+   "crawledAt": 1797585467703
   },
   {
    "title": "Lab Director",
@@ -301826,7 +301885,7 @@
    "company": "GRANITE RIVER LABS INC",
    "website": "graniteriverlabs.com",
    "src": "h1b",
-   "crawledAt": 1797497277551
+   "crawledAt": 1797585467703
   },
   {
    "title": "Senior Program Manager",
@@ -301839,7 +301898,7 @@
    "company": "GRANITE RIVER LABS INC",
    "website": "graniteriverlabs.com",
    "src": "h1b",
-   "crawledAt": 1797497277551
+   "crawledAt": 1797585467703
   },
   {
    "title": "Senior Marketing Manager",
@@ -301852,7 +301911,7 @@
    "company": "GRANITE RIVER LABS INC",
    "website": "graniteriverlabs.com",
    "src": "h1b",
-   "crawledAt": 1797497277551
+   "crawledAt": 1797585467703
   },
   {
    "title": "Mechanical Engineer – Product Development",
@@ -301865,7 +301924,7 @@
    "company": "GREEN REVOLUTION COOLING INC",
    "website": "grcooling.com",
    "src": "h1b",
-   "crawledAt": 1797497282374
+   "crawledAt": 1797585467822
   },
   {
    "title": "AI Developer",
@@ -302102,7 +302161,7 @@
    "company": "GRATITURE SOLUTIONS LLC",
    "website": "gratiture.us",
    "src": "h1b",
-   "crawledAt": 1797497072778
+   "crawledAt": 1797585474957
   },
   {
    "title": "NetworX Configuration Analyst – Healthcare Payer",
@@ -302115,7 +302174,7 @@
    "company": "GRATITURE SOLUTIONS LLC",
    "website": "gratiture.us",
    "src": "h1b",
-   "crawledAt": 1797497072778
+   "crawledAt": 1797585474957
   },
   {
    "title": "Head of Performance Marketing",
@@ -302128,7 +302187,7 @@
    "company": "GRATITURE SOLUTIONS LLC",
    "website": "gratiture.us",
    "src": "h1b",
-   "crawledAt": 1797497072778
+   "crawledAt": 1797585474957
   },
   {
    "title": "Data Engineer",
@@ -302141,7 +302200,7 @@
    "company": "GRATITURE SOLUTIONS LLC",
    "website": "gratiture.us",
    "src": "h1b",
-   "crawledAt": 1797497072778
+   "crawledAt": 1797585474957
   },
   {
    "title": "Senior Software Developer",
@@ -302266,7 +302325,7 @@
    "company": "GUDEL INC",
    "website": "gudel.com",
    "src": "h1b",
-   "crawledAt": 1797497290247
+   "crawledAt": 1797585476158
   },
   {
    "title": "Lead Software Engineer – IoT Integration",
@@ -302307,7 +302366,7 @@
    "company": "ICEYE US INC",
    "website": "iceye.com",
    "src": "h1b",
-   "crawledAt": 1797497288291
+   "crawledAt": 1797585479513
   },
   {
    "title": "Software Engineer",
@@ -302320,7 +302379,7 @@
    "company": "ICEYE US INC",
    "website": "iceye.com",
    "src": "h1b",
-   "crawledAt": 1797497288291
+   "crawledAt": 1797585479513
   },
   {
    "title": "PKI Engineer",
@@ -302347,7 +302406,7 @@
    "company": "IBN TECH LLC",
    "website": "ibntech.com",
    "src": "h1b",
-   "crawledAt": 1797497297376
+   "crawledAt": 1797585482485
   },
   {
    "title": "Run executive-level sales conversations",
@@ -302360,7 +302419,7 @@
    "company": "IBN TECH LLC",
    "website": "ibntech.com",
    "src": "h1b",
-   "crawledAt": 1797497297376
+   "crawledAt": 1797585482485
   },
   {
    "title": "AI Developer",
@@ -302373,7 +302432,7 @@
    "company": "IBN TECH LLC",
    "website": "ibntech.com",
    "src": "h1b",
-   "crawledAt": 1797497297376
+   "crawledAt": 1797585482485
   },
   {
    "title": "Cost Engineer",
@@ -302386,7 +302445,7 @@
    "company": "IBN TECH LLC",
    "website": "ibntech.com",
    "src": "h1b",
-   "crawledAt": 1797497297376
+   "crawledAt": 1797585482485
   },
   {
    "title": "Product Operations Coordinator – Fintech",
@@ -302399,7 +302458,7 @@
    "company": "IBN TECH LLC",
    "website": "ibntech.com",
    "src": "h1b",
-   "crawledAt": 1797497297376
+   "crawledAt": 1797585482485
   },
   {
    "title": "highly driven Senior Sales Executive",
@@ -302412,7 +302471,7 @@
    "company": "IBN TECH LLC",
    "website": "ibntech.com",
    "src": "h1b",
-   "crawledAt": 1797497297376
+   "crawledAt": 1797585482485
   },
   {
    "title": "Virtual simulation engineer",
@@ -302425,7 +302484,7 @@
    "company": "INNOVATIVE NUMERICS LLC",
    "website": "innovativenumerics.com",
    "src": "h1b",
-   "crawledAt": 1797497292919
+   "crawledAt": 1797585481888
   },
   {
    "title": "Associate Scientist, Target Discovery",
@@ -302438,7 +302497,7 @@
    "company": "INDIVUMED INC",
    "website": "indivumed.com",
    "src": "h1b",
-   "crawledAt": 1797497300325
+   "crawledAt": 1797585489959
   },
   {
    "title": "Senior Scientist, Target Discovery",
@@ -302451,7 +302510,7 @@
    "company": "INDIVUMED INC",
    "website": "indivumed.com",
    "src": "h1b",
-   "crawledAt": 1797497300325
+   "crawledAt": 1797585489959
   },
   {
    "title": "Enterprise Applications Solutions Manager",
@@ -302464,7 +302523,7 @@
    "company": "INDIVUMED INC",
    "website": "indivumed.com",
    "src": "h1b",
-   "crawledAt": 1797497300325
+   "crawledAt": 1797585489959
   },
   {
    "title": "Sabine Meinecke Human Resources Recruiting Manager",
@@ -302477,7 +302536,7 @@
    "company": "INDIVUMED INC",
    "website": "indivumed.com",
    "src": "h1b",
-   "crawledAt": 1797497300325
+   "crawledAt": 1797585489959
   },
   {
    "title": "Responding to Bad Counsel – CD",
@@ -302504,7 +302563,7 @@
    "company": "IGNITHO TECHNOLOGIES INC",
    "website": "ignitho.com",
    "src": "h1b",
-   "crawledAt": 1797497308901
+   "crawledAt": 1797585490257
   },
   {
    "title": "Team Lead",
@@ -302531,7 +302590,7 @@
    "company": "INIMMUNE CORPORATION",
    "website": "inimmune.com",
    "src": "h1b",
-   "crawledAt": 1797497080809
+   "crawledAt": 1797585498014
   },
   {
    "title": "IT Recruiter",
@@ -302628,7 +302687,7 @@
    "company": "ITRUSTCAPITAL INC",
    "website": "itrustcapital.com",
    "src": "h1b",
-   "crawledAt": 1797497080734
+   "crawledAt": 1797585499290
   },
   {
    "title": "Naviam Planner",
@@ -302641,7 +302700,7 @@
    "company": "INTERPRO SOLUTIONS LLC",
    "website": "interprosoft.com",
    "src": "h1b",
-   "crawledAt": 1797497312243
+   "crawledAt": 1797585506625
   },
   {
    "title": "Websphere Administrator",
@@ -302654,7 +302713,7 @@
    "company": "IPLUS GLOBAL USA LLC",
    "website": "iplusglobal.com",
    "src": "h1b",
-   "crawledAt": 1797497089661
+   "crawledAt": 1797585510361
   },
   {
    "title": "Business Analyst",
@@ -302667,7 +302726,7 @@
    "company": "IPLUS GLOBAL USA LLC",
    "website": "iplusglobal.com",
    "src": "h1b",
-   "crawledAt": 1797497089661
+   "crawledAt": 1797585510361
   },
   {
    "title": "Senior Consultant (Approx. 3-4 years)",
@@ -302680,20 +302739,7 @@
    "company": "KAIZEN INSTITUTE CONSULTING GROUP AMERICA LLC",
    "website": "kaizen.com",
    "src": "h1b",
-   "crawledAt": 1797497087517
-  },
-  {
-   "title": "Project Manager - Civil/Site Land Development",
-   "url": "https://careers.colliersengineering.com/careers-home#project-manager-civil-site-land-development",
-   "datePosted": null,
-   "locations": [],
-   "employmentType": null,
-   "startDate": null,
-   "via": "text",
-   "company": "HILGARTWILSON LLC",
-   "website": "hilgartwilson.com",
-   "src": "h1b",
-   "crawledAt": 1797497322119
+   "crawledAt": 1797585513383
   },
   {
    "title": "Senior Designer",
@@ -302706,7 +302752,7 @@
    "company": "KIMBERLEY HARRISON INTERIORS LLC",
    "website": "kimberleyharrison.com",
    "src": "h1b",
-   "crawledAt": 1797497319219
+   "crawledAt": 1797585519600
   },
   {
    "title": "Associate Designer",
@@ -302719,7 +302765,7 @@
    "company": "KIMBERLEY HARRISON INTERIORS LLC",
    "website": "kimberleyharrison.com",
    "src": "h1b",
-   "crawledAt": 1797497319219
+   "crawledAt": 1797585519600
   },
   {
    "title": "Junior Designer",
@@ -302732,7 +302778,7 @@
    "company": "KIMBERLEY HARRISON INTERIORS LLC",
    "website": "kimberleyharrison.com",
    "src": "h1b",
-   "crawledAt": 1797497319219
+   "crawledAt": 1797585519600
   },
   {
    "title": "Use SSH and a text editor",
@@ -302787,7 +302833,7 @@
    "company": "KINETECH CLOUD LLC",
    "website": "kinetechcloud.com",
    "src": "h1b",
-   "crawledAt": 1797497324407
+   "crawledAt": 1797585525545
   },
   {
    "title": "Qualitative & Quantitative Research Intern",
@@ -302800,7 +302846,7 @@
    "company": "KNOWCLICK LLC",
    "website": "knowclick.com",
    "src": "h1b",
-   "crawledAt": 1797497332364
+   "crawledAt": 1797585535629
   },
   {
    "title": "Senior Site Development Engineer",
@@ -302939,7 +302985,7 @@
    "company": "LINODE LLC",
    "website": "linode.com",
    "src": "h1b",
-   "crawledAt": 1797497096776
+   "crawledAt": 1797585542654
   },
   {
    "title": "Network Architect",
@@ -302952,7 +302998,7 @@
    "company": "LINODE LLC",
    "website": "linode.com",
    "src": "h1b",
-   "crawledAt": 1797497096776
+   "crawledAt": 1797585542654
   },
   {
    "title": "Technical Project Manager",
@@ -302965,7 +303011,7 @@
    "company": "LINODE LLC",
    "website": "linode.com",
    "src": "h1b",
-   "crawledAt": 1797497096776
+   "crawledAt": 1797585542654
   },
   {
    "title": "Senior Solutions Architect",
@@ -302978,7 +303024,7 @@
    "company": "LINODE LLC",
    "website": "linode.com",
    "src": "h1b",
-   "crawledAt": 1797497096776
+   "crawledAt": 1797585542654
   },
   {
    "title": "Senior Software Engineer",
@@ -302991,7 +303037,7 @@
    "company": "LINODE LLC",
    "website": "linode.com",
    "src": "h1b",
-   "crawledAt": 1797497096776
+   "crawledAt": 1797585542654
   },
   {
    "title": "Major Account Executive",
@@ -303004,7 +303050,7 @@
    "company": "LINODE LLC",
    "website": "linode.com",
    "src": "h1b",
-   "crawledAt": 1797497096776
+   "crawledAt": 1797585542654
   },
   {
    "title": "Security Sales Specialist",
@@ -303017,7 +303063,7 @@
    "company": "LINODE LLC",
    "website": "linode.com",
    "src": "h1b",
-   "crawledAt": 1797497096776
+   "crawledAt": 1797585542654
   },
   {
    "title": "Estimating Associate",
@@ -303030,7 +303076,7 @@
    "company": "KRAUS-MANNING INC DBA KMI INTL",
    "website": "kmiintl.com",
    "src": "h1b",
-   "crawledAt": 1797497335056
+   "crawledAt": 1797585552643
   },
   {
    "title": "Facilities Design Manager",
@@ -303043,7 +303089,7 @@
    "company": "KRAUS-MANNING INC DBA KMI INTL",
    "website": "kmiintl.com",
    "src": "h1b",
-   "crawledAt": 1797497335056
+   "crawledAt": 1797585552643
   },
   {
    "title": "Project Coordinator",
@@ -303056,7 +303102,7 @@
    "company": "KRAUS-MANNING INC DBA KMI INTL",
    "website": "kmiintl.com",
    "src": "h1b",
-   "crawledAt": 1797497335056
+   "crawledAt": 1797585552643
   },
   {
    "title": "Senior Project Manager",
@@ -303069,7 +303115,7 @@
    "company": "KRAUS-MANNING INC DBA KMI INTL",
    "website": "kmiintl.com",
    "src": "h1b",
-   "crawledAt": 1797497335056
+   "crawledAt": 1797585552643
   },
   {
    "title": "Project Manager",
@@ -303082,7 +303128,7 @@
    "company": "KRAUS-MANNING INC DBA KMI INTL",
    "website": "kmiintl.com",
    "src": "h1b",
-   "crawledAt": 1797497335056
+   "crawledAt": 1797585552643
   },
   {
    "title": "Senior Construction Manager",
@@ -303095,7 +303141,7 @@
    "company": "KRAUS-MANNING INC DBA KMI INTL",
    "website": "kmiintl.com",
    "src": "h1b",
-   "crawledAt": 1797497335056
+   "crawledAt": 1797585552643
   },
   {
    "title": "Construction Manager",
@@ -303108,7 +303154,7 @@
    "company": "KRAUS-MANNING INC DBA KMI INTL",
    "website": "kmiintl.com",
    "src": "h1b",
-   "crawledAt": 1797497335056
+   "crawledAt": 1797585552643
   },
   {
    "title": "Graphic Designer",
@@ -303121,7 +303167,7 @@
    "company": "LUDLOW KINGSLEY LLC",
    "website": "ludlowkingsley.com",
    "src": "h1b",
-   "crawledAt": 1797497253772
+   "crawledAt": 1797585555948
   },
   {
    "title": "Senior Marketing Manager",
@@ -303134,7 +303180,7 @@
    "company": "MANAGEMENT INSIGHT TECHNOLOGIES INC",
    "website": "mgtinsight.com",
    "src": "h1b",
-   "crawledAt": 1797497261159
+   "crawledAt": 1797585563644
   },
   {
    "title": "Senior Manager, Marketing Research",
@@ -303147,7 +303193,7 @@
    "company": "MANAGEMENT INSIGHT TECHNOLOGIES INC",
    "website": "mgtinsight.com",
    "src": "h1b",
-   "crawledAt": 1797497261159
+   "crawledAt": 1797585563644
   },
   {
    "title": "Global Marketing Manager",
@@ -303160,7 +303206,7 @@
    "company": "MANAGEMENT INSIGHT TECHNOLOGIES INC",
    "website": "mgtinsight.com",
    "src": "h1b",
-   "crawledAt": 1797497261159
+   "crawledAt": 1797585563644
   },
   {
    "title": "Big Data / Hadoop Developer - Texas",
@@ -303173,7 +303219,7 @@
    "company": "MARVEL TECH GROUPS INC",
    "website": "marveltechgroups.com",
    "src": "h1b",
-   "crawledAt": 1797497266067
+   "crawledAt": 1797585576222
   },
   {
    "title": "Senior Java Developer - North Carolina",
@@ -303186,7 +303232,7 @@
    "company": "MARVEL TECH GROUPS INC",
    "website": "marveltechgroups.com",
    "src": "h1b",
-   "crawledAt": 1797497266067
+   "crawledAt": 1797585576222
   },
   {
    "title": "Master Data Management Developer - Minneapolis",
@@ -303199,7 +303245,7 @@
    "company": "MARVEL TECH GROUPS INC",
    "website": "marveltechgroups.com",
    "src": "h1b",
-   "crawledAt": 1797497266067
+   "crawledAt": 1797585576222
   },
   {
    "title": "Oracle Identity and Access Management Developer - North Carolina",
@@ -303212,7 +303258,7 @@
    "company": "MARVEL TECH GROUPS INC",
    "website": "marveltechgroups.com",
    "src": "h1b",
-   "crawledAt": 1797497266067
+   "crawledAt": 1797585576222
   },
   {
    "title": "Oracle Applications Developer - Oklahoma",
@@ -303225,7 +303271,7 @@
    "company": "MARVEL TECH GROUPS INC",
    "website": "marveltechgroups.com",
    "src": "h1b",
-   "crawledAt": 1797497266067
+   "crawledAt": 1797585576222
   },
   {
    "title": "Oracle OBIEE and PL/SQL Developer - Oklahoma",
@@ -303238,7 +303284,7 @@
    "company": "MARVEL TECH GROUPS INC",
    "website": "marveltechgroups.com",
    "src": "h1b",
-   "crawledAt": 1797497266067
+   "crawledAt": 1797585576222
   },
   {
    "title": "iOS Mobile Developer - Remote",
@@ -303251,7 +303297,7 @@
    "company": "MARVEL TECH GROUPS INC",
    "website": "marveltechgroups.com",
    "src": "h1b",
-   "crawledAt": 1797497266067
+   "crawledAt": 1797585576222
   },
   {
    "title": "Oracle PL/SQL Developer - Oklahoma",
@@ -303264,7 +303310,7 @@
    "company": "MARVEL TECH GROUPS INC",
    "website": "marveltechgroups.com",
    "src": "h1b",
-   "crawledAt": 1797497266067
+   "crawledAt": 1797585576222
   },
   {
    "title": "Azure Cloud Developer - Remote",
@@ -303277,7 +303323,7 @@
    "company": "MARVEL TECH GROUPS INC",
    "website": "marveltechgroups.com",
    "src": "h1b",
-   "crawledAt": 1797497266067
+   "crawledAt": 1797585576222
   },
   {
    "title": "AWS Data Engineer - Remote",
@@ -303290,7 +303336,7 @@
    "company": "MARVEL TECH GROUPS INC",
    "website": "marveltechgroups.com",
    "src": "h1b",
-   "crawledAt": 1797497266067
+   "crawledAt": 1797585576222
   },
   {
    "title": "ELECTRICAL ENGINEER",
