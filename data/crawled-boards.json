@@ -1,22 +1,22 @@
 {
- "generated": "2026-12-18T09:30:52.523Z",
+ "generated": "2026-12-18T09:35:12.192Z",
  "companies": 22940,
  "status": {
-  "found": 3446,
-  "no-ats": 15352,
-  "site": 4033,
-  "down": 109
+  "found": 3466,
+  "no-ats": 15347,
+  "site": 4040,
+  "down": 87
  },
  "byType": {
   "dover": 7,
-  "ashby": 690,
+  "ashby": 698,
   "workday": 631,
-  "lever": 299,
-  "gh": 934,
+  "lever": 301,
+  "gh": 943,
   "gem": 72,
-  "rippling": 159,
-  "workable": 191,
-  "bamboohr": 203,
+  "rippling": 160,
+  "workable": 192,
+  "bamboohr": 204,
   "smartrecruiters": 62,
   "recruitee": 29,
   "eightfold": 42,
@@ -150,6 +150,15 @@
   },
   {
    "type": "ashby",
+   "token": "ScribdInc",
+   "url": "jobs.ashbyhq.com/ScribdInc",
+   "label": "SCRIBD INC",
+   "website": "scribd.com",
+   "page": "https://www.scribd.com/jobs",
+   "src": "h1b"
+  },
+  {
+   "type": "ashby",
    "token": "rescale",
    "url": "jobs.ashbyhq.com/rescale",
    "label": "RESCALE INC",
@@ -229,11 +238,35 @@
   },
   {
    "type": "ashby",
+   "token": "Influxdata",
+   "url": "jobs.ashbyhq.com/Influxdata",
+   "label": "InfluxData",
+   "website": "influxdata.com",
+   "src": "nyc"
+  },
+  {
+   "type": "ashby",
    "token": "truelinkfinancial",
    "url": "jobs.ashbyhq.com/truelinkfinancial",
    "label": "True Link",
    "website": "truelinkfinancial.com",
    "page": "https://www.truelinkfinancial.com/about-us/careers",
+   "src": "nyc"
+  },
+  {
+   "type": "gh",
+   "token": "lob",
+   "url": "boards-api.greenhouse.io/v1/boards/lob",
+   "label": "Lob",
+   "website": "lob.com",
+   "src": "nyc"
+  },
+  {
+   "type": "gh",
+   "token": "lob1",
+   "url": "boards-api.greenhouse.io/v1/boards/lob1",
+   "label": "Lob",
+   "website": "lob.com",
    "src": "nyc"
   },
   {
@@ -271,6 +304,15 @@
    "website": "flexport.com",
    "page": "https://www.flexport.com/careers/",
    "src": "h1b"
+  },
+  {
+   "type": "workable",
+   "token": "povio",
+   "url": "apply.workable.com/povio",
+   "label": "Povio",
+   "website": "povio.com",
+   "page": "http://povio.com/",
+   "src": "yc"
   },
   {
    "type": "gh",
@@ -395,6 +437,14 @@
    "src": "yc"
   },
   {
+   "type": "ashby",
+   "token": "ironcladhq",
+   "url": "jobs.ashbyhq.com/ironcladhq",
+   "label": "Ironclad",
+   "website": "ironcladapp.com",
+   "src": "nyc"
+  },
+  {
    "type": "rippling",
    "token": "scentbird",
    "url": "ats.rippling.com/scentbird",
@@ -453,6 +503,14 @@
    "website": "reachpower.com",
    "page": "https://reachpower.com/careers/",
    "src": "yc"
+  },
+  {
+   "type": "gh",
+   "token": "lattice",
+   "url": "job-boards.greenhouse.io/embed/job_board?for=lattice",
+   "label": "Lattice",
+   "website": "lattice.com",
+   "src": "nyc"
   },
   {
    "type": "gh",
@@ -587,6 +645,15 @@
    "website": "netbeez.net",
    "page": "https://netbeez.net/careers/",
    "src": "yc"
+  },
+  {
+   "type": "lever",
+   "token": "thunkable",
+   "url": "jobs.lever.co/thunkable",
+   "label": "THUNKABLE INC",
+   "website": "thunkable.com",
+   "page": "https://thunkable.com/",
+   "src": "h1b"
   },
   {
    "type": "gh",
@@ -1610,6 +1677,22 @@
    "src": "yc"
   },
   {
+   "type": "gh",
+   "token": "lineleap",
+   "url": "boards.greenhouse.io/embed/job_board/js?for=lineleap",
+   "label": "LineLeap",
+   "website": "lineleap.com",
+   "src": "nyc"
+  },
+  {
+   "type": "rippling",
+   "token": "lineleap",
+   "url": "ats.rippling.com/lineleap",
+   "label": "LineLeap",
+   "website": "lineleap.com",
+   "src": "nyc"
+  },
+  {
    "type": "ashby",
    "token": "rutter",
    "url": "jobs.ashbyhq.com/rutter",
@@ -1879,6 +1962,14 @@
    "src": "yc"
   },
   {
+   "type": "lever",
+   "token": "tryjeeves",
+   "url": "jobs.lever.co/tryjeeves",
+   "label": "Jeeves",
+   "website": "tryjeeves.com",
+   "src": "nyc"
+  },
+  {
    "type": "ashby",
    "token": "roboflow",
    "url": "jobs.ashbyhq.com/roboflow",
@@ -2065,6 +2156,14 @@
    "website": "vitablehealth.com",
    "page": "https://www.vitablehealth.com/careers",
    "src": "yc"
+  },
+  {
+   "type": "ashby",
+   "token": "Kingdom",
+   "url": "jobs.ashbyhq.com/Kingdom",
+   "label": "Kingdom",
+   "website": "kingdomsuperculture.com",
+   "src": "nyc"
   },
   {
    "type": "dover",
@@ -2306,6 +2405,14 @@
   },
   {
    "type": "ashby",
+   "token": "liveflow",
+   "url": "jobs.ashbyhq.com/liveflow",
+   "label": "LiveFlow",
+   "website": "liveflow.com",
+   "src": "nyc"
+  },
+  {
+   "type": "ashby",
    "token": "greatquestion",
    "url": "jobs.ashbyhq.com/greatquestion",
    "label": "Great Question",
@@ -2463,6 +2570,15 @@
    "label": "Epsilon3",
    "website": "epsilon3.io",
    "page": "https://www.epsilon3.io/",
+   "src": "yc"
+  },
+  {
+   "type": "gh",
+   "token": "inversionspace",
+   "url": "job-boards.greenhouse.io/inversionspace",
+   "label": "Inversion Space",
+   "website": "inversionspace.com",
+   "page": "https://www.inversionspace.com/",
    "src": "yc"
   },
   {
@@ -2668,6 +2784,15 @@
    "website": "getaleph.com",
    "page": "https://www.getaleph.com/careers",
    "src": "nyc"
+  },
+  {
+   "type": "ashby",
+   "token": "adaptyv",
+   "url": "jobs.ashbyhq.com/adaptyv",
+   "label": "Adaptyv",
+   "website": "adaptyvbio.com",
+   "page": "https://www.adaptyvbio.com/",
+   "src": "yc"
   },
   {
    "type": "ashby",
@@ -3189,6 +3314,14 @@
    "website": "variance.com",
    "page": "https://www.variance.com/careers",
    "src": "yc"
+  },
+  {
+   "type": "ashby",
+   "token": "loula",
+   "url": "jobs.ashbyhq.com/loula",
+   "label": "Loula",
+   "website": "joinloula.com",
+   "src": "nyc"
   },
   {
    "type": "ashby",
@@ -4916,6 +5049,14 @@
   },
   {
    "type": "gh",
+   "token": "bluecoreinc",
+   "url": "boards.greenhouse.io/embed/job_board/js?for=bluecoreinc",
+   "label": "Bluecore",
+   "website": "bluecore.com",
+   "src": "nyc"
+  },
+  {
+   "type": "gh",
    "token": "gongio",
    "url": "boards-api.greenhouse.io/v1/boards/gongio",
    "label": "Gong",
@@ -4999,6 +5140,14 @@
    "label": "Current",
    "website": "current.com",
    "page": "https://current.com/careers/",
+   "src": "nyc"
+  },
+  {
+   "type": "ashby",
+   "token": "Kustomer",
+   "url": "jobs.ashbyhq.com/Kustomer",
+   "label": "Kustomer",
+   "website": "kustomer.com",
    "src": "nyc"
   },
   {
@@ -5306,6 +5455,14 @@
   },
   {
    "type": "gh",
+   "token": "komodohealth",
+   "url": "job-boards.greenhouse.io/komodohealth",
+   "label": "Komodo Health",
+   "website": "komodohealth.com",
+   "src": "nyc"
+  },
+  {
+   "type": "gh",
    "token": "careportalinc",
    "url": "boards.greenhouse.io/embed/job_board/js?for=careportalinc",
    "label": "Cedar",
@@ -5597,6 +5754,14 @@
    "src": "nyc"
   },
   {
+   "type": "gh",
+   "token": "intercom",
+   "url": "job-boards.greenhouse.io/intercom",
+   "label": "Intercom",
+   "website": "intercom.com",
+   "src": "nyc"
+  },
+  {
    "type": "ashby",
    "token": "Rox-Data-Corp",
    "url": "jobs.ashbyhq.com/Rox-Data-Corp",
@@ -5775,6 +5940,14 @@
    "label": "Cardless",
    "website": "cardless.com",
    "page": "https://www.cardless.com/careers",
+   "src": "nyc"
+  },
+  {
+   "type": "gh",
+   "token": "lithic",
+   "url": "boards-api.greenhouse.io/v1/boards/lithic",
+   "label": "Lithic",
+   "website": "lithic.com",
    "src": "nyc"
   },
   {
@@ -15184,6 +15357,15 @@
    "label": "YeagerAI",
    "website": "yeager.ai",
    "page": "https://navi5520c20d3894.wpcomstaging.com/",
+   "src": "nyc"
+  },
+  {
+   "type": "bamboohr",
+   "token": "yaylunch",
+   "url": "yaylunch.bamboohr.com/careers",
+   "label": "Yay Lunch",
+   "website": "yaylunch.com",
+   "page": "https://www.yaylunch.com/jobs",
    "src": "nyc"
   },
   {
@@ -42185,6 +42367,90 @@
    "crawledAt": 1797576730953
   },
   {
+   "title": "Senior Full Stack Engineer",
+   "url": "https://medpiper.com/company/careers#senior-full-stack-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "MedPiper Technologies, Inc",
+   "website": "medpiper.com",
+   "src": "yc",
+   "page": "https://medpiper.com/jobs",
+   "crawledAt": 1797586476148
+  },
+  {
+   "title": "Principal Data Scientist",
+   "url": "https://medpiper.com/company/careers#principal-data-scientist",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "MedPiper Technologies, Inc",
+   "website": "medpiper.com",
+   "src": "yc",
+   "page": "https://medpiper.com/jobs",
+   "crawledAt": 1797586476148
+  },
+  {
+   "title": "Product Manager - Platform",
+   "url": "https://medpiper.com/company/careers#product-manager-platform",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "MedPiper Technologies, Inc",
+   "website": "medpiper.com",
+   "src": "yc",
+   "page": "https://medpiper.com/jobs",
+   "crawledAt": 1797586476148
+  },
+  {
+   "title": "Enterprise Sales Director",
+   "url": "https://medpiper.com/company/careers#enterprise-sales-director",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "MedPiper Technologies, Inc",
+   "website": "medpiper.com",
+   "src": "yc",
+   "page": "https://medpiper.com/jobs",
+   "crawledAt": 1797586476148
+  },
+  {
+   "title": "DevOps Engineer",
+   "url": "https://medpiper.com/company/careers#devops-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "MedPiper Technologies, Inc",
+   "website": "medpiper.com",
+   "src": "yc",
+   "page": "https://medpiper.com/jobs",
+   "crawledAt": 1797586476148
+  },
+  {
+   "title": "Healthcare Partnerships Manager",
+   "url": "https://medpiper.com/company/careers#healthcare-partnerships-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "MedPiper Technologies, Inc",
+   "website": "medpiper.com",
+   "src": "yc",
+   "page": "https://medpiper.com/jobs",
+   "crawledAt": 1797586476148
+  },
+  {
    "title": "R&D Process & Manufacturing Manager",
    "url": "https://www.ycombinator.com/companies/vena-vitals/jobs/qRFk4gc-r-d-process-manufacturing-manager",
    "datePosted": null,
@@ -44884,6 +45150,20 @@
    "src": "yc",
    "page": "https://join.getontop.com/",
    "crawledAt": 1797573306802
+  },
+  {
+   "title": "Product Engineer, AI",
+   "url": "https://www.chatwoot.com/careers#product-engineer-ai",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Chatwoot",
+   "website": "chatwoot.com",
+   "src": "yc",
+   "page": "https://www.chatwoot.com/",
+   "crawledAt": 1797586489850
   },
   {
    "title": "Software Development Engineer",
@@ -69458,6 +69738,71 @@
    "crawledAt": 1797579259201
   },
   {
+   "title": "Founding Designer",
+   "url": "https://interfere.com/careers/founding-designer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Interfere",
+   "website": "interfere.com",
+   "src": "nyc",
+   "crawledAt": 1797586424506
+  },
+  {
+   "title": "Founding Product Engineer",
+   "url": "https://interfere.com/careers/founding-product-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Interfere",
+   "website": "interfere.com",
+   "src": "nyc",
+   "crawledAt": 1797586424506
+  },
+  {
+   "title": "Security Engineer",
+   "url": "https://interfere.com/careers/security-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Interfere",
+   "website": "interfere.com",
+   "src": "nyc",
+   "crawledAt": 1797586424506
+  },
+  {
+   "title": "Software Engineer, AI/ML",
+   "url": "https://interfere.com/careers/software-engineer-ai-ml",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Interfere",
+   "website": "interfere.com",
+   "src": "nyc",
+   "crawledAt": 1797586424506
+  },
+  {
+   "title": "Software Engineer, Data",
+   "url": "https://interfere.com/careers/software-engineer-data",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Interfere",
+   "website": "interfere.com",
+   "src": "nyc",
+   "crawledAt": 1797586424506
+  },
+  {
    "title": "Full Stack Engineer",
    "url": "https://noso.so/careers#full-stack-engineer",
    "datePosted": null,
@@ -90014,6 +90359,19 @@
    "crawledAt": 1797573740548
   },
   {
+   "title": "executive recruiter",
+   "url": "https://www.kasplacement.com/careers/#executive-recruiter",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "KAS Placement",
+   "website": "kasplacement.com",
+   "src": "nyc",
+   "crawledAt": 1797586444108
+  },
+  {
    "title": "Solutions Consultant",
    "url": "https://careers.lloydslistintelligence.com/jobs/8886938-solutions-consultant",
    "datePosted": null,
@@ -98002,6 +98360,32 @@
    "src": "nyc",
    "page": "https://www.augury.com/careers/",
    "crawledAt": 1797572417500
+  },
+  {
+   "title": "Senior Packaging Engineer",
+   "url": "https://mybillie.com/pages/careers#senior-packaging-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Billie",
+   "website": "mybillie.com",
+   "src": "nyc",
+   "crawledAt": 1797586443773
+  },
+  {
+   "title": "Brand Manager",
+   "url": "https://mybillie.com/pages/careers#brand-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Billie",
+   "website": "mybillie.com",
+   "src": "nyc",
+   "crawledAt": 1797586443773
   },
   {
    "title": "Retail Sales Associate",
@@ -108993,6 +109377,45 @@
    "src": "nyc",
    "page": "https://www.loginextsolutions.com/careers",
    "crawledAt": 1797574699983
+  },
+  {
+   "title": "Tumi Langa, Sales Director, Africa",
+   "url": "https://www.liveu.tv/company/careers#tumi-langa-sales-director-africa",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "LiveU",
+   "website": "liveu.tv",
+   "src": "nyc",
+   "crawledAt": 1797586454100
+  },
+  {
+   "title": "Avigail Camon, Software Director",
+   "url": "https://www.liveu.tv/company/careers#avigail-camon-software-director",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "LiveU",
+   "website": "liveu.tv",
+   "src": "nyc",
+   "crawledAt": 1797586454100
+  },
+  {
+   "title": "Toby Liu, Tech Director, China",
+   "url": "https://www.liveu.tv/company/careers#toby-liu-tech-director-china",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "LiveU",
+   "website": "liveu.tv",
+   "src": "nyc",
+   "crawledAt": 1797586454100
   },
   {
    "title": "Freight and Logistics Manager",
@@ -139197,6 +139620,48 @@
    "src": "h1b",
    "page": "https://suthratech.com/jobs",
    "crawledAt": 1797580422192
+  },
+  {
+   "title": "Senior Power Platform Developer",
+   "url": "https://discovertechnologies.com/careers/#senior-power-platform-developer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "DISCOVER TECHNOLOGIES INC",
+   "website": "discovertechnologies.com",
+   "src": "h1b",
+   "page": "https://discovertechnologies.com/join-us/",
+   "crawledAt": 1797586496574
+  },
+  {
+   "title": "MS Exchange Technical Lead",
+   "url": "https://discovertechnologies.com/careers/#ms-exchange-technical-lead",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "DISCOVER TECHNOLOGIES INC",
+   "website": "discovertechnologies.com",
+   "src": "h1b",
+   "page": "https://discovertechnologies.com/join-us/",
+   "crawledAt": 1797586496574
+  },
+  {
+   "title": "ServiceNow Technical Platform & QA Lead",
+   "url": "https://discovertechnologies.com/careers/#servicenow-technical-platform-qa-lead",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "DISCOVER TECHNOLOGIES INC",
+   "website": "discovertechnologies.com",
+   "src": "h1b",
+   "page": "https://discovertechnologies.com/join-us/",
+   "crawledAt": 1797586496574
   },
   {
    "title": "Electrical Engineer- (#NY-HC-EE-04)",
@@ -324672,7 +325137,7 @@
    "company": "IPG PHOTONICS CORPORATION",
    "website": "ipgphotonics.com",
    "src": "h1b",
-   "crawledAt": 1797422809606
+   "crawledAt": 1797586312779
   },
   {
    "title": "Electrical Engineer",
@@ -324685,7 +325150,7 @@
    "company": "IPG PHOTONICS CORPORATION",
    "website": "ipgphotonics.com",
    "src": "h1b",
-   "crawledAt": 1797422809606
+   "crawledAt": 1797586312779
   },
   {
    "title": "Medical Device Manufacturing Engineer",
@@ -324698,7 +325163,7 @@
    "company": "IPG PHOTONICS CORPORATION",
    "website": "ipgphotonics.com",
    "src": "h1b",
-   "crawledAt": 1797422809606
+   "crawledAt": 1797586312779
   },
   {
    "title": "Lead Laser Component Reliability Engineer",
@@ -324711,7 +325176,7 @@
    "company": "IPG PHOTONICS CORPORATION",
    "website": "ipgphotonics.com",
    "src": "h1b",
-   "crawledAt": 1797422809606
+   "crawledAt": 1797586312779
   },
   {
    "title": "Senior Opto Mechanical Engineer",
@@ -324724,7 +325189,7 @@
    "company": "IPG PHOTONICS CORPORATION",
    "website": "ipgphotonics.com",
    "src": "h1b",
-   "crawledAt": 1797422809606
+   "crawledAt": 1797586312779
   },
   {
    "title": "M&V Service Representative",
@@ -324737,7 +325202,7 @@
    "company": "TEXAS A&M UNIVERSITY CENTRAL TEXAS",
    "website": "tamuct.edu",
    "src": "h1b",
-   "crawledAt": 1797422823682
+   "crawledAt": 1797586312633
   },
   {
    "title": "General Counsel",
@@ -324876,7 +325341,7 @@
    "company": "COMMUNITY HOSPITAL",
    "website": "yourcommunityhospital.com",
    "src": "h1b",
-   "crawledAt": 1797422862282
+   "crawledAt": 1797586317840
   },
   {
    "title": "Medical Staff Recruitment Coordinator",
@@ -324889,7 +325354,7 @@
    "company": "COMMUNITY HOSPITAL",
    "website": "yourcommunityhospital.com",
    "src": "h1b",
-   "crawledAt": 1797422862282
+   "crawledAt": 1797586317840
   },
   {
    "title": "Plant Manager",
@@ -325154,7 +325619,7 @@
    "company": "SOUTHERN NEW HAMPSHIRE UNIVERSITY",
    "website": "snhu.edu",
    "src": "h1b",
-   "crawledAt": 1797422902163
+   "crawledAt": 1797586319931
   },
   {
    "title": "Marketing & Communications",
@@ -325167,33 +325632,7 @@
    "company": "SOUTHERN NEW HAMPSHIRE UNIVERSITY",
    "website": "snhu.edu",
    "src": "h1b",
-   "crawledAt": 1797422902163
-  },
-  {
-   "title": "Senior Security Engineer, Microsoft Stack",
-   "url": "https://jobs.snhu.edu/en/jobs/r0014885/senior-security-engineer-microsoft-stack/",
-   "datePosted": null,
-   "locations": [],
-   "employmentType": null,
-   "startDate": null,
-   "via": "link",
-   "company": "SOUTHERN NEW HAMPSHIRE UNIVERSITY",
-   "website": "snhu.edu",
-   "src": "h1b",
-   "crawledAt": 1797422902163
-  },
-  {
-   "title": "Faculty Scheduling Coordinator",
-   "url": "https://jobs.snhu.edu/en/jobs/r0014966/faculty-scheduling-coordinator/",
-   "datePosted": null,
-   "locations": [],
-   "employmentType": null,
-   "startDate": null,
-   "via": "link",
-   "company": "SOUTHERN NEW HAMPSHIRE UNIVERSITY",
-   "website": "snhu.edu",
-   "src": "h1b",
-   "crawledAt": 1797422902163
+   "crawledAt": 1797586319931
   },
   {
    "title": "Assistant/Associate Professor, Nursing",
@@ -325206,11 +325645,11 @@
    "company": "MIDWESTERN STATE UNIVERSITY",
    "website": "msutexas.edu",
    "src": "h1b",
-   "crawledAt": 1797422911662
+   "crawledAt": 1797586328543
   },
   {
-   "title": "Account Representative - I",
-   "url": "https://jobs.nal.com/job/Farmington-Hills-Account-Representative-I-MI-48331/1451537000/",
+   "title": "Production Engineering - Manager",
+   "url": "https://jobs.nal.com/job/Muscle-Shoals-Production-Engineering-Manager-AL-35661/1378336800/",
    "datePosted": null,
    "locations": [],
    "employmentType": null,
@@ -325219,7 +325658,20 @@
    "company": "NORTH AMERICAN LIGHTING INC",
    "website": "nal.com",
    "src": "h1b",
-   "crawledAt": 1797422920824
+   "crawledAt": 1797586325832
+  },
+  {
+   "title": "Human Resources Intern",
+   "url": "https://jobs.nal.com/job/Muscle-Shoals-Human-Resources-Intern-AL-35661/1459559400/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": "INTERN",
+   "startDate": null,
+   "via": "link",
+   "company": "NORTH AMERICAN LIGHTING INC",
+   "website": "nal.com",
+   "src": "h1b",
+   "crawledAt": 1797586325832
   },
   {
    "title": "Procurement Engineer - II",
@@ -325232,20 +325684,20 @@
    "company": "NORTH AMERICAN LIGHTING INC",
    "website": "nal.com",
    "src": "h1b",
-   "crawledAt": 1797422920824
+   "crawledAt": 1797586325832
   },
   {
-   "title": "Business Intern",
-   "url": "https://jobs.nal.com/job/Muscle-Shoals-Business-Intern-AL-35661/1451495800/",
+   "title": "Account Representative - I",
+   "url": "https://jobs.nal.com/job/Farmington-Hills-Account-Representative-I-MI-48331/1451537000/",
    "datePosted": null,
    "locations": [],
-   "employmentType": "INTERN",
+   "employmentType": null,
    "startDate": null,
    "via": "link",
    "company": "NORTH AMERICAN LIGHTING INC",
    "website": "nal.com",
    "src": "h1b",
-   "crawledAt": 1797422920824
+   "crawledAt": 1797586325832
   },
   {
    "title": "Engineering Intern",
@@ -325258,7 +325710,72 @@
    "company": "NORTH AMERICAN LIGHTING INC",
    "website": "nal.com",
    "src": "h1b",
-   "crawledAt": 1797422920824
+   "crawledAt": 1797586325832
+  },
+  {
+   "title": "Business Intern",
+   "url": "https://jobs.nal.com/job/Muscle-Shoals-Business-Intern-AL-35661/1451495800/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": "INTERN",
+   "startDate": null,
+   "via": "link",
+   "company": "NORTH AMERICAN LIGHTING INC",
+   "website": "nal.com",
+   "src": "h1b",
+   "crawledAt": 1797586325832
+  },
+  {
+   "title": "Quality Engineer - II",
+   "url": "https://jobs.nal.com/job/Salem-Quality-Engineer-II-IL-62881/1459309400/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "NORTH AMERICAN LIGHTING INC",
+   "website": "nal.com",
+   "src": "h1b",
+   "crawledAt": 1797586325832
+  },
+  {
+   "title": "Program Manager",
+   "url": "https://jobs.nal.com/job/Salem-Program-Manager-IL-62881/1459310200/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "NORTH AMERICAN LIGHTING INC",
+   "website": "nal.com",
+   "src": "h1b",
+   "crawledAt": 1797586325832
+  },
+  {
+   "title": "Launch Engineer - I",
+   "url": "https://jobs.nal.com/job/Salem-Launch-Engineer-I-IL-62881/1459306200/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "NORTH AMERICAN LIGHTING INC",
+   "website": "nal.com",
+   "src": "h1b",
+   "crawledAt": 1797586325832
+  },
+  {
+   "title": "Launch Engineer - II",
+   "url": "https://jobs.nal.com/job/Muscle-Shoals-Launch-Engineer-II-AL-35661/1459308300/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "NORTH AMERICAN LIGHTING INC",
+   "website": "nal.com",
+   "src": "h1b",
+   "crawledAt": 1797586325832
   },
   {
    "title": "Production Engineer - II",
@@ -325271,7 +325788,7 @@
    "company": "NORTH AMERICAN LIGHTING INC",
    "website": "nal.com",
    "src": "h1b",
-   "crawledAt": 1797422920824
+   "crawledAt": 1797586325832
   },
   {
    "title": "Quality Engineer - I",
@@ -325284,150 +325801,7 @@
    "company": "NORTH AMERICAN LIGHTING INC",
    "website": "nal.com",
    "src": "h1b",
-   "crawledAt": 1797422920824
-  },
-  {
-   "title": "Packaging Engineer - I",
-   "url": "https://jobs.nal.com/job/Paris-Packaging-Engineer-I-IL-61944/1420093400/",
-   "datePosted": null,
-   "locations": [],
-   "employmentType": null,
-   "startDate": null,
-   "via": "link",
-   "company": "NORTH AMERICAN LIGHTING INC",
-   "website": "nal.com",
-   "src": "h1b",
-   "crawledAt": 1797422920824
-  },
-  {
-   "title": "Production Control Planner - I",
-   "url": "https://jobs.nal.com/job/Salem-Production-Control-Planner-I-IL-62881/1449876900/",
-   "datePosted": null,
-   "locations": [],
-   "employmentType": null,
-   "startDate": null,
-   "via": "link",
-   "company": "NORTH AMERICAN LIGHTING INC",
-   "website": "nal.com",
-   "src": "h1b",
-   "crawledAt": 1797422920824
-  },
-  {
-   "title": "Quality Engineer - I",
-   "url": "https://jobs.nal.com/job/Mattoon-Quality-Engineer-I-IL-61938/1449844900/",
-   "datePosted": null,
-   "locations": [],
-   "employmentType": null,
-   "startDate": null,
-   "via": "link",
-   "company": "NORTH AMERICAN LIGHTING INC",
-   "website": "nal.com",
-   "src": "h1b",
-   "crawledAt": 1797422920824
-  },
-  {
-   "title": "Supplier Tooling Engineer - II",
-   "url": "https://jobs.nal.com/job/Paris-Supplier-Tooling-Engineer-II-IL-61944/1449877700/",
-   "datePosted": null,
-   "locations": [],
-   "employmentType": null,
-   "startDate": null,
-   "via": "link",
-   "company": "NORTH AMERICAN LIGHTING INC",
-   "website": "nal.com",
-   "src": "h1b",
-   "crawledAt": 1797422920824
-  },
-  {
-   "title": "Equipment Engineer - Sr",
-   "url": "https://jobs.nal.com/job/Muscle-Shoals-Equipment-Engineer-Sr-AL-35661/1449878600/",
-   "datePosted": null,
-   "locations": [],
-   "employmentType": null,
-   "startDate": null,
-   "via": "link",
-   "company": "NORTH AMERICAN LIGHTING INC",
-   "website": "nal.com",
-   "src": "h1b",
-   "crawledAt": 1797422920824
-  },
-  {
-   "title": "Manufacturing Engineer - I",
-   "url": "https://jobs.nal.com/job/Muscle-Shoals-Manufacturing-Engineer-I-AL-35661/1449847200/",
-   "datePosted": null,
-   "locations": [],
-   "employmentType": null,
-   "startDate": null,
-   "via": "link",
-   "company": "NORTH AMERICAN LIGHTING INC",
-   "website": "nal.com",
-   "src": "h1b",
-   "crawledAt": 1797422920824
-  },
-  {
-   "title": "Manufacturing Engineer - II",
-   "url": "https://jobs.nal.com/job/Salem-Manufacturing-Engineer-II-IL-62881/1410024200/",
-   "datePosted": null,
-   "locations": [],
-   "employmentType": null,
-   "startDate": null,
-   "via": "link",
-   "company": "NORTH AMERICAN LIGHTING INC",
-   "website": "nal.com",
-   "src": "h1b",
-   "crawledAt": 1797422920824
-  },
-  {
-   "title": "Quality Systems Administrator",
-   "url": "https://jobs.nal.com/job/Salem-Quality-Systems-Administrator-IL-62881/1457303900/",
-   "datePosted": null,
-   "locations": [],
-   "employmentType": null,
-   "startDate": null,
-   "via": "link",
-   "company": "NORTH AMERICAN LIGHTING INC",
-   "website": "nal.com",
-   "src": "h1b",
-   "crawledAt": 1797422920824
-  },
-  {
-   "title": "Equipment Engineer - I",
-   "url": "https://jobs.nal.com/job/Salem-Equipment-Engineer-I-IL-62881/1457299100/",
-   "datePosted": null,
-   "locations": [],
-   "employmentType": null,
-   "startDate": null,
-   "via": "link",
-   "company": "NORTH AMERICAN LIGHTING INC",
-   "website": "nal.com",
-   "src": "h1b",
-   "crawledAt": 1797422920824
-  },
-  {
-   "title": "Human Resources Generalist - I",
-   "url": "https://jobs.nal.com/job/Salem-Human-Resources-Generalist-I-IL-62881/1457304900/",
-   "datePosted": null,
-   "locations": [],
-   "employmentType": null,
-   "startDate": null,
-   "via": "link",
-   "company": "NORTH AMERICAN LIGHTING INC",
-   "website": "nal.com",
-   "src": "h1b",
-   "crawledAt": 1797422920824
-  },
-  {
-   "title": "Electronics Engineer - Sr",
-   "url": "https://jobs.nal.com/job/Farmington-Hills-Electronics-Engineer-Sr-MI-48331/1392281800/",
-   "datePosted": null,
-   "locations": [],
-   "employmentType": null,
-   "startDate": null,
-   "via": "link",
-   "company": "NORTH AMERICAN LIGHTING INC",
-   "website": "nal.com",
-   "src": "h1b",
-   "crawledAt": 1797422920824
+   "crawledAt": 1797586325832
   },
   {
    "title": "Digital Lead, Marketing",
@@ -325440,7 +325814,7 @@
    "company": "PLYMOUTH ROCK ASSURANCE CORP",
    "website": "plymouthrock.com",
    "src": "h1b",
-   "crawledAt": 1797422924075
+   "crawledAt": 1797586329182
   },
   {
    "title": "Lead Data Scientist, Product",
@@ -325453,7 +325827,7 @@
    "company": "PLYMOUTH ROCK ASSURANCE CORP",
    "website": "plymouthrock.com",
    "src": "h1b",
-   "crawledAt": 1797422924075
+   "crawledAt": 1797586329182
   },
   {
    "title": "Senior Systems Engineer",
@@ -325466,7 +325840,7 @@
    "company": "SUNRISE FUTURES LLC",
    "website": "sunrisefutures.com",
    "src": "h1b",
-   "crawledAt": 1797422941645
+   "crawledAt": 1797586334122
   },
   {
    "title": "Senior Quantitative Researcher/Strategy Developer",
@@ -325479,7 +325853,7 @@
    "company": "SUNRISE FUTURES LLC",
    "website": "sunrisefutures.com",
    "src": "h1b",
-   "crawledAt": 1797422941645
+   "crawledAt": 1797586334122
   },
   {
    "title": "Quantitative Researcher/Strategy Developer",
@@ -325492,7 +325866,7 @@
    "company": "SUNRISE FUTURES LLC",
    "website": "sunrisefutures.com",
    "src": "h1b",
-   "crawledAt": 1797422941645
+   "crawledAt": 1797586334122
   },
   {
    "title": "Software Developer",
@@ -325505,7 +325879,7 @@
    "company": "SUNRISE FUTURES LLC",
    "website": "sunrisefutures.com",
    "src": "h1b",
-   "crawledAt": 1797422941645
+   "crawledAt": 1797586334122
   },
   {
    "title": "School Psychology Internship Program - Specialist Level",
@@ -325518,7 +325892,7 @@
    "company": "GUILFORD COUNTY SCHOOLS",
    "website": "gcsnc.com",
    "src": "h1b",
-   "crawledAt": 1797422974515
+   "crawledAt": 1797586337272
   },
   {
    "title": "Anais Dudragne, Production Manager",
@@ -325545,7 +325919,7 @@
    "company": "NORTH AMERICAN UNIVERSITY",
    "website": "na.edu",
    "src": "h1b",
-   "crawledAt": 1797422986772
+   "crawledAt": 1797586348385
   },
   {
    "title": "Ged Kenslea, AHF Senior Director, Communications",
@@ -325558,7 +325932,7 @@
    "company": "AIDS HEALTHCARE FOUNDATION",
    "website": "aidshealth.org",
    "src": "h1b",
-   "crawledAt": 1797422992305
+   "crawledAt": 1797586342451
   },
   {
    "title": "Imara Canady, AHF National Communications Director",
@@ -325571,7 +325945,7 @@
    "company": "AIDS HEALTHCARE FOUNDATION",
    "website": "aidshealth.org",
    "src": "h1b",
-   "crawledAt": 1797422992305
+   "crawledAt": 1797586342451
   },
   {
    "title": "Executive Director of Special Education and Health Services",
@@ -325980,7 +326354,7 @@
    "company": "RENT A CENTER INC",
    "website": "rentacenter.com",
    "src": "h1b",
-   "crawledAt": 1797423226649
+   "crawledAt": 1797586355112
   },
   {
    "title": "Account Manager",
@@ -325993,7 +326367,20 @@
    "company": "RENT A CENTER INC",
    "website": "rentacenter.com",
    "src": "h1b",
-   "crawledAt": 1797423226649
+   "crawledAt": 1797586355112
+  },
+  {
+   "title": "Account Manager",
+   "url": "https://raccareers.com/account-manager/job/0159C54AA7FA26074F40846B116610FB",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "RENT A CENTER INC",
+   "website": "rentacenter.com",
+   "src": "h1b",
+   "crawledAt": 1797586355112
   },
   {
    "title": "Account Manager",
@@ -326006,7 +326393,7 @@
    "company": "RENT A CENTER INC",
    "website": "rentacenter.com",
    "src": "h1b",
-   "crawledAt": 1797423226649
+   "crawledAt": 1797586355112
   },
   {
    "title": "Account Manager",
@@ -326019,7 +326406,7 @@
    "company": "RENT A CENTER INC",
    "website": "rentacenter.com",
    "src": "h1b",
-   "crawledAt": 1797423226649
+   "crawledAt": 1797586355112
   },
   {
    "title": "Account Manager",
@@ -326032,7 +326419,7 @@
    "company": "RENT A CENTER INC",
    "website": "rentacenter.com",
    "src": "h1b",
-   "crawledAt": 1797423226649
+   "crawledAt": 1797586355112
   },
   {
    "title": "Account Manager",
@@ -326045,7 +326432,7 @@
    "company": "RENT A CENTER INC",
    "website": "rentacenter.com",
    "src": "h1b",
-   "crawledAt": 1797423226649
+   "crawledAt": 1797586355112
   },
   {
    "title": "Account Manager",
@@ -326058,7 +326445,7 @@
    "company": "RENT A CENTER INC",
    "website": "rentacenter.com",
    "src": "h1b",
-   "crawledAt": 1797423226649
+   "crawledAt": 1797586355112
   },
   {
    "title": "Account Manager",
@@ -326071,7 +326458,7 @@
    "company": "RENT A CENTER INC",
    "website": "rentacenter.com",
    "src": "h1b",
-   "crawledAt": 1797423226649
+   "crawledAt": 1797586355112
   },
   {
    "title": "Account Manager",
@@ -326084,20 +326471,7 @@
    "company": "RENT A CENTER INC",
    "website": "rentacenter.com",
    "src": "h1b",
-   "crawledAt": 1797423226649
-  },
-  {
-   "title": "Account Manager",
-   "url": "https://raccareers.com/account-manager/job/06991526A53E860609BA16D1C754B5CB",
-   "datePosted": null,
-   "locations": [],
-   "employmentType": null,
-   "startDate": null,
-   "via": "link",
-   "company": "RENT A CENTER INC",
-   "website": "rentacenter.com",
-   "src": "h1b",
-   "crawledAt": 1797423226649
+   "crawledAt": 1797586355112
   },
   {
    "title": "Pharmacy Operations Specialist (Trainer)",
@@ -327244,7 +327618,7 @@
    "company": "SEALED AIR CORPORATION",
    "website": "sealedair.com",
    "src": "h1b",
-   "crawledAt": 1797423236860
+   "crawledAt": 1797586353171
   },
   {
    "title": "TALENT PARTNER COORDINATOR",
@@ -327257,7 +327631,7 @@
    "company": "INTERNATIONAL LEADERSHIP OF TEXAS",
    "website": "iltexas.org",
    "src": "h1b",
-   "crawledAt": 1797423303797
+   "crawledAt": 1797586362226
   },
   {
    "title": "HR PROJECT COORDINATOR",
@@ -327270,7 +327644,7 @@
    "company": "INTERNATIONAL LEADERSHIP OF TEXAS",
    "website": "iltexas.org",
    "src": "h1b",
-   "crawledAt": 1797423303797
+   "crawledAt": 1797586362226
   },
   {
    "title": "HUMAN RESOURCES STAFFING SPECIALIST, HOUSTON COUNTY",
@@ -327283,7 +327657,7 @@
    "company": "INTERNATIONAL LEADERSHIP OF TEXAS",
    "website": "iltexas.org",
    "src": "h1b",
-   "crawledAt": 1797423303797
+   "crawledAt": 1797586362226
   },
   {
    "title": "Intern of the Year Nomination",
@@ -327534,7 +327908,7 @@
    "company": "SANMINA CORPORATION",
    "website": "sanmina.com",
    "src": "h1b",
-   "crawledAt": 1797423345175
+   "crawledAt": 1797586365295
   },
   {
    "title": "Faculty & Administrator",
@@ -328905,7 +329279,7 @@
    "company": "HYLIION INC",
    "website": "hyliion.com",
    "src": "h1b",
-   "crawledAt": 1797423559835
+   "crawledAt": 1797586367680
   },
   {
    "title": "Rejuvenate Coordinator",
@@ -329604,7 +329978,7 @@
    "company": "RESEARCHDX",
    "website": "researchdx.com",
    "src": "h1b",
-   "crawledAt": 1797423597199
+   "crawledAt": 1797586376038
   },
   {
    "title": "Campus Operations",
@@ -329715,7 +330089,7 @@
    "company": "SP TEKS INC",
    "website": "spteks.com",
    "src": "h1b",
-   "crawledAt": 1797423626923
+   "crawledAt": 1797586373513
   },
   {
    "title": "Backend Developer",
@@ -329728,7 +330102,7 @@
    "company": "SP TEKS INC",
    "website": "spteks.com",
    "src": "h1b",
-   "crawledAt": 1797423626923
+   "crawledAt": 1797586373513
   },
   {
    "title": "Frontend Developer",
@@ -329741,7 +330115,7 @@
    "company": "SP TEKS INC",
    "website": "spteks.com",
    "src": "h1b",
-   "crawledAt": 1797423626923
+   "crawledAt": 1797586373513
   },
   {
    "title": "Manager, Trial Success Remote - US",
