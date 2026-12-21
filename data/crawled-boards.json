@@ -1,26 +1,26 @@
 {
- "generated": "2026-12-21T08:16:06.241Z",
+ "generated": "2026-12-21T08:22:29.395Z",
  "companies": 22940,
  "status": {
-  "found": 3514,
-  "no-ats": 15394,
+  "found": 3496,
+  "no-ats": 15401,
   "site": 4001,
-  "down": 31
+  "down": 42
  },
  "byType": {
   "dover": 8,
-  "ashby": 728,
-  "workday": 631,
-  "lever": 305,
-  "gh": 951,
-  "gem": 72,
-  "rippling": 161,
+  "ashby": 727,
+  "workday": 628,
+  "lever": 303,
+  "gh": 946,
+  "gem": 71,
+  "rippling": 160,
   "workable": 195,
-  "bamboohr": 205,
+  "bamboohr": 203,
   "smartrecruiters": 62,
   "recruitee": 29,
-  "eightfold": 42,
-  "icims": 164,
+  "eightfold": 40,
+  "icims": 159,
   "successfactors": 17,
   "oracle": 105
  },
@@ -8139,15 +8139,6 @@
   },
   {
    "type": "workable",
-   "token": "257",
-   "url": "apply.workable.com/257",
-   "label": "257",
-   "website": "257.co",
-   "page": "https://257.co/",
-   "src": "nyc"
-  },
-  {
-   "type": "workable",
    "token": "1kosmos",
    "url": "apply.workable.com/1kosmos",
    "label": "1Kosmos",
@@ -8235,7 +8226,7 @@
    "url": "jobs.ashbyhq.com/absci",
    "label": "AbSci",
    "website": "absci.com",
-   "page": "https://www.absci.com/career/",
+   "page": "https://www.absci.com/careers/",
    "src": "nyc"
   },
   {
@@ -8317,15 +8308,6 @@
    "label": "AccessNow",
    "website": "accessnow.org",
    "page": "https://www.accessnow.org/work-with-us/",
-   "src": "nyc"
-  },
-  {
-   "type": "icims",
-   "token": "mheducation",
-   "url": "careers-mheducation.icims.com",
-   "label": "Achieve3000",
-   "website": "achieve3000.com",
-   "page": "https://careers.mheducation.com/",
    "src": "nyc"
   },
   {
@@ -8427,15 +8409,6 @@
    "label": "Advizr",
    "website": "advizr.com",
    "page": "https://orion.com/careers",
-   "src": "nyc"
-  },
-  {
-   "type": "icims",
-   "token": "adstra",
-   "url": "careers-adstra.icims.com",
-   "label": "Adstra",
-   "website": "adstradata.com",
-   "page": "https://www.adstradata.com/",
    "src": "nyc"
   },
   {
@@ -8681,15 +8654,6 @@
    "label": "Alpha Lion",
    "website": "alphalion.com",
    "page": "https://www.alphalion.com/pages/careers",
-   "src": "nyc"
-  },
-  {
-   "type": "icims",
-   "token": "allvuesystems",
-   "url": "careers-allvuesystems.icims.com",
-   "label": "Allvue Systems",
-   "website": "allvuesystems.com",
-   "page": "https://careers.allvuesystems.com/",
    "src": "nyc"
   },
   {
@@ -8968,7 +8932,7 @@
    "url": "jobs.ashbyhq.com/august",
    "label": "August Law",
    "website": "augustlaw.com",
-   "page": "https://www.august.law/careers",
+   "page": "https://august.law/careers",
    "src": "nyc"
   },
   {
@@ -9286,22 +9250,12 @@
    "src": "nyc"
   },
   {
-   "type": "workday",
-   "token": "genmills.wd1.myworkdayjobs.com",
-   "url": "genmills.wd1.myworkdayjobs.com/GMI_External_Careers",
-   "site": "GMI_External_Careers",
-   "label": "Blue Buffalo",
-   "website": "bluebuffalo.com",
-   "page": "https://www.careers.generalmills.com/",
-   "src": "nyc"
-  },
-  {
    "type": "recruitee",
    "token": "bluecrux",
    "url": "bluecrux.recruitee.com",
    "label": "Bluecrux",
    "website": "bluecrux.com",
-   "page": "https://bluecrux.com/careers/senior-product-and-support-specialist",
+   "page": "https://bluecrux.com/careers/ai-data-scientist-1",
    "src": "nyc"
   },
   {
@@ -9426,15 +9380,6 @@
    "label": "Bridgepoint Investment Banking",
    "website": "bridgepointib.com",
    "page": "https://bridgepointib.com/about/",
-   "src": "nyc"
-  },
-  {
-   "type": "gh",
-   "token": "brightcoreenergy",
-   "url": "job-boards.greenhouse.io/brightcoreenergy",
-   "label": "Brightcore Energy",
-   "website": "brightcoreenergy.com",
-   "page": "https://brightcoreenergy.com/careers/",
    "src": "nyc"
   },
   {
@@ -9658,15 +9603,6 @@
    "label": "Bringoz",
    "website": "bringoz.com",
    "page": "https://www.bringoz.com/careers/",
-   "src": "nyc"
-  },
-  {
-   "type": "gh",
-   "token": "catchpoint",
-   "url": "boards.greenhouse.io/embed/job_board/js?for=catchpoint",
-   "label": "Catchpoint",
-   "website": "catchpoint.com",
-   "page": "https://www.catchpoint.com/careers",
    "src": "nyc"
   },
   {
@@ -10086,15 +10022,6 @@
    "src": "nyc"
   },
   {
-   "type": "gem",
-   "token": "gem",
-   "url": "jobs.gem.com/gem",
-   "label": "Constrafor",
-   "website": "constrafor.com",
-   "page": "https://www.constrafor.com/careers",
-   "src": "nyc"
-  },
-  {
    "type": "gh",
    "token": "conviva",
    "url": "boards.greenhouse.io/embed/job_board/js?for=conviva",
@@ -10119,15 +10046,6 @@
    "label": "Convene",
    "website": "convene.com",
    "page": "https://convene.com/careers/",
-   "src": "nyc"
-  },
-  {
-   "type": "bamboohr",
-   "token": "corporateinsight",
-   "url": "corporateinsight.bamboohr.com/jobs",
-   "label": "Corporate Insight",
-   "website": "corporateinsight.com",
-   "page": "https://corporateinsight.com/careers-at-corporate-insight/",
    "src": "nyc"
   },
   {
@@ -10173,15 +10091,6 @@
    "label": "CreatorIQ",
    "website": "creatoriq.com",
    "page": "https://www.creatoriq.com/careers",
-   "src": "nyc"
-  },
-  {
-   "type": "ashby",
-   "token": "creditgenie",
-   "url": "jobs.ashbyhq.com/creditgenie",
-   "label": "Credit Genie",
-   "website": "creditgenie.com",
-   "page": "https://creditgenie.com/",
    "src": "nyc"
   },
   {
@@ -10262,15 +10171,6 @@
    "url": "job-boards.greenhouse.io/embed/job_board?for=cuyana",
    "label": "Cuyana",
    "website": "cuyana.com",
-   "src": "nyc"
-  },
-  {
-   "type": "gh",
-   "token": "dameproducts",
-   "url": "boards.greenhouse.io/embed/job_board/js?for=dameproducts",
-   "label": "Dame Products",
-   "website": "dame.com",
-   "page": "https://dame.com/",
    "src": "nyc"
   },
   {
@@ -10413,7 +10313,7 @@
   {
    "type": "gh",
    "token": "degreed",
-   "url": "job-boards.greenhouse.io/degreed",
+   "url": "boards.greenhouse.io/degreed",
    "label": "Degreed",
    "website": "degreed.com",
    "page": "https://degreed.com/experience/careers/",
@@ -10793,15 +10693,6 @@
   },
   {
    "type": "rippling",
-   "token": "exacare-inc",
-   "url": "ats.rippling.com/exacare-inc",
-   "label": "ExaCare",
-   "website": "exacare.com",
-   "page": "https://www.exacare.com/careers",
-   "src": "nyc"
-  },
-  {
-   "type": "rippling",
    "token": "en-GB",
    "url": "ats.rippling.com/en-GB",
    "label": "ExaCare",
@@ -10879,15 +10770,6 @@
    "label": "FACULTY",
    "website": "faculty.ai",
    "page": "https://faculty.ai/en-gb/job-board",
-   "src": "nyc"
-  },
-  {
-   "type": "icims",
-   "token": "enerpac",
-   "url": "careers-enerpac.icims.com",
-   "label": "Enerpac Tool Group",
-   "website": "enerpactoolgroup.com",
-   "page": "https://careers.enerpactoolgroup.com/careers-home",
    "src": "nyc"
   },
   {
@@ -11338,8 +11220,8 @@
   },
   {
    "type": "gh",
-   "token": "accordiencegroup",
-   "url": "boards.eu.greenhouse.io/embed/job_board/js?for=accordiencegroup",
+   "token": "graylinggroup",
+   "url": "boards.eu.greenhouse.io/embed/job_board/js?for=graylinggroup",
    "label": "Grayling",
    "website": "grayling.com",
    "page": "https://grayling.com/join-us/",
@@ -11615,24 +11497,6 @@
    "label": "Human Agency",
    "website": "humanagency.com",
    "page": "https://www.humanagency.com/careers",
-   "src": "nyc"
-  },
-  {
-   "type": "eightfold",
-   "token": "paypal",
-   "url": "paypal.eightfold.ai",
-   "label": "Honey",
-   "website": "joinhoney.com",
-   "page": "https://paypal.eightfold.ai/careers?Brand=honey",
-   "src": "nyc"
-  },
-  {
-   "type": "eightfold",
-   "token": "paypal",
-   "url": "paypal.eightfold.ai",
-   "label": "Honey",
-   "website": "joinhoney.com",
-   "page": "https://paypal.eightfold.ai/careers?Brand=honey",
    "src": "nyc"
   },
   {
@@ -11946,7 +11810,7 @@
    "url": "job-boards.greenhouse.io/jukeboxhealth",
    "label": "Jukebox Health",
    "website": "jukeboxhealth.com",
-   "page": "https://jukeboxhealth.com/",
+   "page": "https://www.jukeboxhealth.com/careers",
    "src": "nyc"
   },
   {
@@ -11990,7 +11854,7 @@
    "url": "job-boards.greenhouse.io/kalepa",
    "label": "Kalepa",
    "website": "kalepa.com",
-   "page": "https://kalepa.com/careers/lead-gtm-recruiter",
+   "page": "https://kalepa.com/careers/staff-backend-software-engineer---kalepa-for-operations",
    "src": "nyc"
   },
   {
@@ -12017,7 +11881,7 @@
    "url": "jobs.ashbyhq.com/kaizenlabs",
    "label": "Kaizen Labs",
    "website": "kaizenlabs.com",
-   "page": "https://www.kaizenlabs.co/careers/",
+   "page": "https://kaizenlabs.com/careers",
    "src": "nyc"
   },
   {
@@ -12472,25 +12336,6 @@
    "src": "nyc"
   },
   {
-   "type": "gh",
-   "token": "medium",
-   "url": "job-boards.greenhouse.io/medium",
-   "label": "Medium",
-   "website": "medium.com",
-   "page": "https://medium.com/jobs-at-medium/work-at-medium-959d1a85284e",
-   "src": "nyc"
-  },
-  {
-   "type": "workday",
-   "token": "mcgillandpartners.wd3.myworkdayjobs.com",
-   "url": "mcgillandpartners.wd3.myworkdayjobs.com/MGP",
-   "site": "MGP",
-   "label": "McGill and Partners",
-   "website": "mcgillpartners.com",
-   "page": "https://mcgillpartners.com/career-opportunities/",
-   "src": "nyc"
-  },
-  {
    "type": "workable",
    "token": "medialakeai",
    "url": "apply.workable.com/medialakeai",
@@ -12799,15 +12644,6 @@
    "src": "nyc"
   },
   {
-   "type": "gh",
-   "token": "nearspacelabs",
-   "url": "job-boards.greenhouse.io/nearspacelabs",
-   "label": "Near Space Labs",
-   "website": "nearspacelabs.com",
-   "page": "https://www.nearspacelabs.com/careers",
-   "src": "nyc"
-  },
-  {
    "type": "ashby",
    "token": "nen-creative",
    "url": "jobs.ashbyhq.com/nen-creative",
@@ -13059,9 +12895,9 @@
    "src": "nyc"
   },
   {
-   "type": "lever",
-   "token": "myollie",
-   "url": "jobs.lever.co/myollie",
+   "type": "workable",
+   "token": "ollie",
+   "url": "apply.workable.com/ollie",
    "label": "Ollie",
    "website": "myollie.com",
    "page": "https://www.ollie.com/",
@@ -13091,7 +12927,7 @@
    "url": "job-boards.greenhouse.io/ogilvyaus",
    "label": "Ogilvy Australia",
    "website": "ogilvy.com.au",
-   "page": "https://www.ogilvy.com.au/careers",
+   "page": "https://ogilvy.com.au/careers.html",
    "src": "nyc"
   },
   {
@@ -13164,15 +13000,6 @@
    "label": "Oshi Health",
    "website": "oshihealth.com",
    "page": "https://oshihealth.com/careers/",
-   "src": "nyc"
-  },
-  {
-   "type": "bamboohr",
-   "token": "graphwise",
-   "url": "graphwise.bamboohr.com/careers",
-   "label": "Ontotext",
-   "website": "ontotext.com",
-   "page": "https://graphwise.ai/careers/",
    "src": "nyc"
   },
   {
@@ -13269,8 +13096,8 @@
   },
   {
    "type": "ashby",
-   "token": "parabola-io",
-   "url": "jobs.ashbyhq.com/parabola-io",
+   "token": "prowork.ai",
+   "url": "jobs.ashbyhq.com/prowork.ai",
    "label": "Parabola",
    "website": "parabola.io",
    "page": "https://prowork.ai/careers",
@@ -13681,15 +13508,6 @@
    "label": "Private Medical",
    "website": "privatemedical.org",
    "page": "https://privatemedical.org/",
-   "src": "nyc"
-  },
-  {
-   "type": "lever",
-   "token": "pmaconsultants",
-   "url": "jobs.lever.co/pmaconsultants",
-   "label": "PMA Consultants",
-   "website": "pmaconsultants.com",
-   "page": "https://pmaconsultants.com/careers/",
    "src": "nyc"
   },
   {
@@ -16067,15 +15885,6 @@
    "src": "program"
   },
   {
-   "type": "icims",
-   "token": "pepsico",
-   "url": "careers-pepsico.icims.com",
-   "label": "PepsiCo",
-   "website": "pepsicojobs.com/main/early-careers",
-   "page": "https://www.pepsicojobs.com/main/early-careers",
-   "src": "program"
-  },
-  {
    "type": "workday",
    "token": "ghr.wd1.myworkdayjobs.com",
    "url": "ghr.wd1.myworkdayjobs.com/en-us/lateral-us",
@@ -16100,7 +15909,6 @@
    "url": "eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BNY",
    "label": "BNY",
    "website": "bny.com/corporate/global/en/careers/students.html",
-   "page": "https://www.bny.com/corporate/global/en/about-us/careers/students.html",
    "src": "program"
   },
   {
@@ -16120,16 +15928,6 @@
    "label": "JPMorgan Chase",
    "website": "careers.jpmorgan.com/us/en/students/programs",
    "page": "https://www.jpmorganchase.com/careers/explore-opportunities/programs",
-   "src": "program"
-  },
-  {
-   "type": "workday",
-   "token": "tmobile.wd1.myworkdayjobs.com",
-   "url": "tmobile.wd1.myworkdayjobs.com/External",
-   "site": "External",
-   "label": "T-Mobile",
-   "website": "t-mobile.com/careers/early-career",
-   "page": "https://careers.t-mobile.com/",
    "src": "program"
   },
   {
@@ -250265,7 +250063,7 @@
    "website": "nstarxinc.com",
    "src": "h1b",
    "page": "https://nstarxinc.com/careers/",
-   "crawledAt": 1797753033486
+   "crawledAt": 1797841107078
   },
   {
    "title": "Associate Software Test Engineer, Hyderabad",
@@ -250279,7 +250077,7 @@
    "website": "nstarxinc.com",
    "src": "h1b",
    "page": "https://nstarxinc.com/careers/",
-   "crawledAt": 1797753033486
+   "crawledAt": 1797841107078
   },
   {
    "title": "Technical Manager, Hyderabad",
@@ -250293,7 +250091,7 @@
    "website": "nstarxinc.com",
    "src": "h1b",
    "page": "https://nstarxinc.com/careers/",
-   "crawledAt": 1797753033486
+   "crawledAt": 1797841107078
   },
   {
    "title": "Senior Software Engineer",
@@ -250390,7 +250188,7 @@
    "website": "transparentalsolutions.com",
    "src": "h1b",
    "page": "https://www.transparentalsolutions.com/jobs",
-   "crawledAt": 1797753031705
+   "crawledAt": 1797841113633
   },
   {
    "title": "ServiceNow Platform Integration Specialist",
@@ -250404,7 +250202,7 @@
    "website": "transparentalsolutions.com",
    "src": "h1b",
    "page": "https://www.transparentalsolutions.com/jobs",
-   "crawledAt": 1797753031705
+   "crawledAt": 1797841113633
   },
   {
    "title": "Lead ServiceNow Architect & Developer",
@@ -250418,7 +250216,7 @@
    "website": "transparentalsolutions.com",
    "src": "h1b",
    "page": "https://www.transparentalsolutions.com/jobs",
-   "crawledAt": 1797753031705
+   "crawledAt": 1797841113633
   },
   {
    "title": "Senior Salesforce Developer (Apex & LWC)",
@@ -250432,7 +250230,7 @@
    "website": "transparentalsolutions.com",
    "src": "h1b",
    "page": "https://www.transparentalsolutions.com/jobs",
-   "crawledAt": 1797753031705
+   "crawledAt": 1797841113633
   },
   {
    "title": "Salesforce Cloud & CPQ Developer",
@@ -250446,7 +250244,7 @@
    "website": "transparentalsolutions.com",
    "src": "h1b",
    "page": "https://www.transparentalsolutions.com/jobs",
-   "crawledAt": 1797753031705
+   "crawledAt": 1797841113633
   },
   {
    "title": "Lead Salesforce Platform Engineer",
@@ -250460,7 +250258,7 @@
    "website": "transparentalsolutions.com",
    "src": "h1b",
    "page": "https://www.transparentalsolutions.com/jobs",
-   "crawledAt": 1797753031705
+   "crawledAt": 1797841113633
   },
   {
    "title": "Software Developer",
@@ -251688,7 +251486,7 @@
    "website": "benisontech.com",
    "src": "h1b",
    "page": "https://benisontech.com/careers/",
-   "crawledAt": 1797753050566
+   "crawledAt": 1797841133323
   },
   {
    "title": "Embedded Testing Engineer",
@@ -251702,7 +251500,7 @@
    "website": "benisontech.com",
    "src": "h1b",
    "page": "https://benisontech.com/careers/",
-   "crawledAt": 1797753050566
+   "crawledAt": 1797841133323
   },
   {
    "title": "Java Developer-Telecom",
@@ -251716,7 +251514,7 @@
    "website": "benisontech.com",
    "src": "h1b",
    "page": "https://benisontech.com/careers/",
-   "crawledAt": 1797753050566
+   "crawledAt": 1797841133323
   },
   {
    "title": "Sr Product Security Engineer",
@@ -251730,7 +251528,7 @@
    "website": "benisontech.com",
    "src": "h1b",
    "page": "https://benisontech.com/careers/",
-   "crawledAt": 1797753050566
+   "crawledAt": 1797841133323
   },
   {
    "title": "Sr, Golang Developer - Pune",
@@ -251744,7 +251542,7 @@
    "website": "benisontech.com",
    "src": "h1b",
    "page": "https://benisontech.com/careers/",
-   "crawledAt": 1797753050566
+   "crawledAt": 1797841133323
   },
   {
    "title": "Network Support Manager",
@@ -251758,7 +251556,7 @@
    "website": "benisontech.com",
    "src": "h1b",
    "page": "https://benisontech.com/careers/",
-   "crawledAt": 1797753050566
+   "crawledAt": 1797841133323
   },
   {
    "title": "Network Support Engineer",
@@ -251772,7 +251570,7 @@
    "website": "benisontech.com",
    "src": "h1b",
    "page": "https://benisontech.com/careers/",
-   "crawledAt": 1797753050566
+   "crawledAt": 1797841133323
   },
   {
    "title": "Presales Engineer",
@@ -251786,7 +251584,7 @@
    "website": "benisontech.com",
    "src": "h1b",
    "page": "https://benisontech.com/careers/",
-   "crawledAt": 1797753050566
+   "crawledAt": 1797841133323
   },
   {
    "title": "Azure Cloud Engineer",
@@ -251937,7 +251735,7 @@
    "website": "astuteone.com",
    "src": "h1b",
    "page": "https://astuteone.com/careers",
-   "crawledAt": 1797753038643
+   "crawledAt": 1797841135361
   },
   {
    "title": "Business Analyst",
@@ -251951,7 +251749,7 @@
    "website": "astuteone.com",
    "src": "h1b",
    "page": "https://astuteone.com/careers",
-   "crawledAt": 1797753038643
+   "crawledAt": 1797841135361
   },
   {
    "title": "Systems Analyst",
@@ -251965,7 +251763,7 @@
    "website": "astuteone.com",
    "src": "h1b",
    "page": "https://astuteone.com/careers",
-   "crawledAt": 1797753038643
+   "crawledAt": 1797841135361
   },
   {
    "title": "Staff Engineer",
@@ -252105,7 +251903,7 @@
    "website": "arquitectonica.com",
    "src": "h1b",
    "page": "https://arquitectonica.com/careers/",
-   "crawledAt": 1797753047254
+   "crawledAt": 1797841139522
   },
   {
    "title": "Project Architect",
@@ -252119,7 +251917,7 @@
    "website": "arquitectonica.com",
    "src": "h1b",
    "page": "https://arquitectonica.com/careers/",
-   "crawledAt": 1797753047254
+   "crawledAt": 1797841139522
   },
   {
    "title": "Project Designer",
@@ -252133,7 +251931,7 @@
    "website": "arquitectonica.com",
    "src": "h1b",
    "page": "https://arquitectonica.com/careers/",
-   "crawledAt": 1797753047254
+   "crawledAt": 1797841139522
   },
   {
    "title": "Intermediate Architect",
@@ -252147,7 +251945,7 @@
    "website": "arquitectonica.com",
    "src": "h1b",
    "page": "https://arquitectonica.com/careers/",
-   "crawledAt": 1797753047254
+   "crawledAt": 1797841139522
   },
   {
    "title": "Marketing Manager",
@@ -252161,7 +251959,7 @@
    "website": "arquitectonica.com",
    "src": "h1b",
    "page": "https://arquitectonica.com/careers/",
-   "crawledAt": 1797753047254
+   "crawledAt": 1797841139522
   },
   {
    "title": "Senior Project Architect",
@@ -252175,7 +251973,7 @@
    "website": "arquitectonica.com",
    "src": "h1b",
    "page": "https://arquitectonica.com/careers/",
-   "crawledAt": 1797753047254
+   "crawledAt": 1797841139522
   },
   {
    "title": "Project Manager (Architect)",
@@ -252189,7 +251987,7 @@
    "website": "arquitectonica.com",
    "src": "h1b",
    "page": "https://arquitectonica.com/careers/",
-   "crawledAt": 1797753047254
+   "crawledAt": 1797841139522
   },
   {
    "title": "Senior Manager/Director, Business Development",
@@ -252553,7 +252351,7 @@
    "website": "centrl.io",
    "src": "h1b",
    "page": "https://centrl.io/",
-   "crawledAt": 1797753050841
+   "crawledAt": 1797841137901
   },
   {
    "title": "File Manager",
@@ -252567,7 +252365,7 @@
    "website": "centrl.io",
    "src": "h1b",
    "page": "https://centrl.io/",
-   "crawledAt": 1797753050841
+   "crawledAt": 1797841137901
   },
   {
    "title": "Code Editor",
@@ -252581,7 +252379,7 @@
    "website": "centrl.io",
    "src": "h1b",
    "page": "https://centrl.io/",
-   "crawledAt": 1797753050841
+   "crawledAt": 1797841137901
   },
   {
    "title": "Account Executive - Atlanta",
@@ -252595,7 +252393,7 @@
    "website": "cambridgecomputer.com",
    "src": "h1b",
    "page": "https://www.cambridgecomputer.com/",
-   "crawledAt": 1797753056394
+   "crawledAt": 1797841142305
   },
   {
    "title": "Account Executive - South Carolina",
@@ -252609,7 +252407,7 @@
    "website": "cambridgecomputer.com",
    "src": "h1b",
    "page": "https://www.cambridgecomputer.com/",
-   "crawledAt": 1797753056394
+   "crawledAt": 1797841142305
   },
   {
    "title": "Account Executive - NY Metro",
@@ -252623,7 +252421,7 @@
    "website": "cambridgecomputer.com",
    "src": "h1b",
    "page": "https://www.cambridgecomputer.com/",
-   "crawledAt": 1797753056394
+   "crawledAt": 1797841142305
   },
   {
    "title": "HPC/AI Solution Architect",
@@ -252637,7 +252435,7 @@
    "website": "cambridgecomputer.com",
    "src": "h1b",
    "page": "https://www.cambridgecomputer.com/",
-   "crawledAt": 1797753056394
+   "crawledAt": 1797841142305
   },
   {
    "title": "Operations Specialist",
@@ -252651,7 +252449,7 @@
    "website": "cambridgecomputer.com",
    "src": "h1b",
    "page": "https://www.cambridgecomputer.com/",
-   "crawledAt": 1797753056394
+   "crawledAt": 1797841142305
   },
   {
    "title": "Solutions Specialist – Science-to-HPC/IT",
@@ -252665,7 +252463,7 @@
    "website": "cambridgecomputer.com",
    "src": "h1b",
    "page": "https://www.cambridgecomputer.com/",
-   "crawledAt": 1797753056394
+   "crawledAt": 1797841142305
   },
   {
    "title": "Technical Recruiter",
@@ -252679,7 +252477,7 @@
    "website": "cambridgecomputer.com",
    "src": "h1b",
    "page": "https://www.cambridgecomputer.com/",
-   "crawledAt": 1797753056394
+   "crawledAt": 1797841142305
   },
   {
    "title": "Big Data Engineer (ABDE21)",
@@ -253535,7 +253333,7 @@
    "website": "ebusinesstechs.com",
    "src": "h1b",
    "page": "https://ebusinesstechs.com/jobs",
-   "crawledAt": 1797753065161
+   "crawledAt": 1797841155300
   },
   {
    "title": "Software Engineer",
@@ -253549,7 +253347,7 @@
    "website": "ebusinesstechs.com",
    "src": "h1b",
    "page": "https://ebusinesstechs.com/jobs",
-   "crawledAt": 1797753065161
+   "crawledAt": 1797841155300
   },
   {
    "title": "IT Client Relationship Manager",
@@ -253563,7 +253361,7 @@
    "website": "ebusinesstechs.com",
    "src": "h1b",
    "page": "https://ebusinesstechs.com/jobs",
-   "crawledAt": 1797753065161
+   "crawledAt": 1797841155300
   },
   {
    "title": "Systems Engineer",
@@ -253577,7 +253375,7 @@
    "website": "ebusinesstechs.com",
    "src": "h1b",
    "page": "https://ebusinesstechs.com/jobs",
-   "crawledAt": 1797753065161
+   "crawledAt": 1797841155300
   },
   {
    "title": "Data Engineer",
@@ -253591,7 +253389,7 @@
    "website": "ebusinesstechs.com",
    "src": "h1b",
    "page": "https://ebusinesstechs.com/jobs",
-   "crawledAt": 1797753065161
+   "crawledAt": 1797841155300
   },
   {
    "title": "Senior Electrical Design Engineer",
@@ -254002,7 +253800,7 @@
    "website": "kdmengineering.com",
    "src": "h1b",
    "page": "https://kdmengineering.com/jobs",
-   "crawledAt": 1797753060468
+   "crawledAt": 1797841145863
   },
   {
    "title": "Senior Transmission Engineer",
@@ -254016,7 +253814,7 @@
    "website": "kdmengineering.com",
    "src": "h1b",
    "page": "https://kdmengineering.com/jobs",
-   "crawledAt": 1797753060468
+   "crawledAt": 1797841145863
   },
   {
    "title": "Senior Distribution Engineer – PPL Electric Utilities",
@@ -254030,7 +253828,7 @@
    "website": "kdmengineering.com",
    "src": "h1b",
    "page": "https://kdmengineering.com/jobs",
-   "crawledAt": 1797753060468
+   "crawledAt": 1797841145863
   },
   {
    "title": "Structural Engineer",
@@ -254044,7 +253842,7 @@
    "website": "kdmengineering.com",
    "src": "h1b",
    "page": "https://kdmengineering.com/jobs",
-   "crawledAt": 1797753060468
+   "crawledAt": 1797841145863
   },
   {
    "title": "Network Engineer",
@@ -254408,7 +254206,7 @@
    "website": "greenbergfarrow.com",
    "src": "h1b",
    "page": "https://greenbergfarrow.com/jobs",
-   "crawledAt": 1797753070444
+   "crawledAt": 1797841155443
   },
   {
    "title": "Structural Project Manager",
@@ -254422,7 +254220,7 @@
    "website": "greenbergfarrow.com",
    "src": "h1b",
    "page": "https://greenbergfarrow.com/jobs",
-   "crawledAt": 1797753070444
+   "crawledAt": 1797841155443
   },
   {
    "title": "MEP Senior Project Manager",
@@ -254436,7 +254234,7 @@
    "website": "greenbergfarrow.com",
    "src": "h1b",
    "page": "https://greenbergfarrow.com/jobs",
-   "crawledAt": 1797753070444
+   "crawledAt": 1797841155443
   },
   {
    "title": "SENIOR EMBEDDED SOFTWARE ENGINEER",
@@ -254464,7 +254262,7 @@
    "website": "mwresource.com",
    "src": "h1b",
    "page": "https://mwresource.com/careers/",
-   "crawledAt": 1797753071966
+   "crawledAt": 1797841161136
   },
   {
    "title": "Microsoft 365 Information Security Specialist",
@@ -254478,7 +254276,7 @@
    "website": "mwresource.com",
    "src": "h1b",
    "page": "https://mwresource.com/careers/",
-   "crawledAt": 1797753071966
+   "crawledAt": 1797841161136
   },
   {
    "title": "Power System Network Modeling Engineer",
@@ -254492,7 +254290,7 @@
    "website": "mwresource.com",
    "src": "h1b",
    "page": "https://mwresource.com/careers/",
-   "crawledAt": 1797753071966
+   "crawledAt": 1797841161136
   },
   {
    "title": "Firmware Engineer",
@@ -254506,7 +254304,7 @@
    "website": "mwresource.com",
    "src": "h1b",
    "page": "https://mwresource.com/careers/",
-   "crawledAt": 1797753071966
+   "crawledAt": 1797841161136
   },
   {
    "title": "Senior NERC Compliance Analyst",
@@ -254520,7 +254318,7 @@
    "website": "mwresource.com",
    "src": "h1b",
    "page": "https://mwresource.com/careers/",
-   "crawledAt": 1797753071966
+   "crawledAt": 1797841161136
   },
   {
    "title": "AI Engineer / Senior AI Engineer",
@@ -254534,7 +254332,7 @@
    "website": "mwresource.com",
    "src": "h1b",
    "page": "https://mwresource.com/careers/",
-   "crawledAt": 1797753071966
+   "crawledAt": 1797841161136
   },
   {
    "title": "EMS (Energy Management Systems) Applications Engineer",
@@ -254548,7 +254346,7 @@
    "website": "mwresource.com",
    "src": "h1b",
    "page": "https://mwresource.com/careers/",
-   "crawledAt": 1797753071966
+   "crawledAt": 1797841161136
   },
   {
    "title": "Electrical Engineering Manager",
@@ -254562,7 +254360,7 @@
    "website": "mwresource.com",
    "src": "h1b",
    "page": "https://mwresource.com/careers/",
-   "crawledAt": 1797753071966
+   "crawledAt": 1797841161136
   },
   {
    "title": "Senior Reliability Coordinator",
@@ -254576,7 +254374,7 @@
    "website": "mwresource.com",
    "src": "h1b",
    "page": "https://mwresource.com/careers/",
-   "crawledAt": 1797753071966
+   "crawledAt": 1797841161136
   },
   {
    "title": "Reliability Coordinator - Direct Hire",
@@ -254590,7 +254388,7 @@
    "website": "mwresource.com",
    "src": "h1b",
    "page": "https://mwresource.com/careers/",
-   "crawledAt": 1797753071966
+   "crawledAt": 1797841161136
   },
   {
    "title": "Sr. Water Resources Engineer/Project Manager",
@@ -254604,7 +254402,7 @@
    "website": "neel-schaffer.com",
    "src": "h1b",
    "page": "https://www.neel-schaffer.com/our-careers/why-work-for-us/",
-   "crawledAt": 1797753074859
+   "crawledAt": 1797841160193
   },
   {
    "title": "Senior Traffic Engineer – Senior Engineer/Project Manager",
@@ -254618,7 +254416,7 @@
    "website": "neel-schaffer.com",
    "src": "h1b",
    "page": "https://www.neel-schaffer.com/our-careers/why-work-for-us/",
-   "crawledAt": 1797753074859
+   "crawledAt": 1797841160193
   },
   {
    "title": "Civil Project Engineer",
@@ -254632,7 +254430,7 @@
    "website": "neel-schaffer.com",
    "src": "h1b",
    "page": "https://www.neel-schaffer.com/our-careers/why-work-for-us/",
-   "crawledAt": 1797753074859
+   "crawledAt": 1797841160193
   },
   {
    "title": "Senior Systems Engineer",
@@ -254646,7 +254444,7 @@
    "website": "neel-schaffer.com",
    "src": "h1b",
    "page": "https://www.neel-schaffer.com/our-careers/why-work-for-us/",
-   "crawledAt": 1797753074859
+   "crawledAt": 1797841160193
   },
   {
    "title": "Senior Transportation/Roadway Designer",
@@ -254660,7 +254458,7 @@
    "website": "neel-schaffer.com",
    "src": "h1b",
    "page": "https://www.neel-schaffer.com/our-careers/why-work-for-us/",
-   "crawledAt": 1797753074859
+   "crawledAt": 1797841160193
   },
   {
    "title": "Tennessee Transportation Planning Lead",
@@ -254674,7 +254472,7 @@
    "website": "neel-schaffer.com",
    "src": "h1b",
    "page": "https://www.neel-schaffer.com/our-careers/why-work-for-us/",
-   "crawledAt": 1797753074859
+   "crawledAt": 1797841160193
   },
   {
    "title": "South Carolina Transportation Planning Lead",
@@ -254688,7 +254486,7 @@
    "website": "neel-schaffer.com",
    "src": "h1b",
    "page": "https://www.neel-schaffer.com/our-careers/why-work-for-us/",
-   "crawledAt": 1797753074859
+   "crawledAt": 1797841160193
   },
   {
    "title": "Senior Project Manager – Transportation",
@@ -254702,7 +254500,7 @@
    "website": "neel-schaffer.com",
    "src": "h1b",
    "page": "https://www.neel-schaffer.com/our-careers/why-work-for-us/",
-   "crawledAt": 1797753074859
+   "crawledAt": 1797841160193
   },
   {
    "title": "Research Data Analyst",
@@ -254730,7 +254528,7 @@
    "website": "northout.com",
    "src": "h1b",
    "page": "https://jobs.dayforcehcm.com/en-us/eci/candidateportal",
-   "crawledAt": 1797753081061
+   "crawledAt": 1797841171248
   },
   {
    "title": "AI Support Specialist Req# 179",
@@ -254744,7 +254542,7 @@
    "website": "northout.com",
    "src": "h1b",
    "page": "https://jobs.dayforcehcm.com/en-us/eci/candidateportal",
-   "crawledAt": 1797753081061
+   "crawledAt": 1797841171248
   },
   {
    "title": "Field Engineering - Field Services Engineer Req# 254",
@@ -254758,7 +254556,7 @@
    "website": "northout.com",
    "src": "h1b",
    "page": "https://jobs.dayforcehcm.com/en-us/eci/candidateportal",
-   "crawledAt": 1797753081061
+   "crawledAt": 1797841171248
   },
   {
    "title": "Senior Network Security Engineer Req# 47",
@@ -254772,7 +254570,7 @@
    "website": "northout.com",
    "src": "h1b",
    "page": "https://jobs.dayforcehcm.com/en-us/eci/candidateportal",
-   "crawledAt": 1797753081061
+   "crawledAt": 1797841171248
   },
   {
    "title": "Senior Field Services Engineer Req# 250",
@@ -254786,7 +254584,7 @@
    "website": "northout.com",
    "src": "h1b",
    "page": "https://jobs.dayforcehcm.com/en-us/eci/candidateportal",
-   "crawledAt": 1797753081061
+   "crawledAt": 1797841171248
   },
   {
    "title": "Security Operations Center Analyst Req# 246",
@@ -254800,7 +254598,7 @@
    "website": "northout.com",
    "src": "h1b",
    "page": "https://jobs.dayforcehcm.com/en-us/eci/candidateportal",
-   "crawledAt": 1797753081061
+   "crawledAt": 1797841171248
   },
   {
    "title": "Network Operations Center Engineer Req# 248",
@@ -254814,7 +254612,7 @@
    "website": "northout.com",
    "src": "h1b",
    "page": "https://jobs.dayforcehcm.com/en-us/eci/candidateportal",
-   "crawledAt": 1797753081061
+   "crawledAt": 1797841171248
   },
   {
    "title": "Client Technology Manager Req# 245",
@@ -254828,7 +254626,7 @@
    "website": "northout.com",
    "src": "h1b",
    "page": "https://jobs.dayforcehcm.com/en-us/eci/candidateportal",
-   "crawledAt": 1797753081061
+   "crawledAt": 1797841171248
   },
   {
    "title": "Intern/Co-Op Req# 240",
@@ -254842,7 +254640,7 @@
    "website": "northout.com",
    "src": "h1b",
    "page": "https://jobs.dayforcehcm.com/en-us/eci/candidateportal",
-   "crawledAt": 1797753081061
+   "crawledAt": 1797841171248
   },
   {
    "title": "Intern/Co-Op Req# 241",
@@ -254856,7 +254654,7 @@
    "website": "northout.com",
    "src": "h1b",
    "page": "https://jobs.dayforcehcm.com/en-us/eci/candidateportal",
-   "crawledAt": 1797753081061
+   "crawledAt": 1797841171248
   },
   {
    "title": "Senior M365 Engineer Req# 87",
@@ -254870,7 +254668,7 @@
    "website": "northout.com",
    "src": "h1b",
    "page": "https://jobs.dayforcehcm.com/en-us/eci/candidateportal",
-   "crawledAt": 1797753081061
+   "crawledAt": 1797841171248
   },
   {
    "title": "Senior Systems Engineer Req# 77",
@@ -254884,7 +254682,7 @@
    "website": "northout.com",
    "src": "h1b",
    "page": "https://jobs.dayforcehcm.com/en-us/eci/candidateportal",
-   "crawledAt": 1797753081061
+   "crawledAt": 1797841171248
   },
   {
    "title": "Network Escalation Engineer, Team Lead Req# 41",
@@ -254898,7 +254696,7 @@
    "website": "northout.com",
    "src": "h1b",
    "page": "https://jobs.dayforcehcm.com/en-us/eci/candidateportal",
-   "crawledAt": 1797753081061
+   "crawledAt": 1797841171248
   },
   {
    "title": "Director Req# 230",
@@ -254912,7 +254710,7 @@
    "website": "northout.com",
    "src": "h1b",
    "page": "https://jobs.dayforcehcm.com/en-us/eci/candidateportal",
-   "crawledAt": 1797753081061
+   "crawledAt": 1797841171248
   },
   {
    "title": "Senior Service Desk Analyst Req# 231",
@@ -254926,7 +254724,7 @@
    "website": "northout.com",
    "src": "h1b",
    "page": "https://jobs.dayforcehcm.com/en-us/eci/candidateportal",
-   "crawledAt": 1797753081061
+   "crawledAt": 1797841171248
   },
   {
    "title": "Finance & Statutory Compliance Coordinator Req# 111",
@@ -254940,7 +254738,7 @@
    "website": "northout.com",
    "src": "h1b",
    "page": "https://jobs.dayforcehcm.com/en-us/eci/candidateportal",
-   "crawledAt": 1797753081061
+   "crawledAt": 1797841171248
   },
   {
    "title": "Senior Implementation Engineer Req# 223",
@@ -254954,7 +254752,7 @@
    "website": "northout.com",
    "src": "h1b",
    "page": "https://jobs.dayforcehcm.com/en-us/eci/candidateportal",
-   "crawledAt": 1797753081061
+   "crawledAt": 1797841171248
   },
   {
    "title": "Field Services Engineer Req# 222",
@@ -254968,7 +254766,7 @@
    "website": "northout.com",
    "src": "h1b",
    "page": "https://jobs.dayforcehcm.com/en-us/eci/candidateportal",
-   "crawledAt": 1797753081061
+   "crawledAt": 1797841171248
   },
   {
    "title": "Senior Developer — Quality Engineering Req# 224",
@@ -254982,7 +254780,7 @@
    "website": "northout.com",
    "src": "h1b",
    "page": "https://jobs.dayforcehcm.com/en-us/eci/candidateportal",
-   "crawledAt": 1797753081061
+   "crawledAt": 1797841171248
   },
   {
    "title": "Security Automation Engineer (DevSecOps) Req# 76",
@@ -254996,7 +254794,7 @@
    "website": "northout.com",
    "src": "h1b",
    "page": "https://jobs.dayforcehcm.com/en-us/eci/candidateportal",
-   "crawledAt": 1797753081061
+   "crawledAt": 1797841171248
   },
   {
    "title": "Senior AI Forward Deployed Engineer Req# 182",
@@ -255010,7 +254808,7 @@
    "website": "northout.com",
    "src": "h1b",
    "page": "https://jobs.dayforcehcm.com/en-us/eci/candidateportal",
-   "crawledAt": 1797753081061
+   "crawledAt": 1797841171248
   },
   {
    "title": "Senior Network Engineer, Implementation Req# 221",
@@ -255024,7 +254822,7 @@
    "website": "northout.com",
    "src": "h1b",
    "page": "https://jobs.dayforcehcm.com/en-us/eci/candidateportal",
-   "crawledAt": 1797753081061
+   "crawledAt": 1797841171248
   },
   {
    "title": "Senior AI Forward Deployed Engineer Req# 217",
@@ -255038,7 +254836,7 @@
    "website": "northout.com",
    "src": "h1b",
    "page": "https://jobs.dayforcehcm.com/en-us/eci/candidateportal",
-   "crawledAt": 1797753081061
+   "crawledAt": 1797841171248
   },
   {
    "title": "AI Forward Deployed Engineer Req# 218",
@@ -255052,7 +254850,7 @@
    "website": "northout.com",
    "src": "h1b",
    "page": "https://jobs.dayforcehcm.com/en-us/eci/candidateportal",
-   "crawledAt": 1797753081061
+   "crawledAt": 1797841171248
   },
   {
    "title": "Software Engineer",
@@ -255932,7 +255730,7 @@
    "website": "potomaceconomics.com",
    "src": "h1b",
    "page": "https://potomaceconomics.com/careers/",
-   "crawledAt": 1797753078867
+   "crawledAt": 1797841164865
   },
   {
    "title": "Analog ASIC Design Engineer",
@@ -256085,7 +255883,7 @@
    "website": "payspan.com",
    "src": "h1b",
    "page": "https://www.zelis.com/providers/network-participation/join/",
-   "crawledAt": 1797753088830
+   "crawledAt": 1797841175203
   },
   {
    "title": "Contract Specialist",
@@ -256099,7 +255897,7 @@
    "website": "payspan.com",
    "src": "h1b",
    "page": "https://www.zelis.com/providers/network-participation/join/",
-   "crawledAt": 1797753088830
+   "crawledAt": 1797841175203
   },
   {
    "title": "Senior BI & Analytics Manager",
@@ -256113,7 +255911,7 @@
    "website": "payspan.com",
    "src": "h1b",
    "page": "https://www.zelis.com/providers/network-participation/join/",
-   "crawledAt": 1797753088830
+   "crawledAt": 1797841175203
   },
   {
    "title": "Administrative Coordinator",
@@ -256127,7 +255925,7 @@
    "website": "payspan.com",
    "src": "h1b",
    "page": "https://www.zelis.com/providers/network-participation/join/",
-   "crawledAt": 1797753088830
+   "crawledAt": 1797841175203
   },
   {
    "title": "Service Reliability Specialist",
@@ -256141,7 +255939,7 @@
    "website": "payspan.com",
    "src": "h1b",
    "page": "https://www.zelis.com/providers/network-participation/join/",
-   "crawledAt": 1797753088830
+   "crawledAt": 1797841175203
   },
   {
    "title": "Manager, Provider Dispute Resolution",
@@ -256155,7 +255953,7 @@
    "website": "payspan.com",
    "src": "h1b",
    "page": "https://www.zelis.com/providers/network-participation/join/",
-   "crawledAt": 1797753088830
+   "crawledAt": 1797841175203
   },
   {
    "title": "Mechanical Engineer",
@@ -256197,7 +255995,7 @@
    "website": "riversagile.com",
    "src": "h1b",
    "page": "https://riversagile.com/careers/",
-   "crawledAt": 1797753088295
+   "crawledAt": 1797841176851
   },
   {
    "title": "Senior Software Engineer",
@@ -257200,7 +256998,7 @@
    "website": "syneren.com",
    "src": "h1b",
    "page": "https://syneren.com/",
-   "crawledAt": 1797753092222
+   "crawledAt": 1797841178063
   },
   {
    "title": "Azure Systems Administrator -61920",
@@ -257214,7 +257012,7 @@
    "website": "syneren.com",
    "src": "h1b",
    "page": "https://syneren.com/",
-   "crawledAt": 1797753092222
+   "crawledAt": 1797841178063
   },
   {
    "title": "Business Analyst - 95500",
@@ -257228,7 +257026,7 @@
    "website": "syneren.com",
    "src": "h1b",
    "page": "https://syneren.com/",
-   "crawledAt": 1797753092222
+   "crawledAt": 1797841178063
   },
   {
    "title": "Computer Analyst / Systems Administrator -33334",
@@ -257242,7 +257040,7 @@
    "website": "syneren.com",
    "src": "h1b",
    "page": "https://syneren.com/",
-   "crawledAt": 1797753092222
+   "crawledAt": 1797841178063
   },
   {
    "title": "Computer Analyst-120452",
@@ -257256,7 +257054,7 @@
    "website": "syneren.com",
    "src": "h1b",
    "page": "https://syneren.com/",
-   "crawledAt": 1797753092222
+   "crawledAt": 1797841178063
   },
   {
    "title": "Cyber Security Engineer -02122",
@@ -257270,7 +257068,7 @@
    "website": "syneren.com",
    "src": "h1b",
    "page": "https://syneren.com/",
-   "crawledAt": 1797753092222
+   "crawledAt": 1797841178063
   },
   {
    "title": "Data Scientist-42851",
@@ -257284,7 +257082,7 @@
    "website": "syneren.com",
    "src": "h1b",
    "page": "https://syneren.com/",
-   "crawledAt": 1797753092222
+   "crawledAt": 1797841178063
   },
   {
    "title": "IT Asset Manager- 14205",
@@ -257298,7 +257096,7 @@
    "website": "syneren.com",
    "src": "h1b",
    "page": "https://syneren.com/",
-   "crawledAt": 1797753092222
+   "crawledAt": 1797841178063
   },
   {
    "title": "Logistics Specialist - 31309",
@@ -257312,7 +257110,7 @@
    "website": "syneren.com",
    "src": "h1b",
    "page": "https://syneren.com/",
-   "crawledAt": 1797753092222
+   "crawledAt": 1797841178063
   },
   {
    "title": "Proposal Manager - 22552",
@@ -257326,7 +257124,7 @@
    "website": "syneren.com",
    "src": "h1b",
    "page": "https://syneren.com/",
-   "crawledAt": 1797753092222
+   "crawledAt": 1797841178063
   },
   {
    "title": "SharePoint Developer-22036",
@@ -257340,7 +257138,7 @@
    "website": "syneren.com",
    "src": "h1b",
    "page": "https://syneren.com/",
-   "crawledAt": 1797753092222
+   "crawledAt": 1797841178063
   },
   {
    "title": "SQL Server Developer -52210",
@@ -257354,7 +257152,7 @@
    "website": "syneren.com",
    "src": "h1b",
    "page": "https://syneren.com/",
-   "crawledAt": 1797753092222
+   "crawledAt": 1797841178063
   },
   {
    "title": "Systems Administrator/Network Engineer-52301",
@@ -257368,7 +257166,7 @@
    "website": "syneren.com",
    "src": "h1b",
    "page": "https://syneren.com/",
-   "crawledAt": 1797753092222
+   "crawledAt": 1797841178063
   },
   {
    "title": "Technical Lead - (Java, OCI)",
@@ -257382,7 +257180,7 @@
    "website": "syneren.com",
    "src": "h1b",
    "page": "https://syneren.com/",
-   "crawledAt": 1797753092222
+   "crawledAt": 1797841178063
   },
   {
    "title": "Technical Project Manager -02800",
@@ -257396,7 +257194,7 @@
    "website": "syneren.com",
    "src": "h1b",
    "page": "https://syneren.com/",
-   "crawledAt": 1797753092222
+   "crawledAt": 1797841178063
   },
   {
    "title": "Technical Project Manager -41602",
@@ -257410,7 +257208,7 @@
    "website": "syneren.com",
    "src": "h1b",
    "page": "https://syneren.com/",
-   "crawledAt": 1797753092222
+   "crawledAt": 1797841178063
   },
   {
    "title": "Technical Architect",
@@ -257424,7 +257222,7 @@
    "website": "sedintechnologies.com",
    "src": "h1b",
    "page": "https://sedintechnologies.com/careers/",
-   "crawledAt": 1797753100591
+   "crawledAt": 1797841188155
   },
   {
    "title": "Electrical BIM Designer",
@@ -257438,7 +257236,7 @@
    "website": "sedintechnologies.com",
    "src": "h1b",
    "page": "https://sedintechnologies.com/careers/",
-   "crawledAt": 1797753100591
+   "crawledAt": 1797841188155
   },
   {
    "title": "Piping Design Engineer - AutoPlant 3D",
@@ -257452,7 +257250,7 @@
    "website": "sedintechnologies.com",
    "src": "h1b",
    "page": "https://sedintechnologies.com/careers/",
-   "crawledAt": 1797753100591
+   "crawledAt": 1797841188155
   },
   {
    "title": "Additive Manufacturing Lab Specialist",
@@ -257466,7 +257264,7 @@
    "website": "swj-technology.com",
    "src": "h1b",
    "page": "https://swj-technology.com/career/",
-   "crawledAt": 1797753098744
+   "crawledAt": 1797841184984
   },
   {
    "title": "Administrative Support Specialist (bilingual english/ german)",
@@ -257480,7 +257278,7 @@
    "website": "swj-technology.com",
    "src": "h1b",
    "page": "https://swj-technology.com/career/",
-   "crawledAt": 1797753098744
+   "crawledAt": 1797841184984
   },
   {
    "title": "Building / Project Manager / Industrial Engineer",
@@ -257494,7 +257292,7 @@
    "website": "swj-technology.com",
    "src": "h1b",
    "page": "https://swj-technology.com/career/",
-   "crawledAt": 1797753098744
+   "crawledAt": 1797841184984
   },
   {
    "title": "Construction Project Coordinator – Central Building",
@@ -257508,7 +257306,7 @@
    "website": "swj-technology.com",
    "src": "h1b",
    "page": "https://swj-technology.com/career/",
-   "crawledAt": 1797753098744
+   "crawledAt": 1797841184984
   },
   {
    "title": "Construction Quality Manager",
@@ -257522,7 +257320,7 @@
    "website": "swj-technology.com",
    "src": "h1b",
    "page": "https://swj-technology.com/career/",
-   "crawledAt": 1797753098744
+   "crawledAt": 1797841184984
   },
   {
    "title": "Construction Safety Manager / EHS Manager –Industrial Construction",
@@ -257536,7 +257334,7 @@
    "website": "swj-technology.com",
    "src": "h1b",
    "page": "https://swj-technology.com/career/",
-   "crawledAt": 1797753098744
+   "crawledAt": 1797841184984
   },
   {
    "title": "Conveyor/Equipment Engineer",
@@ -257550,7 +257348,7 @@
    "website": "swj-technology.com",
    "src": "h1b",
    "page": "https://swj-technology.com/career/",
-   "crawledAt": 1797753098744
+   "crawledAt": 1797841184984
   },
   {
    "title": "Electrical Construction Engineer / Field Coordinator",
@@ -257564,7 +257362,7 @@
    "website": "swj-technology.com",
    "src": "h1b",
    "page": "https://swj-technology.com/career/",
-   "crawledAt": 1797753098744
+   "crawledAt": 1797841184984
   },
   {
    "title": "Electrical Site Coordinator",
@@ -257578,7 +257376,7 @@
    "website": "swj-technology.com",
    "src": "h1b",
    "page": "https://swj-technology.com/career/",
-   "crawledAt": 1797753098744
+   "crawledAt": 1797841184984
   },
   {
    "title": "Junior AI Vision & Automation Engineer – Automotive Manufacturing",
@@ -257592,7 +257390,7 @@
    "website": "swj-technology.com",
    "src": "h1b",
    "page": "https://swj-technology.com/career/",
-   "crawledAt": 1797753098744
+   "crawledAt": 1797841184984
   },
   {
    "title": "Mechanical Construction Engineer / Field Coordinator",
@@ -257606,7 +257404,7 @@
    "website": "swj-technology.com",
    "src": "h1b",
    "page": "https://swj-technology.com/career/",
-   "crawledAt": 1797753098744
+   "crawledAt": 1797841184984
   },
   {
    "title": "Packaging Planning Engineer/ Specialist",
@@ -257620,7 +257418,7 @@
    "website": "swj-technology.com",
    "src": "h1b",
    "page": "https://swj-technology.com/career/",
-   "crawledAt": 1797753098744
+   "crawledAt": 1797841184984
   },
   {
    "title": "Paint Shop Engineer",
@@ -257634,7 +257432,7 @@
    "website": "swj-technology.com",
    "src": "h1b",
    "page": "https://swj-technology.com/career/",
-   "crawledAt": 1797753098744
+   "crawledAt": 1797841184984
   },
   {
    "title": "Project Cost Manager – Industrial Construction",
@@ -257648,7 +257446,7 @@
    "website": "swj-technology.com",
    "src": "h1b",
    "page": "https://swj-technology.com/career/",
-   "crawledAt": 1797753098744
+   "crawledAt": 1797841184984
   },
   {
    "title": "Project Engineer / Project Administrator",
@@ -257662,7 +257460,7 @@
    "website": "swj-technology.com",
    "src": "h1b",
    "page": "https://swj-technology.com/career/",
-   "crawledAt": 1797753098744
+   "crawledAt": 1797841184984
   },
   {
    "title": "Project Manager",
@@ -257676,7 +257474,7 @@
    "website": "swj-technology.com",
    "src": "h1b",
    "page": "https://swj-technology.com/career/",
-   "crawledAt": 1797753098744
+   "crawledAt": 1797841184984
   },
   {
    "title": "Project Manager – Industrial Construction",
@@ -257690,7 +257488,7 @@
    "website": "swj-technology.com",
    "src": "h1b",
    "page": "https://swj-technology.com/career/",
-   "crawledAt": 1797753098744
+   "crawledAt": 1797841184984
   },
   {
    "title": "Quality Data & AI Agent Engineer",
@@ -257704,7 +257502,7 @@
    "website": "swj-technology.com",
    "src": "h1b",
    "page": "https://swj-technology.com/career/",
-   "crawledAt": 1797753098744
+   "crawledAt": 1797841184984
   },
   {
    "title": "Quality Management Associate & Environmental Manager",
@@ -257718,7 +257516,7 @@
    "website": "swj-technology.com",
    "src": "h1b",
    "page": "https://swj-technology.com/career/",
-   "crawledAt": 1797753098744
+   "crawledAt": 1797841184984
   },
   {
    "title": "SAP Specialist - Plant Maintenance",
@@ -257732,7 +257530,7 @@
    "website": "swj-technology.com",
    "src": "h1b",
    "page": "https://swj-technology.com/career/",
-   "crawledAt": 1797753098744
+   "crawledAt": 1797841184984
   },
   {
    "title": "Supply Chain Manager",
@@ -257746,7 +257544,7 @@
    "website": "swj-technology.com",
    "src": "h1b",
    "page": "https://swj-technology.com/career/",
-   "crawledAt": 1797753098744
+   "crawledAt": 1797841184984
   },
   {
    "title": "Technical Project Lead (TPL)",
@@ -257760,7 +257558,7 @@
    "website": "swj-technology.com",
    "src": "h1b",
    "page": "https://swj-technology.com/career/",
-   "crawledAt": 1797753098744
+   "crawledAt": 1797841184984
   },
   {
    "title": "Adobe Experience Manager developers / Architect",
@@ -257774,7 +257572,7 @@
    "website": "tatvamtechnologies.com",
    "src": "h1b",
    "page": "https://www.tatvamtechnologies.com/",
-   "crawledAt": 1797751957811
+   "crawledAt": 1797841191596
   },
   {
    "title": "hybris developer / Architect",
@@ -257788,7 +257586,7 @@
    "website": "tatvamtechnologies.com",
    "src": "h1b",
    "page": "https://www.tatvamtechnologies.com/",
-   "crawledAt": 1797751957811
+   "crawledAt": 1797841191596
   },
   {
    "title": "Senior Project Manager",
@@ -259371,7 +259169,7 @@
    "website": "zywave.com",
    "src": "h1b",
    "page": "https://secure4.saashr.com/ta/6165823.careers?CareersSearch",
-   "crawledAt": 1797753106014
+   "crawledAt": 1797841196695
   },
   {
    "title": "Senior Product Manager, New Products",
@@ -259385,7 +259183,7 @@
    "website": "zywave.com",
    "src": "h1b",
    "page": "https://secure4.saashr.com/ta/6165823.careers?CareersSearch",
-   "crawledAt": 1797753106014
+   "crawledAt": 1797841196695
   },
   {
    "title": "Campaign Manager",
@@ -259399,7 +259197,7 @@
    "website": "zywave.com",
    "src": "h1b",
    "page": "https://secure4.saashr.com/ta/6165823.careers?CareersSearch",
-   "crawledAt": 1797753106014
+   "crawledAt": 1797841196695
   },
   {
    "title": "Marketing Operations Specialist",
@@ -259413,7 +259211,7 @@
    "website": "zywave.com",
    "src": "h1b",
    "page": "https://secure4.saashr.com/ta/6165823.careers?CareersSearch",
-   "crawledAt": 1797753106014
+   "crawledAt": 1797841196695
   },
   {
    "title": "Business Development Representative",
@@ -259427,7 +259225,7 @@
    "website": "zywave.com",
    "src": "h1b",
    "page": "https://secure4.saashr.com/ta/6165823.careers?CareersSearch",
-   "crawledAt": 1797753106014
+   "crawledAt": 1797841196695
   },
   {
    "title": "Enterprise Account Executive",
@@ -259441,7 +259239,7 @@
    "website": "zywave.com",
    "src": "h1b",
    "page": "https://secure4.saashr.com/ta/6165823.careers?CareersSearch",
-   "crawledAt": 1797753106014
+   "crawledAt": 1797841196695
   },
   {
    "title": "Account Executive",
@@ -259455,7 +259253,7 @@
    "website": "zywave.com",
    "src": "h1b",
    "page": "https://secure4.saashr.com/ta/6165823.careers?CareersSearch",
-   "crawledAt": 1797753106014
+   "crawledAt": 1797841196695
   },
   {
    "title": "Senior Data Engineer",
@@ -259839,7 +259637,7 @@
    "website": "corestack.io",
    "src": "h1b",
    "page": "https://www.corestack.io/careers/",
-   "crawledAt": 1797753107207
+   "crawledAt": 1797841196577
   },
   {
    "title": "Java Lead",
@@ -260137,7 +259935,7 @@
    "website": "mcconnelljones.com",
    "src": "h1b",
    "page": "https://mcconnelljones.com/",
-   "crawledAt": 1797753115168
+   "crawledAt": 1797841203783
   },
   {
    "title": "Senior Recruiter",
@@ -260151,7 +259949,7 @@
    "website": "mcconnelljones.com",
    "src": "h1b",
    "page": "https://mcconnelljones.com/",
-   "crawledAt": 1797753115168
+   "crawledAt": 1797841203783
   },
   {
    "title": "Chief People Officer",
@@ -260179,7 +259977,7 @@
    "website": "nitorinfotech.com",
    "src": "h1b",
    "page": "https://careers.nitorinfotech.com/",
-   "crawledAt": 1797752799219
+   "crawledAt": 1797841205634
   },
   {
    "title": "Associate Director",
@@ -260193,7 +259991,7 @@
    "website": "nitorinfotech.com",
    "src": "h1b",
    "page": "https://careers.nitorinfotech.com/",
-   "crawledAt": 1797752799219
+   "crawledAt": 1797841205634
   },
   {
    "title": "Senior MarCom Executive",
@@ -260207,7 +260005,7 @@
    "website": "nitorinfotech.com",
    "src": "h1b",
    "page": "https://careers.nitorinfotech.com/",
-   "crawledAt": 1797752799219
+   "crawledAt": 1797841205634
   },
   {
    "title": "Trainee Software Engineer",
@@ -260221,7 +260019,7 @@
    "website": "nitorinfotech.com",
    "src": "h1b",
    "page": "https://careers.nitorinfotech.com/",
-   "crawledAt": 1797752799219
+   "crawledAt": 1797841205634
   },
   {
    "title": "Software Engineer",
@@ -260235,7 +260033,7 @@
    "website": "nitorinfotech.com",
    "src": "h1b",
    "page": "https://careers.nitorinfotech.com/",
-   "crawledAt": 1797752799219
+   "crawledAt": 1797841205634
   },
   {
    "title": "Senior Vice President & Head - People Function",
@@ -260249,7 +260047,7 @@
    "website": "nitorinfotech.com",
    "src": "h1b",
    "page": "https://careers.nitorinfotech.com/",
-   "crawledAt": 1797752799219
+   "crawledAt": 1797841205634
   },
   {
    "title": "Senior Digital Marketing Executive",
@@ -260263,7 +260061,7 @@
    "website": "nitorinfotech.com",
    "src": "h1b",
    "page": "https://careers.nitorinfotech.com/",
-   "crawledAt": 1797752799219
+   "crawledAt": 1797841205634
   },
   {
    "title": "Delivery Director",
@@ -260277,7 +260075,7 @@
    "website": "nitorinfotech.com",
    "src": "h1b",
    "page": "https://careers.nitorinfotech.com/",
-   "crawledAt": 1797752799219
+   "crawledAt": 1797841205634
   },
   {
    "title": "Wellness Consultant",
@@ -260291,7 +260089,7 @@
    "website": "nitorinfotech.com",
    "src": "h1b",
    "page": "https://careers.nitorinfotech.com/",
-   "crawledAt": 1797752799219
+   "crawledAt": 1797841205634
   },
   {
    "title": "Lead Engineer",
@@ -260305,7 +260103,7 @@
    "website": "nitorinfotech.com",
    "src": "h1b",
    "page": "https://careers.nitorinfotech.com/",
-   "crawledAt": 1797752799219
+   "crawledAt": 1797841205634
   },
   {
    "title": "Senior Lead – People Function",
@@ -260319,7 +260117,7 @@
    "website": "nitorinfotech.com",
    "src": "h1b",
    "page": "https://careers.nitorinfotech.com/",
-   "crawledAt": 1797752799219
+   "crawledAt": 1797841205634
   },
   {
    "title": "Intelligence Services Consultant, North America",
@@ -260387,7 +260185,7 @@
    "website": "piit.us",
    "src": "h1b",
    "page": "https://piit.us/jobs",
-   "crawledAt": 1797753113660
+   "crawledAt": 1797841209072
   },
   {
    "title": "Cybersecurity and Risk Management Specialist",
@@ -260401,7 +260199,7 @@
    "website": "piit.us",
    "src": "h1b",
    "page": "https://piit.us/jobs",
-   "crawledAt": 1797753113660
+   "crawledAt": 1797841209072
   },
   {
    "title": "Full Stack Java Developer",
@@ -260415,7 +260213,7 @@
    "website": "revelconsultingservices.com",
    "src": "h1b",
    "page": "https://www.reveltier.com/",
-   "crawledAt": 1797753117887
+   "crawledAt": 1797841208929
   },
   {
    "title": "Senior Java Full Stack Developer",
@@ -260429,7 +260227,7 @@
    "website": "revelconsultingservices.com",
    "src": "h1b",
    "page": "https://www.reveltier.com/",
-   "crawledAt": 1797753117887
+   "crawledAt": 1797841208929
   },
   {
    "title": "Sales Development Representative",
@@ -260709,7 +260507,7 @@
    "website": "gbsninfotech.com",
    "src": "h1b",
    "page": "https://gbsninfotech.com/jobs",
-   "crawledAt": 1797753269323
+   "crawledAt": 1797841211700
   },
   {
    "title": "SENIOR SOFTWARE ENGINEER",
@@ -260723,7 +260521,7 @@
    "website": "tekgloballlc.com",
    "src": "h1b",
    "page": "https://tekgloballlc.com/jobs",
-   "crawledAt": 1797753273832
+   "crawledAt": 1797841215852
   },
   {
    "title": "PROGRAMMER ANALYST",
@@ -260737,7 +260535,7 @@
    "website": "tekgloballlc.com",
    "src": "h1b",
    "page": "https://tekgloballlc.com/jobs",
-   "crawledAt": 1797753273832
+   "crawledAt": 1797841215852
   },
   {
    "title": "Software Engineer",
@@ -260751,11 +260549,11 @@
    "website": "tekgloballlc.com",
    "src": "h1b",
    "page": "https://tekgloballlc.com/jobs",
-   "crawledAt": 1797753273832
+   "crawledAt": 1797841215852
   },
   {
-   "title": "Customer Service Representative | On-site",
-   "url": "https://careers.cognizant.com/global-en/jobs/00070784676/customer-service-representative-on-site/",
+   "title": "Frontier Engineer",
+   "url": "https://careers.cognizant.com/global-en/jobs/20000407591/frontier-engineer/",
    "datePosted": null,
    "locations": [],
    "employmentType": null,
@@ -260765,11 +260563,11 @@
    "website": "thirdera.com",
    "src": "h1b",
    "page": "https://www.cognizant.com/us/en/services/enterprise-platform-services/servicenow",
-   "crawledAt": 1797753280492
+   "crawledAt": 1797841221278
   },
   {
-   "title": "Technology Operations Engineer",
-   "url": "https://careers.cognizant.com/global-en/jobs/20000399273/technology-operations-engineer/",
+   "title": "SAP Technical Lead",
+   "url": "https://careers.cognizant.com/global-en/jobs/00071736941/sap-technical-lead/",
    "datePosted": null,
    "locations": [],
    "employmentType": null,
@@ -260779,11 +260577,11 @@
    "website": "thirdera.com",
    "src": "h1b",
    "page": "https://www.cognizant.com/us/en/services/enterprise-platform-services/servicenow",
-   "crawledAt": 1797753280492
+   "crawledAt": 1797841221278
   },
   {
-   "title": "Java Full Stack Architect + AI",
-   "url": "https://careers.cognizant.com/global-en/jobs/00071708391/java-full-stack-architect-plus-ai/",
+   "title": "Pega CSSA Senior Developer",
+   "url": "https://careers.cognizant.com/global-en/jobs/20000407718/pega-cssa-senior-developer/",
    "datePosted": null,
    "locations": [],
    "employmentType": null,
@@ -260793,11 +260591,11 @@
    "website": "thirdera.com",
    "src": "h1b",
    "page": "https://www.cognizant.com/us/en/services/enterprise-platform-services/servicenow",
-   "crawledAt": 1797753280492
+   "crawledAt": 1797841221278
   },
   {
-   "title": "Java Full Stack Architect + AI",
-   "url": "https://careers.cognizant.com/global-en/jobs/00071708211/java-full-stack-architect-plus-ai/",
+   "title": "Kong API - Senior/Architect role",
+   "url": "https://careers.cognizant.com/global-en/jobs/20000407067/kong-api-seniorarchitect-role/",
    "datePosted": null,
    "locations": [],
    "employmentType": null,
@@ -260807,7 +260605,21 @@
    "website": "thirdera.com",
    "src": "h1b",
    "page": "https://www.cognizant.com/us/en/services/enterprise-platform-services/servicenow",
-   "crawledAt": 1797753280492
+   "crawledAt": 1797841221278
+  },
+  {
+   "title": "Boomi - Senior/Architect",
+   "url": "https://careers.cognizant.com/global-en/jobs/20000407063/boomi-seniorarchitect/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "THIRDERA LLC",
+   "website": "thirdera.com",
+   "src": "h1b",
+   "page": "https://www.cognizant.com/us/en/services/enterprise-platform-services/servicenow",
+   "crawledAt": 1797841221278
   },
   {
    "title": "Java Full-stack Developer - Greater Toronto Area - Canada",
@@ -261116,7 +260928,7 @@
    "website": "bevilacquapllc.com",
    "src": "h1b",
    "page": "https://bevilacquapllc.com/about-bevilacqua-pllc/careers",
-   "crawledAt": 1797753279816
+   "crawledAt": 1797841221712
   },
   {
    "title": "Client Experience Manager",
@@ -261438,7 +261250,7 @@
    "website": "avery-design.com",
    "src": "h1b",
    "page": "https://www.siemens.com/en-us/company/jobs/",
-   "crawledAt": 1797753288438
+   "crawledAt": 1797841228524
   },
   {
    "title": "Entry Level Designer",
@@ -261494,7 +261306,7 @@
    "website": "bhuviits.com",
    "src": "h1b",
    "page": "https://bhuviits.com/jobs",
-   "crawledAt": 1797753286829
+   "crawledAt": 1797841226637
   },
   {
    "title": "Computer Systems Analyst",
@@ -261812,7 +261624,7 @@
    "website": "cotleurhearing.com",
    "src": "h1b",
    "page": "https://cotleurhearing.com/jobs",
-   "crawledAt": 1797753292937
+   "crawledAt": 1797841230632
   },
   {
    "title": "Golf Division Mid-Level Landscape Architect/Project Manager",
@@ -261826,7 +261638,7 @@
    "website": "cotleurhearing.com",
    "src": "h1b",
    "page": "https://cotleurhearing.com/jobs",
-   "crawledAt": 1797753292937
+   "crawledAt": 1797841230632
   },
   {
    "title": "AICP certified planner",
@@ -261840,7 +261652,7 @@
    "website": "cotleurhearing.com",
    "src": "h1b",
    "page": "https://cotleurhearing.com/jobs",
-   "crawledAt": 1797753292937
+   "crawledAt": 1797841230632
   },
   {
    "title": "Eston Jones, Associate",
@@ -262196,7 +262008,7 @@
    "website": "dataflix.com",
    "src": "h1b",
    "page": "https://www.dataflix.com/careers/",
-   "crawledAt": 1797753295453
+   "crawledAt": 1797841237966
   },
   {
    "title": "Product Owner / Business Systems Analyst – Mexico",
@@ -262210,7 +262022,7 @@
    "website": "dataflix.com",
    "src": "h1b",
    "page": "https://www.dataflix.com/careers/",
-   "crawledAt": 1797753295453
+   "crawledAt": 1797841237966
   },
   {
    "title": "MES Integration Lead",
@@ -262224,7 +262036,7 @@
    "website": "dataflix.com",
    "src": "h1b",
    "page": "https://www.dataflix.com/careers/",
-   "crawledAt": 1797753295453
+   "crawledAt": 1797841237966
   },
   {
    "title": "Databricks Engineer",
@@ -262238,7 +262050,7 @@
    "website": "dataflix.com",
    "src": "h1b",
    "page": "https://www.dataflix.com/careers/",
-   "crawledAt": 1797753295453
+   "crawledAt": 1797841237966
   },
   {
    "title": "QA / Automation Engineer - AI Agents & Data",
@@ -262252,7 +262064,7 @@
    "website": "dataflix.com",
    "src": "h1b",
    "page": "https://www.dataflix.com/careers/",
-   "crawledAt": 1797753295453
+   "crawledAt": 1797841237966
   },
   {
    "title": "Senior Analyst / Manager, SAP Segmentation",
@@ -262266,7 +262078,7 @@
    "website": "dataflix.com",
    "src": "h1b",
    "page": "https://www.dataflix.com/careers/",
-   "crawledAt": 1797753295453
+   "crawledAt": 1797841237966
   },
   {
    "title": "Microsoft 365 Copilot Support Engineer",
@@ -262280,7 +262092,21 @@
    "website": "dataflix.com",
    "src": "h1b",
    "page": "https://www.dataflix.com/careers/",
-   "crawledAt": 1797753295453
+   "crawledAt": 1797841237966
+  },
+  {
+   "title": "AI Engineer – GenAI & Agentic AI",
+   "url": "https://www.dataflix.com/careers/#ai-engineer-genai-agentic-ai",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "DATAFLIX INC",
+   "website": "dataflix.com",
+   "src": "h1b",
+   "page": "https://www.dataflix.com/careers/",
+   "crawledAt": 1797841237966
   },
   {
    "title": "Careers at DerbySoft",
@@ -262296,7 +262122,7 @@
    "website": "derbysoft.com",
    "src": "h1b",
    "page": "https://www.derbysoft.com/careers/",
-   "crawledAt": 1797753305519
+   "crawledAt": 1797841247479
   },
   {
    "title": "Legal and General Counsel",
@@ -263578,7 +263404,7 @@
    "website": "kevadiya.com",
    "src": "h1b",
    "page": "https://kevadiya.com/jobs",
-   "crawledAt": 1797753301669
+   "crawledAt": 1797841243649
   },
   {
    "title": "Platform Engineer",
@@ -263592,7 +263418,7 @@
    "website": "kevadiya.com",
    "src": "h1b",
    "page": "https://kevadiya.com/jobs",
-   "crawledAt": 1797753301669
+   "crawledAt": 1797841243649
   },
   {
    "title": "DESIGN ASSOCIATE",
@@ -264236,7 +264062,7 @@
    "website": "leeengineering.com",
    "src": "h1b",
    "page": "https://www.leeengineering.com/",
-   "crawledAt": 1797753309961
+   "crawledAt": 1797841252931
   },
   {
    "title": "Implementation Consultant",
@@ -266986,7 +266812,7 @@
    "website": "shvintech.com",
    "src": "h1b",
    "page": "https://shvintech.com/careers/",
-   "crawledAt": 1797753313862
+   "crawledAt": 1797841255330
   },
   {
    "title": "SAP SD Consultant",
@@ -267000,7 +266826,7 @@
    "website": "shvintech.com",
    "src": "h1b",
    "page": "https://shvintech.com/careers/",
-   "crawledAt": 1797753313862
+   "crawledAt": 1797841255330
   },
   {
    "title": "QA Engineer",
@@ -267014,7 +266840,7 @@
    "website": "shvintech.com",
    "src": "h1b",
    "page": "https://shvintech.com/careers/",
-   "crawledAt": 1797753313862
+   "crawledAt": 1797841255330
   },
   {
    "title": "Power BI Developer",
@@ -267028,7 +266854,7 @@
    "website": "shvintech.com",
    "src": "h1b",
    "page": "https://shvintech.com/careers/",
-   "crawledAt": 1797753313862
+   "crawledAt": 1797841255330
   },
   {
    "title": "Java Lead",
@@ -267042,7 +266868,7 @@
    "website": "shvintech.com",
    "src": "h1b",
    "page": "https://shvintech.com/careers/",
-   "crawledAt": 1797753313862
+   "crawledAt": 1797841255330
   },
   {
    "title": "Java Full-Stack Developer - Fresher",
@@ -267056,7 +266882,7 @@
    "website": "shvintech.com",
    "src": "h1b",
    "page": "https://shvintech.com/careers/",
-   "crawledAt": 1797753313862
+   "crawledAt": 1797841255330
   },
   {
    "title": "Senior DevOps Engineer (GCP / Kubernetes)",
@@ -267070,7 +266896,7 @@
    "website": "shvintech.com",
    "src": "h1b",
    "page": "https://shvintech.com/careers/",
-   "crawledAt": 1797753313862
+   "crawledAt": 1797841255330
   },
   {
    "title": "QA Automation Engineer",
@@ -267084,7 +266910,7 @@
    "website": "shvintech.com",
    "src": "h1b",
    "page": "https://shvintech.com/careers/",
-   "crawledAt": 1797753313862
+   "crawledAt": 1797841255330
   },
   {
    "title": "Azure Data Engineer",
@@ -267098,7 +266924,7 @@
    "website": "shvintech.com",
    "src": "h1b",
    "page": "https://shvintech.com/careers/",
-   "crawledAt": 1797753313862
+   "crawledAt": 1797841255330
   },
   {
    "title": "Sales Administrator",
@@ -267676,7 +267502,7 @@
    "website": "vaoyo.com",
    "src": "h1b",
    "page": "https://vaoyo.com/jobs",
-   "crawledAt": 1797753313649
+   "crawledAt": 1797841256011
   },
   {
    "title": "Group Reporting Specialist",
@@ -267690,7 +267516,7 @@
    "website": "vaoyo.com",
    "src": "h1b",
    "page": "https://vaoyo.com/jobs",
-   "crawledAt": 1797753313649
+   "crawledAt": 1797841256011
   },
   {
    "title": "SAC Planning Consultant",
@@ -267704,7 +267530,7 @@
    "website": "vaoyo.com",
    "src": "h1b",
    "page": "https://vaoyo.com/jobs",
-   "crawledAt": 1797753313649
+   "crawledAt": 1797841256011
   },
   {
    "title": "Technical Architect",
@@ -267718,7 +267544,7 @@
    "website": "vaoyo.com",
    "src": "h1b",
    "page": "https://vaoyo.com/jobs",
-   "crawledAt": 1797753313649
+   "crawledAt": 1797841256011
   },
   {
    "title": "Business Development Manager",
@@ -267732,7 +267558,7 @@
    "website": "vaoyo.com",
    "src": "h1b",
    "page": "https://vaoyo.com/jobs",
-   "crawledAt": 1797753313649
+   "crawledAt": 1797841256011
   },
   {
    "title": "Junior SAP Consultant",
@@ -267746,7 +267572,7 @@
    "website": "vaoyo.com",
    "src": "h1b",
    "page": "https://vaoyo.com/jobs",
-   "crawledAt": 1797753313649
+   "crawledAt": 1797841256011
   },
   {
    "title": "Senior SAP Consultant",
@@ -267760,7 +267586,7 @@
    "website": "vaoyo.com",
    "src": "h1b",
    "page": "https://vaoyo.com/jobs",
-   "crawledAt": 1797753313649
+   "crawledAt": 1797841256011
   },
   {
    "title": "Operations",
@@ -267998,7 +267824,7 @@
    "website": "wellsengineering.com",
    "src": "h1b",
    "page": "https://elliotengineeringinc.com/jobs",
-   "crawledAt": 1797753321217
+   "crawledAt": 1797841261524
   },
   {
    "title": "Lead Power Engineer – Lexington, KY",
@@ -268012,7 +267838,7 @@
    "website": "wellsengineering.com",
    "src": "h1b",
    "page": "https://elliotengineeringinc.com/jobs",
-   "crawledAt": 1797753321217
+   "crawledAt": 1797841261524
   },
   {
    "title": "Lead Power Engineer – Florence, KY",
@@ -268026,7 +267852,7 @@
    "website": "wellsengineering.com",
    "src": "h1b",
    "page": "https://elliotengineeringinc.com/jobs",
-   "crawledAt": 1797753321217
+   "crawledAt": 1797841261524
   },
   {
    "title": "Associate Commercialization Manager",
@@ -268040,7 +267866,7 @@
    "website": "zymoresearch.com",
    "src": "h1b",
    "page": "https://www.zymoresearch.com/",
-   "crawledAt": 1797753328187
+   "crawledAt": 1797841273100
   },
   {
    "title": "Technical Product/Commercialization Manager - Sample Collection",
@@ -268054,7 +267880,7 @@
    "website": "zymoresearch.com",
    "src": "h1b",
    "page": "https://www.zymoresearch.com/",
-   "crawledAt": 1797753328187
+   "crawledAt": 1797841273100
   },
   {
    "title": "Commercialization Manager",
@@ -268068,7 +267894,7 @@
    "website": "zymoresearch.com",
    "src": "h1b",
    "page": "https://www.zymoresearch.com/",
-   "crawledAt": 1797753328187
+   "crawledAt": 1797841273100
   },
   {
    "title": "Partnership Manager, Business Development",
@@ -268082,7 +267908,7 @@
    "website": "zymoresearch.com",
    "src": "h1b",
    "page": "https://www.zymoresearch.com/",
-   "crawledAt": 1797753328187
+   "crawledAt": 1797841273100
   },
   {
    "title": "Technical Marketing Associate – Sample Prep",
@@ -268096,7 +267922,7 @@
    "website": "zymoresearch.com",
    "src": "h1b",
    "page": "https://www.zymoresearch.com/",
-   "crawledAt": 1797753328187
+   "crawledAt": 1797841273100
   },
   {
    "title": "Scientific Collaboration Manager (Business Development)",
@@ -268110,7 +267936,7 @@
    "website": "zymoresearch.com",
    "src": "h1b",
    "page": "https://www.zymoresearch.com/",
-   "crawledAt": 1797753328187
+   "crawledAt": 1797841273100
   },
   {
    "title": "Commercial and Innovation Strategist (Sr. Portfolio Manager)",
@@ -268124,7 +267950,7 @@
    "website": "zymoresearch.com",
    "src": "h1b",
    "page": "https://www.zymoresearch.com/",
-   "crawledAt": 1797753328187
+   "crawledAt": 1797841273100
   },
   {
    "title": "Technical Product/Commercialization Manager- NGS",
@@ -268138,7 +267964,7 @@
    "website": "zymoresearch.com",
    "src": "h1b",
    "page": "https://www.zymoresearch.com/",
-   "crawledAt": 1797753328187
+   "crawledAt": 1797841273100
   },
   {
    "title": "Product Assembler / Manufacturing Associate",
@@ -268152,7 +267978,7 @@
    "website": "zymoresearch.com",
    "src": "h1b",
    "page": "https://www.zymoresearch.com/",
-   "crawledAt": 1797753328187
+   "crawledAt": 1797841273100
   },
   {
    "title": "Digital Channel Manager",
@@ -268166,7 +267992,7 @@
    "website": "zymoresearch.com",
    "src": "h1b",
    "page": "https://www.zymoresearch.com/",
-   "crawledAt": 1797753328187
+   "crawledAt": 1797841273100
   },
   {
    "title": "Graphic Designer (Contract)",
@@ -268180,7 +268006,7 @@
    "website": "zymoresearch.com",
    "src": "h1b",
    "page": "https://www.zymoresearch.com/",
-   "crawledAt": 1797753328187
+   "crawledAt": 1797841273100
   },
   {
    "title": "Marketing Manager",
@@ -268194,7 +268020,7 @@
    "website": "zymoresearch.com",
    "src": "h1b",
    "page": "https://www.zymoresearch.com/",
-   "crawledAt": 1797753328187
+   "crawledAt": 1797841273100
   },
   {
    "title": "Veterinary Sales Representative",
@@ -268208,7 +268034,7 @@
    "website": "zymoresearch.com",
    "src": "h1b",
    "page": "https://www.zymoresearch.com/",
-   "crawledAt": 1797753328187
+   "crawledAt": 1797841273100
   },
   {
    "title": "Research Associate - Chemistry (Contract)",
@@ -268222,7 +268048,7 @@
    "website": "zymoresearch.com",
    "src": "h1b",
    "page": "https://www.zymoresearch.com/",
-   "crawledAt": 1797753328187
+   "crawledAt": 1797841273100
   },
   {
    "title": "Production Associate",
@@ -268236,7 +268062,7 @@
    "website": "ancoretraining.com",
    "src": "h1b",
    "page": "https://ancoretraining.com/",
-   "crawledAt": 1797753339915
+   "crawledAt": 1797841282334
   },
   {
    "title": "Salesforce Business Analyst — Revenue Cloud / CPQ Expertise",
@@ -268306,7 +268132,7 @@
    "website": "castillope.com",
    "src": "h1b",
    "page": "https://www.castillope.com/",
-   "crawledAt": 1797753338799
+   "crawledAt": 1797841285574
   },
   {
    "title": "Civil Engineering Intern – Solar & Energy Storage",
@@ -268320,7 +268146,7 @@
    "website": "castillope.com",
    "src": "h1b",
    "page": "https://www.castillope.com/",
-   "crawledAt": 1797753338799
+   "crawledAt": 1797841285574
   },
   {
    "title": "Engineering Automation and Data Analyst",
@@ -268334,7 +268160,7 @@
    "website": "castillope.com",
    "src": "h1b",
    "page": "https://www.castillope.com/",
-   "crawledAt": 1797753338799
+   "crawledAt": 1797841285574
   },
   {
    "title": "Project Manager",
@@ -268348,7 +268174,7 @@
    "website": "castillope.com",
    "src": "h1b",
    "page": "https://www.castillope.com/",
-   "crawledAt": 1797753338799
+   "crawledAt": 1797841285574
   },
   {
    "title": "Lead Engineer",
@@ -268362,7 +268188,7 @@
    "website": "castillope.com",
    "src": "h1b",
    "page": "https://www.castillope.com/",
-   "crawledAt": 1797753338799
+   "crawledAt": 1797841285574
   },
   {
    "title": "Sales Operations Coordinator",
@@ -268376,7 +268202,7 @@
    "website": "castillope.com",
    "src": "h1b",
    "page": "https://www.castillope.com/",
-   "crawledAt": 1797753338799
+   "crawledAt": 1797841285574
   },
   {
    "title": "Create account",
@@ -268768,7 +268594,7 @@
    "website": "betaeight.com",
    "src": "h1b",
    "page": "https://betaeight.com/jobs",
-   "crawledAt": 1797753346254
+   "crawledAt": 1797841292531
   },
   {
    "title": "Network Engineer",
@@ -268782,7 +268608,7 @@
    "website": "betaeight.com",
    "src": "h1b",
    "page": "https://betaeight.com/jobs",
-   "crawledAt": 1797753346254
+   "crawledAt": 1797841292531
   },
   {
    "title": "RPA Developer",
@@ -268796,7 +268622,7 @@
    "website": "betaeight.com",
    "src": "h1b",
    "page": "https://betaeight.com/jobs",
-   "crawledAt": 1797753346254
+   "crawledAt": 1797841292531
   },
   {
    "title": "QA Automation Test Engineer",
@@ -268810,7 +268636,7 @@
    "website": "betaeight.com",
    "src": "h1b",
    "page": "https://betaeight.com/jobs",
-   "crawledAt": 1797753346254
+   "crawledAt": 1797841292531
   },
   {
    "title": "Microsoft Dynamics Consultant",
@@ -268824,7 +268650,7 @@
    "website": "betaeight.com",
    "src": "h1b",
    "page": "https://betaeight.com/jobs",
-   "crawledAt": 1797753346254
+   "crawledAt": 1797841292531
   },
   {
    "title": "Senior SAP MM Functional Consultant",
@@ -268838,7 +268664,7 @@
    "website": "betaeight.com",
    "src": "h1b",
    "page": "https://betaeight.com/jobs",
-   "crawledAt": 1797753346254
+   "crawledAt": 1797841292531
   },
   {
    "title": "SAP ABAP Consultant",
@@ -268852,7 +268678,7 @@
    "website": "betaeight.com",
    "src": "h1b",
    "page": "https://betaeight.com/jobs",
-   "crawledAt": 1797753346254
+   "crawledAt": 1797841292531
   },
   {
    "title": "Junior Software Developer",
@@ -268866,7 +268692,7 @@
    "website": "betaeight.com",
    "src": "h1b",
    "page": "https://betaeight.com/jobs",
-   "crawledAt": 1797753346254
+   "crawledAt": 1797841292531
   },
   {
    "title": "Test Engineer – LabVIEW",
@@ -268880,7 +268706,7 @@
    "website": "betaeight.com",
    "src": "h1b",
    "page": "https://betaeight.com/jobs",
-   "crawledAt": 1797753346254
+   "crawledAt": 1797841292531
   },
   {
    "title": "Java Developer",
@@ -268894,7 +268720,7 @@
    "website": "betaeight.com",
    "src": "h1b",
    "page": "https://betaeight.com/jobs",
-   "crawledAt": 1797753346254
+   "crawledAt": 1797841292531
   },
   {
    "title": "Embedded Software Engineer",
@@ -268908,7 +268734,7 @@
    "website": "betaeight.com",
    "src": "h1b",
    "page": "https://betaeight.com/jobs",
-   "crawledAt": 1797753346254
+   "crawledAt": 1797841292531
   },
   {
    "title": "Product Marketing and Technology Manager",
@@ -269564,7 +269390,7 @@
    "website": "equilar.com",
    "src": "h1b",
    "page": "https://www.equilar.com/careers.html",
-   "crawledAt": 1797753349174
+   "crawledAt": 1797841293566
   },
   {
    "title": "Account Manager",
@@ -269578,7 +269404,7 @@
    "website": "equilar.com",
    "src": "h1b",
    "page": "https://www.equilar.com/careers.html",
-   "crawledAt": 1797753349174
+   "crawledAt": 1797841293566
   },
   {
    "title": "Data Science Lead - Operations Research",
@@ -269592,7 +269418,7 @@
    "website": "impactanalytics.co",
    "src": "h1b",
    "page": "https://www.impactanalytics.ai/",
-   "crawledAt": 1797753361881
+   "crawledAt": 1797841307060
   },
   {
    "title": "Devops Architect",
@@ -269606,7 +269432,7 @@
    "website": "impactanalytics.co",
    "src": "h1b",
    "page": "https://www.impactanalytics.ai/",
-   "crawledAt": 1797753361881
+   "crawledAt": 1797841307060
   },
   {
    "title": "Senior DevOps Engineer",
@@ -269620,7 +269446,7 @@
    "website": "impactanalytics.co",
    "src": "h1b",
    "page": "https://www.impactanalytics.ai/",
-   "crawledAt": 1797753361881
+   "crawledAt": 1797841307060
   },
   {
    "title": "Solution Consultant",
@@ -269634,7 +269460,7 @@
    "website": "impactanalytics.co",
    "src": "h1b",
    "page": "https://www.impactanalytics.ai/",
-   "crawledAt": 1797753361881
+   "crawledAt": 1797841307060
   },
   {
    "title": "Principal QA Automation Engineer",
@@ -269648,7 +269474,7 @@
    "website": "impactanalytics.co",
    "src": "h1b",
    "page": "https://www.impactanalytics.ai/",
-   "crawledAt": 1797753361881
+   "crawledAt": 1797841307060
   },
   {
    "title": "Senior QA Engineer - Mobile Automation & SDET",
@@ -269662,7 +269488,7 @@
    "website": "impactanalytics.co",
    "src": "h1b",
    "page": "https://www.impactanalytics.ai/",
-   "crawledAt": 1797753361881
+   "crawledAt": 1797841307060
   },
   {
    "title": "Senior QA Automation Engineer",
@@ -269676,7 +269502,7 @@
    "website": "impactanalytics.co",
    "src": "h1b",
    "page": "https://www.impactanalytics.ai/",
-   "crawledAt": 1797753361881
+   "crawledAt": 1797841307060
   },
   {
    "title": "Engineering Manager - Devops",
@@ -269690,7 +269516,7 @@
    "website": "impactanalytics.co",
    "src": "h1b",
    "page": "https://www.impactanalytics.ai/",
-   "crawledAt": 1797753361881
+   "crawledAt": 1797841307060
   },
   {
    "title": "Lead Software Engineer (Backend - Python)",
@@ -269704,21 +269530,7 @@
    "website": "impactanalytics.co",
    "src": "h1b",
    "page": "https://www.impactanalytics.ai/",
-   "crawledAt": 1797753361881
-  },
-  {
-   "title": "Senior Software Engineer - Mobile (Android)",
-   "url": "https://www.impactanalytics.ai/careers#senior-software-engineer-mobile-android-",
-   "datePosted": null,
-   "locations": [],
-   "employmentType": null,
-   "startDate": null,
-   "via": "text",
-   "company": "IMPACT ANALYTICS INC",
-   "website": "impactanalytics.co",
-   "src": "h1b",
-   "page": "https://www.impactanalytics.ai/",
-   "crawledAt": 1797753361881
+   "crawledAt": 1797841307060
   },
   {
    "title": "Performance QA Lead",
@@ -269732,7 +269544,7 @@
    "website": "impactanalytics.co",
    "src": "h1b",
    "page": "https://www.impactanalytics.ai/",
-   "crawledAt": 1797753361881
+   "crawledAt": 1797841307060
   },
   {
    "title": "Lead Software Engineer - C++",
@@ -269746,7 +269558,7 @@
    "website": "impactanalytics.co",
    "src": "h1b",
    "page": "https://www.impactanalytics.ai/",
-   "crawledAt": 1797753361881
+   "crawledAt": 1797841307060
   },
   {
    "title": "Lead Software Engineer - Golang",
@@ -269760,7 +269572,7 @@
    "website": "impactanalytics.co",
    "src": "h1b",
    "page": "https://www.impactanalytics.ai/",
-   "crawledAt": 1797753361881
+   "crawledAt": 1797841307060
   },
   {
    "title": "Senior Software Engineer - Backend - Python",
@@ -269774,7 +269586,7 @@
    "website": "impactanalytics.co",
    "src": "h1b",
    "page": "https://www.impactanalytics.ai/",
-   "crawledAt": 1797753361881
+   "crawledAt": 1797841307060
   },
   {
    "title": "Lead Software Engineer",
@@ -269788,7 +269600,7 @@
    "website": "impactanalytics.co",
    "src": "h1b",
    "page": "https://www.impactanalytics.ai/",
-   "crawledAt": 1797753361881
+   "crawledAt": 1797841307060
   },
   {
    "title": "Chief Product Architect",
@@ -269802,7 +269614,7 @@
    "website": "impactanalytics.co",
    "src": "h1b",
    "page": "https://www.impactanalytics.ai/",
-   "crawledAt": 1797753361881
+   "crawledAt": 1797841307060
   },
   {
    "title": "Principal Data Scientist",
@@ -269816,7 +269628,7 @@
    "website": "impactanalytics.co",
    "src": "h1b",
    "page": "https://www.impactanalytics.ai/",
-   "crawledAt": 1797753361881
+   "crawledAt": 1797841307060
   },
   {
    "title": "Senior Product Manager",
@@ -269830,7 +269642,7 @@
    "website": "impactanalytics.co",
    "src": "h1b",
    "page": "https://www.impactanalytics.ai/",
-   "crawledAt": 1797753361881
+   "crawledAt": 1797841307060
   },
   {
    "title": "Customer Specialist",
@@ -269942,7 +269754,7 @@
    "website": "jayestech.com",
    "src": "h1b",
    "page": "https://jayestech.com/",
-   "crawledAt": 1797753356190
+   "crawledAt": 1797841302888
   },
   {
    "title": "Software Engineer",
@@ -269956,7 +269768,7 @@
    "website": "jayestech.com",
    "src": "h1b",
    "page": "https://jayestech.com/",
-   "crawledAt": 1797753356190
+   "crawledAt": 1797841302888
   },
   {
    "title": "Software Developer",
@@ -269970,7 +269782,7 @@
    "website": "jayestech.com",
    "src": "h1b",
    "page": "https://jayestech.com/",
-   "crawledAt": 1797753356190
+   "crawledAt": 1797841302888
   },
   {
    "title": "Embedded Software Engineer",
@@ -270026,7 +269838,7 @@
    "website": "mescada.com",
    "src": "h1b",
    "page": "https://mescada.com/jobs",
-   "crawledAt": 1797753362444
+   "crawledAt": 1797841310080
   },
   {
    "title": "CIVIL/ENVIRONMENTAL ENGINEER",
@@ -271272,7 +271084,7 @@
    "website": "revamp-eng.com",
    "src": "h1b",
    "page": "https://www.revamp-eng.com/",
-   "crawledAt": 1797753373001
+   "crawledAt": 1797841318284
   },
   {
    "title": "Talent Acquisition and Development Manager",
@@ -271286,7 +271098,7 @@
    "website": "revamp-eng.com",
    "src": "h1b",
    "page": "https://www.revamp-eng.com/",
-   "crawledAt": 1797753373001
+   "crawledAt": 1797841318284
   },
   {
    "title": "Alex Declama, Associate Principal Design Engineer",
@@ -271300,7 +271112,7 @@
    "website": "revamp-eng.com",
    "src": "h1b",
    "page": "https://www.revamp-eng.com/",
-   "crawledAt": 1797753373001
+   "crawledAt": 1797841318284
   },
   {
    "title": "Sam Peach, Associate Principal Electrical Engineer",
@@ -271314,7 +271126,7 @@
    "website": "revamp-eng.com",
    "src": "h1b",
    "page": "https://www.revamp-eng.com/",
-   "crawledAt": 1797753373001
+   "crawledAt": 1797841318284
   },
   {
    "title": "Associate Principal Electrical Engineer – BESS Design",
@@ -271328,7 +271140,7 @@
    "website": "revamp-eng.com",
    "src": "h1b",
    "page": "https://www.revamp-eng.com/",
-   "crawledAt": 1797753373001
+   "crawledAt": 1797841318284
   },
   {
    "title": "Associate Principal Electrical Engineer – Interconnection Studies",
@@ -271342,7 +271154,7 @@
    "website": "revamp-eng.com",
    "src": "h1b",
    "page": "https://www.revamp-eng.com/",
-   "crawledAt": 1797753373001
+   "crawledAt": 1797841318284
   },
   {
    "title": "Associate Principal Project Manager - Developer Services",
@@ -271356,7 +271168,7 @@
    "website": "revamp-eng.com",
    "src": "h1b",
    "page": "https://www.revamp-eng.com/",
-   "crawledAt": 1797753373001
+   "crawledAt": 1797841318284
   },
   {
    "title": "Electrical Engineer – Power System Studies",
@@ -271370,7 +271182,7 @@
    "website": "revamp-eng.com",
    "src": "h1b",
    "page": "https://www.revamp-eng.com/",
-   "crawledAt": 1797753373001
+   "crawledAt": 1797841318284
   },
   {
    "title": "Engineering Project Manager - Developer Services",
@@ -271384,7 +271196,7 @@
    "website": "revamp-eng.com",
    "src": "h1b",
    "page": "https://www.revamp-eng.com/",
-   "crawledAt": 1797753373001
+   "crawledAt": 1797841318284
   },
   {
    "title": "Engineering Project Manager - EPC Services",
@@ -271398,7 +271210,7 @@
    "website": "revamp-eng.com",
    "src": "h1b",
    "page": "https://www.revamp-eng.com/",
-   "crawledAt": 1797753373001
+   "crawledAt": 1797841318284
   },
   {
    "title": "Senior Electrical Engineer - Power System Studies",
@@ -271412,7 +271224,7 @@
    "website": "revamp-eng.com",
    "src": "h1b",
    "page": "https://www.revamp-eng.com/",
-   "crawledAt": 1797753373001
+   "crawledAt": 1797841318284
   },
   {
    "title": "Senior Engineering Project Manager",
@@ -271426,7 +271238,7 @@
    "website": "revamp-eng.com",
    "src": "h1b",
    "page": "https://www.revamp-eng.com/",
-   "crawledAt": 1797753373001
+   "crawledAt": 1797841318284
   },
   {
    "title": "Senior Substation Engineer",
@@ -271440,7 +271252,7 @@
    "website": "revamp-eng.com",
    "src": "h1b",
    "page": "https://www.revamp-eng.com/",
-   "crawledAt": 1797753373001
+   "crawledAt": 1797841318284
   },
   {
    "title": "Implementation Consultant - Enforcement Mobile",
@@ -271454,7 +271266,7 @@
    "website": "arinspect.com",
    "src": "h1b",
    "page": "https://www.tylertech.com/careers/job-openings",
-   "crawledAt": 1797753376171
+   "crawledAt": 1797841323748
   },
   {
    "title": "Software Support Specialist - Data & Insights Solutions",
@@ -271468,7 +271280,7 @@
    "website": "arinspect.com",
    "src": "h1b",
    "page": "https://www.tylertech.com/careers/job-openings",
-   "crawledAt": 1797753376171
+   "crawledAt": 1797841323748
   },
   {
    "title": "Benefits Enrollment Specialist",
@@ -271482,7 +271294,7 @@
    "website": "arinspect.com",
    "src": "h1b",
    "page": "https://www.tylertech.com/careers/job-openings",
-   "crawledAt": 1797753376171
+   "crawledAt": 1797841323748
   },
   {
    "title": "Solution Consultant",
@@ -271496,7 +271308,7 @@
    "website": "arinspect.com",
    "src": "h1b",
    "page": "https://www.tylertech.com/careers/job-openings",
-   "crawledAt": 1797753376171
+   "crawledAt": 1797841323748
   },
   {
    "title": "Software Engineer",
@@ -271510,7 +271322,21 @@
    "website": "arinspect.com",
    "src": "h1b",
    "page": "https://www.tylertech.com/careers/job-openings",
-   "crawledAt": 1797753376171
+   "crawledAt": 1797841323748
+  },
+  {
+   "title": "Systems Implementation Consultant",
+   "url": "https://www.tylertech.com/careers/job-listings/systems-implementation-consultant-26-26206-01",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "ARINSPECT INC",
+   "website": "arinspect.com",
+   "src": "h1b",
+   "page": "https://www.tylertech.com/careers/job-openings",
+   "crawledAt": 1797841323748
   },
   {
    "title": "Account Executive",
@@ -271524,7 +271350,7 @@
    "website": "arinspect.com",
    "src": "h1b",
    "page": "https://www.tylertech.com/careers/job-openings",
-   "crawledAt": 1797753376171
+   "crawledAt": 1797841323748
   },
   {
    "title": "Software Support Analyst",
@@ -271538,7 +271364,7 @@
    "website": "arinspect.com",
    "src": "h1b",
    "page": "https://www.tylertech.com/careers/job-openings",
-   "crawledAt": 1797753376171
+   "crawledAt": 1797841323748
   },
   {
    "title": "Senior Product Manager",
@@ -271552,7 +271378,7 @@
    "website": "arinspect.com",
    "src": "h1b",
    "page": "https://www.tylertech.com/careers/job-openings",
-   "crawledAt": 1797753376171
+   "crawledAt": 1797841323748
   },
   {
    "title": "AI Product Analyst Co-Op (Roux Institute)",
@@ -271566,7 +271392,7 @@
    "website": "arinspect.com",
    "src": "h1b",
    "page": "https://www.tylertech.com/careers/job-openings",
-   "crawledAt": 1797753376171
+   "crawledAt": 1797841323748
   },
   {
    "title": "Senior Electrical Engineer",
@@ -271580,7 +271406,7 @@
    "website": "rlc-eng.com",
    "src": "h1b",
    "page": "https://www.rlc-eng.com/",
-   "crawledAt": 1797753383783
+   "crawledAt": 1797841329151
   },
   {
    "title": "Principal Civil Engineer",
@@ -271594,7 +271420,7 @@
    "website": "rlc-eng.com",
    "src": "h1b",
    "page": "https://www.rlc-eng.com/",
-   "crawledAt": 1797753383783
+   "crawledAt": 1797841329151
   },
   {
    "title": "Senior Structural Engineer",
@@ -271608,7 +271434,7 @@
    "website": "rlc-eng.com",
    "src": "h1b",
    "page": "https://www.rlc-eng.com/",
-   "crawledAt": 1797753383783
+   "crawledAt": 1797841329151
   },
   {
    "title": "Automation Engineer",
@@ -271954,7 +271780,7 @@
    "website": "srimatech.com",
    "src": "h1b",
    "page": "https://srimatech.com/jobs",
-   "crawledAt": 1797753380426
+   "crawledAt": 1797841328029
   },
   {
    "title": "Cloud Solutions Architect",
@@ -271968,7 +271794,7 @@
    "website": "srimatech.com",
    "src": "h1b",
    "page": "https://srimatech.com/jobs",
-   "crawledAt": 1797753380426
+   "crawledAt": 1797841328029
   },
   {
    "title": "Data Scientist",
@@ -271982,7 +271808,7 @@
    "website": "srimatech.com",
    "src": "h1b",
    "page": "https://srimatech.com/jobs",
-   "crawledAt": 1797753380426
+   "crawledAt": 1797841328029
   },
   {
    "title": "Delivery Manager",
@@ -271996,7 +271822,7 @@
    "website": "saracasolutions.com",
    "src": "h1b",
    "page": "https://www.saracasolutions.com/careers",
-   "crawledAt": 1797753394895
+   "crawledAt": 1797841341653
   },
   {
    "title": "Assistant TA Manager",
@@ -272010,7 +271836,7 @@
    "website": "saracasolutions.com",
    "src": "h1b",
    "page": "https://www.saracasolutions.com/careers",
-   "crawledAt": 1797753394895
+   "crawledAt": 1797841341653
   },
   {
    "title": "Assistant Software Engineer",
@@ -272024,7 +271850,7 @@
    "website": "saracasolutions.com",
    "src": "h1b",
    "page": "https://www.saracasolutions.com/careers",
-   "crawledAt": 1797753394895
+   "crawledAt": 1797841341653
   },
   {
    "title": "Assistant Account Manager",
@@ -272038,7 +271864,7 @@
    "website": "saracasolutions.com",
    "src": "h1b",
    "page": "https://www.saracasolutions.com/careers",
-   "crawledAt": 1797753394895
+   "crawledAt": 1797841341653
   },
   {
    "title": "Assistant Marketing Manager",
@@ -272052,7 +271878,7 @@
    "website": "saracasolutions.com",
    "src": "h1b",
    "page": "https://www.saracasolutions.com/careers",
-   "crawledAt": 1797753394895
+   "crawledAt": 1797841341653
   },
   {
    "title": "MarTech Engineer – Staff Augmentation Consultant",
@@ -272580,7 +272406,7 @@
    "website": "simpliigence.com",
    "src": "h1b",
    "page": "https://careers.simpliigence.com/jobs/Careers",
-   "crawledAt": 1797753396005
+   "crawledAt": 1797841340548
   },
   {
    "title": "Sr Senior Salesforce Developer",
@@ -272594,7 +272420,7 @@
    "website": "simpliigence.com",
    "src": "h1b",
    "page": "https://careers.simpliigence.com/jobs/Careers",
-   "crawledAt": 1797753396005
+   "crawledAt": 1797841340548
   },
   {
    "title": "Full Stack .NET Developer",
@@ -272608,7 +272434,7 @@
    "website": "simpliigence.com",
    "src": "h1b",
    "page": "https://careers.simpliigence.com/jobs/Careers",
-   "crawledAt": 1797753396005
+   "crawledAt": 1797841340548
   },
   {
    "title": "Salesforce Developer",
@@ -272622,7 +272448,7 @@
    "website": "simpliigence.com",
    "src": "h1b",
    "page": "https://careers.simpliigence.com/jobs/Careers",
-   "crawledAt": 1797753396005
+   "crawledAt": 1797841340548
   },
   {
    "title": "Salesforce Business Analyst",
@@ -272636,7 +272462,7 @@
    "website": "simpliigence.com",
    "src": "h1b",
    "page": "https://careers.simpliigence.com/jobs/Careers",
-   "crawledAt": 1797753396005
+   "crawledAt": 1797841340548
   },
   {
    "title": "Project Manager",
@@ -272677,7 +272503,7 @@
    "website": "verdani.com",
    "src": "h1b",
    "page": "https://verdani.com/sustainability-careers",
-   "crawledAt": 1797753399442
+   "crawledAt": 1797841344219
   },
   {
    "title": "Software Developer",
@@ -272733,7 +272559,7 @@
    "website": "zyter.com",
    "src": "h1b",
    "page": "https://zyter.com/jobs",
-   "crawledAt": 1797753401819
+   "crawledAt": 1797841347358
   },
   {
    "title": "Business Consultant",
@@ -272747,7 +272573,7 @@
    "website": "zyter.com",
    "src": "h1b",
    "page": "https://zyter.com/jobs",
-   "crawledAt": 1797753401819
+   "crawledAt": 1797841347358
   },
   {
    "title": "Data & Integration Engineer",
@@ -272761,7 +272587,7 @@
    "website": "zyter.com",
    "src": "h1b",
    "page": "https://zyter.com/jobs",
-   "crawledAt": 1797753401819
+   "crawledAt": 1797841347358
   },
   {
    "title": "Forward Deployed Engineer",
@@ -272775,7 +272601,7 @@
    "website": "zyter.com",
    "src": "h1b",
    "page": "https://zyter.com/jobs",
-   "crawledAt": 1797753401819
+   "crawledAt": 1797841347358
   },
   {
    "title": "Genetic Analyst",
@@ -272789,7 +272615,7 @@
    "website": "zyter.com",
    "src": "h1b",
    "page": "https://zyter.com/jobs",
-   "crawledAt": 1797753401819
+   "crawledAt": 1797841347358
   },
   {
    "title": "Program Management Lead",
@@ -272803,7 +272629,7 @@
    "website": "zyter.com",
    "src": "h1b",
    "page": "https://zyter.com/jobs",
-   "crawledAt": 1797753401819
+   "crawledAt": 1797841347358
   },
   {
    "title": "Senior Clinical Functional Consultant – Healthcare Workflow & Product",
@@ -272817,7 +272643,7 @@
    "website": "zyter.com",
    "src": "h1b",
    "page": "https://zyter.com/jobs",
-   "crawledAt": 1797753401819
+   "crawledAt": 1797841347358
   },
   {
    "title": "Senior Forward Deployed Engineer (FDE) Lead",
@@ -272831,7 +272657,7 @@
    "website": "zyter.com",
    "src": "h1b",
    "page": "https://zyter.com/jobs",
-   "crawledAt": 1797753401819
+   "crawledAt": 1797841347358
   },
   {
    "title": "Data Analyst",
@@ -272873,7 +272699,7 @@
    "website": "arkinsoftware.com",
    "src": "h1b",
    "page": "https://arkinsoftware.com/jobs",
-   "crawledAt": 1797753405220
+   "crawledAt": 1797841349020
   },
   {
    "title": "Cloud DevOps Engineer",
@@ -272887,7 +272713,7 @@
    "website": "arkinsoftware.com",
    "src": "h1b",
    "page": "https://arkinsoftware.com/jobs",
-   "crawledAt": 1797753405220
+   "crawledAt": 1797841349020
   },
   {
    "title": "Data Analyst",
@@ -272901,7 +272727,7 @@
    "website": "arkinsoftware.com",
    "src": "h1b",
    "page": "https://arkinsoftware.com/jobs",
-   "crawledAt": 1797753405220
+   "crawledAt": 1797841349020
   },
   {
    "title": "Java Backend Engineer",
@@ -272915,7 +272741,7 @@
    "website": "arkinsoftware.com",
    "src": "h1b",
    "page": "https://arkinsoftware.com/jobs",
-   "crawledAt": 1797753405220
+   "crawledAt": 1797841349020
   },
   {
    "title": "QA Automation Engineer",
@@ -272929,7 +272755,7 @@
    "website": "arkinsoftware.com",
    "src": "h1b",
    "page": "https://arkinsoftware.com/jobs",
-   "crawledAt": 1797753405220
+   "crawledAt": 1797841349020
   },
   {
    "title": "Programmer Analyst",
