@@ -1,26 +1,26 @@
 {
- "generated": "2026-12-21T12:16:00.079Z",
+ "generated": "2026-12-21T12:20:58.426Z",
  "companies": 22940,
  "status": {
-  "found": 3454,
-  "no-ats": 15415,
-  "site": 3998,
-  "down": 73
+  "found": 3480,
+  "no-ats": 15422,
+  "site": 4001,
+  "down": 37
  },
  "byType": {
   "dover": 8,
-  "ashby": 724,
+  "ashby": 727,
   "workday": 630,
-  "lever": 299,
-  "gh": 929,
+  "lever": 301,
+  "gh": 939,
   "gem": 71,
-  "rippling": 155,
-  "workable": 192,
-  "bamboohr": 202,
+  "rippling": 160,
+  "workable": 197,
+  "bamboohr": 203,
   "smartrecruiters": 62,
-  "recruitee": 28,
+  "recruitee": 30,
   "eightfold": 38,
-  "icims": 149,
+  "icims": 150,
   "successfactors": 17,
   "oracle": 105
  },
@@ -8139,6 +8139,14 @@
   },
   {
    "type": "workable",
+   "token": "257",
+   "url": "apply.workable.com/257",
+   "label": "257",
+   "website": "257.co",
+   "src": "nyc"
+  },
+  {
+   "type": "workable",
    "token": "1kosmos",
    "url": "apply.workable.com/1kosmos",
    "label": "1Kosmos",
@@ -12346,6 +12354,14 @@
    "src": "nyc"
   },
   {
+   "type": "gh",
+   "token": "medium",
+   "url": "job-boards.greenhouse.io/medium",
+   "label": "Medium",
+   "website": "medium.com",
+   "src": "nyc"
+  },
+  {
    "type": "workable",
    "token": "medialakeai",
    "url": "apply.workable.com/medialakeai",
@@ -12642,6 +12658,14 @@
    "label": "Navion Senior Solutions",
    "website": "navionseniorsolutions.com",
    "page": "https://navionseniorsolutions.com/careers/",
+   "src": "nyc"
+  },
+  {
+   "type": "gh",
+   "token": "nearspacelabs",
+   "url": "job-boards.greenhouse.io/nearspacelabs",
+   "label": "Near Space Labs",
+   "website": "nearspacelabs.com",
    "src": "nyc"
   },
   {
@@ -13768,6 +13792,14 @@
   },
   {
    "type": "gh",
+   "token": "ridgeline",
+   "url": "job-boards.greenhouse.io/embed/job_board?for=ridgeline",
+   "label": "Ridgeline",
+   "website": "ridgelineapps.com",
+   "src": "nyc"
+  },
+  {
+   "type": "gh",
    "token": "inizio",
    "url": "job-boards.greenhouse.io/inizio",
    "label": "Research Partnership",
@@ -14528,6 +14560,15 @@
    "src": "nyc"
   },
   {
+   "type": "ashby",
+   "token": "taktile",
+   "url": "jobs.ashbyhq.com/taktile",
+   "label": "Taktile",
+   "website": "taktile.com",
+   "page": "https://taktile.com/",
+   "src": "nyc"
+  },
+  {
    "type": "workday",
    "token": "wwwinc.wd1.myworkdayjobs.com",
    "url": "wwwinc.wd1.myworkdayjobs.com/WWW",
@@ -14722,6 +14763,14 @@
    "src": "nyc"
   },
   {
+   "type": "rippling",
+   "token": "theguarantors-open-positions",
+   "url": "ats.rippling.com/theguarantors-open-positions",
+   "label": "TheGuarantors",
+   "website": "theguarantors.com",
+   "src": "nyc"
+  },
+  {
    "type": "lever",
    "token": "thimble",
    "url": "jobs.lever.co/thimble",
@@ -14744,6 +14793,23 @@
    "site": "WNETCareers",
    "label": "The WNET Group",
    "website": "wnet.org",
+   "src": "nyc"
+  },
+  {
+   "type": "gh",
+   "token": "chukmedia",
+   "url": "job-boards.greenhouse.io/embed/job_board?for=chukmedia",
+   "label": "The Sasha Group",
+   "website": "thesashagroup.com",
+   "src": "nyc"
+  },
+  {
+   "type": "lever",
+   "token": "thinkingbox",
+   "url": "jobs.lever.co/thinkingbox",
+   "label": "Thinkingbox",
+   "website": "thinkingbox.com",
+   "page": "https://thinkingbox.com/jobs",
    "src": "nyc"
   },
   {
@@ -14792,6 +14858,14 @@
    "src": "nyc"
   },
   {
+   "type": "lever",
+   "token": "togetherhood",
+   "url": "jobs.lever.co/togetherhood",
+   "label": "Togetherhood",
+   "website": "togetherhood.us",
+   "src": "nyc"
+  },
+  {
    "type": "gh",
    "token": "trainingthestreet",
    "url": "job-boards.greenhouse.io/embed/job_board?for=trainingthestreet",
@@ -14817,6 +14891,22 @@
    "src": "nyc"
   },
   {
+   "type": "gh",
+   "token": "trgscreen",
+   "url": "job-boards.eu.greenhouse.io/trgscreen",
+   "label": "TRG Screen",
+   "website": "trgscreen.com",
+   "src": "nyc"
+  },
+  {
+   "type": "bamboohr",
+   "token": "travelzoo",
+   "url": "travelzoo.bamboohr.com/careers",
+   "label": "Travelzoo",
+   "website": "travelzoo.com",
+   "src": "nyc"
+  },
+  {
    "type": "bamboohr",
    "token": "travefy",
    "url": "travefy.bamboohr.com/jobs",
@@ -14826,12 +14916,36 @@
    "src": "nyc"
   },
   {
+   "type": "gh",
+   "token": "tonixpharmaceuticals",
+   "url": "job-boards.greenhouse.io/tonixpharmaceuticals",
+   "label": "Tonix Pharmaceuticals",
+   "website": "tonixpharma.com",
+   "src": "nyc"
+  },
+  {
+   "type": "gh",
+   "token": "triplelift",
+   "url": "job-boards.greenhouse.io/embed/job_board?for=triplelift",
+   "label": "TripleLift",
+   "website": "triplelift.com",
+   "src": "nyc"
+  },
+  {
    "type": "workable",
    "token": "tutoredbyteachers",
    "url": "apply.workable.com/tutoredbyteachers",
    "label": "Tutored by Teachers",
    "website": "tutored.live",
    "page": "https://tutored.live/",
+   "src": "nyc"
+  },
+  {
+   "type": "workable",
+   "token": "trinnylondon",
+   "url": "apply.workable.com/trinnylondon",
+   "label": "Trinny London",
+   "website": "trinnylondon.com",
    "src": "nyc"
   },
   {
@@ -14863,6 +14977,31 @@
   },
   {
    "type": "gh",
+   "token": "underscoremarketing",
+   "url": "job-boards.greenhouse.io/underscoremarketing",
+   "label": "Underscore Marketing",
+   "website": "underscoremarketing.com",
+   "page": "https://www.underscoremarketing.com/",
+   "src": "nyc"
+  },
+  {
+   "type": "rippling",
+   "token": "unily",
+   "url": "ats.rippling.com/unily",
+   "label": "Unily",
+   "website": "unily.com",
+   "src": "nyc"
+  },
+  {
+   "type": "rippling",
+   "token": "cdn-cgi",
+   "url": "ats.rippling.com/cdn-cgi",
+   "label": "Unily",
+   "website": "unily.com",
+   "src": "nyc"
+  },
+  {
+   "type": "gh",
    "token": "tubitv",
    "url": "boards-api.greenhouse.io/v1/boards/tubitv",
    "label": "Tubi",
@@ -14877,6 +15016,14 @@
    "label": "Tubi",
    "website": "tubitv.com",
    "page": "https://corporate.tubitv.com/careers/",
+   "src": "nyc"
+  },
+  {
+   "type": "ashby",
+   "token": "unmind",
+   "url": "jobs.ashbyhq.com/unmind",
+   "label": "Unmind",
+   "website": "unmind.com",
    "src": "nyc"
   },
   {
@@ -14907,12 +15054,53 @@
    "src": "nyc"
   },
   {
+   "type": "workable",
+   "token": "untuckit",
+   "url": "apply.workable.com/untuckit",
+   "label": "Untuckit",
+   "website": "untuckit.com",
+   "src": "nyc"
+  },
+  {
+   "type": "workable",
+   "token": "cdn-cgi",
+   "url": "apply.workable.com/cdn-cgi",
+   "label": "Untuckit",
+   "website": "untuckit.com",
+   "src": "nyc"
+  },
+  {
    "type": "gh",
    "token": "updater",
    "url": "boards-api.greenhouse.io/v1/boards/updater",
    "label": "Updater",
    "website": "updater.com",
    "page": "https://updater.com/jobs/openings",
+   "src": "nyc"
+  },
+  {
+   "type": "gh",
+   "token": "urby",
+   "url": "boards.greenhouse.io/urby",
+   "label": "Urby",
+   "website": "urby.com",
+   "page": "https://www.urby.com/",
+   "src": "nyc"
+  },
+  {
+   "type": "recruitee",
+   "token": "upslide",
+   "url": "upslide.recruitee.com",
+   "label": "UpSlide",
+   "website": "upslide.net",
+   "src": "nyc"
+  },
+  {
+   "type": "recruitee",
+   "token": "careers-analytics",
+   "url": "careers-analytics.recruitee.com",
+   "label": "UpSlide",
+   "website": "upslide.net",
    "src": "nyc"
   },
   {
@@ -14924,12 +15112,44 @@
    "src": "nyc"
   },
   {
+   "type": "rippling",
+   "token": "veefriends-llc",
+   "url": "ats.rippling.com/veefriends-llc",
+   "label": "VeeFriends",
+   "website": "veefriends.com",
+   "src": "nyc"
+  },
+  {
+   "type": "gh",
+   "token": "vaticlabs",
+   "url": "job-boards.greenhouse.io/embed/job_board?for=vaticlabs",
+   "label": "Vatic Labs",
+   "website": "vaticlabs.ai",
+   "src": "nyc"
+  },
+  {
    "type": "lever",
    "token": "valiantys",
    "url": "jobs.lever.co/valiantys",
    "label": "Valiantys",
    "website": "valiantys.com",
    "page": "https://www.valiantys.com/en/careers",
+   "src": "nyc"
+  },
+  {
+   "type": "ashby",
+   "token": "venatus.com",
+   "url": "jobs.ashbyhq.com/venatus.com",
+   "label": "Venatus",
+   "website": "venatus.com",
+   "src": "nyc"
+  },
+  {
+   "type": "workable",
+   "token": "verneek",
+   "url": "apply.workable.com/verneek",
+   "label": "Verneek",
+   "website": "verneek.com",
    "src": "nyc"
   },
   {
@@ -14957,6 +15177,14 @@
    "label": "Vibrant Emotional Health",
    "website": "vibrant.org",
    "page": "https://www.vibrant.org/",
+   "src": "nyc"
+  },
+  {
+   "type": "rippling",
+   "token": "venncareers",
+   "url": "ats.rippling.com/venncareers",
+   "label": "Venn",
+   "website": "venn.com",
    "src": "nyc"
   },
   {
@@ -15859,6 +16087,15 @@
    "website": "quantaservices.com",
    "page": "https://www.quantaservices.com/",
    "src": "chrome-only"
+  },
+  {
+   "type": "icims",
+   "token": "msci",
+   "url": "careers-msci.icims.com",
+   "label": "MSCI INC",
+   "website": "msci.com",
+   "page": "https://msci.com/jobs",
+   "src": "h1b"
   },
   {
    "type": "eightfold",
@@ -96795,6 +97032,34 @@
    "crawledAt": 1797833836449
   },
   {
+   "title": "School Coordinator",
+   "url": "https://blockslearning.com/jobs/30b2fda5-b248-4cb0-91c0-f7d6abe82cde",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Building Blocks Early Learning Center",
+   "website": "blockslearning.com",
+   "src": "nyc",
+   "page": "https://blockslearning.com/jobs/",
+   "crawledAt": 1797855430690
+  },
+  {
+   "title": "Toddler Lead Teacher",
+   "url": "https://blockslearning.com/jobs/42914cd8-dbca-4b49-a7ff-5ad85431d4cc",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Building Blocks Early Learning Center",
+   "website": "blockslearning.com",
+   "src": "nyc",
+   "page": "https://blockslearning.com/jobs/",
+   "crawledAt": 1797855430690
+  },
+  {
    "title": "Individual Giving Officer",
    "url": "https://broadwaycares.org/careers/#individual-giving-officer",
    "datePosted": null,
@@ -119081,6 +119346,58 @@
    "crawledAt": 1797834951307
   },
   {
+   "title": "Agentic QA Engineer",
+   "url": "https://careers.tribalscale.com/careers/agentic-qa-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "TribalScale",
+   "website": "tribalscale.com",
+   "src": "nyc",
+   "crawledAt": 1797855537435
+  },
+  {
+   "title": "AI Engineer - Agent Infrastructure & AI Workflow",
+   "url": "https://careers.tribalscale.com/careers/ai-engineer-agent-infrastructure-ai-workflow",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "TribalScale",
+   "website": "tribalscale.com",
+   "src": "nyc",
+   "crawledAt": 1797855537435
+  },
+  {
+   "title": "Forward Deployed Engineer (Fort Lauderdale/Miami)",
+   "url": "https://careers.tribalscale.com/careers/forward-deployed-engineer-fort-lauderdale-miami",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "TribalScale",
+   "website": "tribalscale.com",
+   "src": "nyc",
+   "crawledAt": 1797855537435
+  },
+  {
+   "title": "Forward Deployed Engineer (San Francisco)",
+   "url": "https://careers.tribalscale.com/careers/forward-deployed-engineer-san-francisco",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "TribalScale",
+   "website": "tribalscale.com",
+   "src": "nyc",
+   "crawledAt": 1797855537435
+  },
+  {
    "title": "Chief of Staff M/F/Mx",
    "url": "https://jobs.trustpair.com/jobs/8785643-chief-of-staff-m-f-mx",
    "datePosted": null,
@@ -119256,6 +119573,188 @@
    "src": "nyc",
    "page": "https://trimont.com/careers/",
    "crawledAt": 1797834958100
+  },
+  {
+   "title": "Senior NetApp Storage Administrator",
+   "url": "https://tringapps.com/careers/#senior-netapp-storage-administrator",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Tringapps",
+   "website": "tringapps.com",
+   "src": "nyc",
+   "crawledAt": 1797855556666
+  },
+  {
+   "title": "Senior Backup Administrator",
+   "url": "https://tringapps.com/careers/#senior-backup-administrator",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Tringapps",
+   "website": "tringapps.com",
+   "src": "nyc",
+   "crawledAt": 1797855556666
+  },
+  {
+   "title": "Senior SQL Database Administrator (SQL DBA)",
+   "url": "https://tringapps.com/careers/#senior-sql-database-administrator-sql-dba-",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Tringapps",
+   "website": "tringapps.com",
+   "src": "nyc",
+   "crawledAt": 1797855556666
+  },
+  {
+   "title": "Incident Manager",
+   "url": "https://tringapps.com/careers/#incident-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Tringapps",
+   "website": "tringapps.com",
+   "src": "nyc",
+   "crawledAt": 1797855556666
+  },
+  {
+   "title": "Senior Incident & Change Manager",
+   "url": "https://tringapps.com/careers/#senior-incident-change-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Tringapps",
+   "website": "tringapps.com",
+   "src": "nyc",
+   "crawledAt": 1797855556666
+  },
+  {
+   "title": "Senior SRE Specialist",
+   "url": "https://tringapps.com/careers/#senior-sre-specialist",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Tringapps",
+   "website": "tringapps.com",
+   "src": "nyc",
+   "crawledAt": 1797855556666
+  },
+  {
+   "title": "Senior Network Administrator",
+   "url": "https://tringapps.com/careers/#senior-network-administrator",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Tringapps",
+   "website": "tringapps.com",
+   "src": "nyc",
+   "crawledAt": 1797855556666
+  },
+  {
+   "title": "Principal Infrastructure Engineer",
+   "url": "https://tringapps.com/careers/#principal-infrastructure-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Tringapps",
+   "website": "tringapps.com",
+   "src": "nyc",
+   "crawledAt": 1797855556666
+  },
+  {
+   "title": "Senior UI / HTML Developer",
+   "url": "https://tringapps.com/careers/#senior-ui-html-developer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Tringapps",
+   "website": "tringapps.com",
+   "src": "nyc",
+   "crawledAt": 1797855556666
+  },
+  {
+   "title": "Systems Analyst(s)",
+   "url": "https://tringapps.com/careers/#systems-analyst-s-",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Tringapps",
+   "website": "tringapps.com",
+   "src": "nyc",
+   "crawledAt": 1797855556666
+  },
+  {
+   "title": "Application Programmer/Developer",
+   "url": "https://tringapps.com/careers/#application-programmer-developer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Tringapps",
+   "website": "tringapps.com",
+   "src": "nyc",
+   "crawledAt": 1797855556666
+  },
+  {
+   "title": "Software Developer",
+   "url": "https://tringapps.com/careers/#software-developer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Tringapps",
+   "website": "tringapps.com",
+   "src": "nyc",
+   "crawledAt": 1797855556666
+  },
+  {
+   "title": "Senior iOS Developer",
+   "url": "https://tringapps.com/careers/#senior-ios-developer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Tringapps",
+   "website": "tringapps.com",
+   "src": "nyc",
+   "crawledAt": 1797855556666
+  },
+  {
+   "title": "Application Programmer/Developer (Referral Programme)",
+   "url": "https://tringapps.com/careers/#application-programmer-developer-referral-programme-",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Tringapps",
+   "website": "tringapps.com",
+   "src": "nyc",
+   "crawledAt": 1797855556666
   },
   {
    "title": "Sr. Software Engineer, Big Data, tvScientific",
