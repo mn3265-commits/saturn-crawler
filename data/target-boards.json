@@ -1,6 +1,6 @@
 {
  "_doc": "Employer ATS boards today.mjs polls directly (scripts/board-poll.mjs). Built and verified by scripts/discover-boards.mjs; tier 1 = core target (consumer fintech, telco/media/streaming, banks/cards, marketplaces/travel, MBB/Big4), 2 = other target.",
- "generated": "2026-12-20T06:06:52.213Z",
+ "generated": "2026-12-22T06:01:43.931Z",
  "counts": {
   "workday": 351,
   "ashby": 740,
@@ -26011,6 +26011,18 @@
    "site": "Alkami",
    "verified": "Workday CXS alkami/Alkami answers (36 jobs); linked from the company's own careers page",
    "jobs": 36
+  },
+  {
+   "company": "Kearney",
+   "tier": 1,
+   "industry": "early-career program",
+   "source": "cloud-crawl program",
+   "ats": "workday",
+   "tenant": "kearney",
+   "wd": "wd504",
+   "site": "external",
+   "verified": "Workday CXS kearney/external answers (141 jobs); linked from the company's own careers page",
+   "jobs": 141
   }
  ]
 }
