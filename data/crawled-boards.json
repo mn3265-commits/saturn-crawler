@@ -1,22 +1,22 @@
 {
- "generated": "2026-12-23T09:41:22.200Z",
+ "generated": "2026-12-23T09:45:17.117Z",
  "companies": 22940,
  "status": {
-  "found": 3488,
-  "no-ats": 15493,
-  "site": 3906,
-  "down": 53
+  "found": 3490,
+  "no-ats": 15492,
+  "site": 3913,
+  "down": 45
  },
  "byType": {
   "dover": 8,
-  "ashby": 728,
+  "ashby": 729,
   "workday": 633,
   "lever": 302,
   "gh": 939,
   "gem": 70,
   "rippling": 160,
   "workable": 199,
-  "bamboohr": 203,
+  "bamboohr": 204,
   "smartrecruiters": 63,
   "recruitee": 30,
   "eightfold": 39,
@@ -12514,6 +12514,14 @@
    "src": "nyc"
   },
   {
+   "type": "bamboohr",
+   "token": "montoux",
+   "url": "montoux.bamboohr.com/jobs",
+   "label": "Montoux",
+   "website": "montoux.com",
+   "src": "nyc"
+  },
+  {
    "type": "gh",
    "token": "modaoperandi",
    "url": "boards-api.greenhouse.io/v1/boards/modaoperandi",
@@ -14339,6 +14347,14 @@
    "label": "SPREEAI",
    "website": "spreeai.com",
    "page": "https://spreeai.com/",
+   "src": "nyc"
+  },
+  {
+   "type": "ashby",
+   "token": "sprig",
+   "url": "jobs.ashbyhq.com/sprig",
+   "label": "Sprig",
+   "website": "sprig.com",
    "src": "nyc"
   },
   {
@@ -68388,6 +68404,32 @@
    "crawledAt": 1798013625583
   },
   {
+   "title": "Growth Intern",
+   "url": "https://usenarrative.ai/careers#growth-intern",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": "INTERN",
+   "startDate": null,
+   "via": "text",
+   "company": "Narrative",
+   "website": "usenarrative.ai",
+   "src": "nyc",
+   "crawledAt": 1798019058214
+  },
+  {
+   "title": "Creator Intern",
+   "url": "https://usenarrative.ai/careers#creator-intern",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": "INTERN",
+   "startDate": null,
+   "via": "text",
+   "company": "Narrative",
+   "website": "usenarrative.ai",
+   "src": "nyc",
+   "crawledAt": 1798019058214
+  },
+  {
    "title": "Founding Engineer",
    "url": "https://www.ycombinator.com/companies/layers/jobs/RPmWQ5c-founding-engineer",
    "datePosted": null,
@@ -87192,6 +87234,19 @@
    "src": "nyc",
    "page": "https://lendware.ai/careers",
    "crawledAt": 1798007765813
+  },
+  {
+   "title": "Senior Account Executive",
+   "url": "https://itbd.net/careers/#senior-account-executive",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "IT BY DESIGN",
+   "website": "itbd.net",
+   "src": "nyc",
+   "crawledAt": 1798019065372
   },
   {
    "title": "executive recruiter",
@@ -106277,6 +106332,19 @@
    "crawledAt": 1798008709705
   },
   {
+   "title": "Financial Services Representative",
+   "url": "https://www.magnoliawealth.com/join-our-team/#financial-services-representative",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Magnolia Wealth Strategies",
+   "website": "magnoliawealth.com",
+   "src": "nyc",
+   "crawledAt": 1798019066845
+  },
+  {
    "title": "Engagement Manager",
    "url": "https://www.luminary-labs.com/opening/engagement-manager/",
    "datePosted": null,
@@ -107737,6 +107805,32 @@
    "src": "nyc",
    "page": "https://nclud.com/",
    "crawledAt": 1798008838862
+  },
+  {
+   "title": "Become A Consultant",
+   "url": "https://navigatepower.com/energy-consultant-job/#become-a-consultant",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Navigate Power",
+   "website": "navigatepower.com",
+   "src": "nyc",
+   "crawledAt": 1798019071927
+  },
+  {
+   "title": "Become A Successful Independent Energy Consultant",
+   "url": "https://navigatepower.com/energy-consultant-job/#become-a-successful-independent-energy-consultant",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Navigate Power",
+   "website": "navigatepower.com",
+   "src": "nyc",
+   "crawledAt": 1798019071927
   },
   {
    "title": "Writers and writer-editors",
@@ -270948,6 +271042,48 @@
    "crawledAt": 1798016114642
   },
   {
+   "title": "Software Engineer",
+   "url": "https://foodready.ai/jobs/#software-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "FOOD READY LLC",
+   "website": "foodready.ai",
+   "src": "h1b",
+   "page": "https://foodready.ai/jobs/",
+   "crawledAt": 1798019108240
+  },
+  {
+   "title": "Food Safety / HACCP Plan Writer",
+   "url": "https://foodready.ai/jobs/#food-safety-haccp-plan-writer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "FOOD READY LLC",
+   "website": "foodready.ai",
+   "src": "h1b",
+   "page": "https://foodready.ai/jobs/",
+   "crawledAt": 1798019108240
+  },
+  {
+   "title": "Territory Manager",
+   "url": "https://jobs.dayforcehcm.com/en-US/fi/CANDIDATEPORTAL/jobs/3357#territory-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "FRANKLIN INTERNATIONAL LAW GRP PC",
+   "website": "franklininternational.com",
+   "src": "h1b",
+   "page": "https://jobs.dayforcehcm.com/en-US/fi/CANDIDATEPORTAL/jobs/3357",
+   "crawledAt": 1798019105329
+  },
+  {
    "title": "Chief Executive Officer",
    "url": "https://www.g2planet.com/job-title#chief-executive-officer",
    "datePosted": null,
@@ -272617,6 +272753,20 @@
    "crawledAt": 1798018812386
   },
   {
+   "title": "Group Administration & Operations Manager",
+   "url": "https://www.piteau.com/careers#group-administration-operations-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "PITEAU ASSOCIATES USA LTD",
+   "website": "piteau.com",
+   "src": "h1b",
+   "page": "https://www.piteau.com/",
+   "crawledAt": 1798019113650
+  },
+  {
    "title": "Manager, Software Engineer",
    "url": "https://careers.pointb.com/job/24146589/manager-software-engineer/",
    "datePosted": null,
@@ -274171,7 +274321,7 @@
    "company": "TRAFFIC & MOBILITY CONSULTANTS LLC",
    "website": "trafficmobility.com",
    "src": "h1b",
-   "crawledAt": 1797933698992
+   "crawledAt": 1798018943048
   },
   {
    "title": "Traffic Engineer",
@@ -274184,7 +274334,7 @@
    "company": "TRAFFIC & MOBILITY CONSULTANTS LLC",
    "website": "trafficmobility.com",
    "src": "h1b",
-   "crawledAt": 1797933698992
+   "crawledAt": 1798018943048
   },
   {
    "title": "Drainage Engineer, PE",
@@ -274197,7 +274347,7 @@
    "company": "TRAFFIC & MOBILITY CONSULTANTS LLC",
    "website": "trafficmobility.com",
    "src": "h1b",
-   "crawledAt": 1797933698992
+   "crawledAt": 1798018943048
   },
   {
    "title": "Platform Infrastructure Engineer",
@@ -274210,7 +274360,7 @@
    "company": "VARIOUS INC",
    "website": "various.com",
    "src": "h1b",
-   "crawledAt": 1797933701983
+   "crawledAt": 1798018941036
   },
   {
    "title": "Sales & Relationship Manager Commission-Only",
@@ -274223,7 +274373,7 @@
    "company": "TRIGGER GLOBAL INC",
    "website": "trigger.digital",
    "src": "h1b",
-   "crawledAt": 1797933712173
+   "crawledAt": 1798018950359
   },
   {
    "title": "Campaign Manager",
@@ -274236,7 +274386,7 @@
    "company": "TRIGGER GLOBAL INC",
    "website": "trigger.digital",
    "src": "h1b",
-   "crawledAt": 1797933712173
+   "crawledAt": 1798018950359
   },
   {
    "title": "Project Engineer (Land Development)",
@@ -274249,7 +274399,7 @@
    "company": "VOGLER & SPENCER ENGINEERING INC",
    "website": "vs-eng.com",
    "src": "h1b",
-   "crawledAt": 1797933714299
+   "crawledAt": 1798018951507
   },
   {
    "title": "Project Engineer (MUD Engineer)",
@@ -274262,7 +274412,7 @@
    "company": "VOGLER & SPENCER ENGINEERING INC",
    "website": "vs-eng.com",
    "src": "h1b",
-   "crawledAt": 1797933714299
+   "crawledAt": 1798018951507
   },
   {
    "title": "Graduate Engineer (Land Development)",
@@ -274275,7 +274425,7 @@
    "company": "VOGLER & SPENCER ENGINEERING INC",
    "website": "vs-eng.com",
    "src": "h1b",
-   "crawledAt": 1797933714299
+   "crawledAt": 1798018951507
   },
   {
    "title": "Graduate Engineer (MUD Engineer)",
@@ -274288,7 +274438,7 @@
    "company": "VOGLER & SPENCER ENGINEERING INC",
    "website": "vs-eng.com",
    "src": "h1b",
-   "crawledAt": 1797933714299
+   "crawledAt": 1798018951507
   },
   {
    "title": "Attorney Recruiting and Professional Development Manager",
@@ -274301,7 +274451,7 @@
    "company": "VARNUM LLP",
    "website": "varnumlaw.com",
    "src": "h1b",
-   "crawledAt": 1797933717064
+   "crawledAt": 1798018959197
   },
   {
    "title": "Senior Human Resources Manager",
@@ -274314,7 +274464,7 @@
    "company": "VARNUM LLP",
    "website": "varnumlaw.com",
    "src": "h1b",
-   "crawledAt": 1797933717064
+   "crawledAt": 1798018959197
   },
   {
    "title": "Marketing and Sales",
@@ -274341,7 +274491,7 @@
    "company": "XYKEN LLC",
    "website": "xyken.com",
    "src": "h1b",
-   "crawledAt": 1797933721393
+   "crawledAt": 1798018958409
   },
   {
    "title": "iOS App Engineer",
@@ -274354,7 +274504,7 @@
    "company": "XYKEN LLC",
    "website": "xyken.com",
    "src": "h1b",
-   "crawledAt": 1797933721393
+   "crawledAt": 1798018958409
   },
   {
    "title": "PLM solution architect",
@@ -274367,7 +274517,7 @@
    "company": "XLM SOLUTIONS LLC",
    "website": "xlmsolutions.com",
    "src": "h1b",
-   "crawledAt": 1797933722089
+   "crawledAt": 1798018969451
   },
   {
    "title": "Field Marketing Director",
@@ -274380,7 +274530,7 @@
    "company": "22SQUARED INC",
    "website": "22squared.com",
    "src": "h1b",
-   "crawledAt": 1797933726646
+   "crawledAt": 1798018963874
   },
   {
    "title": "Technology Consultant Careers",
@@ -274393,7 +274543,7 @@
    "company": "YORK SOLUTIONS LLC",
    "website": "yorksolutions.net",
    "src": "h1b",
-   "crawledAt": 1797933727486
+   "crawledAt": 1798018969352
   },
   {
    "title": "Software Engineer",
@@ -274406,7 +274556,7 @@
    "company": "ACE IT WORLD INC",
    "website": "aceitworld.com",
    "src": "h1b",
-   "crawledAt": 1797933729095
+   "crawledAt": 1798018972364
   },
   {
    "title": "Cloud & Data Engineer",
@@ -274419,7 +274569,7 @@
    "company": "ACE IT WORLD INC",
    "website": "aceitworld.com",
    "src": "h1b",
-   "crawledAt": 1797933729095
+   "crawledAt": 1798018972364
   },
   {
    "title": "Frontend Developer",
@@ -274432,7 +274582,7 @@
    "company": "ACE IT WORLD INC",
    "website": "aceitworld.com",
    "src": "h1b",
-   "crawledAt": 1797933729095
+   "crawledAt": 1798018972364
   },
   {
    "title": "Java Developer",
@@ -274445,7 +274595,7 @@
    "company": "ACE IT WORLD INC",
    "website": "aceitworld.com",
    "src": "h1b",
-   "crawledAt": 1797933729095
+   "crawledAt": 1798018972364
   },
   {
    "title": "DevOps Engineer",
@@ -274458,7 +274608,7 @@
    "company": "ACE IT WORLD INC",
    "website": "aceitworld.com",
    "src": "h1b",
-   "crawledAt": 1797933729095
+   "crawledAt": 1798018972364
   },
   {
    "title": "QA/Test Engineer",
@@ -274471,7 +274621,7 @@
    "company": "ACE IT WORLD INC",
    "website": "aceitworld.com",
    "src": "h1b",
-   "crawledAt": 1797933729095
+   "crawledAt": 1798018972364
   },
   {
    "title": "CQV Engineer",
@@ -274484,7 +274634,7 @@
    "company": "ACE IT WORLD INC",
    "website": "aceitworld.com",
    "src": "h1b",
-   "crawledAt": 1797933729095
+   "crawledAt": 1798018972364
   },
   {
    "title": "Validation Engineer",
@@ -274497,7 +274647,7 @@
    "company": "ACE IT WORLD INC",
    "website": "aceitworld.com",
    "src": "h1b",
-   "crawledAt": 1797933729095
+   "crawledAt": 1798018972364
   },
   {
    "title": "Quality Engineer",
@@ -274510,7 +274660,7 @@
    "company": "ACE IT WORLD INC",
    "website": "aceitworld.com",
    "src": "h1b",
-   "crawledAt": 1797933729095
+   "crawledAt": 1798018972364
   },
   {
    "title": "CSV Specialist",
@@ -274523,7 +274673,7 @@
    "company": "ACE IT WORLD INC",
    "website": "aceitworld.com",
    "src": "h1b",
-   "crawledAt": 1797933729095
+   "crawledAt": 1798018972364
   },
   {
    "title": "Network and Computer Systems Administrator (Job ID: 52284867)",
@@ -274550,7 +274700,7 @@
    "company": "AELUMA INC",
    "website": "aeluma.com",
    "src": "h1b",
-   "crawledAt": 1797933730329
+   "crawledAt": 1798018971928
   },
   {
    "title": "Senior Epitaxy Engineer",
@@ -274563,7 +274713,7 @@
    "company": "AELUMA INC",
    "website": "aeluma.com",
    "src": "h1b",
-   "crawledAt": 1797933730329
+   "crawledAt": 1798018971928
   },
   {
    "title": "Sensors System Integration Lead",
@@ -274576,7 +274726,7 @@
    "company": "AELUMA INC",
    "website": "aeluma.com",
    "src": "h1b",
-   "crawledAt": 1797933730329
+   "crawledAt": 1798018971928
   },
   {
    "title": "Senior Program Manager",
@@ -274589,7 +274739,7 @@
    "company": "AELUMA INC",
    "website": "aeluma.com",
    "src": "h1b",
-   "crawledAt": 1797933730329
+   "crawledAt": 1798018971928
   },
   {
    "title": "IT Specialist",
@@ -274602,7 +274752,7 @@
    "company": "AELUMA INC",
    "website": "aeluma.com",
    "src": "h1b",
-   "crawledAt": 1797933730329
+   "crawledAt": 1798018971928
   },
   {
    "title": "Senior Photonics Test Engineer",
@@ -274615,7 +274765,7 @@
    "company": "AELUMA INC",
    "website": "aeluma.com",
    "src": "h1b",
-   "crawledAt": 1797933730329
+   "crawledAt": 1798018971928
   },
   {
    "title": "Senior Photonic Device Reliability Engineer",
@@ -274628,7 +274778,7 @@
    "company": "AELUMA INC",
    "website": "aeluma.com",
    "src": "h1b",
-   "crawledAt": 1797933730329
+   "crawledAt": 1798018971928
   },
   {
    "title": "Salesforce developer",
@@ -274641,7 +274791,7 @@
    "company": "AGILEPATH LLC",
    "website": "agilepath.net",
    "src": "h1b",
-   "crawledAt": 1797933731875
+   "crawledAt": 1798018974450
   },
   {
    "title": "Software Developer",
@@ -274654,7 +274804,7 @@
    "company": "AGILEPATH LLC",
    "website": "agilepath.net",
    "src": "h1b",
-   "crawledAt": 1797933731875
+   "crawledAt": 1798018974450
   },
   {
    "title": "Quality Radiation Specialist",
@@ -274667,7 +274817,7 @@
    "company": "ADVANCED MEDICAL PHYSICS",
    "website": "advancedmedphysics.com",
    "src": "h1b",
-   "crawledAt": 1797933734168
+   "crawledAt": 1798018975967
   },
   {
    "title": "In Vivo Scientist",
@@ -274680,7 +274830,7 @@
    "company": "AI PROTEINS, INC.",
    "website": "aiproteins.bio",
    "src": "h1b",
-   "crawledAt": 1797933736183
+   "crawledAt": 1798018979126
   },
   {
    "title": "Computer Vision Engineer",
@@ -274693,7 +274843,7 @@
    "company": "ALWAYSAI INC",
    "website": "alwaysai.co",
    "src": "h1b",
-   "crawledAt": 1797933740919
+   "crawledAt": 1798018983226
   },
   {
    "title": "Edge Systems Engineer",
@@ -274706,7 +274856,7 @@
    "company": "ALWAYSAI INC",
    "website": "alwaysai.co",
    "src": "h1b",
-   "crawledAt": 1797933740919
+   "crawledAt": 1798018983226
   },
   {
    "title": "Enterprise Account Executive",
@@ -274719,7 +274869,7 @@
    "company": "ALWAYSAI INC",
    "website": "alwaysai.co",
    "src": "h1b",
-   "crawledAt": 1797933740919
+   "crawledAt": 1798018983226
   },
   {
    "title": "Customer Success Manager",
@@ -274732,7 +274882,7 @@
    "company": "ALWAYSAI INC",
    "website": "alwaysai.co",
    "src": "h1b",
-   "crawledAt": 1797933740919
+   "crawledAt": 1798018983226
   },
   {
    "title": "Full Stack Engineer",
@@ -274745,7 +274895,7 @@
    "company": "ALWAYSAI INC",
    "website": "alwaysai.co",
    "src": "h1b",
-   "crawledAt": 1797933740919
+   "crawledAt": 1798018983226
   },
   {
    "title": "Project Manager",
@@ -274758,7 +274908,7 @@
    "company": "ANACAPA ARCHITECTURE",
    "website": "anacapaarchitecture.com",
    "src": "h1b",
-   "crawledAt": 1797933742583
+   "crawledAt": 1798018986796
   },
   {
    "title": "Black Belt Performance Improvement Analyst - Bremerton WA",
@@ -274771,7 +274921,7 @@
    "company": "ASP WEB SOLUTIONS LLC",
    "website": "asp-web-solutions.com",
    "src": "h1b",
-   "crawledAt": 1797933744809
+   "crawledAt": 1798018986514
   },
   {
    "title": "Black Belt Performance Improvement Analyst - Falls Church VA",
@@ -274784,7 +274934,7 @@
    "company": "ASP WEB SOLUTIONS LLC",
    "website": "asp-web-solutions.com",
    "src": "h1b",
-   "crawledAt": 1797933744809
+   "crawledAt": 1798018986514
   },
   {
    "title": "Black Belt Performance Improvement Analyst - Pensacola FL",
@@ -274797,7 +274947,7 @@
    "company": "ASP WEB SOLUTIONS LLC",
    "website": "asp-web-solutions.com",
    "src": "h1b",
-   "crawledAt": 1797933744809
+   "crawledAt": 1798018986514
   },
   {
    "title": "Black Belt Performance Improvement Analyst - Portsmouth VA",
@@ -274810,7 +274960,7 @@
    "company": "ASP WEB SOLUTIONS LLC",
    "website": "asp-web-solutions.com",
    "src": "h1b",
-   "crawledAt": 1797933744809
+   "crawledAt": 1798018986514
   },
   {
    "title": "Black Belt Performance Improvement Analyst - San Antonio TX",
@@ -274823,7 +274973,7 @@
    "company": "ASP WEB SOLUTIONS LLC",
    "website": "asp-web-solutions.com",
    "src": "h1b",
-   "crawledAt": 1797933744809
+   "crawledAt": 1798018986514
   },
   {
    "title": "Improvement Sciences Specialist - Portsmouth VA",
@@ -274836,7 +274986,7 @@
    "company": "ASP WEB SOLUTIONS LLC",
    "website": "asp-web-solutions.com",
    "src": "h1b",
-   "crawledAt": 1797933744809
+   "crawledAt": 1798018986514
   },
   {
    "title": "Improvement Sciences Specialist - San Antonio TX",
@@ -274849,7 +274999,7 @@
    "company": "ASP WEB SOLUTIONS LLC",
    "website": "asp-web-solutions.com",
    "src": "h1b",
-   "crawledAt": 1797933744809
+   "crawledAt": 1798018986514
   },
   {
    "title": "Improvement Sciences Specialist - San Diego CA",
@@ -274862,7 +275012,7 @@
    "company": "ASP WEB SOLUTIONS LLC",
    "website": "asp-web-solutions.com",
    "src": "h1b",
-   "crawledAt": 1797933744809
+   "crawledAt": 1798018986514
   },
   {
    "title": "Navy Readiness Support Specialist, Norfolk, VA",
@@ -274875,7 +275025,7 @@
    "company": "ASP WEB SOLUTIONS LLC",
    "website": "asp-web-solutions.com",
    "src": "h1b",
-   "crawledAt": 1797933744809
+   "crawledAt": 1798018986514
   },
   {
    "title": "Translational AI Scientist/Engineer",
@@ -274902,7 +275052,7 @@
    "company": "BKO SERVICES INC",
    "website": "bkoai.com",
    "src": "h1b",
-   "crawledAt": 1797933746041
+   "crawledAt": 1798018989639
   },
   {
    "title": "Senior Construction Project Manager",
@@ -274915,7 +275065,7 @@
    "company": "BAY SCENERY",
    "website": "bayscenery.com",
    "src": "h1b",
-   "crawledAt": 1797933755611
+   "crawledAt": 1798018998009
   },
   {
    "title": "Enterprise Account Executive – New Business",
@@ -274928,7 +275078,7 @@
    "company": "CAYOSOFT INC",
    "website": "cayosoft.com",
    "src": "h1b",
-   "crawledAt": 1797933752423
+   "crawledAt": 1798018997392
   },
   {
    "title": "Regional Channel & Technology Alliances Manager – East​",
@@ -274941,7 +275091,7 @@
    "company": "CAYOSOFT INC",
    "website": "cayosoft.com",
    "src": "h1b",
-   "crawledAt": 1797933752423
+   "crawledAt": 1798018997392
   },
   {
    "title": "Regional Channel & Technology Alliances Manager – West",
@@ -274954,7 +275104,7 @@
    "company": "CAYOSOFT INC",
    "website": "cayosoft.com",
    "src": "h1b",
-   "crawledAt": 1797933752423
+   "crawledAt": 1798018997392
   },
   {
    "title": "HR Manager",
@@ -275065,7 +275215,7 @@
    "company": "CAPITOL DEVELOPMENT DESIGN INC",
    "website": "cddi.net",
    "src": "h1b",
-   "crawledAt": 1797933762611
+   "crawledAt": 1798019002584
   },
   {
    "title": "Civil Engineer",
@@ -275078,7 +275228,7 @@
    "company": "CAPITOL DEVELOPMENT DESIGN INC",
    "website": "cddi.net",
    "src": "h1b",
-   "crawledAt": 1797933762611
+   "crawledAt": 1798019002584
   },
   {
    "title": "Civil Design Engineer",
@@ -275091,7 +275241,7 @@
    "company": "CAPITOL DEVELOPMENT DESIGN INC",
    "website": "cddi.net",
    "src": "h1b",
-   "crawledAt": 1797933762611
+   "crawledAt": 1798019002584
   },
   {
    "title": "Survey Computor/Manager",
@@ -275104,7 +275254,7 @@
    "company": "CAPITOL DEVELOPMENT DESIGN INC",
    "website": "cddi.net",
    "src": "h1b",
-   "crawledAt": 1797933762611
+   "crawledAt": 1798019002584
   },
   {
    "title": "Landscape Architect",
@@ -275761,7 +275911,7 @@
    "company": "DIMELLA SHAFFER ASSOCIATES INC",
    "website": "dimellashaffer.com",
    "src": "h1b",
-   "crawledAt": 1797933759033
+   "crawledAt": 1798019001244
   },
   {
    "title": "Interior Designer",
@@ -275774,7 +275924,7 @@
    "company": "DIMELLA SHAFFER ASSOCIATES INC",
    "website": "dimellashaffer.com",
    "src": "h1b",
-   "crawledAt": 1797933759033
+   "crawledAt": 1798019001244
   },
   {
    "title": "Interior Architect",
@@ -275787,7 +275937,7 @@
    "company": "DIMELLA SHAFFER ASSOCIATES INC",
    "website": "dimellashaffer.com",
    "src": "h1b",
-   "crawledAt": 1797933759033
+   "crawledAt": 1798019001244
   },
   {
    "title": "Lab Planner/ Project Manager",
@@ -275800,7 +275950,7 @@
    "company": "DIMELLA SHAFFER ASSOCIATES INC",
    "website": "dimellashaffer.com",
    "src": "h1b",
-   "crawledAt": 1797933759033
+   "crawledAt": 1798019001244
   },
   {
    "title": "Project Manager",
@@ -275813,7 +275963,7 @@
    "company": "CIVIL ENGINEERING SOLUTIONS INC",
    "website": "civilengineeringsolutions.us",
    "src": "h1b",
-   "crawledAt": 1797933765691
+   "crawledAt": 1798019009191
   },
   {
    "title": "Senior Project Engineer",
@@ -275826,7 +275976,7 @@
    "company": "CIVIL ENGINEERING SOLUTIONS INC",
    "website": "civilengineeringsolutions.us",
    "src": "h1b",
-   "crawledAt": 1797933765691
+   "crawledAt": 1798019009191
   },
   {
    "title": "Lead ServiceNow Developer",
@@ -275839,7 +275989,7 @@
    "company": "EQUITAS IT INC",
    "website": "equitasitinc.com",
    "src": "h1b",
-   "crawledAt": 1797933768448
+   "crawledAt": 1798019008946
   },
   {
    "title": "Bridge Design Engineer-in-Training (EIT)",
@@ -275852,7 +276002,7 @@
    "company": "ENGINEERING OPERATIONS LLC",
    "website": "engineeringoperationsco.com",
    "src": "h1b",
-   "crawledAt": 1797933772812
+   "crawledAt": 1798019014762
   },
   {
    "title": "Structural Inspection Engineer-in-Training (EIT)",
@@ -275865,7 +276015,7 @@
    "company": "ENGINEERING OPERATIONS LLC",
    "website": "engineeringoperationsco.com",
    "src": "h1b",
-   "crawledAt": 1797933772812
+   "crawledAt": 1798019014762
   },
   {
    "title": "Summer Intern",
@@ -275878,7 +276028,7 @@
    "company": "ENGINEERING OPERATIONS LLC",
    "website": "engineeringoperationsco.com",
    "src": "h1b",
-   "crawledAt": 1797933772812
+   "crawledAt": 1798019014762
   },
   {
    "title": "Engineering Intern",
@@ -275891,7 +276041,7 @@
    "company": "ENGINEERING OPERATIONS LLC",
    "website": "engineeringoperationsco.com",
    "src": "h1b",
-   "crawledAt": 1797933772812
+   "crawledAt": 1798019014762
   },
   {
    "title": "Professional Engineer",
@@ -275904,7 +276054,7 @@
    "company": "ENGINEERING OPERATIONS LLC",
    "website": "engineeringoperationsco.com",
    "src": "h1b",
-   "crawledAt": 1797933772812
+   "crawledAt": 1798019014762
   },
   {
    "title": "Landscape Architect/ Project Manager",
@@ -275917,7 +276067,7 @@
    "company": "FLETCHER STUDIO INC",
    "website": "fletcher.studio",
    "src": "h1b",
-   "crawledAt": 1797933774563
+   "crawledAt": 1798019014300
   },
   {
    "title": "Knox, Account Executive",
@@ -275930,7 +276080,7 @@
    "company": "GAINSYSTEMS INC",
    "website": "gainsystems.com",
    "src": "h1b",
-   "crawledAt": 1797933782000
+   "crawledAt": 1798019023661
   },
   {
    "title": "Ema, Consultant Team Lead",
@@ -275943,7 +276093,7 @@
    "company": "GAINSYSTEMS INC",
    "website": "gainsystems.com",
    "src": "h1b",
-   "crawledAt": 1797933782000
+   "crawledAt": 1798019023661
   },
   {
    "title": "Commercial Regional Sales Director - Los Angeles",
@@ -276012,7 +276162,7 @@
    "company": "HEALTH DATA ANALYTICS INSTITUTE INC",
    "website": "hda-institute.com",
    "src": "h1b",
-   "crawledAt": 1797933777305
+   "crawledAt": 1798019017579
   },
   {
    "title": "Senior AI Software Engineer",
@@ -276025,7 +276175,7 @@
    "company": "HEALTH DATA ANALYTICS INSTITUTE INC",
    "website": "hda-institute.com",
    "src": "h1b",
-   "crawledAt": 1797933777305
+   "crawledAt": 1798019017579
   },
   {
    "title": "Machine Learning / NLP Data Scientist",
@@ -276038,7 +276188,7 @@
    "company": "ATTADALE PARTNERS LLC",
    "website": "attadalepartners.com",
    "src": "h1b",
-   "crawledAt": 1797933782669
+   "crawledAt": 1798019027607
   },
   {
    "title": "Senior Data Scientist – Corporate Training",
@@ -276051,7 +276201,7 @@
    "company": "ATTADALE PARTNERS LLC",
    "website": "attadalepartners.com",
    "src": "h1b",
-   "crawledAt": 1797933782669
+   "crawledAt": 1798019027607
   },
   {
    "title": "Consultant / Engagement Manager",
@@ -276064,7 +276214,7 @@
    "company": "ATTADALE PARTNERS LLC",
    "website": "attadalepartners.com",
    "src": "h1b",
-   "crawledAt": 1797933782669
+   "crawledAt": 1798019027607
   },
   {
    "title": "Executive Assistant to the President",
@@ -276077,7 +276227,7 @@
    "company": "HERRERO BUILDERS INCORPORATED",
    "website": "herrero.com",
    "src": "h1b",
-   "crawledAt": 1797933786143
+   "crawledAt": 1798019027655
   },
   {
    "title": "Summer Intern Project Engineer",
@@ -276090,7 +276240,7 @@
    "company": "HERRERO BUILDERS INCORPORATED",
    "website": "herrero.com",
    "src": "h1b",
-   "crawledAt": 1797933786143
+   "crawledAt": 1798019027655
   },
   {
    "title": "Safety Manager",
@@ -276103,7 +276253,7 @@
    "company": "HERRERO BUILDERS INCORPORATED",
    "website": "herrero.com",
    "src": "h1b",
-   "crawledAt": 1797933786143
+   "crawledAt": 1798019027655
   },
   {
    "title": "VDC Manager",
@@ -276116,7 +276266,7 @@
    "company": "HERRERO BUILDERS INCORPORATED",
    "website": "herrero.com",
    "src": "h1b",
-   "crawledAt": 1797933786143
+   "crawledAt": 1798019027655
   },
   {
    "title": "Project Engineer",
@@ -276129,7 +276279,7 @@
    "company": "HERRERO BUILDERS INCORPORATED",
    "website": "herrero.com",
    "src": "h1b",
-   "crawledAt": 1797933786143
+   "crawledAt": 1798019027655
   },
   {
    "title": "Project Manager",
@@ -276142,7 +276292,7 @@
    "company": "HERRERO BUILDERS INCORPORATED",
    "website": "herrero.com",
    "src": "h1b",
-   "crawledAt": 1797933786143
+   "crawledAt": 1798019027655
   },
   {
    "title": "Associate Engineer",
@@ -276155,7 +276305,7 @@
    "company": "HESPEROS INC",
    "website": "hesperosinc.com",
    "src": "h1b",
-   "crawledAt": 1797933787411
+   "crawledAt": 1798019032656
   },
   {
    "title": "Biomedical Engineer",
@@ -276168,7 +276318,7 @@
    "company": "HESPEROS INC",
    "website": "hesperosinc.com",
    "src": "h1b",
-   "crawledAt": 1797933787411
+   "crawledAt": 1798019032656
   },
   {
    "title": "Automation Engineer",
@@ -276181,7 +276331,7 @@
    "company": "HESPEROS INC",
    "website": "hesperosinc.com",
    "src": "h1b",
-   "crawledAt": 1797933787411
+   "crawledAt": 1798019032656
   },
   {
    "title": "Research Associate",
@@ -276194,7 +276344,7 @@
    "company": "HESPEROS INC",
    "website": "hesperosinc.com",
    "src": "h1b",
-   "crawledAt": 1797933787411
+   "crawledAt": 1798019032656
   },
   {
    "title": "Customer Support Specialist",
@@ -276207,7 +276357,7 @@
    "company": "IRONSIDE GROUP LLC",
    "website": "ironsidecomputers.com",
    "src": "h1b",
-   "crawledAt": 1797933790721
+   "crawledAt": 1798019032463
   },
   {
    "title": "Shipping Associate",
@@ -276220,7 +276370,7 @@
    "company": "IRONSIDE GROUP LLC",
    "website": "ironsidecomputers.com",
    "src": "h1b",
-   "crawledAt": 1797933790721
+   "crawledAt": 1798019032463
   },
   {
    "title": "GIS Software Architect",
@@ -276275,7 +276425,7 @@
    "company": "LIFE CYCLE ASSOCIATES LLC",
    "website": "lifecycleassociates.com",
    "src": "h1b",
-   "crawledAt": 1797933791656
+   "crawledAt": 1798019037061
   },
   {
    "title": "Senior Business Intelligence Analyst (Multiple Openings)",
@@ -276288,7 +276438,7 @@
    "company": "INOVAARE CORPORATION",
    "website": "inovaare.com",
    "src": "h1b",
-   "crawledAt": 1797933796191
+   "crawledAt": 1798019038298
   },
   {
    "title": "Business Development Specialist",
@@ -276301,7 +276451,7 @@
    "company": "LEVIATHAN SECURITY GROUP INC",
    "website": "leviathansecurity.com",
    "src": "h1b",
-   "crawledAt": 1797933796291
+   "crawledAt": 1798019041963
   },
   {
    "title": "Hardware Specialist",
@@ -276314,7 +276464,7 @@
    "company": "LEVIATHAN SECURITY GROUP INC",
    "website": "leviathansecurity.com",
    "src": "h1b",
-   "crawledAt": 1797933796291
+   "crawledAt": 1798019041963
   },
   {
    "title": "Technical Account Manager",
@@ -276327,7 +276477,7 @@
    "company": "LEVIATHAN SECURITY GROUP INC",
    "website": "leviathansecurity.com",
    "src": "h1b",
-   "crawledAt": 1797933796291
+   "crawledAt": 1798019041963
   },
   {
    "title": "SAP Functional Consultant",
@@ -276382,7 +276532,7 @@
    "company": "MIRAI SOLUTIONS INC",
    "website": "mirai-solutions.ch",
    "src": "h1b",
-   "crawledAt": 1797933798965
+   "crawledAt": 1798019041484
   },
   {
    "title": "Mobile Marketing Associate",
@@ -276395,7 +276545,7 @@
    "company": "MAGIC FUEL GAMES INC",
    "website": "magicfuelgames.com",
    "src": "h1b",
-   "crawledAt": 1797933799788
+   "crawledAt": 1798019044645
   },
   {
    "title": "Game Producer",
@@ -276408,7 +276558,7 @@
    "company": "MAGIC FUEL GAMES INC",
    "website": "magicfuelgames.com",
    "src": "h1b",
-   "crawledAt": 1797933799788
+   "crawledAt": 1798019044645
   },
   {
    "title": "Social Media Associate",
@@ -276421,7 +276571,7 @@
    "company": "MAGIC FUEL GAMES INC",
    "website": "magicfuelgames.com",
    "src": "h1b",
-   "crawledAt": 1797933799788
+   "crawledAt": 1798019044645
   },
   {
    "title": "Localisation Specialist",
@@ -276434,7 +276584,7 @@
    "company": "MAGIC FUEL GAMES INC",
    "website": "magicfuelgames.com",
    "src": "h1b",
-   "crawledAt": 1797933799788
+   "crawledAt": 1798019044645
   },
   {
    "title": "Marketing Manager (China Market)",
@@ -276447,7 +276597,7 @@
    "company": "MAGIC FUEL GAMES INC",
    "website": "magicfuelgames.com",
    "src": "h1b",
-   "crawledAt": 1797933799788
+   "crawledAt": 1798019044645
   },
   {
    "title": "Associate QA Analyst - FTC",
@@ -276460,7 +276610,7 @@
    "company": "MAGIC FUEL GAMES INC",
    "website": "magicfuelgames.com",
    "src": "h1b",
-   "crawledAt": 1797933799788
+   "crawledAt": 1798019044645
   },
   {
    "title": "Associate Community Manager",
@@ -276473,7 +276623,7 @@
    "company": "MAGIC FUEL GAMES INC",
    "website": "magicfuelgames.com",
    "src": "h1b",
-   "crawledAt": 1797933799788
+   "crawledAt": 1798019044645
   },
   {
    "title": "Finance Manager",
@@ -276486,7 +276636,7 @@
    "company": "MAGIC FUEL GAMES INC",
    "website": "magicfuelgames.com",
    "src": "h1b",
-   "crawledAt": 1797933799788
+   "crawledAt": 1798019044645
   },
   {
    "title": "Office and Events Coordinator",
@@ -276499,7 +276649,7 @@
    "company": "MAGIC FUEL GAMES INC",
    "website": "magicfuelgames.com",
    "src": "h1b",
-   "crawledAt": 1797933799788
+   "crawledAt": 1798019044645
   },
   {
    "title": "Community and Social Media manager",
@@ -276512,7 +276662,7 @@
    "company": "MAGIC FUEL GAMES INC",
    "website": "magicfuelgames.com",
    "src": "h1b",
-   "crawledAt": 1797933799788
+   "crawledAt": 1798019044645
   },
   {
    "title": "Associate Game Designer",
@@ -276525,7 +276675,7 @@
    "company": "MAGIC FUEL GAMES INC",
    "website": "magicfuelgames.com",
    "src": "h1b",
-   "crawledAt": 1797933799788
+   "crawledAt": 1798019044645
   },
   {
    "title": "Mandarin speaking producer",
@@ -276538,7 +276688,7 @@
    "company": "MAGIC FUEL GAMES INC",
    "website": "magicfuelgames.com",
    "src": "h1b",
-   "crawledAt": 1797933799788
+   "crawledAt": 1798019044645
   },
   {
    "title": "PC & Console Games Marketing Manager",
@@ -276551,7 +276701,7 @@
    "company": "MAGIC FUEL GAMES INC",
    "website": "magicfuelgames.com",
    "src": "h1b",
-   "crawledAt": 1797933799788
+   "crawledAt": 1798019044645
   },
   {
    "title": "Marketing artist - Graphic designer",
@@ -276564,7 +276714,7 @@
    "company": "MAGIC FUEL GAMES INC",
    "website": "magicfuelgames.com",
    "src": "h1b",
-   "crawledAt": 1797933799788
+   "crawledAt": 1798019044645
   },
   {
    "title": "Games Social Media Manager",
@@ -276577,7 +276727,7 @@
    "company": "MAGIC FUEL GAMES INC",
    "website": "magicfuelgames.com",
    "src": "h1b",
-   "crawledAt": 1797933799788
+   "crawledAt": 1798019044645
   },
   {
    "title": "PC and Console Games Marketing Manager",
@@ -276590,7 +276740,7 @@
    "company": "MAGIC FUEL GAMES INC",
    "website": "magicfuelgames.com",
    "src": "h1b",
-   "crawledAt": 1797933799788
+   "crawledAt": 1798019044645
   },
   {
    "title": "Unity Gameplay Engineer (Poland)",
@@ -276603,7 +276753,7 @@
    "company": "MAGIC FUEL GAMES INC",
    "website": "magicfuelgames.com",
    "src": "h1b",
-   "crawledAt": 1797933799788
+   "crawledAt": 1798019044645
   },
   {
    "title": "Unity Gameplay Engineer (UK)",
@@ -276616,7 +276766,7 @@
    "company": "MAGIC FUEL GAMES INC",
    "website": "magicfuelgames.com",
    "src": "h1b",
-   "crawledAt": 1797933799788
+   "crawledAt": 1798019044645
   },
   {
    "title": "iOS/Unity engineer",
@@ -276629,7 +276779,7 @@
    "company": "MAGIC FUEL GAMES INC",
    "website": "magicfuelgames.com",
    "src": "h1b",
-   "crawledAt": 1797933799788
+   "crawledAt": 1798019044645
   },
   {
    "title": "Senior motion video & graphic designer",
@@ -276642,7 +276792,7 @@
    "company": "MAGIC FUEL GAMES INC",
    "website": "magicfuelgames.com",
    "src": "h1b",
-   "crawledAt": 1797933799788
+   "crawledAt": 1798019044645
   },
   {
    "title": "Games community manager",
@@ -276655,7 +276805,7 @@
    "company": "MAGIC FUEL GAMES INC",
    "website": "magicfuelgames.com",
    "src": "h1b",
-   "crawledAt": 1797933799788
+   "crawledAt": 1798019044645
   },
   {
    "title": "Medical Receptionist / Patient Services Representative",
@@ -279566,7 +279716,7 @@
    "company": "ALTUM PARTNERS LLP",
    "website": "altumpartners.com",
    "src": "h1b",
-   "crawledAt": 1797933887767
+   "crawledAt": 1798019044206
   },
   {
    "title": "Accounts Receivable Manager",
@@ -279579,7 +279729,7 @@
    "company": "ALTUM PARTNERS LLP",
    "website": "altumpartners.com",
    "src": "h1b",
-   "crawledAt": 1797933887767
+   "crawledAt": 1798019044206
   },
   {
    "title": "Office Manager",
@@ -279592,7 +279742,7 @@
    "company": "ALTUM PARTNERS LLP",
    "website": "altumpartners.com",
    "src": "h1b",
-   "crawledAt": 1797933887767
+   "crawledAt": 1798019044206
   },
   {
    "title": "Senior Tax Manager",
@@ -279605,7 +279755,7 @@
    "company": "ALTUM PARTNERS LLP",
    "website": "altumpartners.com",
    "src": "h1b",
-   "crawledAt": 1797933887767
+   "crawledAt": 1798019044206
   },
   {
    "title": "Software/React Developer",
@@ -279697,7 +279847,7 @@
    "company": "APPLIED ENGINEERING MGT CORP",
    "website": "appliedengineering.com",
    "src": "h1b",
-   "crawledAt": 1797933892467
+   "crawledAt": 1798019051606
   },
   {
    "title": "IPC/WHMA-A-620 or IPC-A-610 Certified IPC Specialist (CIS)",
@@ -279710,7 +279860,7 @@
    "company": "APPLIED ENGINEERING MGT CORP",
    "website": "appliedengineering.com",
    "src": "h1b",
-   "crawledAt": 1797933892467
+   "crawledAt": 1798019051606
   },
   {
    "title": "Software Engineer",
