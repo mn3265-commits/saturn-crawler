@@ -1,22 +1,22 @@
 {
- "generated": "2026-12-24T04:39:06.587Z",
+ "generated": "2026-12-24T04:44:01.623Z",
  "companies": 22940,
  "status": {
-  "found": 3441,
-  "no-ats": 15512,
+  "found": 3448,
+  "no-ats": 15505,
   "site": 3942,
   "down": 45
  },
  "byType": {
   "dover": 8,
   "ashby": 722,
-  "workday": 629,
-  "lever": 293,
-  "gh": 927,
+  "workday": 631,
+  "lever": 295,
+  "gh": 928,
   "gem": 70,
   "rippling": 153,
-  "workable": 192,
-  "bamboohr": 201,
+  "workable": 193,
+  "bamboohr": 202,
   "smartrecruiters": 63,
   "recruitee": 29,
   "eightfold": 39,
@@ -10095,6 +10095,42 @@
   },
   {
    "type": "workable",
+   "token": "j",
+   "url": "apply.workable.com/j",
+   "label": "Coursedog",
+   "website": "coursedog.com",
+   "page": "https://www.coursedog.com/company/careers",
+   "src": "nyc"
+  },
+  {
+   "type": "gh",
+   "token": "crowdstreet",
+   "url": "boards-api.greenhouse.io/v1/boards/crowdstreet",
+   "label": "Crowd Street",
+   "website": "crowdstreet.com",
+   "page": "https://crowdstreet.com/about/careers",
+   "src": "nyc"
+  },
+  {
+   "type": "lever",
+   "token": "cprime",
+   "url": "jobs.lever.co/cprime",
+   "label": "Cprime",
+   "website": "cprime.com",
+   "page": "https://www.cprime.com/careers/",
+   "src": "nyc"
+  },
+  {
+   "type": "bamboohr",
+   "token": "coresightresearch",
+   "url": "coresightresearch.bamboohr.com/jobs",
+   "label": "Coresight Research",
+   "website": "coresight.com",
+   "page": "https://coresight.com/about-us/",
+   "src": "nyc"
+  },
+  {
+   "type": "workable",
    "token": "cubx",
    "url": "apply.workable.com/cubx",
    "label": "CubX",
@@ -10109,6 +10145,16 @@
    "label": "Cutover",
    "website": "cutover.com",
    "page": "https://cutover.com/careers",
+   "src": "nyc"
+  },
+  {
+   "type": "workday",
+   "token": "visa.wd5.myworkdayjobs.com",
+   "url": "visa.wd5.myworkdayjobs.com/Visa",
+   "site": "Visa",
+   "label": "Currencycloud",
+   "website": "currencycloud.com",
+   "page": "https://www.currencycloud.com/jobs",
    "src": "nyc"
   },
   {
@@ -10216,6 +10262,15 @@
    "url": "jobs.ashbyhq.com/DealMaker",
    "label": "DealMaker",
    "website": "dealmaker.tech",
+   "src": "nyc"
+  },
+  {
+   "type": "lever",
+   "token": "getdeardoc",
+   "url": "jobs.lever.co/getdeardoc",
+   "label": "DearDoc",
+   "website": "getdeardoc.com",
+   "page": "https://getdeardoc.com/jobs",
    "src": "nyc"
   },
   {
@@ -10388,6 +10443,16 @@
    "label": "Disguise",
    "website": "disguise.one",
    "page": "https://www.disguise.one/en/about/join-us",
+   "src": "nyc"
+  },
+  {
+   "type": "workday",
+   "token": "duboischemicals.wd1.myworkdayjobs.com",
+   "url": "duboischemicals.wd1.myworkdayjobs.com/External",
+   "site": "External",
+   "label": "DuBois Chemicals",
+   "website": "duboischemicals.com",
+   "page": "https://www.duboischemicals.com/",
    "src": "nyc"
   },
   {
