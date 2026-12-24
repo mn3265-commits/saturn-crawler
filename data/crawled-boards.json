@@ -1,22 +1,22 @@
 {
- "generated": "2026-12-24T04:16:13.407Z",
+ "generated": "2026-12-24T04:20:19.312Z",
  "companies": 22940,
  "status": {
-  "found": 3410,
-  "no-ats": 15545,
+  "found": 3416,
+  "no-ats": 15539,
   "site": 3940,
   "down": 45
  },
  "byType": {
   "dover": 8,
-  "ashby": 719,
+  "ashby": 720,
   "workday": 628,
   "lever": 289,
-  "gh": 921,
+  "gh": 922,
   "gem": 70,
-  "rippling": 150,
+  "rippling": 151,
   "workable": 190,
-  "bamboohr": 192,
+  "bamboohr": 195,
   "smartrecruiters": 62,
   "recruitee": 29,
   "eightfold": 39,
@@ -7811,6 +7811,15 @@
    "src": "nyc"
   },
   {
+   "type": "bamboohr",
+   "token": "realeyes",
+   "url": "realeyes.bamboohr.com/careers",
+   "label": "Realeyes - Vision AI",
+   "website": "realeyesit.com",
+   "page": "https://realeyes.ai/company/",
+   "src": "nyc"
+  },
+  {
    "type": "gh",
    "token": "smartlyio",
    "url": "job-boards.greenhouse.io/smartlyio",
@@ -7870,6 +7879,15 @@
    "url": "jobs.lever.co/theathletic",
    "label": "The Athletic",
    "website": "theathletic.com",
+   "src": "nyc"
+  },
+  {
+   "type": "gh",
+   "token": "thefarmersdog",
+   "url": "boards-api.greenhouse.io/v1/boards/thefarmersdog",
+   "label": "The Farmer\\u0027s Dog",
+   "website": "thefarmersdog.com",
+   "page": "https://www.thefarmersdog.com/p/jobs",
    "src": "nyc"
   },
   {
@@ -8193,6 +8211,15 @@
    "src": "nyc"
   },
   {
+   "type": "bamboohr",
+   "token": "350",
+   "url": "350.bamboohr.com/jobs",
+   "label": "350.org",
+   "website": "350.org",
+   "page": "https://350.org/about/work-with-us/",
+   "src": "nyc"
+  },
+  {
    "type": "successfactors",
    "token": "C0016306184P",
    "url": "career5.successfactors.eu/career?company=C0016306184P",
@@ -8217,6 +8244,15 @@
    "label": "Acai Travel",
    "website": "acaitravel.com",
    "page": "https://www.acaitravel.com/about/careers",
+   "src": "nyc"
+  },
+  {
+   "type": "bamboohr",
+   "token": "abfacilityservice",
+   "url": "abfacilityservice.bamboohr.com/jobs",
+   "label": "AB Facility Services",
+   "website": "abfacilityservice.com",
+   "page": "https://www.abfacilityservice.com/careers/",
    "src": "nyc"
   },
   {
@@ -8253,6 +8289,24 @@
    "label": "Acumen",
    "website": "acumen.org",
    "page": "https://acumen.org/jobs/",
+   "src": "nyc"
+  },
+  {
+   "type": "ashby",
+   "token": "Adaptive",
+   "url": "jobs.ashbyhq.com/Adaptive",
+   "label": "Adaptive (adaptive.build)",
+   "website": "adaptive.build",
+   "page": "https://www.adaptive.build/careers",
+   "src": "nyc"
+  },
+  {
+   "type": "rippling",
+   "token": "cdn-cgi",
+   "url": "ats.rippling.com/cdn-cgi",
+   "label": "Adelaide",
+   "website": "adelaidemetrics.com",
+   "page": "https://www.adelaidemetrics.com/careers",
    "src": "nyc"
   },
   {
