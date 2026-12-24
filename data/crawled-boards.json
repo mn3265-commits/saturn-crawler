@@ -1,26 +1,26 @@
 {
- "generated": "2026-12-24T04:20:19.312Z",
+ "generated": "2026-12-24T04:25:06.356Z",
  "companies": 22940,
  "status": {
-  "found": 3416,
-  "no-ats": 15539,
+  "found": 3421,
+  "no-ats": 15534,
   "site": 3940,
   "down": 45
  },
  "byType": {
   "dover": 8,
   "ashby": 720,
-  "workday": 628,
-  "lever": 289,
+  "workday": 629,
+  "lever": 290,
   "gh": 922,
   "gem": 70,
   "rippling": 151,
-  "workable": 190,
+  "workable": 191,
   "bamboohr": 195,
-  "smartrecruiters": 62,
+  "smartrecruiters": 63,
   "recruitee": 29,
   "eightfold": 39,
-  "icims": 149,
+  "icims": 150,
   "successfactors": 17,
   "oracle": 105
  },
@@ -8347,6 +8347,15 @@
    "src": "nyc"
   },
   {
+   "type": "workable",
+   "token": "j",
+   "url": "apply.workable.com/j",
+   "label": "AdMed Inc.",
+   "website": "admedinc.com",
+   "page": "https://www.admedinc.com/careers/",
+   "src": "nyc"
+  },
+  {
    "type": "icims",
    "token": "cadent",
    "url": "careers-cadent.icims.com",
@@ -8426,6 +8435,25 @@
    "label": "Advantage Dental\\u002B",
    "website": "advantagedental.com",
    "page": "https://www.advantagedental.com/",
+   "src": "nyc"
+  },
+  {
+   "type": "workday",
+   "token": "acrisure.wd1.myworkdayjobs.com",
+   "url": "acrisure.wd1.myworkdayjobs.com/Acrisure",
+   "site": "Acrisure",
+   "label": "Acrisure Innovation",
+   "website": "acrisure.com",
+   "page": "https://careers.acrisure.com/us/en",
+   "src": "nyc"
+  },
+  {
+   "type": "smartrecruiters",
+   "token": "AgNovosHealthcare",
+   "url": "careers.smartrecruiters.com/AgNovosHealthcare",
+   "label": "AgNovos",
+   "website": "agnovos.com",
+   "page": "https://www.agnovos.com/",
    "src": "nyc"
   },
   {
@@ -8529,12 +8557,30 @@
    "src": "nyc"
   },
   {
+   "type": "lever",
+   "token": "run-alloy",
+   "url": "jobs.lever.co/run-alloy",
+   "label": "Alloy Automation",
+   "website": "runalloy.com",
+   "page": "https://runalloy.com/jobs/",
+   "src": "nyc"
+  },
+  {
    "type": "ashby",
    "token": "Almabase",
    "url": "jobs.ashbyhq.com/Almabase",
    "label": "Almabase",
    "website": "almabase.com",
    "page": "https://www.almabase.com/careers",
+   "src": "nyc"
+  },
+  {
+   "type": "icims",
+   "token": "alliedbeverage",
+   "url": "careers-alliedbeverage.icims.com",
+   "label": "Allied Beverage Group",
+   "website": "alliedbeverage.com",
+   "page": "https://alliedbeveragecareers.multiscreensite.com/",
    "src": "nyc"
   },
   {
