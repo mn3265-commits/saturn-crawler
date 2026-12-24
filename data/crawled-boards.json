@@ -1,22 +1,22 @@
 {
- "generated": "2026-12-24T04:29:57.516Z",
+ "generated": "2026-12-24T04:34:07.800Z",
  "companies": 22940,
  "status": {
-  "found": 3428,
-  "no-ats": 15527,
-  "site": 3940,
+  "found": 3437,
+  "no-ats": 15517,
+  "site": 3941,
   "down": 45
  },
  "byType": {
   "dover": 8,
-  "ashby": 720,
+  "ashby": 721,
   "workday": 629,
-  "lever": 291,
-  "gh": 924,
+  "lever": 293,
+  "gh": 925,
   "gem": 70,
-  "rippling": 152,
+  "rippling": 153,
   "workable": 191,
-  "bamboohr": 197,
+  "bamboohr": 201,
   "smartrecruiters": 63,
   "recruitee": 29,
   "eightfold": 39,
@@ -9205,6 +9205,15 @@
    "src": "nyc"
   },
   {
+   "type": "lever",
+   "token": "blinkux",
+   "url": "jobs.lever.co/blinkux",
+   "label": "Blink UX",
+   "website": "blinkux.com",
+   "page": "https://blinkux.com/careers",
+   "src": "nyc"
+  },
+  {
    "type": "oracle",
    "token": "fa-emlm-saasfaprod1.fa.ocs.oraclecloud.com",
    "url": "fa-emlm-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX",
@@ -9250,12 +9259,30 @@
    "src": "nyc"
   },
   {
+   "type": "bamboohr",
+   "token": "boltontechnology",
+   "url": "boltontechnology.bamboohr.com/careers",
+   "label": "BOLT ON TECHNOLOGY",
+   "website": "boltontechnology.com",
+   "page": "https://boltontechnology.com/error.aspx?aspxerrorpath=/jobs",
+   "src": "nyc"
+  },
+  {
    "type": "ashby",
    "token": "bonfireanalytics",
    "url": "jobs.ashbyhq.com/bonfireanalytics",
    "label": "Bonfire Analytics",
    "website": "bonfireanalytics.com",
    "page": "https://www.bonfireanalytics.com/",
+   "src": "nyc"
+  },
+  {
+   "type": "rippling",
+   "token": "cdn-cgi",
+   "url": "ats.rippling.com/cdn-cgi",
+   "label": "Bombora",
+   "website": "bombora.com",
+   "page": "https://bombora.com/careers/",
    "src": "nyc"
   },
   {
@@ -9364,6 +9391,15 @@
    "src": "nyc"
   },
   {
+   "type": "bamboohr",
+   "token": "bugs",
+   "url": "bugs.bamboohr.com/jobs",
+   "label": "Brooklyn Urban Garden Charter School",
+   "website": "bugsbrooklyn.org",
+   "page": "https://www.bugsbrooklyn.org/careers",
+   "src": "nyc"
+  },
+  {
    "type": "lever",
    "token": "marigrp",
    "url": "jobs.lever.co/marigrp",
@@ -9373,12 +9409,30 @@
    "src": "nyc"
   },
   {
+   "type": "ashby",
+   "token": "bubble",
+   "url": "jobs.ashbyhq.com/bubble",
+   "label": "Bubble",
+   "website": "bubble.io",
+   "page": "https://bubble.io/careers",
+   "src": "nyc"
+  },
+  {
    "type": "icims",
    "token": "belardiwong",
    "url": "careers-belardiwong.icims.com",
    "label": "Belardi Wong",
    "website": "belardiwong.com",
    "page": "https://belardiwong.com/careers/",
+   "src": "nyc"
+  },
+  {
+   "type": "gh",
+   "token": "broadsign",
+   "url": "boards-api.greenhouse.io/v1/boards/broadsign",
+   "label": "Broadsign",
+   "website": "broadsign.com",
+   "page": "https://broadsign.com/careers/",
    "src": "nyc"
   },
   {
@@ -9406,6 +9460,15 @@
    "label": "Buoy Software",
    "website": "buoysoftware.com",
    "page": "https://www.buoysoftware.com/",
+   "src": "nyc"
+  },
+  {
+   "type": "bamboohr",
+   "token": "buoyhealth",
+   "url": "buoyhealth.bamboohr.com/jobs",
+   "label": "Buoy Health",
+   "website": "buoyhealth.com",
+   "page": "https://www.buoyhealth.com/careers",
    "src": "nyc"
   },
   {
@@ -9522,6 +9585,15 @@
    "url": "ats.rippling.com/cdn-cgi",
    "label": "Carbon Health",
    "website": "carbonhealth.com",
+   "src": "nyc"
+  },
+  {
+   "type": "bamboohr",
+   "token": "bringoz",
+   "url": "bringoz.bamboohr.com/careers",
+   "label": "Bringoz",
+   "website": "bringoz.com",
+   "page": "https://www.bringoz.com/careers/",
    "src": "nyc"
   },
   {
@@ -9650,6 +9722,15 @@
    "label": "Causal",
    "website": "causal.app",
    "page": "https://www.lucanet.com/en/careers/jobs/",
+   "src": "nyc"
+  },
+  {
+   "type": "lever",
+   "token": "charitywater",
+   "url": "jobs.lever.co/charitywater",
+   "label": "charity: water",
+   "website": "charitywater.org",
+   "page": "https://www.charitywater.org/jobs",
    "src": "nyc"
   },
   {
@@ -95980,6 +96061,20 @@
    "src": "nyc",
    "page": "https://www.brandmuscle.com/careers",
    "crawledAt": 1798082896012
+  },
+  {
+   "title": "Senior Designer",
+   "url": "https://careers.brandpie.com/jobs/8372786-senior-designer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Brandpie",
+   "website": "brandpie.com",
+   "src": "nyc",
+   "page": "https://brandpie.com/about/careers/",
+   "crawledAt": 1798086756686
   },
   {
    "title": "Junior Operations Associate",
