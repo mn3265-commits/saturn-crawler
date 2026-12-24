@@ -1,24 +1,24 @@
 {
- "generated": "2026-12-24T22:11:22.652Z",
+ "generated": "2026-12-24T22:15:48.637Z",
  "companies": 22940,
  "status": {
-  "found": 3287,
-  "no-ats": 15502,
+  "found": 3290,
+  "no-ats": 15531,
   "site": 3953,
-  "down": 198
+  "down": 166
  },
  "byType": {
   "dover": 8,
   "ashby": 715,
-  "workday": 589,
+  "workday": 590,
   "lever": 289,
   "gh": 892,
   "gem": 70,
   "rippling": 151,
   "workable": 185,
-  "bamboohr": 186,
+  "bamboohr": 187,
   "smartrecruiters": 57,
-  "recruitee": 29,
+  "recruitee": 30,
   "eightfold": 36,
   "icims": 117,
   "successfactors": 15,
@@ -5883,6 +5883,15 @@
    "url": "jobs.lever.co/olo",
    "label": "Olo",
    "website": "olo.com",
+   "src": "nyc"
+  },
+  {
+   "type": "workday",
+   "token": "meredith.wd5.myworkdayjobs.com",
+   "url": "meredith.wd5.myworkdayjobs.com/EXT",
+   "site": "EXT",
+   "label": "Dotdash Meredith",
+   "website": "dotdashmeredith.com",
    "src": "nyc"
   },
   {
@@ -14803,6 +14812,15 @@
    "src": "nyc"
   },
   {
+   "type": "recruitee",
+   "token": "career",
+   "url": "career.recruitee.com",
+   "label": "Trafilea",
+   "website": "trafilea.com",
+   "page": "https://www.trafilea.com/careers",
+   "src": "nyc"
+  },
+  {
    "type": "gh",
    "token": "trgscreen",
    "url": "job-boards.eu.greenhouse.io/trgscreen",
@@ -14816,6 +14834,15 @@
    "url": "travelzoo.bamboohr.com/careers",
    "label": "Travelzoo",
    "website": "travelzoo.com",
+   "src": "nyc"
+  },
+  {
+   "type": "bamboohr",
+   "token": "travefy",
+   "url": "travefy.bamboohr.com/jobs",
+   "label": "Travefy",
+   "website": "travefy.com",
+   "page": "https://travefy.com/company/careers",
    "src": "nyc"
   },
   {
