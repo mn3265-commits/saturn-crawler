@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-24T22:03:03.186Z",
+ "generated": "2026-12-24T22:11:22.652Z",
  "companies": 22940,
  "status": {
-  "found": 3285,
-  "no-ats": 15504,
+  "found": 3287,
+  "no-ats": 15502,
   "site": 3953,
   "down": 198
  },
@@ -11,8 +11,8 @@
   "dover": 8,
   "ashby": 715,
   "workday": 589,
-  "lever": 288,
-  "gh": 891,
+  "lever": 289,
+  "gh": 892,
   "gem": 70,
   "rippling": 151,
   "workable": 185,
@@ -14448,6 +14448,15 @@
    "src": "nyc"
   },
   {
+   "type": "lever",
+   "token": "sunshinesachs",
+   "url": "jobs.lever.co/sunshinesachs",
+   "label": "Sunshine Sachs Morgan & Lylis",
+   "website": "ssmandl.com",
+   "page": "https://ssmandl.com/careers/",
+   "src": "nyc"
+  },
+  {
    "type": "bamboohr",
    "token": "supplywisdom",
    "url": "supplywisdom.bamboohr.com/careers",
@@ -14580,6 +14589,15 @@
    "url": "jobs.lever.co/teamsnap",
    "label": "TeamSnap",
    "website": "teamsnap.com",
+   "src": "nyc"
+  },
+  {
+   "type": "gh",
+   "token": "taxbit",
+   "url": "job-boards.greenhouse.io/taxbit",
+   "label": "TaxBit",
+   "website": "taxbit.com",
+   "page": "https://www.taxbit.com/company/careers",
    "src": "nyc"
   },
   {
