@@ -1,28 +1,28 @@
 {
- "generated": "2026-12-24T22:30:06.585Z",
+ "generated": "2026-12-24T22:34:57.897Z",
  "companies": 22940,
  "status": {
-  "found": 3351,
-  "no-ats": 15568,
-  "site": 3956,
-  "down": 65
+  "found": 3389,
+  "no-ats": 15586,
+  "site": 3957,
+  "down": 8
  },
  "byType": {
   "dover": 8,
-  "ashby": 723,
-  "workday": 599,
-  "lever": 294,
-  "gh": 912,
+  "ashby": 727,
+  "workday": 605,
+  "lever": 297,
+  "gh": 917,
   "gem": 71,
-  "rippling": 155,
-  "workable": 190,
-  "bamboohr": 190,
-  "smartrecruiters": 58,
+  "rippling": 158,
+  "workable": 193,
+  "bamboohr": 197,
+  "smartrecruiters": 59,
   "recruitee": 30,
-  "eightfold": 38,
-  "icims": 119,
-  "successfactors": 16,
-  "oracle": 99
+  "eightfold": 39,
+  "icims": 123,
+  "successfactors": 17,
+  "oracle": 100
  },
  "boards": [
   {
@@ -25185,12 +25185,53 @@
    "src": "h1b"
   },
   {
+   "type": "oracle",
+   "token": "hctq.fa.us2.oraclecloud.com",
+   "url": "hctq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1",
+   "label": "COZEN O CONNOR",
+   "website": "cozen.com",
+   "src": "h1b"
+  },
+  {
+   "type": "icims",
+   "token": "criticalstart",
+   "url": "careers-criticalstart.icims.com",
+   "label": "CRITICAL START INC",
+   "website": "criticalstart.com",
+   "src": "h1b"
+  },
+  {
    "type": "workable",
    "token": "eluvio",
    "url": "apply.workable.com/eluvio",
    "label": "ELUVIO INC",
    "website": "eluv.io",
    "page": "https://eluv.io/jobs",
+   "src": "h1b"
+  },
+  {
+   "type": "workday",
+   "token": "epicorsoftware.wd5.myworkdayjobs.com",
+   "url": "epicorsoftware.wd5.myworkdayjobs.com/epicorjobs",
+   "site": "epicorjobs",
+   "label": "EPICOR SOFTWARE CORPORATION",
+   "website": "epicor.cn",
+   "src": "h1b"
+  },
+  {
+   "type": "smartrecruiters",
+   "token": "Eurofins",
+   "url": "jobs.smartrecruiters.com/Eurofins",
+   "label": "EUROFINS BIOPHARMA PRODUCT TESTING",
+   "website": "eurofins-biopharma.com",
+   "src": "h1b"
+  },
+  {
+   "type": "icims",
+   "token": "frankrimerman",
+   "url": "careers-frankrimerman.icims.com",
+   "label": "FRANK RIMERMAN CO LLP",
+   "website": "frankrimerman.com",
    "src": "h1b"
   },
   {
@@ -25213,12 +25254,54 @@
    "src": "h1b"
   },
   {
+   "type": "bamboohr",
+   "token": "frostsullivan",
+   "url": "frostsullivan.bamboohr.com/careers",
+   "label": "FROST & SULLIVAN",
+   "website": "frost.com",
+   "src": "h1b"
+  },
+  {
+   "type": "workday",
+   "token": "healthonellc.wd12.myworkdayjobs.com",
+   "url": "healthonellc.wd12.myworkdayjobs.com/HealthOneAlliance",
+   "site": "HealthOneAlliance",
+   "label": "HEALTH ONE ALLIANCE LLC",
+   "website": "healthonellc.com",
+   "src": "h1b"
+  },
+  {
    "type": "lever",
    "token": "cprime",
    "url": "jobs.lever.co/cprime",
    "label": "INTEGRHYTHM INC DBA INRY",
    "website": "inry.com",
    "page": "https://www.cprime.com/careers/",
+   "src": "h1b"
+  },
+  {
+   "type": "workday",
+   "token": "lfb.wd3.myworkdayjobs.com",
+   "url": "lfb.wd3.myworkdayjobs.com/LFB_External_Careers",
+   "site": "LFB_External_Careers",
+   "label": "LFB USA INC",
+   "website": "lfb-usa.com",
+   "src": "h1b"
+  },
+  {
+   "type": "gh",
+   "token": "linqia",
+   "url": "job-boards.greenhouse.io/embed/job_board?for=linqia",
+   "label": "LINQIA INC",
+   "website": "linqia.com",
+   "src": "h1b"
+  },
+  {
+   "type": "gh",
+   "token": "methodsandmastery",
+   "url": "boards.greenhouse.io/embed/job_board/js?for=methodsandmastery",
+   "label": "METHODS MASTERY LLC",
+   "website": "methodsandmastery.com",
    "src": "h1b"
   },
   {
@@ -25231,12 +25314,125 @@
    "src": "h1b"
   },
   {
+   "type": "bamboohr",
+   "token": "myeloidtherapeutics",
+   "url": "myeloidtherapeutics.bamboohr.com/careers",
+   "label": "MYELOID THERAPEUTICS INC",
+   "website": "myeloidtx.com",
+   "src": "h1b"
+  },
+  {
+   "type": "workable",
+   "token": "odk-media",
+   "url": "apply.workable.com/odk-media",
+   "label": "ODK MEDIA INC",
+   "website": "odkmedia.net",
+   "src": "h1b"
+  },
+  {
+   "type": "bamboohr",
+   "token": "plusonerobotics",
+   "url": "plusonerobotics.bamboohr.com/jobs",
+   "label": "PLUS ONE ROBOTICS INC",
+   "website": "plusonerobotics.com",
+   "src": "h1b"
+  },
+  {
+   "type": "workday",
+   "token": "ptg.wd501.myworkdayjobs.com",
+   "url": "ptg.wd501.myworkdayjobs.com/en-US/Precision_Task_Group_External_Careers",
+   "site": "Precision_Task_Group_External_Careers",
+   "label": "PRECISION TASK GROUP INC",
+   "website": "ptg.com",
+   "src": "h1b"
+  },
+  {
    "type": "rippling",
    "token": "cdn-cgi",
    "url": "ats.rippling.com/cdn-cgi",
    "label": "PREVEIL INC",
    "website": "preveil.com",
    "page": "https://www.preveil.com/careers/",
+   "src": "h1b"
+  },
+  {
+   "type": "ashby",
+   "token": "radai",
+   "url": "jobs.ashbyhq.com/radai",
+   "label": "RAD AI INC",
+   "website": "radai.com",
+   "src": "h1b"
+  },
+  {
+   "type": "workable",
+   "token": "rhondos-inc",
+   "url": "apply.workable.com/rhondos-inc",
+   "label": "RHONDOS LLC",
+   "website": "rhondos.com",
+   "src": "h1b"
+  },
+  {
+   "type": "lever",
+   "token": "reekon-tools",
+   "url": "jobs.lever.co/reekon-tools",
+   "label": "REEKON TOOLS INC",
+   "website": "reekon.tools",
+   "src": "h1b"
+  },
+  {
+   "type": "ashby",
+   "token": "shield",
+   "url": "jobs.ashbyhq.com/shield",
+   "label": "SHIELD AI INC",
+   "website": "shield.ai",
+   "src": "h1b"
+  },
+  {
+   "type": "lever",
+   "token": "shieldai",
+   "url": "jobs.lever.co/shieldai",
+   "label": "SHIELD AI INC",
+   "website": "shield.ai",
+   "src": "h1b"
+  },
+  {
+   "type": "icims",
+   "token": "granicus",
+   "url": "careers-granicus.icims.com",
+   "label": "SIMPLEVIEW",
+   "website": "simpleviewinc.com",
+   "src": "h1b"
+  },
+  {
+   "type": "lever",
+   "token": "dnagenotek",
+   "url": "jobs.lever.co/dnagenotek",
+   "label": "SHERLOCK BIOSCIENCES INC",
+   "website": "sherlock.bio",
+   "src": "h1b"
+  },
+  {
+   "type": "rippling",
+   "token": "solv-health",
+   "url": "ats.rippling.com/solv-health",
+   "label": "SOLV HEALTH INC",
+   "website": "solvhealth.com",
+   "src": "h1b"
+  },
+  {
+   "type": "bamboohr",
+   "token": "seakeeper",
+   "url": "seakeeper.bamboohr.com/careers",
+   "label": "SEAKEEPER INC",
+   "website": "seakeeper.com",
+   "src": "h1b"
+  },
+  {
+   "type": "bamboohr",
+   "token": "sonomabio",
+   "url": "sonomabio.bamboohr.com/jobs",
+   "label": "SONOMA BIOTHERAPEUTICS INC",
+   "website": "sonomabio.com",
    "src": "h1b"
   },
   {
@@ -25254,6 +25450,38 @@
    "label": "SDR ENGINEERING CONSULTANTS INC",
    "website": "sdrengineering.com",
    "page": "https://wginc.com/sdr-engineering-is-now-wgi/",
+   "src": "h1b"
+  },
+  {
+   "type": "rippling",
+   "token": "syllable-corporation",
+   "url": "ats.rippling.com/syllable-corporation",
+   "label": "SYLLABLE CORPORATION",
+   "website": "syllable.ai",
+   "src": "h1b"
+  },
+  {
+   "type": "gh",
+   "token": "tenayatherapeutics",
+   "url": "job-boards.greenhouse.io/embed/job_board?for=tenayatherapeutics",
+   "label": "TENAYA THERAPEUTICS",
+   "website": "tenayatherapeutics.com",
+   "src": "h1b"
+  },
+  {
+   "type": "icims",
+   "token": "thielsch",
+   "url": "careers-thielsch.icims.com",
+   "label": "THIELSCH ENGINEERING",
+   "website": "thielsch.com",
+   "src": "h1b"
+  },
+  {
+   "type": "ashby",
+   "token": "Tools for Humanity",
+   "url": "jobs.ashbyhq.com/Tools%20for%20Humanity",
+   "label": "TOOLS FOR HUMANITY CORP DBA WORLDC",
+   "website": "toolsforhumanity.com",
    "src": "h1b"
   },
   {
@@ -25606,6 +25834,14 @@
    "label": "INNOPHASE IOT INC",
    "website": "innophaseiot.com",
    "page": "https://innophaseiot.com/careers/",
+   "src": "h1b"
+  },
+  {
+   "type": "gh",
+   "token": "ooma",
+   "url": "boards.greenhouse.io/ooma",
+   "label": "2600HZ INC",
+   "website": "2600hz.com",
    "src": "h1b"
   },
   {
@@ -26446,6 +26682,22 @@
    "src": "h1b"
   },
   {
+   "type": "rippling",
+   "token": "gordian-biotechnology",
+   "url": "ats.rippling.com/gordian-biotechnology",
+   "label": "GORDIAN BIOTECHNOLOGY INC",
+   "website": "gordian.bio",
+   "src": "h1b"
+  },
+  {
+   "type": "ashby",
+   "token": "hackerone",
+   "url": "jobs.ashbyhq.com/hackerone",
+   "label": "HACKERONE INC",
+   "website": "hackerone.com",
+   "src": "h1b"
+  },
+  {
    "type": "bamboohr",
    "token": "gosaas",
    "url": "gosaas.bamboohr.com/careers",
@@ -26486,6 +26738,14 @@
    "label": "KEEBO INC",
    "website": "keebo.ai",
    "page": "https://keebo.ai/careers/",
+   "src": "h1b"
+  },
+  {
+   "type": "workable",
+   "token": "mandarich-law",
+   "url": "apply.workable.com/mandarich-law",
+   "label": "MANDARICH LAW GROUP LLP",
+   "website": "mandarichlaw.com",
    "src": "h1b"
   },
   {
@@ -27230,6 +27490,15 @@
    "label": "AHA CONSULTING ENGINEERS INC",
    "website": "ahaconsulting.com.au",
    "page": "https://www.aha.com.au/careers/",
+   "src": "h1b"
+  },
+  {
+   "type": "workday",
+   "token": "laalliance.wd5.myworkdayjobs.com",
+   "url": "laalliance.wd5.myworkdayjobs.com/en-US/Alliance_Careers",
+   "site": "Alliance_Careers",
+   "label": "ALLIANCE COLLEGE READY PUBLIC SCHOOLS",
+   "website": "laalliance.org",
    "src": "h1b"
   },
   {
@@ -28299,6 +28568,14 @@
    "src": "h1b"
   },
   {
+   "type": "bamboohr",
+   "token": "zeni",
+   "url": "zeni.bamboohr.com/careers",
+   "label": "ZENI INC",
+   "website": "zeni.ai",
+   "src": "h1b"
+  },
+  {
    "type": "lever",
    "token": "zingtree",
    "url": "jobs.lever.co/zingtree",
@@ -29144,6 +29421,14 @@
    "label": "BIOGEN INC",
    "website": "biogen.com",
    "page": "https://www.biogen.com/",
+   "src": "h1b"
+  },
+  {
+   "type": "eightfold",
+   "token": "bostonscientific",
+   "url": "bostonscientific.eightfold.ai",
+   "label": "BOSTON SCIENTIFIC CORPORATION",
+   "website": "bostonscientific.com",
    "src": "h1b"
   },
   {
@@ -30023,6 +30308,15 @@
    "src": "h1b"
   },
   {
+   "type": "workday",
+   "token": "saintfrancis.wd115.myworkdayjobs.com",
+   "url": "saintfrancis.wd115.myworkdayjobs.com/External",
+   "site": "External",
+   "label": "SAINT FRANCIS HEALTH SYSTEM",
+   "website": "saintfrancis.com",
+   "src": "h1b"
+  },
+  {
    "type": "successfactors",
    "token": "murataamer",
    "url": "career8.successfactors.com/career?company=murataamer",
@@ -30340,6 +30634,14 @@
    "src": "h1b"
   },
   {
+   "type": "successfactors",
+   "token": "knappag",
+   "url": "career2.successfactors.eu/career?company=knappag",
+   "label": "KNAPP INC",
+   "website": "knapp.com",
+   "src": "h1b"
+  },
+  {
    "type": "workday",
    "token": "roche.wd3.myworkdayjobs.com",
    "url": "roche.wd3.myworkdayjobs.com/ROG-A2O-GENE",
@@ -30602,6 +30904,14 @@
    "src": "h1b"
   },
   {
+   "type": "gh",
+   "token": "insurify",
+   "url": "boards.greenhouse.io/insurify",
+   "label": "INSURIFY INC",
+   "website": "insurify.com",
+   "src": "h1b"
+  },
+  {
    "type": "lever",
    "token": "lendbuzz",
    "url": "jobs.lever.co/lendbuzz",
@@ -30769,6 +31079,14 @@
    "label": "BRIDGE INVESTMENT GROUP",
    "website": "bridgeig.com",
    "page": "https://www.bridgeig.com/careers/",
+   "src": "h1b"
+  },
+  {
+   "type": "bamboohr",
+   "token": "eastlandfood",
+   "url": "eastlandfood.bamboohr.com/careers",
+   "label": "EASTLAND FOOD CORPORATION",
+   "website": "eastlandfood.com",
    "src": "h1b"
   },
   {
@@ -261464,6 +261782,32 @@
    "src": "h1b",
    "page": "https://www.qka.com/west-sonoma-county-union-high-school-district-unveils-new-career-technical-education-center-at-analy-high-school/",
    "crawledAt": 1798093969597
+  },
+  {
+   "title": "Enterprise Account Executive",
+   "url": "https://www.harness.io/company/careers#enterprise-account-executive",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "RELICX, INC",
+   "website": "relicx.ai",
+   "src": "h1b",
+   "crawledAt": 1798151588552
+  },
+  {
+   "title": "Senior Director, Sales Engineering",
+   "url": "https://www.harness.io/company/careers#senior-director-sales-engineering",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "RELICX, INC",
+   "website": "relicx.ai",
+   "src": "h1b",
+   "crawledAt": 1798151588552
   },
   {
    "title": "Solution Engineering Manager",
