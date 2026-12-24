@@ -1,21 +1,21 @@
 {
- "generated": "2026-12-24T05:03:16.253Z",
+ "generated": "2026-12-24T05:08:09.306Z",
  "companies": 22940,
  "status": {
-  "found": 3472,
-  "no-ats": 15480,
+  "found": 3478,
+  "no-ats": 15474,
   "site": 3943,
   "down": 45
  },
  "byType": {
   "dover": 8,
-  "ashby": 725,
+  "ashby": 727,
   "workday": 632,
   "lever": 299,
-  "gh": 933,
+  "gh": 935,
   "gem": 71,
-  "rippling": 157,
-  "workable": 196,
+  "rippling": 158,
+  "workable": 197,
   "bamboohr": 203,
   "smartrecruiters": 64,
   "recruitee": 30,
@@ -12029,6 +12029,24 @@
    "src": "nyc"
   },
   {
+   "type": "ashby",
+   "token": "leadbank",
+   "url": "jobs.ashbyhq.com/leadbank",
+   "label": "Lead Bank",
+   "website": "lead.bank",
+   "page": "https://www.lead.bank/careers/open-roles",
+   "src": "nyc"
+  },
+  {
+   "type": "ashby",
+   "token": "lawhive",
+   "url": "jobs.ashbyhq.com/lawhive",
+   "label": "Lawhive",
+   "website": "lawhive.co.uk",
+   "page": "https://lawhive.co.uk/work-with-us",
+   "src": "nyc"
+  },
+  {
    "type": "gh",
    "token": "leapwork",
    "url": "job-boards.eu.greenhouse.io/leapwork",
@@ -12072,6 +12090,15 @@
    "label": "Lenox Advisors",
    "website": "lenoxadvisors.com",
    "page": "https://www.lenoxadvisors.com/about/careers/",
+   "src": "nyc"
+  },
+  {
+   "type": "gh",
+   "token": "leaflink",
+   "url": "job-boards.greenhouse.io/leaflink",
+   "label": "LeafLink",
+   "website": "leaflink.com",
+   "page": "https://www.leaflink.com/careers/",
    "src": "nyc"
   },
   {
@@ -12146,12 +12173,30 @@
    "src": "nyc"
   },
   {
+   "type": "gh",
+   "token": "contentstack",
+   "url": "job-boards.greenhouse.io/embed/job_board?for=contentstack",
+   "label": "Lytics",
+   "website": "lytics.com",
+   "page": "https://www.contentstack.com/company/careers",
+   "src": "nyc"
+  },
+  {
    "type": "ashby",
    "token": "magical",
    "url": "jobs.ashbyhq.com/magical",
    "label": "Magical",
    "website": "getmagical.com",
    "page": "https://www.getmagical.com/",
+   "src": "nyc"
+  },
+  {
+   "type": "workable",
+   "token": "j",
+   "url": "apply.workable.com/j",
+   "label": "Magic Spoon",
+   "website": "magicspoon.com",
+   "page": "https://magicspoon.com/pages/jobs",
    "src": "nyc"
   },
   {
@@ -12180,6 +12225,15 @@
    "label": "Margaux",
    "website": "margauxny.com",
    "page": "https://margauxny.com/",
+   "src": "nyc"
+  },
+  {
+   "type": "rippling",
+   "token": "manhead-careers",
+   "url": "ats.rippling.com/manhead-careers",
+   "label": "Manhead",
+   "website": "manheadmerch.com",
+   "page": "https://www.manheadmerch.com/careers/",
    "src": "nyc"
   },
   {
