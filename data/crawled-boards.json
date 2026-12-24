@@ -1,18 +1,18 @@
 {
- "generated": "2026-12-24T21:58:29.091Z",
+ "generated": "2026-12-24T22:03:03.186Z",
  "companies": 22940,
  "status": {
-  "found": 3282,
-  "no-ats": 15507,
+  "found": 3285,
+  "no-ats": 15504,
   "site": 3953,
   "down": 198
  },
  "byType": {
   "dover": 8,
-  "ashby": 714,
+  "ashby": 715,
   "workday": 589,
-  "lever": 287,
-  "gh": 890,
+  "lever": 288,
+  "gh": 891,
   "gem": 70,
   "rippling": 151,
   "workable": 185,
@@ -14154,6 +14154,24 @@
    "src": "nyc"
   },
   {
+   "type": "ashby",
+   "token": "SlingshotAI",
+   "url": "jobs.ashbyhq.com/SlingshotAI",
+   "label": "Slingshot AI",
+   "website": "slingshot.xyz",
+   "page": "https://slingshotai.com/careers",
+   "src": "nyc"
+  },
+  {
+   "type": "gh",
+   "token": "smallgirlspr2",
+   "url": "boards-api.greenhouse.io/v1/boards/smallgirlspr2",
+   "label": "Small Girls PR",
+   "website": "smallgirlspr.com",
+   "page": "https://smallgirlspr.com/jobs",
+   "src": "nyc"
+  },
+  {
    "type": "gh",
    "token": "smartpass",
    "url": "job-boards.greenhouse.io/smartpass",
@@ -14187,6 +14205,15 @@
    "label": "Skyward Specialty Insurance",
    "website": "skywardinsurance.com",
    "page": "https://skywardinsurance.com/about/careers/",
+   "src": "nyc"
+  },
+  {
+   "type": "lever",
+   "token": "solarlandscape",
+   "url": "jobs.lever.co/solarlandscape",
+   "label": "Solar Landscape",
+   "website": "solarlandscape.com",
+   "page": "https://solarlandscape.com/careers",
    "src": "nyc"
   },
   {
