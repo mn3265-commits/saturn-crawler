@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-24T21:53:04.666Z",
+ "generated": "2026-12-24T21:58:29.091Z",
  "companies": 22940,
  "status": {
-  "found": 3279,
-  "no-ats": 15510,
+  "found": 3282,
+  "no-ats": 15507,
   "site": 3953,
   "down": 198
  },
@@ -11,10 +11,10 @@
   "dover": 8,
   "ashby": 714,
   "workday": 589,
-  "lever": 285,
+  "lever": 287,
   "gh": 890,
   "gem": 70,
-  "rippling": 149,
+  "rippling": 151,
   "workable": 185,
   "bamboohr": 186,
   "smartrecruiters": 57,
@@ -13560,6 +13560,15 @@
    "src": "nyc"
   },
   {
+   "type": "lever",
+   "token": "purvis",
+   "url": "jobs.lever.co/purvis",
+   "label": "PURVIS Systems",
+   "website": "purvis.com",
+   "page": "https://www.purvis.com/join-our-team/",
+   "src": "nyc"
+  },
+  {
    "type": "workday",
    "token": "rakuten.wd1.myworkdayjobs.com",
    "url": "rakuten.wd1.myworkdayjobs.com/Rakutenadvertising",
@@ -13567,6 +13576,15 @@
    "label": "Rakuten Advertising",
    "website": "rakutenadvertising.com",
    "page": "https://rakutenadvertising.com/",
+   "src": "nyc"
+  },
+  {
+   "type": "lever",
+   "token": "radformation",
+   "url": "jobs.lever.co/radformation",
+   "label": "Radformation",
+   "website": "radformation.com",
+   "page": "https://www.radformation.com/careers",
    "src": "nyc"
   },
   {
@@ -13667,6 +13685,24 @@
    "label": "Relay Commerce",
    "website": "relaycommerce.io",
    "page": "https://relaycommerce.io/careers",
+   "src": "nyc"
+  },
+  {
+   "type": "rippling",
+   "token": "red-antler",
+   "url": "ats.rippling.com/red-antler",
+   "label": "Red Antler",
+   "website": "redantler.com",
+   "page": "https://www.redantler.com/careers",
+   "src": "nyc"
+  },
+  {
+   "type": "rippling",
+   "token": "fat-earth",
+   "url": "ats.rippling.com/fat-earth",
+   "label": "Red Antler",
+   "website": "redantler.com",
+   "page": "https://www.redantler.com/careers",
    "src": "nyc"
   },
   {
