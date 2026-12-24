@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-24T04:53:33.228Z",
+ "generated": "2026-12-24T04:58:18.597Z",
  "companies": 22940,
  "status": {
-  "found": 3460,
-  "no-ats": 15492,
+  "found": 3467,
+  "no-ats": 15485,
   "site": 3943,
   "down": 45
  },
@@ -11,13 +11,13 @@
   "dover": 8,
   "ashby": 724,
   "workday": 632,
-  "lever": 296,
+  "lever": 299,
   "gh": 932,
   "gem": 70,
-  "rippling": 154,
-  "workable": 193,
+  "rippling": 155,
+  "workable": 196,
   "bamboohr": 203,
-  "smartrecruiters": 63,
+  "smartrecruiters": 64,
   "recruitee": 30,
   "eightfold": 39,
   "icims": 150,
@@ -11355,6 +11355,24 @@
    "src": "nyc"
   },
   {
+   "type": "workable",
+   "token": "hold-brothers",
+   "url": "apply.workable.com/hold-brothers",
+   "label": "Hold Brothers",
+   "website": "hold.com",
+   "page": "https://hold.com/",
+   "src": "nyc"
+  },
+  {
+   "type": "workable",
+   "token": "cdn-cgi",
+   "url": "apply.workable.com/cdn-cgi",
+   "label": "Hold Brothers",
+   "website": "hold.com",
+   "page": "https://hold.com/",
+   "src": "nyc"
+  },
+  {
    "type": "ashby",
    "token": "Homebound",
    "url": "jobs.ashbyhq.com/Homebound",
@@ -11406,6 +11424,24 @@
    "label": "Horizen Labs",
    "website": "horizenlabs.io",
    "page": "https://horizenlabs.io/careers",
+   "src": "nyc"
+  },
+  {
+   "type": "rippling",
+   "token": "begin-careers",
+   "url": "ats.rippling.com/begin-careers",
+   "label": "HOMER",
+   "website": "learnwithhomer.com",
+   "page": "https://learnwithhomer.com/jobs",
+   "src": "nyc"
+  },
+  {
+   "type": "lever",
+   "token": "Huckleberrylabs",
+   "url": "jobs.lever.co/Huckleberrylabs",
+   "label": "Huckleberry",
+   "website": "huckleberrycare.com",
+   "page": "https://huckleberrycare.com/careers",
    "src": "nyc"
   },
   {
@@ -11461,6 +11497,15 @@
    "label": "Hyperquake",
    "website": "hyperquake.com",
    "page": "https://hyperquake.com/careers",
+   "src": "nyc"
+  },
+  {
+   "type": "lever",
+   "token": "hypebeast",
+   "url": "jobs.lever.co/hypebeast",
+   "label": "HYPEBEAST",
+   "website": "hypebeast.com",
+   "page": "https://hypebeast.com/jobs",
    "src": "nyc"
   },
   {
@@ -11570,6 +11615,24 @@
    "src": "nyc"
   },
   {
+   "type": "workable",
+   "token": "j",
+   "url": "apply.workable.com/j",
+   "label": "Innocence Project",
+   "website": "innocenceproject.org",
+   "page": "https://innocenceproject.org/careers/",
+   "src": "nyc"
+  },
+  {
+   "type": "lever",
+   "token": "infobase",
+   "url": "jobs.lever.co/infobase",
+   "label": "Infobase",
+   "website": "infobase.com",
+   "page": "https://infobase.com/about/careers/",
+   "src": "nyc"
+  },
+  {
    "type": "lever",
    "token": "instrument",
    "url": "jobs.lever.co/instrument",
@@ -11592,6 +11655,15 @@
    "url": "apply.workable.com/j",
    "label": "Intellectsoft",
    "website": "intellectsoft.net",
+   "src": "nyc"
+  },
+  {
+   "type": "smartrecruiters",
+   "token": "enthuse-marketing",
+   "url": "jobs.smartrecruiters.com/enthuse-marketing",
+   "label": "Inspira Marketing",
+   "website": "inspiramarketing.com",
+   "page": "https://inspiramarketing.com/careers/",
    "src": "nyc"
   },
   {
