@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-24T05:08:09.306Z",
+ "generated": "2026-12-24T05:12:58.117Z",
  "companies": 22940,
  "status": {
-  "found": 3478,
-  "no-ats": 15474,
+  "found": 3485,
+  "no-ats": 15467,
   "site": 3943,
   "down": 45
  },
@@ -11,12 +11,12 @@
   "dover": 8,
   "ashby": 727,
   "workday": 632,
-  "lever": 299,
-  "gh": 935,
+  "lever": 302,
+  "gh": 937,
   "gem": 71,
   "rippling": 158,
-  "workable": 197,
-  "bamboohr": 203,
+  "workable": 198,
+  "bamboohr": 204,
   "smartrecruiters": 64,
   "recruitee": 30,
   "eightfold": 39,
@@ -12352,6 +12352,15 @@
   },
   {
    "type": "lever",
+   "token": "liveauctioneers",
+   "url": "jobs.lever.co/liveauctioneers",
+   "label": "LiveAuctioneers",
+   "website": "liveauctioneers.com",
+   "page": "https://www.auctiontechnologygroup.com/careers/",
+   "src": "nyc"
+  },
+  {
+   "type": "lever",
    "token": "milltownpartners",
    "url": "jobs.lever.co/milltownpartners",
    "label": "Milltown Partners",
@@ -12432,6 +12441,15 @@
    "src": "nyc"
   },
   {
+   "type": "gh",
+   "token": "modernmeadow",
+   "url": "boards-api.greenhouse.io/v1/boards/modernmeadow",
+   "label": "Modern Meadow",
+   "website": "modernmeadow.com",
+   "page": "https://modernmeadow.com/",
+   "src": "nyc"
+  },
+  {
    "type": "workable",
    "token": "modifi",
    "url": "apply.workable.com/modifi",
@@ -12450,6 +12468,15 @@
    "src": "nyc"
   },
   {
+   "type": "lever",
+   "token": "morningbrew",
+   "url": "jobs.lever.co/morningbrew",
+   "label": "Morning Brew",
+   "website": "morningbrew.com",
+   "page": "https://www.morningbrew.com/",
+   "src": "nyc"
+  },
+  {
    "type": "bamboohr",
    "token": "montoux",
    "url": "montoux.bamboohr.com/jobs",
@@ -12459,11 +12486,29 @@
   },
   {
    "type": "gh",
+   "token": "modaoperandi",
+   "url": "boards-api.greenhouse.io/v1/boards/modaoperandi",
+   "label": "Moda Operandi",
+   "website": "modaoperandi.com",
+   "page": "https://www.modaoperandi.com/about",
+   "src": "nyc"
+  },
+  {
+   "type": "gh",
    "token": "morty",
    "url": "boards.greenhouse.io/embed/job_board/js?for=morty",
    "label": "Morty",
    "website": "morty.com",
    "page": "https://www.morty.com/jobs",
+   "src": "nyc"
+  },
+  {
+   "type": "bamboohr",
+   "token": "moduscapital",
+   "url": "moduscapital.bamboohr.com/jobs",
+   "label": "Modus Capital",
+   "website": "modus.vc",
+   "page": "https://modus.vc/careers/",
    "src": "nyc"
   },
   {
@@ -12559,6 +12604,15 @@
    "src": "nyc"
   },
   {
+   "type": "lever",
+   "token": "mylaurelhealth",
+   "url": "jobs.lever.co/mylaurelhealth",
+   "label": "myLaurel",
+   "website": "mylaurelhealth.com",
+   "page": "https://www.mylaurelhealth.com/careers",
+   "src": "nyc"
+  },
+  {
    "type": "ashby",
    "token": "kayak",
    "url": "jobs.ashbyhq.com/kayak",
@@ -12618,6 +12672,15 @@
    "label": "NavVis",
    "website": "navvis.com",
    "page": "https://www.navvis.com/company/careers",
+   "src": "nyc"
+  },
+  {
+   "type": "workable",
+   "token": "j",
+   "url": "apply.workable.com/j",
+   "label": "Navarino",
+   "website": "navarino.co.uk",
+   "page": "https://navarino.co.uk/careers/",
    "src": "nyc"
   },
   {
