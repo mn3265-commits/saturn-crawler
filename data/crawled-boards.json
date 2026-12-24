@@ -1,28 +1,28 @@
 {
- "generated": "2026-12-24T22:21:14.612Z",
+ "generated": "2026-12-24T22:27:13.191Z",
  "companies": 22940,
  "status": {
-  "found": 3294,
-  "no-ats": 15577,
-  "site": 3954,
+  "found": 3311,
+  "no-ats": 15558,
+  "site": 3956,
   "down": 115
  },
  "byType": {
   "dover": 8,
-  "ashby": 715,
-  "workday": 590,
-  "lever": 290,
-  "gh": 893,
+  "ashby": 718,
+  "workday": 591,
+  "lever": 291,
+  "gh": 897,
   "gem": 70,
-  "rippling": 151,
-  "workable": 186,
-  "bamboohr": 187,
+  "rippling": 155,
+  "workable": 188,
+  "bamboohr": 189,
   "smartrecruiters": 58,
   "recruitee": 30,
   "eightfold": 36,
   "icims": 117,
   "successfactors": 15,
-  "oracle": 96
+  "oracle": 97
  },
  "boards": [
   {
@@ -19442,6 +19442,15 @@
    "src": "h1b"
   },
   {
+   "type": "rippling",
+   "token": "thoughtspot",
+   "url": "ats.rippling.com/thoughtspot",
+   "label": "THOUGHTSPOT INC",
+   "website": "thoughtspot.com",
+   "page": "https://www.thoughtspot.com/",
+   "src": "h1b"
+  },
+  {
    "type": "gh",
    "token": "verisign",
    "url": "job-boards.greenhouse.io/verisign",
@@ -19555,6 +19564,15 @@
    "label": "AXLE INFORMATICS LLC",
    "website": "axleinfo.com",
    "page": "https://axleinfo.com/",
+   "src": "h1b"
+  },
+  {
+   "type": "oracle",
+   "token": "efpv.fa.us6.oraclecloud.com",
+   "url": "efpv.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1",
+   "label": "INFOBLOX INC",
+   "website": "infoblox.com",
+   "page": "https://www.infoblox.com/",
    "src": "h1b"
   },
   {
@@ -19985,6 +20003,15 @@
    "label": "BENTLEY SYSTEMS INCORPORATED",
    "website": "bentley.com",
    "page": "https://www.bentley.com/en/company/careers/",
+   "src": "h1b"
+  },
+  {
+   "type": "ashby",
+   "token": "Mapbox",
+   "url": "jobs.ashbyhq.com/Mapbox",
+   "label": "MAPBOX INC",
+   "website": "mapbox.com",
+   "page": "https://www.mapbox.com/careers",
    "src": "h1b"
   },
   {
@@ -24123,6 +24150,15 @@
    "src": "h1b"
   },
   {
+   "type": "gh",
+   "token": "saucelabs",
+   "url": "boards-api.greenhouse.io/v1/boards/saucelabs",
+   "label": "SAUCE LABS INC",
+   "website": "saucelabs.com",
+   "page": "https://saucelabs.com/",
+   "src": "h1b"
+  },
+  {
    "type": "rippling",
    "token": "skipify-jobs",
    "url": "ats.rippling.com/skipify-jobs",
@@ -24186,6 +24222,15 @@
    "src": "h1b"
   },
   {
+   "type": "workable",
+   "token": "third-wave-systems",
+   "url": "apply.workable.com/third-wave-systems",
+   "label": "THIRD WAVE SYSTEMS INC",
+   "website": "thirdwavesys.com",
+   "page": "https://thirdwavesys.com/",
+   "src": "h1b"
+  },
+  {
    "type": "lever",
    "token": "turvo",
    "url": "jobs.lever.co/turvo",
@@ -24201,6 +24246,15 @@
    "label": "VEDANTA BIOSCIENCES INC",
    "website": "vedantabio.com",
    "page": "https://www.vedantabio.com/who-we-are/open-positions/",
+   "src": "h1b"
+  },
+  {
+   "type": "ashby",
+   "token": "Paradigm",
+   "url": "jobs.ashbyhq.com/Paradigm",
+   "label": "WTS PARADIGM LLC DBA PARADIGM",
+   "website": "paradigm.xyz",
+   "page": "https://www.paradigm.xyz/",
    "src": "h1b"
   },
   {
@@ -24283,6 +24337,33 @@
    "label": "COHERUS BIOSCIENCES INC",
    "website": "coherus.com",
    "page": "https://www.coherus.com/job-openings/",
+   "src": "h1b"
+  },
+  {
+   "type": "rippling",
+   "token": "droneup",
+   "url": "ats.rippling.com/droneup",
+   "label": "DRONEUP LLC",
+   "website": "droneup.com",
+   "page": "https://www.droneup.com/",
+   "src": "h1b"
+  },
+  {
+   "type": "rippling",
+   "token": "cdn-cgi",
+   "url": "ats.rippling.com/cdn-cgi",
+   "label": "DRONEUP LLC",
+   "website": "droneup.com",
+   "page": "https://www.droneup.com/",
+   "src": "h1b"
+  },
+  {
+   "type": "gh",
+   "token": "dunnhumby",
+   "url": "job-boards.greenhouse.io/dunnhumby",
+   "label": "DUNNHUMBY INC",
+   "website": "dunnhumby.com",
+   "page": "https://www.dunnhumby.com/",
    "src": "h1b"
   },
   {
@@ -24504,6 +24585,15 @@
    "src": "h1b"
   },
   {
+   "type": "rippling",
+   "token": "mykaarma",
+   "url": "ats.rippling.com/mykaarma",
+   "label": "KAARYA LLC DBA MYKAARMA",
+   "website": "mykaarma.com",
+   "page": "https://mykaarma.com/",
+   "src": "h1b"
+  },
+  {
    "type": "gh",
    "token": "lirio",
    "url": "boards.greenhouse.io/embed/job_board/js?for=lirio",
@@ -24528,6 +24618,25 @@
    "label": "LONE WOLF TECHNOLOGIES",
    "website": "lwolf.com",
    "page": "https://www.lwolf.com/about/join-the-team",
+   "src": "h1b"
+  },
+  {
+   "type": "lever",
+   "token": "moogsoft",
+   "url": "jobs.lever.co/moogsoft",
+   "label": "MOOGSOFT INC",
+   "website": "moogsoft.com",
+   "page": "https://www.moogsoft.com/",
+   "src": "h1b"
+  },
+  {
+   "type": "workday",
+   "token": "oneoncology.wd1.myworkdayjobs.com",
+   "url": "oneoncology.wd1.myworkdayjobs.com/NAVC",
+   "site": "NAVC",
+   "label": "NAVIGATING CANCER INC",
+   "website": "navigatingcare.com",
+   "page": "https://www.navigatingcare.com/",
    "src": "h1b"
   },
   {
@@ -24565,6 +24674,15 @@
    "src": "h1b"
   },
   {
+   "type": "workable",
+   "token": "surrozen",
+   "url": "apply.workable.com/surrozen",
+   "label": "SURROZEN INC",
+   "website": "surrozen.com",
+   "page": "https://surrozen.com/",
+   "src": "h1b"
+  },
+  {
    "type": "workday",
    "token": "tealium.wd1.myworkdayjobs.com",
    "url": "tealium.wd1.myworkdayjobs.com/Careers",
@@ -24581,6 +24699,15 @@
    "label": "TECHNAMO LLC",
    "website": "technamo.com",
    "page": "https://technamo.com/Jobs.html",
+   "src": "h1b"
+  },
+  {
+   "type": "gh",
+   "token": "tangotherapeutics",
+   "url": "job-boards.greenhouse.io/embed/job_board?for=tangotherapeutics",
+   "label": "TANGO THERAPEUTICS INC",
+   "website": "tangotx.com",
+   "page": "https://www.tangotx.com/",
    "src": "h1b"
   },
   {
@@ -24684,6 +24811,24 @@
    "src": "h1b"
   },
   {
+   "type": "ashby",
+   "token": "redwoodresearch",
+   "url": "jobs.ashbyhq.com/redwoodresearch",
+   "label": "REDWOOD RESEARCH GRP INC",
+   "website": "redwoodresearch.org",
+   "page": "https://www.redwoodresearch.org/",
+   "src": "h1b"
+  },
+  {
+   "type": "gh",
+   "token": "givewell",
+   "url": "job-boards.greenhouse.io/givewell",
+   "label": "THE CLEAR FUND DBA GIVEWELL",
+   "website": "givewell.org",
+   "page": "https://www.givewell.org/",
+   "src": "h1b"
+  },
+  {
    "type": "lever",
    "token": "agiloft",
    "url": "jobs.lever.co/agiloft",
@@ -24718,6 +24863,15 @@
    "label": "ADMITHUB PBC DBA MAINSTAY",
    "website": "mainstay.com",
    "page": "https://mainstay.com/about/jobs/",
+   "src": "h1b"
+  },
+  {
+   "type": "bamboohr",
+   "token": "bontonassociates",
+   "url": "bontonassociates.bamboohr.com/careers",
+   "label": "BONTON ASSOCIATES LLC",
+   "website": "bontonassociates.com",
+   "page": "https://bontonassociates.com/",
    "src": "h1b"
   },
   {
@@ -26174,6 +26328,15 @@
    "label": "SPRINGBUK INC",
    "website": "springbuk.com",
    "page": "https://www.merative.com/careers",
+   "src": "h1b"
+  },
+  {
+   "type": "bamboohr",
+   "token": "twisthink",
+   "url": "twisthink.bamboohr.com/careers",
+   "label": "TWISTHINK LLC",
+   "website": "twisthink.com",
+   "page": "https://twisthink.com/jobs",
    "src": "h1b"
   },
   {
@@ -204770,6 +204933,20 @@
    "crawledAt": 1798093884026
   },
   {
+   "title": "Senior Manager, Registrar Operations",
+   "url": "https://www.tucows.com/careers/overview#senior-manager-registrar-operations",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "HOVER INC",
+   "website": "hover.com",
+   "src": "h1b",
+   "page": "https://www.hover.com/",
+   "crawledAt": 1798150964176
+  },
+  {
    "title": "Business Development Executive (INDIA)",
    "url": "https://novateurtechnologies.com/careers.html#business-development-executive-india-",
    "datePosted": null,
@@ -246794,6 +246971,76 @@
    "src": "h1b",
    "page": "https://nexturn.com/careers/",
    "crawledAt": 1798093855849
+  },
+  {
+   "title": "Account Executive, Instapage (USA)",
+   "url": "https://www.airslate.com/careers#account-executive-instapage-usa-",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "AIRSLATE INC",
+   "website": "airslate.com",
+   "src": "h1b",
+   "page": "https://www.airslate.com/",
+   "crawledAt": 1798151117926
+  },
+  {
+   "title": "Android Developer, SignNow (Ukraine)",
+   "url": "https://www.airslate.com/careers#android-developer-signnow-ukraine-",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "AIRSLATE INC",
+   "website": "airslate.com",
+   "src": "h1b",
+   "page": "https://www.airslate.com/",
+   "crawledAt": 1798151117926
+  },
+  {
+   "title": "Project Manager, DocHub (USA)",
+   "url": "https://www.airslate.com/careers#project-manager-dochub-usa-",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "AIRSLATE INC",
+   "website": "airslate.com",
+   "src": "h1b",
+   "page": "https://www.airslate.com/",
+   "crawledAt": 1798151117926
+  },
+  {
+   "title": "Senior Marketing Director (Poland)",
+   "url": "https://www.airslate.com/careers#senior-marketing-director-poland-",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "AIRSLATE INC",
+   "website": "airslate.com",
+   "src": "h1b",
+   "page": "https://www.airslate.com/",
+   "crawledAt": 1798151117926
+  },
+  {
+   "title": "Staff Engineer, DocHub (Ukraine)",
+   "url": "https://www.airslate.com/careers#staff-engineer-dochub-ukraine-",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "AIRSLATE INC",
+   "website": "airslate.com",
+   "src": "h1b",
+   "page": "https://www.airslate.com/",
+   "crawledAt": 1798151117926
   },
   {
    "title": "Snowflake and Salesforce developer (Remote)",
