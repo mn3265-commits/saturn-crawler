@@ -1,22 +1,22 @@
 {
- "generated": "2026-12-24T04:48:29.277Z",
+ "generated": "2026-12-24T04:53:33.228Z",
  "companies": 22940,
  "status": {
-  "found": 3452,
-  "no-ats": 15501,
-  "site": 3942,
+  "found": 3460,
+  "no-ats": 15492,
+  "site": 3943,
   "down": 45
  },
  "byType": {
   "dover": 8,
-  "ashby": 723,
-  "workday": 631,
-  "lever": 295,
-  "gh": 930,
+  "ashby": 724,
+  "workday": 632,
+  "lever": 296,
+  "gh": 932,
   "gem": 70,
-  "rippling": 153,
+  "rippling": 154,
   "workable": 193,
-  "bamboohr": 202,
+  "bamboohr": 203,
   "smartrecruiters": 63,
   "recruitee": 30,
   "eightfold": 39,
@@ -10818,6 +10818,15 @@
   },
   {
    "type": "gh",
+   "token": "fairsteadescllc",
+   "url": "job-boards.greenhouse.io/fairsteadescllc",
+   "label": "Fairstead",
+   "website": "fairstead.com",
+   "page": "https://fairstead.com/careers/",
+   "src": "nyc"
+  },
+  {
+   "type": "gh",
    "token": "localitymediallcdbafirstdue",
    "url": "job-boards.greenhouse.io/localitymediallcdbafirstdue",
    "label": "First Due",
@@ -10858,6 +10867,15 @@
    "label": "Flatiron Energy",
    "website": "flatiron.energy",
    "page": "https://www.flatiron.energy/careers",
+   "src": "nyc"
+  },
+  {
+   "type": "bamboohr",
+   "token": "equalitynow",
+   "url": "equalitynow.bamboohr.com/jobs",
+   "label": "Equality Now",
+   "website": "equalitynow.org",
+   "page": "https://equalitynow.org/equality-now-jobs/",
    "src": "nyc"
   },
   {
@@ -11030,12 +11048,31 @@
    "src": "nyc"
   },
   {
+   "type": "rippling",
+   "token": "cdn-cgi",
+   "url": "ats.rippling.com/cdn-cgi",
+   "label": "Fusion Health",
+   "website": "fusionehr.com",
+   "page": "https://fusionehr.com/careers/",
+   "src": "nyc"
+  },
+  {
    "type": "smartrecruiters",
    "token": "PitchBlackCreative",
    "url": "careers.smartrecruiters.com/PitchBlackCreative",
    "label": "FuseFX",
    "website": "fusefx.com",
    "page": "https://folksvfx.com/careers/open-positions/",
+   "src": "nyc"
+  },
+  {
+   "type": "workday",
+   "token": "adobe.wd5.myworkdayjobs.com",
+   "url": "adobe.wd5.myworkdayjobs.com/en-US/external_experienced",
+   "site": "external_experienced",
+   "label": "Frame.io",
+   "website": "frame.io",
+   "page": "https://careers.adobe.com/us/en",
    "src": "nyc"
   },
   {
@@ -11071,6 +11108,15 @@
    "label": "General Atlantic",
    "website": "generalatlantic.com",
    "page": "https://www.generalatlantic.com/careers/",
+   "src": "nyc"
+  },
+  {
+   "type": "lever",
+   "token": "wpromote",
+   "url": "jobs.lever.co/wpromote",
+   "label": "Giant Spoon",
+   "website": "giantspoon.com",
+   "page": "https://giantspoon.com/",
    "src": "nyc"
   },
   {
@@ -11181,6 +11227,15 @@
    "src": "nyc"
   },
   {
+   "type": "gh",
+   "token": "globalwebindex",
+   "url": "boards-api.greenhouse.io/v1/boards/globalwebindex",
+   "label": "GWI",
+   "website": "gwi.com",
+   "page": "https://www.gwi.com/careers",
+   "src": "nyc"
+  },
+  {
    "type": "ashby",
    "token": "liveramp-inc",
    "url": "jobs.ashbyhq.com/liveramp-inc",
@@ -11206,6 +11261,15 @@
    "label": "Happeo",
    "website": "happeo.com",
    "page": "https://www.happeo.com/",
+   "src": "nyc"
+  },
+  {
+   "type": "ashby",
+   "token": "HaydenAI",
+   "url": "jobs.ashbyhq.com/HaydenAI",
+   "label": "Hayden AI",
+   "website": "hayden.ai",
+   "page": "https://www.hayden.ai/careers",
    "src": "nyc"
   },
   {
@@ -101848,6 +101912,20 @@
    "src": "nyc",
    "page": "https://goodapple.com/careers/",
    "crawledAt": 1798008553352
+  },
+  {
+   "title": "Philanthropy and Campaign Manager",
+   "url": "https://www.gofoundation.org.au/join-our-team#philanthropy-and-campaign-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "GO Foundation",
+   "website": "gofoundation.org.au",
+   "src": "nyc",
+   "page": "https://www.gofoundation.org.au/",
+   "crawledAt": 1798087909120
   },
   {
    "title": "Veterinary Medical Director, Good Dog",
