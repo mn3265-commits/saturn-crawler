@@ -1,22 +1,22 @@
 {
- "generated": "2026-12-24T04:11:49.159Z",
+ "generated": "2026-12-24T04:16:13.407Z",
  "companies": 22940,
  "status": {
-  "found": 3404,
-  "no-ats": 15552,
-  "site": 3939,
+  "found": 3410,
+  "no-ats": 15545,
+  "site": 3940,
   "down": 45
  },
  "byType": {
   "dover": 8,
-  "ashby": 718,
+  "ashby": 719,
   "workday": 628,
   "lever": 289,
-  "gh": 919,
+  "gh": 921,
   "gem": 70,
   "rippling": 150,
-  "workable": 188,
-  "bamboohr": 191,
+  "workable": 190,
+  "bamboohr": 192,
   "smartrecruiters": 62,
   "recruitee": 29,
   "eightfold": 39,
@@ -7172,6 +7172,15 @@
    "src": "nyc"
   },
   {
+   "type": "ashby",
+   "token": "hedra",
+   "url": "jobs.ashbyhq.com/hedra",
+   "label": "Hedra",
+   "website": "hedra.com",
+   "page": "https://www.hedra.com/careers",
+   "src": "nyc"
+  },
+  {
    "type": "gh",
    "token": "renaissancelearning-emea",
    "url": "job-boards.greenhouse.io/renaissancelearning-emea",
@@ -7446,6 +7455,15 @@
   },
   {
    "type": "gh",
+   "token": "loverboy",
+   "url": "job-boards.greenhouse.io/loverboy",
+   "label": "Loverboy Inc.",
+   "website": "drinkloverboy.com",
+   "page": "https://drinkloverboy.com/",
+   "src": "nyc"
+  },
+  {
+   "type": "gh",
    "token": "missionnorth",
    "url": "boards-api.greenhouse.io/v1/boards/missionnorth",
    "label": "Mission North",
@@ -7522,6 +7540,15 @@
    "label": "Monte Carlo",
    "website": "montecarlo.ai",
    "page": "https://montecarlo.ai/careers-at-monte-carlo",
+   "src": "nyc"
+  },
+  {
+   "type": "workable",
+   "token": "j",
+   "url": "apply.workable.com/j",
+   "label": "mParticle by Rokt",
+   "website": "mparticle.com",
+   "page": "https://www.rokt.com/company/careers",
    "src": "nyc"
   },
   {
@@ -7648,6 +7675,24 @@
    "src": "nyc"
   },
   {
+   "type": "bamboohr",
+   "token": "ninthwave",
+   "url": "ninthwave.bamboohr.com/jobs",
+   "label": "Ninth Wave",
+   "website": "ninth-wave.com",
+   "page": "https://ninth-wave.com/careers/",
+   "src": "nyc"
+  },
+  {
+   "type": "gh",
+   "token": "piermontbank",
+   "url": "job-boards.greenhouse.io/piermontbank",
+   "label": "Piermont Bank",
+   "website": "piermontbank.com",
+   "page": "https://www.piermontbank.com/join-the-team/",
+   "src": "nyc"
+  },
+  {
    "type": "gh",
    "token": "reformation",
    "url": "boards-api.greenhouse.io/v1/boards/reformation",
@@ -7699,6 +7744,15 @@
    "label": "Ruder Finn",
    "website": "ruderfinn.com",
    "page": "https://ruderfinn.com/",
+   "src": "nyc"
+  },
+  {
+   "type": "workable",
+   "token": "j",
+   "url": "apply.workable.com/j",
+   "label": "Rokt",
+   "website": "rokt.com",
+   "page": "https://www.rokt.com/company/careers",
    "src": "nyc"
   },
   {
@@ -86440,6 +86494,90 @@
    "src": "nyc",
    "page": "https://lendware.ai/careers",
    "crawledAt": 1798007765813
+  },
+  {
+   "title": "Business Development Representative",
+   "url": "https://netcov.com/careers#business-development-representative",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Lloyd Group",
+   "website": "lloydgroup.com",
+   "src": "nyc",
+   "page": "https://netcov.com/careers",
+   "crawledAt": 1798085673525
+  },
+  {
+   "title": "Client Solutions Architect",
+   "url": "https://netcov.com/careers#client-solutions-architect",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Lloyd Group",
+   "website": "lloydgroup.com",
+   "src": "nyc",
+   "page": "https://netcov.com/careers",
+   "crawledAt": 1798085673525
+  },
+  {
+   "title": "Incident Response Analyst",
+   "url": "https://netcov.com/careers#incident-response-analyst",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Lloyd Group",
+   "website": "lloydgroup.com",
+   "src": "nyc",
+   "page": "https://netcov.com/careers",
+   "crawledAt": 1798085673525
+  },
+  {
+   "title": "Senior Cloud Engineer",
+   "url": "https://netcov.com/careers#senior-cloud-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Lloyd Group",
+   "website": "lloydgroup.com",
+   "src": "nyc",
+   "page": "https://netcov.com/careers",
+   "crawledAt": 1798085673525
+  },
+  {
+   "title": "Senior Network Engineer",
+   "url": "https://netcov.com/careers#senior-network-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Lloyd Group",
+   "website": "lloydgroup.com",
+   "src": "nyc",
+   "page": "https://netcov.com/careers",
+   "crawledAt": 1798085673525
+  },
+  {
+   "title": "Technical Delivery Manager",
+   "url": "https://netcov.com/careers#technical-delivery-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Lloyd Group",
+   "website": "lloydgroup.com",
+   "src": "nyc",
+   "page": "https://netcov.com/careers",
+   "crawledAt": 1798085673525
   },
   {
    "title": "Senior Account Executive",
