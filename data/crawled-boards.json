@@ -1,22 +1,22 @@
 {
- "generated": "2026-12-24T04:06:38.680Z",
+ "generated": "2026-12-24T04:11:49.159Z",
  "companies": 22940,
  "status": {
-  "found": 3393,
-  "no-ats": 15563,
+  "found": 3404,
+  "no-ats": 15552,
   "site": 3939,
   "down": 45
  },
  "byType": {
   "dover": 8,
-  "ashby": 717,
+  "ashby": 718,
   "workday": 628,
-  "lever": 288,
-  "gh": 915,
-  "gem": 69,
-  "rippling": 148,
-  "workable": 187,
-  "bamboohr": 190,
+  "lever": 289,
+  "gh": 919,
+  "gem": 70,
+  "rippling": 150,
+  "workable": 188,
+  "bamboohr": 191,
   "smartrecruiters": 62,
   "recruitee": 29,
   "eightfold": 39,
@@ -6161,6 +6161,15 @@
    "src": "nyc"
   },
   {
+   "type": "lever",
+   "token": "outreach",
+   "url": "jobs.lever.co/outreach",
+   "label": "Outreach",
+   "website": "outreach.io",
+   "page": "https://www.outreach.ai/company/working-at-outreach",
+   "src": "nyc"
+  },
+  {
    "type": "gh",
    "token": "attentive",
    "url": "boards-api.greenhouse.io/v1/boards/attentive",
@@ -6176,6 +6185,15 @@
    "label": "Bilt Rewards",
    "website": "biltrewards.com",
    "page": "https://www.bilt.com/careers",
+   "src": "nyc"
+  },
+  {
+   "type": "gh",
+   "token": "salesloft",
+   "url": "job-boards.greenhouse.io/embed/job_board?for=salesloft",
+   "label": "Salesloft",
+   "website": "salesloft.com",
+   "page": "https://www.salesloft.com/company/careers",
    "src": "nyc"
   },
   {
@@ -6262,6 +6280,15 @@
    "src": "nyc"
   },
   {
+   "type": "gh",
+   "token": "highnote",
+   "url": "boards-api.greenhouse.io/v1/boards/highnote",
+   "label": "Highnote",
+   "website": "highnote.com",
+   "page": "https://highnote.com/careers",
+   "src": "nyc"
+  },
+  {
    "type": "lever",
    "token": "wealthfront",
    "url": "jobs.lever.co/wealthfront",
@@ -6288,6 +6315,15 @@
    "src": "nyc"
   },
   {
+   "type": "ashby",
+   "token": "cardless",
+   "url": "jobs.ashbyhq.com/cardless",
+   "label": "Cardless",
+   "website": "cardless.com",
+   "page": "https://www.cardless.com/careers",
+   "src": "nyc"
+  },
+  {
    "type": "gh",
    "token": "lithic",
    "url": "boards-api.greenhouse.io/v1/boards/lithic",
@@ -6301,6 +6337,15 @@
    "url": "jobs.ashbyhq.com/range",
    "label": "Range",
    "website": "range.com",
+   "src": "nyc"
+  },
+  {
+   "type": "gh",
+   "token": "affirm",
+   "url": "boards-api.greenhouse.io/v1/boards/affirm",
+   "label": "Affirm",
+   "website": "affirm.com",
+   "page": "https://www.affirm.com/careers",
    "src": "nyc"
   },
   {
@@ -6328,6 +6373,15 @@
    "label": "Petal",
    "website": "petalcard.com",
    "page": "https://tilt.com/careers",
+   "src": "nyc"
+  },
+  {
+   "type": "gh",
+   "token": "robinhood",
+   "url": "boards.greenhouse.io/robinhood",
+   "label": "Robin Hood",
+   "website": "robinhood.com",
+   "page": "https://careers.robinhood.com/",
    "src": "nyc"
   },
   {
@@ -6550,12 +6604,30 @@
    "src": "nyc"
   },
   {
+   "type": "gem",
+   "token": "air-labs-inc-",
+   "url": "jobs.gem.com/air-labs-inc-",
+   "label": "Air",
+   "website": "air.inc",
+   "page": "https://air.inc/careers",
+   "src": "nyc"
+  },
+  {
    "type": "ashby",
    "token": "akasa",
    "url": "jobs.ashbyhq.com/akasa",
    "label": "AKASA",
    "website": "akasa.com",
    "page": "https://akasa.com/careers/",
+   "src": "nyc"
+  },
+  {
+   "type": "rippling",
+   "token": "cdn-cgi",
+   "url": "ats.rippling.com/cdn-cgi",
+   "label": "Advisor360\\u00B0",
+   "website": "advisor360.com",
+   "page": "https://www.advisor360.com/careers",
    "src": "nyc"
   },
   {
@@ -6777,6 +6849,15 @@
    "src": "nyc"
   },
   {
+   "type": "rippling",
+   "token": "cdn-cgi",
+   "url": "ats.rippling.com/cdn-cgi",
+   "label": "Chartis.io",
+   "website": "chartis.io",
+   "page": "https://chartis.io/careers",
+   "src": "nyc"
+  },
+  {
    "type": "lever",
    "token": "clarifyhealth",
    "url": "jobs.lever.co/clarifyhealth",
@@ -6810,6 +6891,15 @@
    "label": "CUBE (cube.global)",
    "website": "cube.global",
    "page": "https://www.cube.global/company/careers",
+   "src": "nyc"
+  },
+  {
+   "type": "workable",
+   "token": "j",
+   "url": "apply.workable.com/j",
+   "label": "CurbWaste",
+   "website": "curbwaste.com",
+   "page": "https://www.curbwaste.com/careers",
    "src": "nyc"
   },
   {
@@ -6910,6 +7000,15 @@
    "label": "Engine",
    "website": "engine.com",
    "page": "https://engine.com/jobs",
+   "src": "nyc"
+  },
+  {
+   "type": "bamboohr",
+   "token": "emptor",
+   "url": "emptor.bamboohr.com/jobs",
+   "label": "Emptor",
+   "website": "emptor.io",
+   "page": "https://www.emptor.io/careers",
    "src": "nyc"
   },
   {
