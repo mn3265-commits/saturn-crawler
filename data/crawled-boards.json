@@ -1,24 +1,24 @@
 {
- "generated": "2026-12-24T04:44:01.623Z",
+ "generated": "2026-12-24T04:48:29.277Z",
  "companies": 22940,
  "status": {
-  "found": 3448,
-  "no-ats": 15505,
+  "found": 3452,
+  "no-ats": 15501,
   "site": 3942,
   "down": 45
  },
  "byType": {
   "dover": 8,
-  "ashby": 722,
+  "ashby": 723,
   "workday": 631,
   "lever": 295,
-  "gh": 928,
+  "gh": 930,
   "gem": 70,
   "rippling": 153,
   "workable": 193,
   "bamboohr": 202,
   "smartrecruiters": 63,
-  "recruitee": 29,
+  "recruitee": 30,
   "eightfold": 39,
   "icims": 150,
   "successfactors": 17,
@@ -10520,6 +10520,15 @@
    "src": "nyc"
   },
   {
+   "type": "recruitee",
+   "token": "career",
+   "url": "career.recruitee.com",
+   "label": "Economic Security Project",
+   "website": "economicsecurityproject.org",
+   "page": "https://economicsecurityproject.org/careers/",
+   "src": "nyc"
+  },
+  {
    "type": "workday",
    "token": "docgo.wd1.myworkdayjobs.com",
    "url": "docgo.wd1.myworkdayjobs.com/DocGo",
@@ -10555,6 +10564,15 @@
    "label": "Empire State Realty Trust",
    "website": "esrtreit.com",
    "page": "https://www.esrtreit.com/careers/",
+   "src": "nyc"
+  },
+  {
+   "type": "gh",
+   "token": "emigrantbank",
+   "url": "boards.greenhouse.io/emigrantbank",
+   "label": "Emigrant Bank",
+   "website": "emigrant.com",
+   "page": "https://www.emigrant.com/home.html",
    "src": "nyc"
   },
   {
@@ -10634,6 +10652,15 @@
    "label": "EquityMultiple",
    "website": "equitymultiple.com",
    "page": "https://equitymultiple.com/careers",
+   "src": "nyc"
+  },
+  {
+   "type": "gh",
+   "token": "engineersgate",
+   "url": "boards-api.greenhouse.io/v1/boards/engineersgate",
+   "label": "Engineers Gate",
+   "website": "eglp.com",
+   "page": "https://www.eglp.com/",
    "src": "nyc"
   },
   {
@@ -10751,6 +10778,15 @@
    "label": "FAM Brands",
    "website": "fambrands.com",
    "page": "https://www.fambrands.com/pages/careers",
+   "src": "nyc"
+  },
+  {
+   "type": "ashby",
+   "token": "promethean",
+   "url": "jobs.ashbyhq.com/promethean",
+   "label": "Explain Everything",
+   "website": "explaineverything.com",
+   "page": "https://explaineverything.com/",
    "src": "nyc"
   },
   {
