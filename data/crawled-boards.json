@@ -1,22 +1,22 @@
 {
- "generated": "2026-12-24T21:43:42.907Z",
+ "generated": "2026-12-24T21:47:33.813Z",
  "companies": 22940,
  "status": {
-  "found": 3271,
-  "no-ats": 15519,
+  "found": 3275,
+  "no-ats": 15515,
   "site": 3952,
   "down": 198
  },
  "byType": {
   "dover": 8,
-  "ashby": 711,
+  "ashby": 712,
   "workday": 589,
   "lever": 285,
-  "gh": 888,
+  "gh": 890,
   "gem": 70,
   "rippling": 149,
   "workable": 184,
-  "bamboohr": 184,
+  "bamboohr": 185,
   "smartrecruiters": 57,
   "recruitee": 29,
   "eightfold": 36,
@@ -12863,6 +12863,15 @@
   },
   {
    "type": "gh",
+   "token": "octave",
+   "url": "boards.greenhouse.io/octave",
+   "label": "Octave",
+   "website": "findoctave.com",
+   "page": "https://www.octavementalhealth.com/careers",
+   "src": "nyc"
+  },
+  {
+   "type": "gh",
    "token": "obligo",
    "url": "job-boards.greenhouse.io/obligo",
    "label": "Obligo",
@@ -12877,6 +12886,15 @@
    "label": "Nucleus Global",
    "website": "nucleusglobal.com",
    "page": "https://www.nucleusglobal.com/join-us/vacancies/",
+   "src": "nyc"
+  },
+  {
+   "type": "gh",
+   "token": "octaura",
+   "url": "boards-api.greenhouse.io/v1/boards/octaura",
+   "label": "Octaura",
+   "website": "octaura.com",
+   "page": "https://octaura.com/about",
    "src": "nyc"
   },
   {
@@ -12931,6 +12949,15 @@
    "label": "Ooma",
    "website": "ooma.com",
    "page": "https://www.ooma.com/careers/",
+   "src": "nyc"
+  },
+  {
+   "type": "bamboohr",
+   "token": "nmshealth",
+   "url": "nmshealth.bamboohr.com/jobs",
+   "label": "NMS Health",
+   "website": "nmshealth.com",
+   "page": "https://nmshealth.com/careers/",
    "src": "nyc"
   },
   {
@@ -13023,6 +13050,15 @@
    "label": "PactFi",
    "website": "pactfi.com",
    "page": "https://pactfi.com/",
+   "src": "nyc"
+  },
+  {
+   "type": "ashby",
+   "token": "output",
+   "url": "jobs.ashbyhq.com/output",
+   "label": "Output Biosciences",
+   "website": "outputbiosciences.com",
+   "page": "https://www.outputlabs.ai/careers",
    "src": "nyc"
   },
   {
