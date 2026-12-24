@@ -1,22 +1,22 @@
 {
- "generated": "2026-12-24T21:47:33.813Z",
+ "generated": "2026-12-24T21:53:04.666Z",
  "companies": 22940,
  "status": {
-  "found": 3275,
-  "no-ats": 15515,
-  "site": 3952,
+  "found": 3279,
+  "no-ats": 15510,
+  "site": 3953,
   "down": 198
  },
  "byType": {
   "dover": 8,
-  "ashby": 712,
+  "ashby": 714,
   "workday": 589,
   "lever": 285,
   "gh": 890,
   "gem": 70,
   "rippling": 149,
-  "workable": 184,
-  "bamboohr": 185,
+  "workable": 185,
+  "bamboohr": 186,
   "smartrecruiters": 57,
   "recruitee": 29,
   "eightfold": 36,
@@ -13223,6 +13223,15 @@
    "src": "nyc"
   },
   {
+   "type": "ashby",
+   "token": "parloa",
+   "url": "jobs.ashbyhq.com/parloa",
+   "label": "Parloa",
+   "website": "parloa.com",
+   "page": "https://www.parloa.com/company/careers/",
+   "src": "nyc"
+  },
+  {
    "type": "gh",
    "token": "physicsx",
    "url": "job-boards.eu.greenhouse.io/physicsx",
@@ -13265,6 +13274,15 @@
    "label": "Piano",
    "website": "piano.io",
    "page": "https://www.piano.io/company/careers",
+   "src": "nyc"
+  },
+  {
+   "type": "ashby",
+   "token": "people-data-labs",
+   "url": "jobs.ashbyhq.com/people-data-labs",
+   "label": "People Data Labs",
+   "website": "peopledatalabs.com",
+   "page": "https://www.peopledatalabs.com/company",
    "src": "nyc"
   },
   {
@@ -13484,6 +13502,24 @@
    "site": "PCAOB",
    "label": "Public Company Accounting Oversight Board (PCAOB)",
    "website": "pcaobus.org",
+   "src": "nyc"
+  },
+  {
+   "type": "bamboohr",
+   "token": "prescientsecurity",
+   "url": "prescientsecurity.bamboohr.com/jobs",
+   "label": "Prescient Security",
+   "website": "prescientsecurity.com",
+   "page": "https://prescientsecurity.com/company/careers",
+   "src": "nyc"
+  },
+  {
+   "type": "workable",
+   "token": "j",
+   "url": "apply.workable.com/j",
+   "label": "Public Goods",
+   "website": "publicgoods.com",
+   "page": "https://www.publicgoods.com/pages/careers",
    "src": "nyc"
   },
   {
@@ -109961,6 +109997,20 @@
    "src": "nyc",
    "page": "https://connect.point.me/jobs",
    "crawledAt": 1798095687275
+  },
+  {
+   "title": "Director, Marketing - Multiple Myeloma",
+   "url": "https://powertofly.com/jobs/detail/2555799",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "PowerToFly",
+   "website": "powertofly.com",
+   "src": "nyc",
+   "page": "https://powertofly.com/jobs?keywords=Marketing",
+   "crawledAt": 1798149042445
   },
   {
    "title": "Legal Engineer, Reclamo AI",
