@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-24T04:25:06.356Z",
+ "generated": "2026-12-24T04:29:57.516Z",
  "companies": 22940,
  "status": {
-  "found": 3421,
-  "no-ats": 15534,
+  "found": 3428,
+  "no-ats": 15527,
   "site": 3940,
   "down": 45
  },
@@ -11,12 +11,12 @@
   "dover": 8,
   "ashby": 720,
   "workday": 629,
-  "lever": 290,
-  "gh": 922,
+  "lever": 291,
+  "gh": 924,
   "gem": 70,
-  "rippling": 151,
+  "rippling": 152,
   "workable": 191,
-  "bamboohr": 195,
+  "bamboohr": 197,
   "smartrecruiters": 63,
   "recruitee": 29,
   "eightfold": 39,
@@ -8811,6 +8811,15 @@
    "src": "nyc"
   },
   {
+   "type": "rippling",
+   "token": "cdn-cgi",
+   "url": "ats.rippling.com/cdn-cgi",
+   "label": "Assembly Software",
+   "website": "assemblysoftware.com",
+   "page": "https://www.assemblysoftware.com/careers",
+   "src": "nyc"
+  },
+  {
    "type": "ashby",
    "token": "assembledhq",
    "url": "jobs.ashbyhq.com/assembledhq",
@@ -8847,6 +8856,15 @@
    "src": "nyc"
   },
   {
+   "type": "lever",
+   "token": "articulate",
+   "url": "jobs.lever.co/articulate",
+   "label": "Articulate",
+   "website": "articulate.com",
+   "page": "https://www.articulate.com/about/careers/",
+   "src": "nyc"
+  },
+  {
    "type": "workable",
    "token": "archimed",
    "url": "apply.workable.com/archimed",
@@ -8871,6 +8889,15 @@
    "label": "Ava Labs",
    "website": "avalabs.org",
    "page": "https://www.avalabs.org/careers",
+   "src": "nyc"
+  },
+  {
+   "type": "bamboohr",
+   "token": "atiinc",
+   "url": "atiinc.bamboohr.com/jobs",
+   "label": "ATI Inc.",
+   "website": "atiinc.com",
+   "page": "https://atiinc.com/careers",
    "src": "nyc"
   },
   {
@@ -8940,6 +8967,15 @@
    "label": "Baselane",
    "website": "baselane.com",
    "page": "https://www.baselane.com/careers",
+   "src": "nyc"
+  },
+  {
+   "type": "gh",
+   "token": "beaconbiosignals",
+   "url": "boards-api.greenhouse.io/v1/boards/beaconbiosignals",
+   "label": "Beacon Biosignals",
+   "website": "beacon.bio",
+   "page": "https://beacon.bio/careers",
    "src": "nyc"
   },
   {
@@ -9015,6 +9051,15 @@
    "src": "nyc"
   },
   {
+   "type": "bamboohr",
+   "token": "bcmone",
+   "url": "bcmone.bamboohr.com/jobs",
+   "label": "BCM One",
+   "website": "bcmone.com",
+   "page": "https://www.bcmone.com/company/careers/",
+   "src": "nyc"
+  },
+  {
    "type": "workable",
    "token": "bergen-logistics-1",
    "url": "apply.workable.com/bergen-logistics-1",
@@ -9048,6 +9093,15 @@
    "label": "Bidease",
    "website": "bidease.com",
    "page": "https://www.bidease.com/careers/senior-sales-manager-greater-china",
+   "src": "nyc"
+  },
+  {
+   "type": "gh",
+   "token": "bursonglobalcareers",
+   "url": "boards-api.greenhouse.io/v1/boards/bursonglobalcareers",
+   "label": "Benenson Strategy Group",
+   "website": "bsgco.com",
+   "page": "https://www.bursonglobal.com/careers",
    "src": "nyc"
   },
   {
