@@ -1,20 +1,20 @@
 {
- "generated": "2026-12-24T04:58:18.597Z",
+ "generated": "2026-12-24T05:03:16.253Z",
  "companies": 22940,
  "status": {
-  "found": 3467,
-  "no-ats": 15485,
+  "found": 3472,
+  "no-ats": 15480,
   "site": 3943,
   "down": 45
  },
  "byType": {
   "dover": 8,
-  "ashby": 724,
+  "ashby": 725,
   "workday": 632,
   "lever": 299,
-  "gh": 932,
-  "gem": 70,
-  "rippling": 155,
+  "gh": 933,
+  "gem": 71,
+  "rippling": 157,
   "workable": 196,
   "bamboohr": 203,
   "smartrecruiters": 64,
@@ -11685,6 +11685,15 @@
    "src": "nyc"
   },
   {
+   "type": "gem",
+   "token": "soundhound",
+   "url": "jobs.gem.com/soundhound",
+   "label": "Interactions",
+   "website": "interactions.com",
+   "page": "https://www.soundhound.com/careers",
+   "src": "nyc"
+  },
+  {
    "type": "workday",
    "token": "interface.wd1.myworkdayjobs.com",
    "url": "interface.wd1.myworkdayjobs.com/interface",
@@ -11732,6 +11741,24 @@
    "src": "nyc"
   },
   {
+   "type": "rippling",
+   "token": "cdn-cgi",
+   "url": "ats.rippling.com/cdn-cgi",
+   "label": "Integrate",
+   "website": "integrate.com",
+   "page": "https://www.integrate.com/company/careers/",
+   "src": "nyc"
+  },
+  {
+   "type": "rippling",
+   "token": "cdn-cgi",
+   "url": "ats.rippling.com/cdn-cgi",
+   "label": "Inspiration Mobility",
+   "website": "inspirationmobility.com",
+   "page": "https://inspirationmobility.com/about/careers",
+   "src": "nyc"
+  },
+  {
    "type": "bamboohr",
    "token": "itrellis",
    "url": "itrellis.bamboohr.com/jobs",
@@ -11747,6 +11774,15 @@
    "label": "Jones Knowles Ritchie",
    "website": "jkrglobal.com",
    "page": "https://www.jkrglobal.com/",
+   "src": "nyc"
+  },
+  {
+   "type": "ashby",
+   "token": "joor",
+   "url": "jobs.ashbyhq.com/joor",
+   "label": "JOOR",
+   "website": "jooraccess.com",
+   "page": "https://auth.jooraccess.com/auth/realms/joor/protocol/openid-connect/auth?client_id=web-sessions&response_type=code&scope=openid&redirect_uri=https://web-sessions-main.kube.jooraccess.com/login",
    "src": "nyc"
   },
   {
@@ -11935,6 +11971,15 @@
    "label": "Kontakt.io",
    "website": "kontakt.io",
    "page": "https://kontakt.io/why-kontakt-io/careers/",
+   "src": "nyc"
+  },
+  {
+   "type": "gh",
+   "token": "koreaiinc",
+   "url": "boards-api.greenhouse.io/v1/boards/koreaiinc",
+   "label": "Kore.ai",
+   "website": "kore.ai",
+   "page": "https://www.kore.ai/careers",
    "src": "nyc"
   },
   {
