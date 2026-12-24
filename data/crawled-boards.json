@@ -1,23 +1,23 @@
 {
- "generated": "2026-12-24T22:15:48.637Z",
+ "generated": "2026-12-24T22:21:14.612Z",
  "companies": 22940,
  "status": {
-  "found": 3290,
-  "no-ats": 15531,
-  "site": 3953,
-  "down": 166
+  "found": 3294,
+  "no-ats": 15577,
+  "site": 3954,
+  "down": 115
  },
  "byType": {
   "dover": 8,
   "ashby": 715,
   "workday": 590,
-  "lever": 289,
-  "gh": 892,
+  "lever": 290,
+  "gh": 893,
   "gem": 70,
   "rippling": 151,
-  "workable": 185,
+  "workable": 186,
   "bamboohr": 187,
-  "smartrecruiters": 57,
+  "smartrecruiters": 58,
   "recruitee": 30,
   "eightfold": 36,
   "icims": 117,
@@ -14636,11 +14636,35 @@
    "src": "nyc"
   },
   {
+   "type": "smartrecruiters",
+   "token": "TheClassByTarynToomey",
+   "url": "jobs.smartrecruiters.com/TheClassByTarynToomey",
+   "label": "The Class",
+   "website": "theclass.com",
+   "src": "nyc"
+  },
+  {
    "type": "ashby",
    "token": "teza-technologies",
    "url": "jobs.ashbyhq.com/teza-technologies",
    "label": "Teza Technologies",
    "website": "teza.com",
+   "src": "nyc"
+  },
+  {
+   "type": "lever",
+   "token": "theculinistas",
+   "url": "jobs.lever.co/theculinistas",
+   "label": "The Culinistas",
+   "website": "theculinistas.com",
+   "src": "nyc"
+  },
+  {
+   "type": "gh",
+   "token": "thedurstorganization",
+   "url": "boards-api.greenhouse.io/v1/boards/thedurstorganization",
+   "label": "The Durst Organization",
+   "website": "durst.org",
    "src": "nyc"
   },
   {
@@ -14673,6 +14697,14 @@
    "url": "job-boards.greenhouse.io/theknotworldwide",
    "label": "The Knot Worldwide",
    "website": "theknotww.com",
+   "src": "nyc"
+  },
+  {
+   "type": "workable",
+   "token": "thetie",
+   "url": "apply.workable.com/thetie",
+   "label": "The TIE",
+   "website": "thetie.io",
    "src": "nyc"
   },
   {
@@ -88543,6 +88575,34 @@
    "src": "nyc",
    "page": "https://10up.com/careers/",
    "crawledAt": 1798093687950
+  },
+  {
+   "title": "Oliver Wyman - Actuarial Services - Manager/Senior Manager - Amsterdam",
+   "url": "https://careers.marsh.com/global/en/job/R_202991/Oliver-Wyman-Actuarial-Services-Manager-Senior-Manager-Amsterdam",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Marsh McLennan",
+   "website": "marshmclennan.com",
+   "src": "seed",
+   "page": "https://careers.marsh.com/global/en",
+   "crawledAt": 1798150811674
+  },
+  {
+   "title": "Oliver Wyman - Engagement Manager - Mumbai/Gurugram",
+   "url": "https://careers.marsh.com/global/en/job/R_138204/Oliver-Wyman-Engagement-Manager-Mumbai-Gurugram",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Marsh McLennan",
+   "website": "marshmclennan.com",
+   "src": "seed",
+   "page": "https://careers.marsh.com/global/en",
+   "crawledAt": 1798150811674
   },
   {
    "title": "Strategic Finance Analyst",
