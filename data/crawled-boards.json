@@ -1,17 +1,17 @@
 {
- "generated": "2026-12-24T05:12:58.117Z",
+ "generated": "2026-12-24T05:18:43.548Z",
  "companies": 22940,
  "status": {
-  "found": 3485,
-  "no-ats": 15467,
+  "found": 3488,
+  "no-ats": 15488,
   "site": 3943,
-  "down": 45
+  "down": 21
  },
  "byType": {
   "dover": 8,
-  "ashby": 727,
+  "ashby": 729,
   "workday": 632,
-  "lever": 302,
+  "lever": 303,
   "gh": 937,
   "gem": 71,
   "rippling": 158,
@@ -12818,6 +12818,15 @@
    "src": "nyc"
   },
   {
+   "type": "ashby",
+   "token": "novellia",
+   "url": "jobs.ashbyhq.com/novellia",
+   "label": "Novellia",
+   "website": "novellia.com",
+   "page": "https://novellia.com/careers",
+   "src": "nyc"
+  },
+  {
    "type": "gh",
    "token": "numerix",
    "url": "boards.greenhouse.io/embed/job_board/js?for=numerix",
@@ -12836,12 +12845,30 @@
    "src": "nyc"
   },
   {
+   "type": "ashby",
+   "token": "novo",
+   "url": "jobs.ashbyhq.com/novo",
+   "label": "Novo",
+   "website": "novo.co",
+   "page": "https://www.novo.co/small-business-resources/job-estimator",
+   "src": "nyc"
+  },
+  {
    "type": "gh",
    "token": "nutrafol",
    "url": "job-boards.greenhouse.io/nutrafol",
    "label": "Nutrafol",
    "website": "nutrafol.com",
    "page": "https://nutrafol.com/",
+   "src": "nyc"
+  },
+  {
+   "type": "lever",
+   "token": "noodle",
+   "url": "jobs.lever.co/noodle",
+   "label": "Noodle",
+   "website": "noodle.com",
+   "page": "https://about.noodle.com/careers-culture/",
    "src": "nyc"
   },
   {
