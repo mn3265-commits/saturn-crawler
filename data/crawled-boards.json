@@ -1,28 +1,28 @@
 {
- "generated": "2026-12-24T22:27:13.191Z",
+ "generated": "2026-12-24T22:30:06.585Z",
  "companies": 22940,
  "status": {
-  "found": 3311,
-  "no-ats": 15558,
+  "found": 3351,
+  "no-ats": 15568,
   "site": 3956,
-  "down": 115
+  "down": 65
  },
  "byType": {
   "dover": 8,
-  "ashby": 718,
-  "workday": 591,
-  "lever": 291,
-  "gh": 897,
-  "gem": 70,
+  "ashby": 723,
+  "workday": 599,
+  "lever": 294,
+  "gh": 912,
+  "gem": 71,
   "rippling": 155,
-  "workable": 188,
-  "bamboohr": 189,
+  "workable": 190,
+  "bamboohr": 190,
   "smartrecruiters": 58,
   "recruitee": 30,
-  "eightfold": 36,
-  "icims": 117,
-  "successfactors": 15,
-  "oracle": 97
+  "eightfold": 38,
+  "icims": 119,
+  "successfactors": 16,
+  "oracle": 99
  },
  "boards": [
   {
@@ -20555,6 +20555,14 @@
    "src": "h1b"
   },
   {
+   "type": "successfactors",
+   "token": "biontechse",
+   "url": "career5.successfactors.eu/career?company=biontechse",
+   "label": "BIONTECH US INC",
+   "website": "biontech.com",
+   "src": "h1b"
+  },
+  {
    "type": "gh",
    "token": "radixuniversity",
    "url": "boards.greenhouse.io/radixuniversity",
@@ -23290,6 +23298,14 @@
    "src": "h1b"
   },
   {
+   "type": "gh",
+   "token": "entradatherapeutics",
+   "url": "job-boards.greenhouse.io/entradatherapeutics",
+   "label": "ENTRADA THERAPEUTICS INC",
+   "website": "entradatx.com",
+   "src": "h1b"
+  },
+  {
    "type": "rippling",
    "token": "_next",
    "url": "ats.rippling.com/_next",
@@ -24095,12 +24111,36 @@
    "src": "h1b"
   },
   {
+   "type": "gh",
+   "token": "kairospower",
+   "url": "job-boards.greenhouse.io/embed/job_board?for=kairospower",
+   "label": "KAIROS POWER LLC",
+   "website": "kairospower.com",
+   "src": "h1b"
+  },
+  {
+   "type": "workable",
+   "token": "kaufmanrossin",
+   "url": "apply.workable.com/kaufmanrossin",
+   "label": "KAUFMAN ROSSIN & CO A PRO ASSOC",
+   "website": "kaufmanrossin.com",
+   "src": "h1b"
+  },
+  {
    "type": "lever",
    "token": "loadsmart",
    "url": "jobs.lever.co/loadsmart",
    "label": "LOADSMART",
    "website": "loadsmart.com",
    "page": "https://loadsmart.com/careers/",
+   "src": "h1b"
+  },
+  {
+   "type": "ashby",
+   "token": "menlosecurity",
+   "url": "jobs.ashbyhq.com/menlosecurity",
+   "label": "MENLO SECURITY INC",
+   "website": "menlosecurity.com",
    "src": "h1b"
   },
   {
@@ -24476,12 +24516,28 @@
    "src": "h1b"
   },
   {
+   "type": "gh",
+   "token": "carmine",
+   "url": "boards.greenhouse.io/embed/job_board/js?for=carmine",
+   "label": "CARMINE THERAPEUTICS INC",
+   "website": "carminetherapeutics.com",
+   "src": "h1b"
+  },
+  {
    "type": "ashby",
    "token": "Citizen Health",
    "url": "jobs.ashbyhq.com/Citizen%20Health",
    "label": "CIITIZEN CORPORATION",
    "website": "ciitizen.com",
    "page": "https://citizenhealth.com/careers",
+   "src": "h1b"
+  },
+  {
+   "type": "oracle",
+   "token": "hcog.fa.em2.oraclecloud.com",
+   "url": "hcog.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1",
+   "label": "CLEAN ENERGY ASSOCIATES LLC",
+   "website": "cea3.com",
    "src": "h1b"
   },
   {
@@ -24621,6 +24677,14 @@
    "src": "h1b"
   },
   {
+   "type": "gh",
+   "token": "mitratech",
+   "url": "boards.greenhouse.io/embed/job_board/js?for=mitratech",
+   "label": "MITRATECH HOLDINGS INC",
+   "website": "mitratech.com",
+   "src": "h1b"
+  },
+  {
    "type": "lever",
    "token": "moogsoft",
    "url": "jobs.lever.co/moogsoft",
@@ -24648,6 +24712,14 @@
    "src": "h1b"
   },
   {
+   "type": "eightfold",
+   "token": "mm-group",
+   "url": "mm-group.eightfold.ai",
+   "label": "PAC PROJECT ADVISORS INTL LTD",
+   "website": "pacproject.com",
+   "src": "h1b"
+  },
+  {
    "type": "smartrecruiters",
    "token": "REDICASystems",
    "url": "jobs.smartrecruiters.com/REDICASystems",
@@ -24671,6 +24743,22 @@
    "url": "jobs.lever.co/sprymethods",
    "label": "SPRY METHODS INC",
    "website": "sprymethods.com",
+   "src": "h1b"
+  },
+  {
+   "type": "ashby",
+   "token": "appsumo",
+   "url": "jobs.ashbyhq.com/appsumo",
+   "label": "SUMO GROUP INC DBA APPSUMO",
+   "website": "appsumo.com",
+   "src": "h1b"
+  },
+  {
+   "type": "gh",
+   "token": "appsumocareers",
+   "url": "boards.greenhouse.io/appsumocareers",
+   "label": "SUMO GROUP INC DBA APPSUMO",
+   "website": "appsumo.com",
    "src": "h1b"
   },
   {
@@ -24741,11 +24829,104 @@
   },
   {
    "type": "workday",
+   "token": "worldwide.wd1.myworkdayjobs.com",
+   "url": "worldwide.wd1.myworkdayjobs.com/External",
+   "site": "External",
+   "label": "WORLDWIDE CLINICAL TRIALS HOLDINGS",
+   "website": "worldwide.com",
+   "src": "h1b"
+  },
+  {
+   "type": "gh",
+   "token": "wurljobs",
+   "url": "boards-api.greenhouse.io/v1/boards/wurljobs",
+   "label": "WURL INC",
+   "website": "wurl.com",
+   "src": "h1b"
+  },
+  {
+   "type": "workday",
+   "token": "xenergy.wd5.myworkdayjobs.com",
+   "url": "xenergy.wd5.myworkdayjobs.com/X-energyUS",
+   "site": "X-energyUS",
+   "label": "X ENERGY LLC",
+   "website": "x-energy.com",
+   "src": "h1b"
+  },
+  {
+   "type": "workday",
    "token": "comcast.wd115.myworkdayjobs.com",
    "url": "comcast.wd115.myworkdayjobs.com/en-US/Comcast_Careers",
    "site": "Comcast_Careers",
    "label": "XFINITY INC",
    "website": "xfinity.com",
+   "src": "h1b"
+  },
+  {
+   "type": "gh",
+   "token": "zwift",
+   "url": "job-boards.greenhouse.io/embed/job_board?for=zwift",
+   "label": "ZWIFT INC",
+   "website": "zwift.com",
+   "src": "h1b"
+  },
+  {
+   "type": "ashby",
+   "token": "1uphealth",
+   "url": "jobs.ashbyhq.com/1uphealth",
+   "label": "1UPHEALTH INC",
+   "website": "1up.health",
+   "src": "h1b"
+  },
+  {
+   "type": "workday",
+   "token": "amainc.wd12.myworkdayjobs.com",
+   "url": "amainc.wd12.myworkdayjobs.com/AMA_Careers",
+   "site": "AMA_Careers",
+   "label": "ANALYTICAL MECHANICS ASSOCIATES INC",
+   "website": "ama-inc.com",
+   "src": "h1b"
+  },
+  {
+   "type": "eightfold",
+   "token": "fortive",
+   "url": "fortive.eightfold.ai",
+   "label": "ACCRUENT LLC",
+   "website": "accruent.com",
+   "src": "h1b"
+  },
+  {
+   "type": "workday",
+   "token": "danaher.wd1.myworkdayjobs.com",
+   "url": "danaher.wd1.myworkdayjobs.com/DanaherJobs",
+   "site": "DanaherJobs",
+   "label": "ALDEVRON LLC",
+   "website": "aldevron.com",
+   "src": "h1b"
+  },
+  {
+   "type": "bamboohr",
+   "token": "billingplatform",
+   "url": "billingplatform.bamboohr.com/careers",
+   "label": "BILLINGPLATFORM CORP",
+   "website": "billingplatform.com",
+   "src": "h1b"
+  },
+  {
+   "type": "workday",
+   "token": "adtran.wd3.myworkdayjobs.com",
+   "url": "adtran.wd3.myworkdayjobs.com/ADTRAN",
+   "site": "ADTRAN",
+   "label": "ADVA OPTICAL NETWORKING NORTH AMERICA INC",
+   "website": "oscilloquartz.com",
+   "src": "h1b"
+  },
+  {
+   "type": "gh",
+   "token": "cooksys",
+   "url": "job-boards.greenhouse.io/cooksys",
+   "label": "COOK SYSTEMS INTERNATIONAL INC",
+   "website": "cooksys.com",
    "src": "h1b"
   },
   {
@@ -24768,11 +24949,27 @@
   },
   {
    "type": "gh",
+   "token": "dynotherapeutics",
+   "url": "boards-api.greenhouse.io/v1/boards/dynotherapeutics",
+   "label": "DYNO THERAPEUTICS INC",
+   "website": "dynotx.com",
+   "src": "h1b"
+  },
+  {
+   "type": "gh",
    "token": "endorlabs",
    "url": "boards-api.greenhouse.io/v1/boards/endorlabs",
    "label": "ENDOR LABS INC",
    "website": "endorlabs.com",
    "page": "https://www.endorlabs.com/careers",
+   "src": "h1b"
+  },
+  {
+   "type": "gh",
+   "token": "fermat",
+   "url": "job-boards.greenhouse.io/embed/job_board?for=fermat",
+   "label": "FERMAT COMMERCE INC",
+   "website": "fermatcommerce.com",
    "src": "h1b"
   },
   {
@@ -24803,6 +25000,31 @@
    "src": "h1b"
   },
   {
+   "type": "icims",
+   "token": "monterosatx",
+   "url": "careers-monterosatx.icims.com",
+   "label": "MONTE ROSA THERAPEUTICS",
+   "website": "monterosatx.com",
+   "src": "h1b"
+  },
+  {
+   "type": "gh",
+   "token": "nkartatherapeutics",
+   "url": "boards.greenhouse.io/nkartatherapeutics",
+   "label": "NKARTA INC",
+   "website": "nkartatx.com",
+   "src": "h1b"
+  },
+  {
+   "type": "workday",
+   "token": "pacelabs.wd108.myworkdayjobs.com",
+   "url": "pacelabs.wd108.myworkdayjobs.com/Careers",
+   "site": "Careers",
+   "label": "PACE ANALYTICAL LIFE SCIENCES LLC",
+   "website": "pacelabs.com",
+   "src": "h1b"
+  },
+  {
    "type": "bamboohr",
    "token": "reliablecontrols",
    "url": "reliablecontrols.bamboohr.com/careers",
@@ -24821,11 +25043,35 @@
   },
   {
    "type": "gh",
+   "token": "strandtherapeutics",
+   "url": "job-boards.greenhouse.io/strandtherapeutics",
+   "label": "STRAND THERAPEUTICS INC",
+   "website": "strandtx.com",
+   "src": "h1b"
+  },
+  {
+   "type": "gh",
    "token": "givewell",
    "url": "job-boards.greenhouse.io/givewell",
    "label": "THE CLEAR FUND DBA GIVEWELL",
    "website": "givewell.org",
    "page": "https://www.givewell.org/",
+   "src": "h1b"
+  },
+  {
+   "type": "lever",
+   "token": "vendavo",
+   "url": "jobs.lever.co/vendavo",
+   "label": "VENDAVO INC",
+   "website": "vendavo.com",
+   "src": "h1b"
+  },
+  {
+   "type": "gh",
+   "token": "3playmedia",
+   "url": "job-boards.greenhouse.io/embed/job_board?for=3playmedia",
+   "label": "3PLAY MEDIA INC",
+   "website": "3playmedia.com",
    "src": "h1b"
   },
   {
@@ -24872,6 +25118,70 @@
    "label": "BONTON ASSOCIATES LLC",
    "website": "bontonassociates.com",
    "page": "https://bontonassociates.com/",
+   "src": "h1b"
+  },
+  {
+   "type": "lever",
+   "token": "bluespace",
+   "url": "jobs.lever.co/bluespace",
+   "label": "BLUESPACE AI INC",
+   "website": "bluespace.ai",
+   "src": "h1b"
+  },
+  {
+   "type": "gh",
+   "token": "bigleafnetworks",
+   "url": "job-boards.greenhouse.io/embed/job_board?for=bigleafnetworks",
+   "label": "BIGLEAF NETWORKS INC",
+   "website": "bigleaf.net",
+   "src": "h1b"
+  },
+  {
+   "type": "lever",
+   "token": "brindleyengineering",
+   "url": "jobs.lever.co/brindleyengineering",
+   "label": "BRINDLEY ENGINEERING CORPORATION",
+   "website": "brindleyengineering.com",
+   "src": "h1b"
+  },
+  {
+   "type": "ashby",
+   "token": "change",
+   "url": "jobs.ashbyhq.com/change",
+   "label": "CHANGE ORG PBC",
+   "website": "change.org",
+   "src": "h1b"
+  },
+  {
+   "type": "gh",
+   "token": "knowde",
+   "url": "boards.greenhouse.io/knowde",
+   "label": "CESIUM INC DBA KNOWDE",
+   "website": "knowde.com",
+   "src": "h1b"
+  },
+  {
+   "type": "workable",
+   "token": "claritasrx",
+   "url": "apply.workable.com/claritasrx",
+   "label": "CLARITAS RX LLC",
+   "website": "claritasrx.com",
+   "src": "h1b"
+  },
+  {
+   "type": "gem",
+   "token": "codesignal",
+   "url": "jobs.gem.com/codesignal",
+   "label": "CODESIGNAL INC",
+   "website": "codesignal.com",
+   "src": "h1b"
+  },
+  {
+   "type": "ashby",
+   "token": "conversica",
+   "url": "jobs.ashbyhq.com/conversica",
+   "label": "CONVERSICA INC",
+   "website": "conversica.com",
    "src": "h1b"
   },
   {
@@ -29085,6 +29395,24 @@
   },
   {
    "type": "workday",
+   "token": "hl.wd1.myworkdayjobs.com",
+   "url": "hl.wd1.myworkdayjobs.com",
+   "label": "HOULIHAN LOKEY INC",
+   "website": "hl.com",
+   "page": "https://hl.com/jobs",
+   "src": "h1b"
+  },
+  {
+   "type": "oracle",
+   "token": "ejnd.fa.us2.oraclecloud.com",
+   "url": "ejnd.fa.us2.oraclecloud.com",
+   "label": "HOULIHAN LOKEY INC",
+   "website": "hl.com",
+   "page": "https://hl.com/jobs",
+   "src": "h1b"
+  },
+  {
+   "type": "workday",
    "token": "silabs.wd1.myworkdayjobs.com",
    "url": "silabs.wd1.myworkdayjobs.com/SiliconlabsCareers",
    "site": "SiliconlabsCareers",
@@ -29664,6 +29992,15 @@
    "site": "External",
    "label": "RCI LLC",
    "website": "rci.com",
+   "src": "h1b"
+  },
+  {
+   "type": "icims",
+   "token": "primehealthcare",
+   "url": "careers-primehealthcare.icims.com",
+   "label": "BIO MED SERVICES INC",
+   "website": "biomedservicesinc.com",
+   "page": "https://biomedservicesinc.com/jobs",
    "src": "h1b"
   },
   {
@@ -30543,6 +30880,16 @@
    "site": "AirgasExternalCareer",
    "label": "AIRGAS INC",
    "website": "airgas.com",
+   "src": "h1b"
+  },
+  {
+   "type": "workday",
+   "token": "franklintempleton.wd5.myworkdayjobs.com",
+   "url": "franklintempleton.wd5.myworkdayjobs.com/Jobs-WAM",
+   "site": "Jobs-WAM",
+   "label": "WESTERN ASSET MANAGEMENT",
+   "website": "westernasset.com",
+   "page": "https://www.westernasset.com/careers/",
    "src": "h1b"
   },
   {
