@@ -1,28 +1,28 @@
 {
- "generated": "2026-12-24T09:47:16.793Z",
+ "generated": "2026-12-24T21:30:56.361Z",
  "companies": 22940,
  "status": {
-  "found": 3489,
-  "no-ats": 15510,
-  "site": 3933,
-  "down": 8
+  "found": 3270,
+  "no-ats": 15521,
+  "site": 3949,
+  "down": 200
  },
  "byType": {
   "dover": 8,
-  "ashby": 730,
-  "workday": 632,
-  "lever": 303,
-  "gh": 937,
-  "gem": 71,
-  "rippling": 158,
-  "workable": 198,
-  "bamboohr": 204,
-  "smartrecruiters": 64,
-  "recruitee": 30,
-  "eightfold": 39,
-  "icims": 150,
-  "successfactors": 17,
-  "oracle": 105
+  "ashby": 711,
+  "workday": 589,
+  "lever": 285,
+  "gh": 887,
+  "gem": 70,
+  "rippling": 149,
+  "workable": 184,
+  "bamboohr": 184,
+  "smartrecruiters": 57,
+  "recruitee": 29,
+  "eightfold": 36,
+  "icims": 117,
+  "successfactors": 15,
+  "oracle": 96
  },
  "boards": [
   {
@@ -5886,16 +5886,6 @@
    "src": "nyc"
   },
   {
-   "type": "workday",
-   "token": "meredith.wd5.myworkdayjobs.com",
-   "url": "meredith.wd5.myworkdayjobs.com/EXT",
-   "site": "EXT",
-   "label": "Dotdash Meredith",
-   "website": "dotdashmeredith.com",
-   "page": "https://www.people.inc/careers",
-   "src": "nyc"
-  },
-  {
    "type": "gh",
    "token": "newsela",
    "url": "boards.greenhouse.io/newsela",
@@ -6176,15 +6166,6 @@
    "label": "Outreach",
    "website": "outreach.io",
    "page": "https://www.outreach.ai/company/working-at-outreach",
-   "src": "nyc"
-  },
-  {
-   "type": "gh",
-   "token": "attentive",
-   "url": "boards-api.greenhouse.io/v1/boards/attentive",
-   "label": "Attentive",
-   "website": "attentive.com",
-   "page": "https://www.attentive.com/careers",
    "src": "nyc"
   },
   {
@@ -10183,6 +10164,15 @@
    "src": "nyc"
   },
   {
+   "type": "smartrecruiters",
+   "token": "CheckPointSoftwareTechnologies2",
+   "url": "jobs.smartrecruiters.com/CheckPointSoftwareTechnologies2",
+   "label": "Cyberint",
+   "website": "cyberint.com",
+   "page": "https://careers.checkpoint.com/jobs",
+   "src": "nyc"
+  },
+  {
    "type": "workable",
    "token": "dame1",
    "url": "apply.workable.com/dame1",
@@ -10483,15 +10473,6 @@
    "src": "nyc"
   },
   {
-   "type": "icims",
-   "token": "publicisgroupe",
-   "url": "careers-publicisgroupe.icims.com",
-   "label": "Digitas Health",
-   "website": "digitashealth.com",
-   "page": "https://careers.publicisgroupe.com/digitashealth/jobs",
-   "src": "nyc"
-  },
-  {
    "type": "gh",
    "token": "ease",
    "url": "boards.greenhouse.io/ease",
@@ -10751,15 +10732,6 @@
    "label": "ExtraHop",
    "website": "extrahop.com",
    "page": "https://www.extrahop.com/careers",
-   "src": "nyc"
-  },
-  {
-   "type": "workable",
-   "token": "faculty",
-   "url": "apply.workable.com/faculty",
-   "label": "FACULTY",
-   "website": "faculty.ai",
-   "page": "https://faculty.ai/en-gb/job-board",
    "src": "nyc"
   },
   {
@@ -12882,15 +12854,6 @@
   },
   {
    "type": "gh",
-   "token": "octave",
-   "url": "boards.greenhouse.io/octave",
-   "label": "Octave",
-   "website": "findoctave.com",
-   "page": "https://www.octavementalhealth.com/careers",
-   "src": "nyc"
-  },
-  {
-   "type": "gh",
    "token": "obligo",
    "url": "job-boards.greenhouse.io/obligo",
    "label": "Obligo",
@@ -12905,15 +12868,6 @@
    "label": "Nucleus Global",
    "website": "nucleusglobal.com",
    "page": "https://www.nucleusglobal.com/join-us/vacancies/",
-   "src": "nyc"
-  },
-  {
-   "type": "gh",
-   "token": "octaura",
-   "url": "boards-api.greenhouse.io/v1/boards/octaura",
-   "label": "Octaura",
-   "website": "octaura.com",
-   "page": "https://octaura.com/about",
    "src": "nyc"
   },
   {
@@ -12968,15 +12922,6 @@
    "label": "Ooma",
    "website": "ooma.com",
    "page": "https://www.ooma.com/careers/",
-   "src": "nyc"
-  },
-  {
-   "type": "bamboohr",
-   "token": "nmshealth",
-   "url": "nmshealth.bamboohr.com/jobs",
-   "label": "NMS Health",
-   "website": "nmshealth.com",
-   "page": "https://nmshealth.com/careers/",
    "src": "nyc"
   },
   {
@@ -13069,15 +13014,6 @@
    "label": "PactFi",
    "website": "pactfi.com",
    "page": "https://pactfi.com/",
-   "src": "nyc"
-  },
-  {
-   "type": "ashby",
-   "token": "output",
-   "url": "jobs.ashbyhq.com/output",
-   "label": "Output Biosciences",
-   "website": "outputbiosciences.com",
-   "page": "https://www.outputlabs.ai/careers",
    "src": "nyc"
   },
   {
@@ -13242,15 +13178,6 @@
    "src": "nyc"
   },
   {
-   "type": "ashby",
-   "token": "parloa",
-   "url": "jobs.ashbyhq.com/parloa",
-   "label": "Parloa",
-   "website": "parloa.com",
-   "page": "https://www.parloa.com/company/careers/",
-   "src": "nyc"
-  },
-  {
    "type": "gh",
    "token": "physicsx",
    "url": "job-boards.eu.greenhouse.io/physicsx",
@@ -13293,15 +13220,6 @@
    "label": "Piano",
    "website": "piano.io",
    "page": "https://www.piano.io/company/careers",
-   "src": "nyc"
-  },
-  {
-   "type": "ashby",
-   "token": "people-data-labs",
-   "url": "jobs.ashbyhq.com/people-data-labs",
-   "label": "People Data Labs",
-   "website": "peopledatalabs.com",
-   "page": "https://www.peopledatalabs.com/company",
    "src": "nyc"
   },
   {
@@ -13469,16 +13387,6 @@
    "src": "nyc"
   },
   {
-   "type": "workday",
-   "token": "ms.wd5.myworkdayjobs.com",
-   "url": "ms.wd5.myworkdayjobs.com/en-US/External",
-   "site": "External",
-   "label": "PowerToFly",
-   "website": "powertofly.com",
-   "page": "https://powertofly.com/jobs?keywords=Marketing",
-   "src": "nyc"
-  },
-  {
    "type": "gh",
    "token": "precisionaq",
    "url": "job-boards.greenhouse.io/precisionaq",
@@ -13534,24 +13442,6 @@
    "src": "nyc"
   },
   {
-   "type": "bamboohr",
-   "token": "prescientsecurity",
-   "url": "prescientsecurity.bamboohr.com/jobs",
-   "label": "Prescient Security",
-   "website": "prescientsecurity.com",
-   "page": "https://prescientsecurity.com/company/careers",
-   "src": "nyc"
-  },
-  {
-   "type": "workable",
-   "token": "j",
-   "url": "apply.workable.com/j",
-   "label": "Public Goods",
-   "website": "publicgoods.com",
-   "page": "https://www.publicgoods.com/pages/careers",
-   "src": "nyc"
-  },
-  {
    "type": "lever",
    "token": "everlywell",
    "url": "jobs.lever.co/everlywell",
@@ -13589,15 +13479,6 @@
    "src": "nyc"
   },
   {
-   "type": "lever",
-   "token": "purvis",
-   "url": "jobs.lever.co/purvis",
-   "label": "PURVIS Systems",
-   "website": "purvis.com",
-   "page": "https://www.purvis.com/join-our-team/",
-   "src": "nyc"
-  },
-  {
    "type": "workday",
    "token": "rakuten.wd1.myworkdayjobs.com",
    "url": "rakuten.wd1.myworkdayjobs.com/Rakutenadvertising",
@@ -13605,15 +13486,6 @@
    "label": "Rakuten Advertising",
    "website": "rakutenadvertising.com",
    "page": "https://rakutenadvertising.com/",
-   "src": "nyc"
-  },
-  {
-   "type": "lever",
-   "token": "radformation",
-   "url": "jobs.lever.co/radformation",
-   "label": "Radformation",
-   "website": "radformation.com",
-   "page": "https://www.radformation.com/careers",
    "src": "nyc"
   },
   {
@@ -13714,24 +13586,6 @@
    "label": "Relay Commerce",
    "website": "relaycommerce.io",
    "page": "https://relaycommerce.io/careers",
-   "src": "nyc"
-  },
-  {
-   "type": "rippling",
-   "token": "red-antler",
-   "url": "ats.rippling.com/red-antler",
-   "label": "Red Antler",
-   "website": "redantler.com",
-   "page": "https://www.redantler.com/careers",
-   "src": "nyc"
-  },
-  {
-   "type": "rippling",
-   "token": "fat-earth",
-   "url": "ats.rippling.com/fat-earth",
-   "label": "Red Antler",
-   "website": "redantler.com",
-   "page": "https://www.redantler.com/careers",
    "src": "nyc"
   },
   {
@@ -13917,7 +13771,7 @@
    "url": "ats.rippling.com/es-419",
    "label": "SAM Labs",
    "website": "samlabs.com",
-   "page": "https://samlabs.com/jobs",
+   "page": "https://samlabs.com/careers",
    "src": "nyc"
   },
   {
@@ -14061,7 +13915,7 @@
    "url": "jobs.ashbyhq.com/semperis",
    "label": "Semperis",
    "website": "semperis.com",
-   "page": "https://www.semperis.com/",
+   "page": "https://www.semperis.com/careers/",
    "src": "nyc"
   },
   {
@@ -14117,15 +13971,6 @@
    "label": "Segment",
    "website": "segment.com",
    "page": "https://jobs.twilio.com/careers",
-   "src": "nyc"
-  },
-  {
-   "type": "gh",
-   "token": "simplisticllc",
-   "url": "boards.greenhouse.io/embed/job_board/js?for=simplisticllc",
-   "label": "Simplistic",
-   "website": "simplistic.com",
-   "page": "https://simplistic.com/pages/careers",
    "src": "nyc"
   },
   {
@@ -14192,24 +14037,6 @@
    "src": "nyc"
   },
   {
-   "type": "ashby",
-   "token": "SlingshotAI",
-   "url": "jobs.ashbyhq.com/SlingshotAI",
-   "label": "Slingshot AI",
-   "website": "slingshot.xyz",
-   "page": "https://slingshotai.com/careers",
-   "src": "nyc"
-  },
-  {
-   "type": "gh",
-   "token": "smallgirlspr2",
-   "url": "boards.greenhouse.io/embed/job_board/js?for=smallgirlspr2",
-   "label": "Small Girls PR",
-   "website": "smallgirlspr.com",
-   "page": "https://www.smallgirlspr.com/careers",
-   "src": "nyc"
-  },
-  {
    "type": "gh",
    "token": "smartpass",
    "url": "job-boards.greenhouse.io/smartpass",
@@ -14243,15 +14070,6 @@
    "label": "Skyward Specialty Insurance",
    "website": "skywardinsurance.com",
    "page": "https://skywardinsurance.com/about/careers/",
-   "src": "nyc"
-  },
-  {
-   "type": "lever",
-   "token": "solarlandscape",
-   "url": "jobs.lever.co/solarlandscape",
-   "label": "Solar Landscape",
-   "website": "solarlandscape.com",
-   "page": "https://solarlandscape.com/careers",
    "src": "nyc"
   },
   {
@@ -14318,7 +14136,7 @@
    "url": "ats.rippling.com/en-GB",
    "label": "SPREEAI",
    "website": "spreeai.com",
-   "page": "https://spreeai.com/",
+   "page": "https://spreeai.com/team/",
    "src": "nyc"
   },
   {
@@ -14359,16 +14177,6 @@
    "url": "boards-api.greenhouse.io/v1/boards/springfertility",
    "label": "Spring Fertility",
    "website": "springfertility.com",
-   "src": "nyc"
-  },
-  {
-   "type": "workday",
-   "token": "zillow.wd5.myworkdayjobs.com",
-   "url": "zillow.wd5.myworkdayjobs.com/Zillow_Group_External",
-   "site": "Zillow_Group_External",
-   "label": "Spruce",
-   "website": "spruce.co",
-   "page": "https://www.zillow.com/careers/",
    "src": "nyc"
   },
   {
@@ -14493,15 +14301,6 @@
    "url": "jobs.ashbyhq.com/surgimate",
    "label": "Surgimate",
    "website": "surgimate.com",
-   "src": "nyc"
-  },
-  {
-   "type": "lever",
-   "token": "sunshinesachs",
-   "url": "jobs.lever.co/sunshinesachs",
-   "label": "Sunshine Sachs Morgan & Lylis",
-   "website": "ssmandl.com",
-   "page": "https://ssmandl.com/careers/",
    "src": "nyc"
   },
   {
@@ -14640,15 +14439,6 @@
    "src": "nyc"
   },
   {
-   "type": "gh",
-   "token": "taxbit",
-   "url": "job-boards.greenhouse.io/taxbit",
-   "label": "TaxBit",
-   "website": "taxbit.com",
-   "page": "https://www.taxbit.com/company/careers",
-   "src": "nyc"
-  },
-  {
    "type": "workday",
    "token": "stellamccartney.wd3.myworkdayjobs.com",
    "url": "stellamccartney.wd3.myworkdayjobs.com/SMCExternal",
@@ -14675,38 +14465,11 @@
    "src": "nyc"
   },
   {
-   "type": "smartrecruiters",
-   "token": "TheClassByTarynToomey",
-   "url": "jobs.smartrecruiters.com/TheClassByTarynToomey",
-   "label": "The Class",
-   "website": "theclass.com",
-   "page": "https://theclass.com/careers",
-   "src": "nyc"
-  },
-  {
    "type": "ashby",
    "token": "teza-technologies",
    "url": "jobs.ashbyhq.com/teza-technologies",
    "label": "Teza Technologies",
    "website": "teza.com",
-   "src": "nyc"
-  },
-  {
-   "type": "lever",
-   "token": "theculinistas",
-   "url": "jobs.lever.co/theculinistas",
-   "label": "The Culinistas",
-   "website": "theculinistas.com",
-   "page": "https://www.theculinistas.com/about",
-   "src": "nyc"
-  },
-  {
-   "type": "gh",
-   "token": "thedurstorganization",
-   "url": "boards-api.greenhouse.io/v1/boards/thedurstorganization",
-   "label": "The Durst Organization",
-   "website": "durst.org",
-   "page": "https://www.durst.org/careers/",
    "src": "nyc"
   },
   {
@@ -14739,15 +14502,6 @@
    "url": "job-boards.greenhouse.io/theknotworldwide",
    "label": "The Knot Worldwide",
    "website": "theknotww.com",
-   "src": "nyc"
-  },
-  {
-   "type": "workable",
-   "token": "thetie",
-   "url": "apply.workable.com/thetie",
-   "label": "The TIE",
-   "website": "thetie.io",
-   "page": "https://www.thetie.io/",
    "src": "nyc"
   },
   {
@@ -14855,8 +14609,8 @@
   },
   {
    "type": "lever",
-   "token": "todaytixgroup",
-   "url": "jobs.lever.co/todaytixgroup",
+   "token": "marigrp",
+   "url": "jobs.lever.co/marigrp",
    "label": "TodayTix Group",
    "website": "todaytixgroup.com",
    "page": "https://www.todaytixgroup.com/careers",
@@ -14887,15 +14641,6 @@
    "src": "nyc"
   },
   {
-   "type": "recruitee",
-   "token": "career",
-   "url": "career.recruitee.com",
-   "label": "Trafilea",
-   "website": "trafilea.com",
-   "page": "https://www.trafilea.com/careers",
-   "src": "nyc"
-  },
-  {
    "type": "gh",
    "token": "trgscreen",
    "url": "job-boards.eu.greenhouse.io/trgscreen",
@@ -14909,15 +14654,6 @@
    "url": "travelzoo.bamboohr.com/careers",
    "label": "Travelzoo",
    "website": "travelzoo.com",
-   "src": "nyc"
-  },
-  {
-   "type": "bamboohr",
-   "token": "travefy",
-   "url": "travefy.bamboohr.com/jobs",
-   "label": "Travefy",
-   "website": "travefy.com",
-   "page": "https://travefy.com/company/careers",
    "src": "nyc"
   },
   {
@@ -15003,24 +14739,6 @@
    "url": "ats.rippling.com/cdn-cgi",
    "label": "Unily",
    "website": "unily.com",
-   "src": "nyc"
-  },
-  {
-   "type": "gh",
-   "token": "tubitv",
-   "url": "boards-api.greenhouse.io/v1/boards/tubitv",
-   "label": "Tubi",
-   "website": "tubitv.com",
-   "page": "https://corporate.tubitv.com/careers/",
-   "src": "nyc"
-  },
-  {
-   "type": "gh",
-   "token": "tubi-canada",
-   "url": "boards-api.greenhouse.io/v1/boards/tubi-canada",
-   "label": "Tubi",
-   "website": "tubitv.com",
-   "page": "https://corporate.tubitv.com/careers/",
    "src": "nyc"
   },
   {
@@ -17953,10 +17671,10 @@
   {
    "type": "gh",
    "token": "rimestechnologies",
-   "url": "boards.greenhouse.io/rimestechnologies",
+   "url": "job-boards.greenhouse.io/rimestechnologies",
    "label": "RIMES TECHNOLOGIES CORPORATION",
    "website": "rimes.com",
-   "page": "https://www.rimes.com/careers/",
+   "page": "https://www.rimes.com/careers/job-opportunities/",
    "src": "h1b"
   },
   {
@@ -18041,15 +17759,6 @@
    "label": "FINCAD USA INC",
    "website": "fincad.com",
    "page": "https://www.numerix.com/numerix-job-opportunities",
-   "src": "h1b"
-  },
-  {
-   "type": "smartrecruiters",
-   "token": "Gameloft",
-   "url": "jobs.smartrecruiters.com/Gameloft",
-   "label": "FRESHPLANET INC",
-   "website": "freshplanet.com",
-   "page": "https://www.gameloft.com/careers",
    "src": "h1b"
   },
   {
@@ -18171,15 +17880,6 @@
    "src": "h1b"
   },
   {
-   "type": "smartrecruiters",
-   "token": "Gameloft",
-   "url": "jobs.smartrecruiters.com/Gameloft",
-   "label": "GAMELOFT INC",
-   "website": "gameloft.com",
-   "page": "https://www.gameloft.com/careers",
-   "src": "h1b"
-  },
-  {
    "type": "gh",
    "token": "jetbrains",
    "url": "job-boards.eu.greenhouse.io/jetbrains",
@@ -18276,16 +17976,6 @@
    "url": "jobs.ashbyhq.com/codat",
    "label": "CODAT INC",
    "website": "codat.io",
-   "src": "h1b"
-  },
-  {
-   "type": "workday",
-   "token": "perkinscoie.wd115.myworkdayjobs.com",
-   "url": "perkinscoie.wd115.myworkdayjobs.com/en-US/perkinscoieexternal",
-   "site": "perkinscoieexternal",
-   "label": "ASHURST LLP",
-   "website": "ashurst.com",
-   "page": "https://www.ashurstperkinscoie.com/en/careers/",
    "src": "h1b"
   },
   {
@@ -18468,6 +18158,15 @@
   },
   {
    "type": "eightfold",
+   "token": "vs-errors",
+   "url": "vs-errors.eightfold.ai",
+   "label": "NETFLIX INC",
+   "website": "netflix.com",
+   "page": "https://explore.jobs.netflix.net/careers",
+   "src": "h1b"
+  },
+  {
+   "type": "eightfold",
    "token": "netflix",
    "url": "netflix.eightfold.ai",
    "label": "NETFLIX INC",
@@ -18481,15 +18180,6 @@
    "url": "netapp.eightfold.ai",
    "label": "NETAPP INC",
    "website": "netapp.com",
-   "src": "h1b"
-  },
-  {
-   "type": "icims",
-   "token": "docusign",
-   "url": "careers-docusign.icims.com",
-   "label": "DOCUSIGN INC",
-   "website": "docusign.com",
-   "page": "https://careers.docusign.com/careers-home",
    "src": "h1b"
   },
   {
@@ -18574,7 +18264,7 @@
    "site": "External",
    "label": "EQUINIX INC",
    "website": "equinix.com",
-   "page": "https://careers.equinix.com/homepage",
+   "page": "https://careers.equinix.com/",
    "src": "h1b"
   },
   {
@@ -18675,11 +18365,11 @@
   {
    "type": "workday",
    "token": "rsm.wd1.myworkdayjobs.com",
-   "url": "rsm.wd1.myworkdayjobs.com/RSMCareers",
+   "url": "rsm.wd1.myworkdayjobs.com/en-US/RSMCareers",
    "site": "RSMCareers",
    "label": "RSM US LLP",
    "website": "rsmus.com",
-   "page": "https://jobs.rsmus.com/?country=United+States&",
+   "page": "https://www.rsmus.com/careers/life-at-rsm",
    "src": "h1b"
   },
   {
@@ -18933,7 +18623,7 @@
    "url": "job-boards.greenhouse.io/altentechnologyusa",
    "label": "ALTEN TECHNOLOGY USA INC",
    "website": "altenusa.com",
-   "page": "https://altenusa.com/careers/",
+   "page": "https://altenusa.com/careers",
    "src": "h1b"
   },
   {
@@ -18953,15 +18643,6 @@
    "label": "NEXIENT LLC",
    "website": "nexient.com",
    "page": "https://launch.nttdata.com/careers",
-   "src": "h1b"
-  },
-  {
-   "type": "icims",
-   "token": "viasat",
-   "url": "careers-viasat.icims.com",
-   "label": "VIASAT INC",
-   "website": "viasat.com",
-   "page": "https://careers.viasat.com/",
    "src": "h1b"
   },
   {
@@ -19069,10 +18750,9 @@
    "src": "h1b"
   },
   {
-   "type": "workday",
-   "token": "servicetitan.wd1.myworkdayjobs.com",
-   "url": "servicetitan.wd1.myworkdayjobs.com/ServiceTitan",
-   "site": "ServiceTitan",
+   "type": "ashby",
+   "token": "ServiceTitan",
+   "url": "jobs.ashbyhq.com/ServiceTitan",
    "label": "SERVICETITAN INC",
    "website": "servicetitan.com",
    "page": "https://www.servicetitan.com/careers",
@@ -19246,15 +18926,6 @@
    "src": "h1b"
   },
   {
-   "type": "icims",
-   "token": "schellbrothers",
-   "url": "careers-schellbrothers.icims.com",
-   "label": "SOURCE CONSULTING LLC",
-   "website": "sourceconsultingllc.com",
-   "page": "https://sourceconsultingllc.com/about/careers/",
-   "src": "h1b"
-  },
-  {
    "type": "workday",
    "token": "jadeglobal.wd5.myworkdayjobs.com",
    "url": "jadeglobal.wd5.myworkdayjobs.com/Jade_Careers",
@@ -19316,16 +18987,6 @@
    "label": "SCHWEITZER ENGINEERING LABORATORIES INC",
    "website": "selinc.com",
    "page": "https://selinc.com/company/careers/",
-   "src": "h1b"
-  },
-  {
-   "type": "workday",
-   "token": "cornerstone.wd501.myworkdayjobs.com",
-   "url": "cornerstone.wd501.myworkdayjobs.com/CornerstoneResearch_Careers",
-   "site": "CornerstoneResearch_Careers",
-   "label": "CORNERSTONE RESEARCH INC",
-   "website": "cornerstone.com",
-   "page": "https://www.cornerstone.com/careers/",
    "src": "h1b"
   },
   {
@@ -19420,15 +19081,6 @@
    "src": "h1b"
   },
   {
-   "type": "icims",
-   "token": "napanasonic",
-   "url": "careers-napanasonic.icims.com",
-   "label": "PANASONIC AVIONICS CORPORATION",
-   "website": "panasonic.aero",
-   "page": "https://careers.na.panasonic.com/avionics/jobs",
-   "src": "h1b"
-  },
-  {
    "type": "workday",
    "token": "hntb.wd5.myworkdayjobs.com",
    "url": "hntb.wd5.myworkdayjobs.com/HNTB_Careers",
@@ -19476,15 +19128,6 @@
    "src": "h1b"
   },
   {
-   "type": "icims",
-   "token": "mitchell",
-   "url": "careers-mitchell.icims.com",
-   "label": "MITCHELL INTERNATIONAL INC",
-   "website": "mitchell.com",
-   "page": "https://careers.enlyte.com/careers-home",
-   "src": "h1b"
-  },
-  {
    "type": "gh",
    "token": "avidxchangeinc",
    "url": "boards.greenhouse.io/embed/job_board/js?for=avidxchangeinc",
@@ -19513,20 +19156,11 @@
   },
   {
    "type": "icims",
-   "token": "actalentservices",
-   "url": "careers-actalentservices.icims.com",
-   "label": "ALLEGIS GROUP INC",
-   "website": "allegisgroup.com",
-   "page": "https://www.allegisgroup.com/careers",
-   "src": "h1b"
-  },
-  {
-   "type": "icims",
    "token": "allegisgroup",
    "url": "careers-allegisgroup.icims.com",
    "label": "ALLEGIS GROUP INC",
    "website": "allegisgroup.com",
-   "page": "https://www.allegisgroup.com/careers",
+   "page": "https://www.allegisgroup.com/en/about/join-our-team",
    "src": "h1b"
   },
   {
@@ -19584,16 +19218,6 @@
    "label": "A10 NETWORKS INC",
    "website": "a10networks.com",
    "page": "https://www.a10networks.com/company/careers/",
-   "src": "h1b"
-  },
-  {
-   "type": "workday",
-   "token": "thoughtspot.wd5.myworkdayjobs.com",
-   "url": "thoughtspot.wd5.myworkdayjobs.com/careers",
-   "site": "careers",
-   "label": "THOUGHTSPOT INC",
-   "website": "thoughtspot.com",
-   "page": "https://www.thoughtspot.com/fr/careers",
    "src": "h1b"
   },
   {
@@ -19713,15 +19337,6 @@
    "src": "h1b"
   },
   {
-   "type": "oracle",
-   "token": "efpv.fa.us6.oraclecloud.com",
-   "url": "efpv.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1",
-   "label": "INFOBLOX INC",
-   "website": "infoblox.com",
-   "page": "https://www.infoblox.com/company/careers/",
-   "src": "h1b"
-  },
-  {
    "type": "workday",
    "token": "washpost.wd5.myworkdayjobs.com",
    "url": "washpost.wd5.myworkdayjobs.com/washingtonpostcareers",
@@ -19830,15 +19445,6 @@
    "label": "ELSEVIER INC",
    "website": "elsevier.com",
    "page": "https://www.elsevier.com/about/careers",
-   "src": "h1b"
-  },
-  {
-   "type": "gh",
-   "token": "veranahealth",
-   "url": "boards.greenhouse.io/veranahealth",
-   "label": "VERANA HEALTH INC",
-   "website": "veranahealth.com",
-   "page": "https://veranahealth.com/careers/",
    "src": "h1b"
   },
   {
@@ -20161,15 +19767,6 @@
    "src": "h1b"
   },
   {
-   "type": "ashby",
-   "token": "Mapbox",
-   "url": "jobs.ashbyhq.com/Mapbox",
-   "label": "MAPBOX INC",
-   "website": "mapbox.com",
-   "page": "https://www.mapbox.com/careers",
-   "src": "h1b"
-  },
-  {
    "type": "bamboohr",
    "token": "opench",
    "url": "opench.bamboohr.com/careers",
@@ -20224,15 +19821,6 @@
    "src": "h1b"
   },
   {
-   "type": "icims",
-   "token": "githubinc",
-   "url": "careers-githubinc.icims.com",
-   "label": "GITHUB INC",
-   "website": "github.com",
-   "page": "https://www.github.careers/careers-home",
-   "src": "h1b"
-  },
-  {
    "type": "workday",
    "token": "mckesson.wd3.myworkdayjobs.com",
    "url": "mckesson.wd3.myworkdayjobs.com/rxsscareers",
@@ -20240,24 +19828,6 @@
    "label": "RX SAVINGS LLC D B A RX SAVINGS SOLUTIONS",
    "website": "rxss.com",
    "page": "https://rxss.com/about-us/careers/",
-   "src": "h1b"
-  },
-  {
-   "type": "icims",
-   "token": "fastenterprises",
-   "url": "careers-fastenterprises.icims.com",
-   "label": "FAST ENTERPRISES LLC",
-   "website": "fastenterprises.com",
-   "page": "https://careers-fastenterprises.icims.com/",
-   "src": "h1b"
-  },
-  {
-   "type": "icims",
-   "token": "fastenterprises",
-   "url": "careers-fastenterprises.icims.com",
-   "label": "FAST ENTERPRISES LLC",
-   "website": "fastenterprises.com",
-   "page": "https://careers-fastenterprises.icims.com/",
    "src": "h1b"
   },
   {
@@ -20378,15 +19948,6 @@
    "src": "h1b"
   },
   {
-   "type": "icims",
-   "token": "intrado",
-   "url": "careers-intrado.icims.com",
-   "label": "INTRADO CORPORATION",
-   "website": "intrado.com",
-   "page": "https://careers.intrado.com/careers-home",
-   "src": "h1b"
-  },
-  {
    "type": "workday",
    "token": "viavisolutions.wd1.myworkdayjobs.com",
    "url": "viavisolutions.wd1.myworkdayjobs.com/careers",
@@ -20430,15 +19991,6 @@
    "label": "DEFINITIVE HEALTHCARE LLC",
    "website": "definitivehc.com",
    "page": "https://www.definitivehc.com/about/careers/open-positions",
-   "src": "h1b"
-  },
-  {
-   "type": "oracle",
-   "token": "iaaviz.fa.ocs.oraclecloud.com",
-   "url": "iaaviz.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Jobs",
-   "label": "ICERTIS INC",
-   "website": "icertis.com",
-   "page": "https://www.icertis.com/company/careers/",
    "src": "h1b"
   },
   {
@@ -20644,15 +20196,6 @@
   },
   {
    "type": "gh",
-   "token": "biorasillc",
-   "url": "boards.greenhouse.io/biorasillc",
-   "label": "BIORASI LLC",
-   "website": "biorasi.com",
-   "page": "https://biorasi.com/careers/",
-   "src": "h1b"
-  },
-  {
-   "type": "gh",
    "token": "lucidsoftware",
    "url": "job-boards.greenhouse.io/lucidsoftware",
    "label": "LUCID SOFTWARE INC",
@@ -20700,15 +20243,6 @@
    "src": "h1b"
   },
   {
-   "type": "ashby",
-   "token": "openai",
-   "url": "jobs.ashbyhq.com/openai",
-   "label": "OPENAI INC",
-   "website": "openai.com",
-   "page": "https://openai.com/careers/search/",
-   "src": "h1b"
-  },
-  {
    "type": "workable",
    "token": "dsn",
    "url": "apply.workable.com/dsn",
@@ -20746,11 +20280,11 @@
   },
   {
    "type": "gh",
-   "token": "chanzuckerberginitiative",
-   "url": "job-boards.greenhouse.io/chanzuckerberginitiative",
+   "token": "biohub",
+   "url": "job-boards.greenhouse.io/biohub",
    "label": "CHAN ZUCKERBERG BIOHUB INC",
    "website": "chanzuckerberg.com",
-   "page": "https://chanzuckerberg.com/careers/career-opportunities/",
+   "page": "https://biohub.org/careers/",
    "src": "h1b"
   },
   {
@@ -20770,15 +20304,6 @@
    "label": "DIGICERT INC",
    "website": "digicert.com",
    "page": "https://www.digicert.com/careers",
-   "src": "h1b"
-  },
-  {
-   "type": "successfactors",
-   "token": "biontechse",
-   "url": "career5.successfactors.eu/career?company=biontechse",
-   "label": "BIONTECH US INC",
-   "website": "biontech.com",
-   "page": "https://www.biontech.com/us/en/home/careers.html",
    "src": "h1b"
   },
   {
@@ -20905,7 +20430,7 @@
    "url": "scopeinfotech.bamboohr.com/careers",
    "label": "SCOPE INFOTECH INC",
    "website": "scopeinfotechinc.com",
-   "page": "https://scopeinfotechinc.com/career/",
+   "page": "https://scopeinfotechinc.com/",
    "src": "h1b"
   },
   {
@@ -21029,16 +20554,6 @@
    "src": "h1b"
   },
   {
-   "type": "workday",
-   "token": "ptc.wd1.myworkdayjobs.com",
-   "url": "ptc.wd1.myworkdayjobs.com/PTC",
-   "site": "PTC",
-   "label": "SERVICEMAX INC",
-   "website": "servicemax.com",
-   "page": "https://www.ptc.com/en/careers",
-   "src": "h1b"
-  },
-  {
    "type": "gh",
    "token": "vestmark",
    "url": "job-boards.greenhouse.io/vestmark",
@@ -21072,15 +20587,6 @@
    "label": "INSIGHT GLOBAL LLC",
    "website": "insightglobal.com",
    "page": "https://insightglobal.com/",
-   "src": "h1b"
-  },
-  {
-   "type": "gh",
-   "token": "gotion",
-   "url": "job-boards.greenhouse.io/gotion",
-   "label": "GOTION INC",
-   "website": "gotion.com",
-   "page": "https://www.gotion.com/careers/",
    "src": "h1b"
   },
   {
@@ -21359,16 +20865,7 @@
    "url": "careers-kleinfelder.icims.com",
    "label": "KLEINFELDER INC",
    "website": "kleinfelder.com",
-   "page": "https://www.kleinfelder.com/",
-   "src": "h1b"
-  },
-  {
-   "type": "gh",
-   "token": "nimblerobotics",
-   "url": "job-boards.greenhouse.io/nimblerobotics",
-   "label": "NIMBLE ROBOTICS INC",
-   "website": "nimble.ai",
-   "page": "https://nimble.ai/careers",
+   "page": "https://www.kleinfelder.com/careers/work-with-us/",
    "src": "h1b"
   },
   {
@@ -21491,7 +20988,7 @@
    "url": "boards-api.greenhouse.io/v1/boards/neuralink",
    "label": "NEURALINK CORP",
    "website": "neuralink.com",
-   "page": "https://neuralink.com/assets/entries/pages_careers_index.page.HV5I7q6W.js",
+   "page": "https://neuralink.com/assets/entries/pages_careers_index.page.CoN7wUeT.js",
    "src": "h1b"
   },
   {
@@ -21574,7 +21071,7 @@
    "site": "Bloombergindustrygroup_External_Career_Site",
    "label": "THE BUREAU OF NATIONAL AFFAIRS INC D/B/A BLOOMBERG INDUSTRY GROUP",
    "website": "bloombergindustry.com",
-   "page": "https://www.bloombergindustry.com/careers/",
+   "page": "https://www.bloombergindustry.com/",
    "src": "h1b"
   },
   {
@@ -21640,7 +21137,7 @@
    "url": "boards.greenhouse.io/embed/job_board/js?for=levio",
    "label": "LEVIO CONSULTING INC",
    "website": "levioconsulting.com",
-   "page": "https://levioconsulting.com/career/job-offer/?gh_jid=8404709002",
+   "page": "https://levioconsulting.com/career/job-offer/?gh_jid=8995279002",
    "src": "h1b"
   },
   {
@@ -21749,15 +21246,6 @@
    "label": "HINDUJA GLOBAL SOLUTIONS INC",
    "website": "hgs.com",
    "page": "https://hgs.com/",
-   "src": "h1b"
-  },
-  {
-   "type": "gh",
-   "token": "remotetcx",
-   "url": "boards-api.greenhouse.io/v1/boards/remotetcx",
-   "label": "HOVER INC",
-   "website": "hover.com",
-   "page": "https://www.tucows.com/careers/opportunities",
    "src": "h1b"
   },
   {
@@ -21877,7 +21365,7 @@
    "url": "jobs.ashbyhq.com/astronomer",
    "label": "ASTRONOMER INC",
    "website": "astronomer.io",
-   "page": "https://jobs.ashbyhq.com/astronomer/4dd6ab4d-fa70-4dd1-8e0f-3a53c2c245f6",
+   "page": "https://jobs.ashbyhq.com/astronomer/99293f20-397f-4be8-981b-169fcecd0cca",
    "src": "h1b"
   },
   {
@@ -21886,7 +21374,7 @@
    "url": "jobs.ashbyhq.com/astronomer",
    "label": "ASTRONOMER INC",
    "website": "astronomer.io",
-   "page": "https://jobs.ashbyhq.com/astronomer/4dd6ab4d-fa70-4dd1-8e0f-3a53c2c245f6",
+   "page": "https://jobs.ashbyhq.com/astronomer/99293f20-397f-4be8-981b-169fcecd0cca",
    "src": "h1b"
   },
   {
@@ -22182,6 +21670,15 @@
    "src": "h1b"
   },
   {
+   "type": "ashby",
+   "token": "upgrade",
+   "url": "jobs.ashbyhq.com/upgrade",
+   "label": "UPLIFT INC",
+   "website": "uplift.com",
+   "page": "https://www.upgrade.com/careers/",
+   "src": "h1b"
+  },
+  {
    "type": "bamboohr",
    "token": "terasakiinstitute",
    "url": "terasakiinstitute.bamboohr.com/jobs",
@@ -22227,15 +21724,6 @@
    "src": "h1b"
   },
   {
-   "type": "gh",
-   "token": "brandwatch",
-   "url": "job-boards.eu.greenhouse.io/brandwatch",
-   "label": "CISION US INC",
-   "website": "cision.com",
-   "page": "https://www.brandwatch.com/company/careers/",
-   "src": "h1b"
-  },
-  {
    "type": "oracle",
    "token": "hczw.fa.us2.oraclecloud.com",
    "url": "hczw.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001",
@@ -22249,7 +21737,7 @@
    "url": "careers-cecinc.icims.com",
    "label": "CIVIL & ENVIRONMENTAL CONSULTANTS",
    "website": "cecinc.com",
-   "page": "https://www.cecinc.com/",
+   "page": "https://www.cecinc.com/careers/",
    "src": "h1b"
   },
   {
@@ -22480,15 +21968,6 @@
    "src": "h1b"
   },
   {
-   "type": "icims",
-   "token": "medstarhealth",
-   "url": "careers-medstarhealth.icims.com",
-   "label": "MEDSTAR HEALTH RESEARCH INSTITUTE",
-   "website": "medstarhealth.org",
-   "page": "https://careers.medstarhealth.org/careers-home",
-   "src": "h1b"
-  },
-  {
    "type": "gh",
    "token": "psiquantum",
    "url": "boards.greenhouse.io/embed/job_board/js?for=psiquantum",
@@ -22516,30 +21995,12 @@
    "src": "h1b"
   },
   {
-   "type": "ashby",
-   "token": "openai",
-   "url": "jobs.ashbyhq.com/openai",
-   "label": "ROCKSET INC",
-   "website": "rockset.com",
-   "page": "https://openai.com/careers/search/",
-   "src": "h1b"
-  },
-  {
    "type": "gh",
    "token": "slickdeals",
    "url": "job-boards.greenhouse.io/embed/job_board?for=slickdeals",
    "label": "SLICKDEALS LLC",
    "website": "slickdeals.net",
    "page": "https://slickdeals.net/corp/careers.html",
-   "src": "h1b"
-  },
-  {
-   "type": "icims",
-   "token": "se",
-   "url": "careers-se.icims.com",
-   "label": "SCHNEIDER ELECTRIC SMART GRID SOLU",
-   "website": "se.com",
-   "page": "https://careers.se.com/jobs?lang=en-US",
    "src": "h1b"
   },
   {
@@ -22699,10 +22160,10 @@
   {
    "type": "gh",
    "token": "snorkelai",
-   "url": "job-boards.greenhouse.io/snorkelai",
+   "url": "boards.greenhouse.io/embed/job_board/js?for=snorkelai",
    "label": "SNORKEL AI INC",
    "website": "snorkel.ai",
-   "page": "https://snorkel.ai/join-us/",
+   "page": "https://snorkel.ai/jobs/?gh_jid=6292464004",
    "src": "h1b"
   },
   {
@@ -22738,7 +22199,7 @@
    "url": "careers-ssoe.icims.com",
    "label": "SSOE INC D/B/A SSOE GROUP",
    "website": "ssoe.com",
-   "page": "https://www.ssoe.com/careers/",
+   "page": "https://www.ssoe.com/careers/careers-redirect/",
    "src": "h1b"
   },
   {
@@ -23024,15 +22485,6 @@
    "src": "h1b"
   },
   {
-   "type": "icims",
-   "token": "nelsonmullins",
-   "url": "careers-nelsonmullins.icims.com",
-   "label": "NELSON MULLINS RILEY & SCARBOROUGH",
-   "website": "nelsonmullins.com",
-   "page": "https://www.nelsonmullins.com/careers",
-   "src": "h1b"
-  },
-  {
    "type": "workday",
    "token": "nexstar.wd5.myworkdayjobs.com",
    "url": "nexstar.wd5.myworkdayjobs.com/nexstar",
@@ -23067,16 +22519,6 @@
    "label": "ONPROCESS TECHNOLOGY INC",
    "website": "onprocess.com",
    "page": "https://www.accenture.com/us-en/careers?country=US",
-   "src": "h1b"
-  },
-  {
-   "type": "workday",
-   "token": "qiagen.wd502.myworkdayjobs.com",
-   "url": "qiagen.wd502.myworkdayjobs.com/QIAGEN",
-   "site": "QIAGEN",
-   "label": "QIAGEN LLC",
-   "website": "qiagen.com",
-   "page": "https://www.qiagen.com/us",
    "src": "h1b"
   },
   {
@@ -23190,15 +22632,6 @@
    "src": "h1b"
   },
   {
-   "type": "gh",
-   "token": "medium",
-   "url": "job-boards.greenhouse.io/medium",
-   "label": "BETTERHUMANS INC",
-   "website": "betterhumans.pub",
-   "page": "https://medium.com/jobs-at-medium/work-at-medium-959d1a85284e",
-   "src": "h1b"
-  },
-  {
    "type": "ashby",
    "token": "CodaMetrix",
    "url": "jobs.ashbyhq.com/CodaMetrix",
@@ -23246,15 +22679,6 @@
    "src": "h1b"
   },
   {
-   "type": "ashby",
-   "token": "melius",
-   "url": "jobs.ashbyhq.com/melius",
-   "label": "GLOBALSYNC LLC",
-   "website": "globalsync.com.au",
-   "page": "https://globalsync.com.au/",
-   "src": "h1b"
-  },
-  {
    "type": "gh",
    "token": "invoicecloud",
    "url": "boards.greenhouse.io/embed/job_board/js?for=invoicecloud",
@@ -23278,15 +22702,6 @@
    "url": "jobs.lever.co/lucidworks",
    "label": "LUCIDWORKS",
    "website": "lucidworks.com",
-   "src": "h1b"
-  },
-  {
-   "type": "gh",
-   "token": "ksqtxcareers",
-   "url": "boards.greenhouse.io/ksqtxcareers",
-   "label": "KSQ THERAPEUTICS INC",
-   "website": "ksqtx.com",
-   "page": "https://ksqtx.com/careers/",
    "src": "h1b"
   },
   {
@@ -23336,16 +22751,6 @@
    "src": "h1b"
   },
   {
-   "type": "workday",
-   "token": "perkinscoie.wd115.myworkdayjobs.com",
-   "url": "perkinscoie.wd115.myworkdayjobs.com/en-US/perkinscoieexternal",
-   "site": "perkinscoieexternal",
-   "label": "PERKINS COIE LLP",
-   "website": "perkinscoie.com",
-   "page": "https://www.ashurstperkinscoie.com/en/careers/",
-   "src": "h1b"
-  },
-  {
    "type": "gh",
    "token": "rhombuspower",
    "url": "boards.greenhouse.io/rhombuspower",
@@ -23370,7 +22775,7 @@
    "url": "jobs.lever.co/revenueanalytics",
    "label": "REVENUE ANALYTICS INC",
    "website": "revenueanalytics.com",
-   "page": "https://www.revenueanalytics.com/careers/",
+   "page": "https://www.revenueanalytics.com/hospitality/careers/",
    "src": "h1b"
   },
   {
@@ -23456,15 +22861,6 @@
    "label": "HARVARD PILGRIM HEALTH CARE INSTITUTE LLC",
    "website": "harvardpilgrim.org",
    "page": "https://www.harvardpilgrim.org/",
-   "src": "h1b"
-  },
-  {
-   "type": "icims",
-   "token": "ipsdb",
-   "url": "careers-ipsdb.icims.com",
-   "label": "IPS-INTEGRATED PROJECT SERVICES LLC",
-   "website": "ipsdb.com",
-   "page": "https://careers.ipsdb.com/",
    "src": "h1b"
   },
   {
@@ -23646,15 +23042,6 @@
    "src": "h1b"
   },
   {
-   "type": "gh",
-   "token": "entradatherapeutics",
-   "url": "job-boards.greenhouse.io/entradatherapeutics",
-   "label": "ENTRADA THERAPEUTICS INC",
-   "website": "entradatx.com",
-   "page": "https://www.entradatx.com/careers",
-   "src": "h1b"
-  },
-  {
    "type": "rippling",
    "token": "_next",
    "url": "ats.rippling.com/_next",
@@ -23757,15 +23144,6 @@
    "src": "h1b"
   },
   {
-   "type": "icims",
-   "token": "planview",
-   "url": "careers-planview.icims.com",
-   "label": "PLANVIEW INC",
-   "website": "innotas.com",
-   "page": "https://careers.planview.com/careers-home",
-   "src": "h1b"
-  },
-  {
    "type": "gh",
    "token": "solera",
    "url": "job-boards.greenhouse.io/solera",
@@ -23862,7 +23240,7 @@
    "url": "careers-benaroyaresearch.icims.com",
    "label": "BENAROYA RESEARCH INSTITUTE AT VIRGINIA MASON",
    "website": "benaroyaresearch.org",
-   "page": "https://www.benaroyaresearch.org/careers",
+   "page": "https://www.benaroyaresearch.org/",
    "src": "h1b"
   },
   {
@@ -24162,15 +23540,6 @@
    "src": "h1b"
   },
   {
-   "type": "icims",
-   "token": "sabresystems",
-   "url": "careers-sabresystems.icims.com",
-   "label": "SABRE SYSTEMS INC",
-   "website": "sabresystems.com",
-   "page": "https://careers.sabresystems.com/",
-   "src": "h1b"
-  },
-  {
    "type": "gh",
    "token": "singularitysix",
    "url": "job-boards.greenhouse.io/singularitysix",
@@ -24186,16 +23555,6 @@
    "label": "SETI INSTITUTE",
    "website": "seti.org",
    "page": "https://www.seti.org/careers/become-a-pi/",
-   "src": "h1b"
-  },
-  {
-   "type": "workday",
-   "token": "bbinsurance.wd1.myworkdayjobs.com",
-   "url": "bbinsurance.wd1.myworkdayjobs.com/en-US/Careers_Europe",
-   "site": "Careers_Europe",
-   "label": "REMEDY ANALYTICS INC",
-   "website": "remedyanalytics.com",
-   "page": "https://bbrown.com/uk/about/careers/",
    "src": "h1b"
   },
   {
@@ -24271,16 +23630,6 @@
    "src": "h1b"
   },
   {
-   "type": "workday",
-   "token": "zoll.wd5.myworkdayjobs.com",
-   "url": "zoll.wd5.myworkdayjobs.com/ZOLLMedicalCorp",
-   "site": "ZOLLMedicalCorp",
-   "label": "ZOLL DATA SYSTEMS",
-   "website": "zolldata.com",
-   "page": "https://careers.zoll.com/careers-listing?page=1&amp;divisions=Acute+Care+Technology",
-   "src": "h1b"
-  },
-  {
    "type": "gh",
    "token": "agilityrobotics",
    "url": "boards-api.greenhouse.io/v1/boards/agilityrobotics",
@@ -24314,15 +23663,6 @@
    "label": "XAGE SECURITY INC",
    "website": "xage.com",
    "page": "https://xage.com/careers/",
-   "src": "h1b"
-  },
-  {
-   "type": "oracle",
-   "token": "hcog.fa.em2.oraclecloud.com",
-   "url": "hcog.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/pt-BR/sites/CX_2001",
-   "label": "ACUMEN SECURITY LLC",
-   "website": "acumensecurity.net",
-   "page": "https://www.intertek.com/careers/",
    "src": "h1b"
   },
   {
@@ -24405,17 +23745,7 @@
    "url": "ats.rippling.com/civie",
    "label": "COLLABORATIVE IMAGING LLC",
    "website": "collaborativeimaging.com",
-   "page": "https://civie.com/company/careers",
-   "src": "h1b"
-  },
-  {
-   "type": "workday",
-   "token": "stewart.wd1.myworkdayjobs.com",
-   "url": "stewart.wd1.myworkdayjobs.com/External",
-   "site": "External",
-   "label": "CLOUDVIRGA INC",
-   "website": "cloudvirga.com",
-   "page": "https://www.stewart.com/en/about-stewart/careers",
+   "page": "https://www.civie.com/company/careers",
    "src": "h1b"
   },
   {
@@ -24517,39 +23847,12 @@
    "src": "h1b"
   },
   {
-   "type": "gh",
-   "token": "kairospower",
-   "url": "boards.greenhouse.io/embed/job_board/js?for=kairospower",
-   "label": "KAIROS POWER LLC",
-   "website": "kairospower.com",
-   "page": "https://www.kairospower.com/careers",
-   "src": "h1b"
-  },
-  {
-   "type": "workable",
-   "token": "kaufmanrossin",
-   "url": "apply.workable.com/kaufmanrossin",
-   "label": "KAUFMAN ROSSIN & CO A PRO ASSOC",
-   "website": "kaufmanrossin.com",
-   "page": "https://kaufmanrossin.com/",
-   "src": "h1b"
-  },
-  {
    "type": "lever",
    "token": "loadsmart",
    "url": "jobs.lever.co/loadsmart",
    "label": "LOADSMART",
    "website": "loadsmart.com",
    "page": "https://loadsmart.com/careers/",
-   "src": "h1b"
-  },
-  {
-   "type": "ashby",
-   "token": "menlosecurity",
-   "url": "jobs.ashbyhq.com/menlosecurity",
-   "label": "MENLO SECURITY INC",
-   "website": "menlosecurity.com",
-   "page": "https://www.menlosecurity.com/",
    "src": "h1b"
   },
   {
@@ -24596,15 +23899,6 @@
    "label": "QC CONSULTING GROUP LLC",
    "website": "qccgrp.com",
    "page": "https://qccgrp.com/",
-   "src": "h1b"
-  },
-  {
-   "type": "gh",
-   "token": "saucelabs",
-   "url": "boards-api.greenhouse.io/v1/boards/saucelabs",
-   "label": "SAUCE LABS INC",
-   "website": "saucelabs.com",
-   "page": "https://saucelabs.com/careers",
    "src": "h1b"
   },
   {
@@ -24671,15 +23965,6 @@
    "src": "h1b"
   },
   {
-   "type": "workable",
-   "token": "third-wave-systems",
-   "url": "apply.workable.com/third-wave-systems",
-   "label": "THIRD WAVE SYSTEMS INC",
-   "website": "thirdwavesys.com",
-   "page": "https://thirdwavesys.com/careers/",
-   "src": "h1b"
-  },
-  {
    "type": "lever",
    "token": "turvo",
    "url": "jobs.lever.co/turvo",
@@ -24695,15 +23980,6 @@
    "label": "VEDANTA BIOSCIENCES INC",
    "website": "vedantabio.com",
    "page": "https://www.vedantabio.com/who-we-are/open-positions/",
-   "src": "h1b"
-  },
-  {
-   "type": "ashby",
-   "token": "Paradigm",
-   "url": "jobs.ashbyhq.com/Paradigm",
-   "label": "WTS PARADIGM LLC DBA PARADIGM",
-   "website": "paradigm.xyz",
-   "page": "https://www.paradigm.xyz/careers",
    "src": "h1b"
   },
   {
@@ -24767,7 +24043,7 @@
    "url": "boards.greenhouse.io/embed/job_board/js?for=arrowheadpharmacareers",
    "label": "ARROWHEAD PHARMACEUTICALS INC",
    "website": "arrowheadpharma.com",
-   "page": "https://arrowheadpharma.com/en-us/careers/job-openings/5273006007?gh_jid=5273006007",
+   "page": "https://arrowheadpharma.com/en-us/careers/job-openings/5232374007?gh_jid=5232374007",
    "src": "h1b"
   },
   {
@@ -24786,33 +24062,6 @@
    "label": "COHERUS BIOSCIENCES INC",
    "website": "coherus.com",
    "page": "https://www.coherus.com/job-openings/",
-   "src": "h1b"
-  },
-  {
-   "type": "rippling",
-   "token": "droneup",
-   "url": "ats.rippling.com/droneup",
-   "label": "DRONEUP LLC",
-   "website": "droneup.com",
-   "page": "https://ats.rippling.com/droneup/jobs",
-   "src": "h1b"
-  },
-  {
-   "type": "rippling",
-   "token": "droneup",
-   "url": "ats.rippling.com/droneup",
-   "label": "DRONEUP LLC",
-   "website": "droneup.com",
-   "page": "https://ats.rippling.com/droneup/jobs",
-   "src": "h1b"
-  },
-  {
-   "type": "gh",
-   "token": "dunnhumby",
-   "url": "job-boards.greenhouse.io/dunnhumby",
-   "label": "DUNNHUMBY INC",
-   "website": "dunnhumby.com",
-   "page": "https://www.dunnhumby.com/careers/",
    "src": "h1b"
   },
   {
@@ -24870,15 +24119,6 @@
    "src": "h1b"
   },
   {
-   "type": "lever",
-   "token": "airslate",
-   "url": "jobs.lever.co/airslate",
-   "label": "AIRSLATE INC",
-   "website": "airslate.com",
-   "page": "https://www.airslate.com/careers/all-jobs",
-   "src": "h1b"
-  },
-  {
    "type": "ashby",
    "token": "goanagram",
    "url": "jobs.ashbyhq.com/goanagram",
@@ -24912,7 +24152,7 @@
    "url": "biobridgeglobal.bamboohr.com/careers",
    "label": "BIOBRIDGE GLOBAL",
    "website": "biobridgeglobal.org",
-   "page": "https://biobridgeglobal.org/careers/",
+   "page": "https://biobridgeglobal.org/careers/employment/",
    "src": "h1b"
   },
   {
@@ -24931,15 +24171,6 @@
    "label": "BRIDGEPOINT CONSULTING INC",
    "website": "bridgepointconsulting.com",
    "page": "https://jobs.ashbyhq.com/bridgepoint-consulting",
-   "src": "h1b"
-  },
-  {
-   "type": "gh",
-   "token": "carmine",
-   "url": "boards.greenhouse.io/embed/job_board/js?for=carmine",
-   "label": "CARMINE THERAPEUTICS INC",
-   "website": "carminetherapeutics.com",
-   "page": "https://www.carminetherapeutics.com/",
    "src": "h1b"
   },
   {
@@ -24949,15 +24180,6 @@
    "label": "CIITIZEN CORPORATION",
    "website": "ciitizen.com",
    "page": "https://citizenhealth.com/careers",
-   "src": "h1b"
-  },
-  {
-   "type": "oracle",
-   "token": "hcog.fa.em2.oraclecloud.com",
-   "url": "hcog.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1",
-   "label": "CLEAN ENERGY ASSOCIATES LLC",
-   "website": "cea3.com",
-   "page": "https://www.intertekcea.com/careers",
    "src": "h1b"
   },
   {
@@ -25061,15 +24283,6 @@
    "src": "h1b"
   },
   {
-   "type": "rippling",
-   "token": "mykaarma",
-   "url": "ats.rippling.com/mykaarma",
-   "label": "KAARYA LLC DBA MYKAARMA",
-   "website": "mykaarma.com",
-   "page": "https://mykaarma.com/careers/",
-   "src": "h1b"
-  },
-  {
    "type": "gh",
    "token": "lirio",
    "url": "boards.greenhouse.io/embed/job_board/js?for=lirio",
@@ -25098,65 +24311,10 @@
   },
   {
    "type": "gh",
-   "token": "mitratech",
-   "url": "boards.greenhouse.io/embed/job_board/js?for=mitratech",
-   "label": "MITRATECH HOLDINGS INC",
-   "website": "mitratech.com",
-   "page": "https://mitratech.com/",
-   "src": "h1b"
-  },
-  {
-   "type": "lever",
-   "token": "moogsoft",
-   "url": "jobs.lever.co/moogsoft",
-   "label": "MOOGSOFT INC",
-   "website": "moogsoft.com",
-   "page": "https://www.moogsoft.com/careers/",
-   "src": "h1b"
-  },
-  {
-   "type": "workday",
-   "token": "oneoncology.wd1.myworkdayjobs.com",
-   "url": "oneoncology.wd1.myworkdayjobs.com/NAVC",
-   "site": "NAVC",
-   "label": "NAVIGATING CANCER INC",
-   "website": "navigatingcare.com",
-   "page": "https://www.navigatingcare.com/careers/",
-   "src": "h1b"
-  },
-  {
-   "type": "gh",
-   "token": "alarmcom",
-   "url": "boards.greenhouse.io/embed/job_board/js?for=alarmcom",
-   "label": "OBJECTVIDEO LABS LLC",
-   "website": "objectvideolabs.com",
-   "page": "https://www.alarm.com/about/open-positions.aspx",
-   "src": "h1b"
-  },
-  {
-   "type": "gh",
    "token": "pulsebiosciences",
    "url": "job-boards.greenhouse.io/pulsebiosciences",
    "label": "PULSE BIOSCIENCES INC",
    "website": "pulsebiosciences.com",
-   "src": "h1b"
-  },
-  {
-   "type": "eightfold",
-   "token": "mm-group",
-   "url": "mm-group.eightfold.ai",
-   "label": "PAC PROJECT ADVISORS INTL LTD",
-   "website": "pacproject.com",
-   "page": "https://mm.group/people/job-mm/",
-   "src": "h1b"
-  },
-  {
-   "type": "icims",
-   "token": "rfacareers",
-   "url": "careers-rfacareers.icims.com",
-   "label": "RADIO FREE ASIA",
-   "website": "rfa.org",
-   "page": "https://www.rfa.org/english/",
    "src": "h1b"
   },
   {
@@ -25186,42 +24344,6 @@
    "src": "h1b"
   },
   {
-   "type": "gh",
-   "token": "orionhealthcareers",
-   "url": "boards.greenhouse.io/embed/job_board/js?for=orionhealthcareers",
-   "label": "ORION HEALTH INC",
-   "website": "orionhealth.com",
-   "page": "https://orionhealth.com/global/careers/job-search/",
-   "src": "h1b"
-  },
-  {
-   "type": "gh",
-   "token": "appsumocareers",
-   "url": "boards.greenhouse.io/appsumocareers",
-   "label": "SUMO GROUP INC DBA APPSUMO",
-   "website": "appsumo.com",
-   "page": "https://appsumo.com/careers",
-   "src": "h1b"
-  },
-  {
-   "type": "ashby",
-   "token": "appsumo",
-   "url": "jobs.ashbyhq.com/appsumo",
-   "label": "SUMO GROUP INC DBA APPSUMO",
-   "website": "appsumo.com",
-   "page": "https://appsumo.com/careers",
-   "src": "h1b"
-  },
-  {
-   "type": "workable",
-   "token": "surrozen",
-   "url": "apply.workable.com/surrozen",
-   "label": "SURROZEN INC",
-   "website": "surrozen.com",
-   "page": "https://surrozen.com/careers/",
-   "src": "h1b"
-  },
-  {
    "type": "workday",
    "token": "tealium.wd1.myworkdayjobs.com",
    "url": "tealium.wd1.myworkdayjobs.com/Careers",
@@ -25238,15 +24360,6 @@
    "label": "TECHNAMO LLC",
    "website": "technamo.com",
    "page": "https://technamo.com/Jobs.html",
-   "src": "h1b"
-  },
-  {
-   "type": "gh",
-   "token": "tangotherapeutics",
-   "url": "boards.greenhouse.io/embed/job_board/js?for=tangotherapeutics",
-   "label": "TANGO THERAPEUTICS INC",
-   "website": "tangotx.com",
-   "page": "https://www.tangotx.com/join-us/",
    "src": "h1b"
   },
   {
@@ -25279,154 +24392,12 @@
    "src": "h1b"
   },
   {
-   "type": "ashby",
-   "token": "vorto",
-   "url": "jobs.ashbyhq.com/vorto",
-   "label": "VORTO LLC",
-   "website": "vorto.ai",
-   "page": "https://vorto.ai/careers/",
-   "src": "h1b"
-  },
-  {
-   "type": "workday",
-   "token": "wje.wd1.myworkdayjobs.com",
-   "url": "wje.wd1.myworkdayjobs.com/Careers",
-   "site": "Careers",
-   "label": "WISS JANNEY ELSTNER ASSOCIATES INC",
-   "website": "wje.com",
-   "page": "https://wje.com/",
-   "src": "h1b"
-  },
-  {
-   "type": "workday",
-   "token": "worldwide.wd1.myworkdayjobs.com",
-   "url": "worldwide.wd1.myworkdayjobs.com/External",
-   "site": "External",
-   "label": "WORLDWIDE CLINICAL TRIALS HOLDINGS",
-   "website": "worldwide.com",
-   "page": "https://www.worldwide.com/careers/",
-   "src": "h1b"
-  },
-  {
-   "type": "gh",
-   "token": "wurljobs",
-   "url": "boards-api.greenhouse.io/v1/boards/wurljobs",
-   "label": "WURL INC",
-   "website": "wurl.com",
-   "page": "https://www.wurl.com/careers/",
-   "src": "h1b"
-  },
-  {
-   "type": "workday",
-   "token": "xenergy.wd5.myworkdayjobs.com",
-   "url": "xenergy.wd5.myworkdayjobs.com/X-energyUS",
-   "site": "X-energyUS",
-   "label": "X ENERGY LLC",
-   "website": "x-energy.com",
-   "page": "https://x-energy.com/careers/",
-   "src": "h1b"
-  },
-  {
    "type": "workday",
    "token": "comcast.wd115.myworkdayjobs.com",
    "url": "comcast.wd115.myworkdayjobs.com/en-US/Comcast_Careers",
    "site": "Comcast_Careers",
    "label": "XFINITY INC",
    "website": "xfinity.com",
-   "src": "h1b"
-  },
-  {
-   "type": "gh",
-   "token": "zwift",
-   "url": "boards.greenhouse.io/embed/job_board/js?for=zwift",
-   "label": "ZWIFT INC",
-   "website": "zwift.com",
-   "page": "https://www.zwift.com/careers",
-   "src": "h1b"
-  },
-  {
-   "type": "ashby",
-   "token": "1uphealth",
-   "url": "jobs.ashbyhq.com/1uphealth",
-   "label": "1UPHEALTH INC",
-   "website": "1up.health",
-   "page": "https://1up.health/careers/",
-   "src": "h1b"
-  },
-  {
-   "type": "workday",
-   "token": "amainc.wd12.myworkdayjobs.com",
-   "url": "amainc.wd12.myworkdayjobs.com/AMA_Careers",
-   "site": "AMA_Careers",
-   "label": "ANALYTICAL MECHANICS ASSOCIATES INC",
-   "website": "ama-inc.com",
-   "page": "https://www.ama-inc.com/",
-   "src": "h1b"
-  },
-  {
-   "type": "gh",
-   "token": "hudl",
-   "url": "boards-api.greenhouse.io/v1/boards/hudl",
-   "label": "AGILE SPORTS TECHNOLOGIES INC DBA HUDL",
-   "website": "hudl.com",
-   "page": "https://www.hudl.com/jobs/search",
-   "src": "h1b"
-  },
-  {
-   "type": "eightfold",
-   "token": "fortive",
-   "url": "fortive.eightfold.ai",
-   "label": "ACCRUENT LLC",
-   "website": "accruent.com",
-   "page": "https://careers.fortive.com/accruent/",
-   "src": "h1b"
-  },
-  {
-   "type": "workday",
-   "token": "bostondynamics.wd1.myworkdayjobs.com",
-   "url": "bostondynamics.wd1.myworkdayjobs.com/en-US/Boston_Dynamics",
-   "site": "Boston_Dynamics",
-   "label": "BOSTON DYNAMICS INC",
-   "website": "bostondynamics.com",
-   "page": "https://bostondynamics.com/careers",
-   "src": "h1b"
-  },
-  {
-   "type": "workday",
-   "token": "danaher.wd1.myworkdayjobs.com",
-   "url": "danaher.wd1.myworkdayjobs.com/DanaherJobs",
-   "site": "DanaherJobs",
-   "label": "ALDEVRON LLC",
-   "website": "aldevron.com",
-   "page": "https://jobs.danaher.com/global/en/aldevron",
-   "src": "h1b"
-  },
-  {
-   "type": "bamboohr",
-   "token": "billingplatform",
-   "url": "billingplatform.bamboohr.com/careers",
-   "label": "BILLINGPLATFORM CORP",
-   "website": "billingplatform.com",
-   "page": "https://billingplatform.com/company/careers",
-   "src": "h1b"
-  },
-  {
-   "type": "workday",
-   "token": "adtran.wd3.myworkdayjobs.com",
-   "url": "adtran.wd3.myworkdayjobs.com/ADTRAN",
-   "site": "ADTRAN",
-   "label": "ADVA OPTICAL NETWORKING NORTH AMERICA INC",
-   "website": "oscilloquartz.com",
-   "page": "https://www.adtran.com/en/about-us/careers",
-   "src": "h1b"
-  },
-  {
-   "type": "gh",
-   "token": "cooksys",
-   "url": "job-boards.greenhouse.io/cooksys",
-   "label": "COOK SYSTEMS INTERNATIONAL INC",
-   "website": "cooksys.com",
-   "page": "https://cooksys.com/",
    "src": "h1b"
   },
   {
@@ -25449,29 +24420,11 @@
   },
   {
    "type": "gh",
-   "token": "dynotherapeutics",
-   "url": "boards-api.greenhouse.io/v1/boards/dynotherapeutics",
-   "label": "DYNO THERAPEUTICS INC",
-   "website": "dynotx.com",
-   "page": "https://www.dynotx.com/careers",
-   "src": "h1b"
-  },
-  {
-   "type": "gh",
    "token": "endorlabs",
    "url": "boards-api.greenhouse.io/v1/boards/endorlabs",
    "label": "ENDOR LABS INC",
    "website": "endorlabs.com",
    "page": "https://www.endorlabs.com/careers",
-   "src": "h1b"
-  },
-  {
-   "type": "gh",
-   "token": "fermat",
-   "url": "boards.greenhouse.io/embed/job_board/js?for=fermat",
-   "label": "FERMAT COMMERCE INC",
-   "website": "fermatcommerce.com",
-   "page": "https://www.fermatcommerce.com/careers",
    "src": "h1b"
   },
   {
@@ -25502,84 +24455,11 @@
    "src": "h1b"
   },
   {
-   "type": "icims",
-   "token": "monterosatx",
-   "url": "careers-monterosatx.icims.com",
-   "label": "MONTE ROSA THERAPEUTICS",
-   "website": "monterosatx.com",
-   "page": "https://www.monterosatx.com/careers/",
-   "src": "h1b"
-  },
-  {
-   "type": "gh",
-   "token": "nkartatherapeutics",
-   "url": "boards.greenhouse.io/nkartatherapeutics",
-   "label": "NKARTA INC",
-   "website": "nkartatx.com",
-   "page": "https://www.nkartatx.com/",
-   "src": "h1b"
-  },
-  {
-   "type": "workday",
-   "token": "pacelabs.wd108.myworkdayjobs.com",
-   "url": "pacelabs.wd108.myworkdayjobs.com/Careers",
-   "site": "Careers",
-   "label": "PACE ANALYTICAL LIFE SCIENCES LLC",
-   "website": "pacelabs.com",
-   "page": "https://www.pacelabs.com/careers/",
-   "src": "h1b"
-  },
-  {
    "type": "bamboohr",
    "token": "reliablecontrols",
    "url": "reliablecontrols.bamboohr.com/careers",
    "label": "RELIABLE CONTROLS CORPORATION",
    "website": "reliablecontrols.com",
-   "src": "h1b"
-  },
-  {
-   "type": "ashby",
-   "token": "redwoodresearch",
-   "url": "jobs.ashbyhq.com/redwoodresearch",
-   "label": "REDWOOD RESEARCH GRP INC",
-   "website": "redwoodresearch.org",
-   "page": "https://www.redwoodresearch.org/careers",
-   "src": "h1b"
-  },
-  {
-   "type": "gh",
-   "token": "strandtherapeutics",
-   "url": "job-boards.greenhouse.io/strandtherapeutics",
-   "label": "STRAND THERAPEUTICS INC",
-   "website": "strandtx.com",
-   "page": "https://www.strandtx.com/careers",
-   "src": "h1b"
-  },
-  {
-   "type": "gh",
-   "token": "givewell",
-   "url": "job-boards.greenhouse.io/givewell",
-   "label": "THE CLEAR FUND DBA GIVEWELL",
-   "website": "givewell.org",
-   "page": "https://www.givewell.org/about/jobs",
-   "src": "h1b"
-  },
-  {
-   "type": "lever",
-   "token": "vendavo",
-   "url": "jobs.lever.co/vendavo",
-   "label": "VENDAVO INC",
-   "website": "vendavo.com",
-   "page": "https://www.vendavo.com/company/careers/",
-   "src": "h1b"
-  },
-  {
-   "type": "gh",
-   "token": "3playmedia",
-   "url": "boards.greenhouse.io/embed/job_board/js?for=3playmedia",
-   "label": "3PLAY MEDIA INC",
-   "website": "3playmedia.com",
-   "page": "https://www.3playmedia.com/careers/",
    "src": "h1b"
   },
   {
@@ -25620,167 +24500,12 @@
    "src": "h1b"
   },
   {
-   "type": "bamboohr",
-   "token": "bontonassociates",
-   "url": "bontonassociates.bamboohr.com/careers",
-   "label": "BONTON ASSOCIATES LLC",
-   "website": "bontonassociates.com",
-   "page": "https://bontonassociates.com/careers",
-   "src": "h1b"
-  },
-  {
-   "type": "lever",
-   "token": "bluespace",
-   "url": "jobs.lever.co/bluespace",
-   "label": "BLUESPACE AI INC",
-   "website": "bluespace.ai",
-   "page": "https://www.bluespace.ai/careers",
-   "src": "h1b"
-  },
-  {
-   "type": "gh",
-   "token": "bigleafnetworks",
-   "url": "boards.greenhouse.io/embed/job_board/js?for=bigleafnetworks",
-   "label": "BIGLEAF NETWORKS INC",
-   "website": "bigleaf.net",
-   "page": "https://www.bigleaf.net/company/careers/",
-   "src": "h1b"
-  },
-  {
-   "type": "lever",
-   "token": "brindleyengineering",
-   "url": "jobs.lever.co/brindleyengineering",
-   "label": "BRINDLEY ENGINEERING CORPORATION",
-   "website": "brindleyengineering.com",
-   "page": "https://www.brindleyengineering.com/join-our-team/",
-   "src": "h1b"
-  },
-  {
-   "type": "ashby",
-   "token": "change",
-   "url": "jobs.ashbyhq.com/change",
-   "label": "CHANGE ORG PBC",
-   "website": "change.org",
-   "page": "https://careers.change.org/",
-   "src": "h1b"
-  },
-  {
-   "type": "gh",
-   "token": "knowde",
-   "url": "boards.greenhouse.io/knowde",
-   "label": "CESIUM INC DBA KNOWDE",
-   "website": "knowde.com",
-   "page": "https://www.knowde.com/resources/careers",
-   "src": "h1b"
-  },
-  {
-   "type": "workday",
-   "token": "cloudimperiumgames.wd503.myworkdayjobs.com",
-   "url": "cloudimperiumgames.wd503.myworkdayjobs.com/CIG_Global_Careers",
-   "site": "CIG_Global_Careers",
-   "label": "CLOUD IMPERIUM GAMES LLC",
-   "website": "cloudimperiumgames.com",
-   "page": "https://cloudimperiumgames.com/jobs",
-   "src": "h1b"
-  },
-  {
-   "type": "workable",
-   "token": "claritasrx",
-   "url": "apply.workable.com/claritasrx",
-   "label": "CLARITAS RX LLC",
-   "website": "claritasrx.com",
-   "page": "https://www.claritasrx.com/about/careers/",
-   "src": "h1b"
-  },
-  {
-   "type": "gem",
-   "token": "codesignal",
-   "url": "jobs.gem.com/codesignal",
-   "label": "CODESIGNAL INC",
-   "website": "codesignal.com",
-   "page": "https://codesignal.com/careers/",
-   "src": "h1b"
-  },
-  {
-   "type": "lever",
-   "token": "conversica",
-   "url": "jobs.lever.co/conversica",
-   "label": "CONVERSICA INC",
-   "website": "conversica.com",
-   "page": "https://www.conversica.com/careers",
-   "src": "h1b"
-  },
-  {
-   "type": "oracle",
-   "token": "hctq.fa.us2.oraclecloud.com",
-   "url": "hctq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1",
-   "label": "COZEN O CONNOR",
-   "website": "cozen.com",
-   "page": "https://www.cozen.com/careers",
-   "src": "h1b"
-  },
-  {
-   "type": "icims",
-   "token": "criticalstart",
-   "url": "careers-criticalstart.icims.com",
-   "label": "CRITICAL START INC",
-   "website": "criticalstart.com",
-   "page": "https://www.criticalstart.com/",
-   "src": "h1b"
-  },
-  {
    "type": "workable",
    "token": "eluvio",
    "url": "apply.workable.com/eluvio",
    "label": "ELUVIO INC",
    "website": "eluv.io",
    "page": "https://eluv.io/jobs",
-   "src": "h1b"
-  },
-  {
-   "type": "workday",
-   "token": "epicorsoftware.wd5.myworkdayjobs.com",
-   "url": "epicorsoftware.wd5.myworkdayjobs.com/epicorjobs",
-   "site": "epicorjobs",
-   "label": "EPICOR SOFTWARE CORPORATION",
-   "website": "epicor.cn",
-   "page": "https://www.epicor.cn/",
-   "src": "h1b"
-  },
-  {
-   "type": "smartrecruiters",
-   "token": "Eurofins",
-   "url": "jobs.smartrecruiters.com/Eurofins",
-   "label": "EUROFINS BIOPHARMA PRODUCT TESTING",
-   "website": "eurofins-biopharma.com",
-   "page": "https://careers.eurofins.com/de/jobs/?countryId=de&amp;businessLineId=8",
-   "src": "h1b"
-  },
-  {
-   "type": "workable",
-   "token": "euromonitor",
-   "url": "apply.workable.com/euromonitor",
-   "label": "EUROMONITOR INTERNATIONAL INC",
-   "website": "euromonitor.com",
-   "page": "https://www.euromonitor.com/who-we-are/careers",
-   "src": "h1b"
-  },
-  {
-   "type": "icims",
-   "token": "frankrimerman",
-   "url": "careers-frankrimerman.icims.com",
-   "label": "FRANK RIMERMAN CO LLP",
-   "website": "frankrimerman.com",
-   "page": "https://www.frankrimerman.com/careers/",
-   "src": "h1b"
-  },
-  {
-   "type": "smartrecruiters",
-   "token": "Eurofins",
-   "url": "jobs.smartrecruiters.com/Eurofins",
-   "label": "EUROFINS GENOMICS LLC",
-   "website": "eurofinsgenomics.eu",
-   "page": "https://careers.eurofins.com/",
    "src": "h1b"
   },
   {
@@ -25803,25 +24528,6 @@
    "src": "h1b"
   },
   {
-   "type": "bamboohr",
-   "token": "frostsullivan",
-   "url": "frostsullivan.bamboohr.com/careers",
-   "label": "FROST & SULLIVAN",
-   "website": "frost.com",
-   "page": "https://www.frost.com/careers/",
-   "src": "h1b"
-  },
-  {
-   "type": "workday",
-   "token": "healthonellc.wd12.myworkdayjobs.com",
-   "url": "healthonellc.wd12.myworkdayjobs.com/HealthOneAlliance",
-   "site": "HealthOneAlliance",
-   "label": "HEALTH ONE ALLIANCE LLC",
-   "website": "healthonellc.com",
-   "page": "https://healthonealliance.com/careers/",
-   "src": "h1b"
-  },
-  {
    "type": "lever",
    "token": "cprime",
    "url": "jobs.lever.co/cprime",
@@ -25831,104 +24537,12 @@
    "src": "h1b"
   },
   {
-   "type": "workday",
-   "token": "lfb.wd3.myworkdayjobs.com",
-   "url": "lfb.wd3.myworkdayjobs.com/LFB_External_Careers",
-   "site": "LFB_External_Careers",
-   "label": "LFB USA INC",
-   "website": "lfb-usa.com",
-   "page": "https://lfb-usa.com/",
-   "src": "h1b"
-  },
-  {
-   "type": "gh",
-   "token": "linqia",
-   "url": "boards.greenhouse.io/embed/job_board/js?for=linqia",
-   "label": "LINQIA INC",
-   "website": "linqia.com",
-   "page": "https://www.linqia.com/",
-   "src": "h1b"
-  },
-  {
-   "type": "gh",
-   "token": "methodsandmastery",
-   "url": "boards.greenhouse.io/embed/job_board/js?for=methodsandmastery",
-   "label": "METHODS MASTERY LLC",
-   "website": "methodsandmastery.com",
-   "page": "https://methodsandmastery.com/",
-   "src": "h1b"
-  },
-  {
    "type": "lever",
    "token": "mindtickle",
    "url": "jobs.lever.co/mindtickle",
    "label": "MINDTICKLE INC",
    "website": "mindtickle.com",
    "page": "https://mindtickle.com/jobs",
-   "src": "h1b"
-  },
-  {
-   "type": "bamboohr",
-   "token": "myeloidtherapeutics",
-   "url": "myeloidtherapeutics.bamboohr.com/careers",
-   "label": "MYELOID THERAPEUTICS INC",
-   "website": "myeloidtx.com",
-   "page": "https://createmedicines.com/",
-   "src": "h1b"
-  },
-  {
-   "type": "workable",
-   "token": "odk-media",
-   "url": "apply.workable.com/odk-media",
-   "label": "ODK MEDIA INC",
-   "website": "odkmedia.net",
-   "page": "https://www.odkmedia.net/careers",
-   "src": "h1b"
-  },
-  {
-   "type": "gh",
-   "token": "olsson",
-   "url": "job-boards.greenhouse.io/olsson",
-   "label": "OLSSON INC",
-   "website": "olsson.com",
-   "page": "https://www.olsson.com/current-openings",
-   "src": "h1b"
-  },
-  {
-   "type": "gh",
-   "token": "apexcompaniescsw",
-   "url": "job-boards.greenhouse.io/apexcompaniescsw",
-   "label": "PBS ENGINEERING AND ENVIRONMENTAL",
-   "website": "pbsenv.com",
-   "page": "https://apexcos.com/careers/",
-   "src": "h1b"
-  },
-  {
-   "type": "smartrecruiters",
-   "token": "my-applications",
-   "url": "jobs.smartrecruiters.com/my-applications",
-   "label": "OXYGEN INC",
-   "website": "oxygen.com",
-   "page": "https://careers.versantmedia.com/",
-   "src": "h1b"
-  },
-  {
-   "type": "bamboohr",
-   "token": "plusonerobotics",
-   "url": "plusonerobotics.bamboohr.com/jobs",
-   "label": "PLUS ONE ROBOTICS INC",
-   "website": "plusonerobotics.com",
-   "page": "https://www.plusonerobotics.com/careers",
-   "src": "h1b"
-  },
-  {
-   "type": "workday",
-   "token": "ptg.wd501.myworkdayjobs.com",
-   "url": "ptg.wd501.myworkdayjobs.com/en-US/Precision_Task_Group_External_Careers",
-   "site": "Precision_Task_Group_External_Careers",
-   "label": "PRECISION TASK GROUP INC",
-   "website": "ptg.com",
-   "page": "https://www.ptg.com/careers",
    "src": "h1b"
   },
   {
@@ -25942,145 +24556,10 @@
   },
   {
    "type": "ashby",
-   "token": "radai",
-   "url": "jobs.ashbyhq.com/radai",
-   "label": "RAD AI INC",
-   "website": "radai.com",
-   "page": "https://www.radai.com/careers",
-   "src": "h1b"
-  },
-  {
-   "type": "workable",
-   "token": "rhondos-inc",
-   "url": "apply.workable.com/rhondos-inc",
-   "label": "RHONDOS LLC",
-   "website": "rhondos.com",
-   "page": "https://www.rhondos.com/careers",
-   "src": "h1b"
-  },
-  {
-   "type": "lever",
-   "token": "reekon-tools",
-   "url": "jobs.lever.co/reekon-tools",
-   "label": "REEKON TOOLS INC",
-   "website": "reekon.tools",
-   "page": "https://reekon.tools/pages/careers",
-   "src": "h1b"
-  },
-  {
-   "type": "ashby",
-   "token": "shield",
-   "url": "jobs.ashbyhq.com/shield",
-   "label": "SHIELD AI INC",
-   "website": "shield.ai",
-   "page": "https://shield.ai/",
-   "src": "h1b"
-  },
-  {
-   "type": "lever",
-   "token": "shieldai",
-   "url": "jobs.lever.co/shieldai",
-   "label": "SHIELD AI INC",
-   "website": "shield.ai",
-   "page": "https://shield.ai/",
-   "src": "h1b"
-  },
-  {
-   "type": "gh",
-   "token": "harnessinc",
-   "url": "boards-api.greenhouse.io/v1/boards/harnessinc",
-   "label": "RELICX, INC",
-   "website": "relicx.ai",
-   "page": "https://www.harness.io/company/jobs",
-   "src": "h1b"
-  },
-  {
-   "type": "smartrecruiters",
-   "token": "Fapon",
-   "url": "careers.smartrecruiters.com/Fapon",
-   "label": "SEQULITE GENOMICS US INC",
-   "website": "sequlite.com",
-   "page": "https://www.sequlite.com/openings.html",
-   "src": "h1b"
-  },
-  {
-   "type": "bamboohr",
-   "token": "smartappaccount",
-   "url": "smartappaccount.bamboohr.com/careers",
-   "label": "SMARTAPP.COM INC",
-   "website": "smartapp.com",
-   "page": "https://smartapp.com/work-with-us/",
-   "src": "h1b"
-  },
-  {
-   "type": "icims",
-   "token": "granicus",
-   "url": "careers-granicus.icims.com",
-   "label": "SIMPLEVIEW",
-   "website": "simpleviewinc.com",
-   "page": "https://granicus.com/careers/",
-   "src": "h1b"
-  },
-  {
-   "type": "lever",
-   "token": "dnagenotek",
-   "url": "jobs.lever.co/dnagenotek",
-   "label": "SHERLOCK BIOSCIENCES INC",
-   "website": "sherlock.bio",
-   "page": "https://orasure.com/careers.html",
-   "src": "h1b"
-  },
-  {
-   "type": "rippling",
-   "token": "solv-health",
-   "url": "ats.rippling.com/solv-health",
-   "label": "SOLV HEALTH INC",
-   "website": "solvhealth.com",
-   "page": "https://www.solvhealth.com/careers",
-   "src": "h1b"
-  },
-  {
-   "type": "bamboohr",
-   "token": "seakeeper",
-   "url": "seakeeper.bamboohr.com/careers",
-   "label": "SEAKEEPER INC",
-   "website": "seakeeper.com",
-   "page": "https://seakeeper.bamboohr.com/careers",
-   "src": "h1b"
-  },
-  {
-   "type": "bamboohr",
-   "token": "seakeeper",
-   "url": "seakeeper.bamboohr.com/careers",
-   "label": "SEAKEEPER INC",
-   "website": "seakeeper.com",
-   "page": "https://seakeeper.bamboohr.com/careers",
-   "src": "h1b"
-  },
-  {
-   "type": "bamboohr",
-   "token": "sonomabio",
-   "url": "sonomabio.bamboohr.com/jobs",
-   "label": "SONOMA BIOTHERAPEUTICS INC",
-   "website": "sonomabio.com",
-   "page": "https://sonomabio.com/careers/",
-   "src": "h1b"
-  },
-  {
-   "type": "ashby",
    "token": "specright",
    "url": "jobs.ashbyhq.com/specright",
    "label": "SPECRIGHT INC",
    "website": "specright.com",
-   "src": "h1b"
-  },
-  {
-   "type": "lever",
-   "token": "standtogether",
-   "url": "jobs.lever.co/standtogether",
-   "label": "STAND TOGETHER CHAMBER OF COMMERCE",
-   "website": "standtogether.org",
-   "page": "https://standtogether.org/careers",
    "src": "h1b"
   },
   {
@@ -26090,42 +24569,6 @@
    "label": "SDR ENGINEERING CONSULTANTS INC",
    "website": "sdrengineering.com",
    "page": "https://wginc.com/sdr-engineering-is-now-wgi/",
-   "src": "h1b"
-  },
-  {
-   "type": "rippling",
-   "token": "syllable-corporation",
-   "url": "ats.rippling.com/syllable-corporation",
-   "label": "SYLLABLE CORPORATION",
-   "website": "syllable.ai",
-   "page": "https://syllable.ai/careers",
-   "src": "h1b"
-  },
-  {
-   "type": "gh",
-   "token": "tenayatherapeutics",
-   "url": "boards.greenhouse.io/embed/job_board/js?for=tenayatherapeutics",
-   "label": "TENAYA THERAPEUTICS",
-   "website": "tenayatherapeutics.com",
-   "page": "https://www.tenayatherapeutics.com/careers/",
-   "src": "h1b"
-  },
-  {
-   "type": "icims",
-   "token": "thielsch",
-   "url": "careers-thielsch.icims.com",
-   "label": "THIELSCH ENGINEERING",
-   "website": "thielsch.com",
-   "page": "https://www.thielsch.com/",
-   "src": "h1b"
-  },
-  {
-   "type": "ashby",
-   "token": "Tools for Humanity",
-   "url": "jobs.ashbyhq.com/Tools%20for%20Humanity",
-   "label": "TOOLS FOR HUMANITY CORP DBA WORLDC",
-   "website": "toolsforhumanity.com",
-   "page": "https://www.toolsforhumanity.com/careers",
    "src": "h1b"
   },
   {
@@ -26214,7 +24657,7 @@
    "url": "apply.workable.com/flexcompute",
    "label": "FLEXCOMPUTE INC",
    "website": "flexcompute.com",
-   "page": "https://flexcompute.com/",
+   "page": "https://flexcompute.com/about/careers",
    "src": "h1b"
   },
   {
@@ -26301,15 +24744,6 @@
    "src": "h1b"
   },
   {
-   "type": "bamboohr",
-   "token": "pbsengineers",
-   "url": "pbsengineers.bamboohr.com/careers",
-   "label": "PBS ENGINEERS INC",
-   "website": "pbsengineers.com",
-   "page": "https://pbsengineers.com/careers/",
-   "src": "h1b"
-  },
-  {
    "type": "gh",
    "token": "playq",
    "url": "job-boards.greenhouse.io/playq",
@@ -26334,15 +24768,6 @@
    "label": "RESONETICS LLC",
    "website": "resonetics.com",
    "page": "https://resonetics.com/",
-   "src": "h1b"
-  },
-  {
-   "type": "workable",
-   "token": "rystad-energy",
-   "url": "apply.workable.com/rystad-energy",
-   "label": "RYSTAD ENERGY INC",
-   "website": "rystadenergy.com",
-   "page": "https://www.rystadenergy.com/career",
    "src": "h1b"
   },
   {
@@ -26499,15 +24924,6 @@
    "src": "h1b"
   },
   {
-   "type": "gh",
-   "token": "ooma",
-   "url": "boards.greenhouse.io/ooma",
-   "label": "2600HZ INC",
-   "website": "2600hz.com",
-   "page": "https://www.ooma.com/careers/",
-   "src": "h1b"
-  },
-  {
    "type": "workday",
    "token": "teamwass.wd5.myworkdayjobs.com",
    "url": "teamwass.wd5.myworkdayjobs.com/wassermancareers",
@@ -26572,15 +24988,6 @@
    "url": "boards-api.greenhouse.io/v1/boards/appliedcontrolengineering",
    "label": "APPLIED CONTROL ENGINEERING INC",
    "website": "ace-net.com",
-   "src": "h1b"
-  },
-  {
-   "type": "smartrecruiters",
-   "token": "AshburnConsulting",
-   "url": "careers.smartrecruiters.com/AshburnConsulting",
-   "label": "ASHBURN CONSULTING LLC",
-   "website": "ashburnconsulting.com",
-   "page": "https://ashburnconsulting.com/mission-and-vision/careers/",
    "src": "h1b"
   },
   {
@@ -26913,15 +25320,6 @@
    "src": "h1b"
   },
   {
-   "type": "bamboohr",
-   "token": "punchcut",
-   "url": "punchcut.bamboohr.com/careers",
-   "label": "PUNCHCUT LLC",
-   "website": "punchcut.com",
-   "page": "https://punchcut.com/company/",
-   "src": "h1b"
-  },
-  {
    "type": "gem",
    "token": "actabl",
    "url": "jobs.gem.com/actabl",
@@ -27035,7 +25433,7 @@
    "url": "boards.greenhouse.io/embed/job_board/js?for=toradex",
    "label": "TORADEX INC",
    "website": "toradex.com",
-   "page": "https://careers.toradex.com/careers-at-toradex?gh_jid=8011737003",
+   "page": "https://careers.toradex.com/careers-at-toradex?gh_jid=8238509003",
    "src": "h1b"
   },
   {
@@ -27329,29 +25727,11 @@
    "src": "h1b"
   },
   {
-   "type": "bamboohr",
-   "token": "algomus",
-   "url": "algomus.bamboohr.com/jobs",
-   "label": "DEMAND DRIVEN TECHNOLOGIES INC",
-   "website": "demanddriventech.com",
-   "page": "https://www.algo.com/careers/",
-   "src": "h1b"
-  },
-  {
    "type": "gh",
    "token": "eltropyinc",
    "url": "job-boards.greenhouse.io/eltropyinc",
    "label": "ELTROPY INC",
    "website": "eltropy.com",
-   "src": "h1b"
-  },
-  {
-   "type": "rippling",
-   "token": "duplocloud",
-   "url": "ats.rippling.com/duplocloud",
-   "label": "DUPLOCLOUD INC",
-   "website": "duplocloud.com",
-   "page": "https://duplocloud.com/careers/",
    "src": "h1b"
   },
   {
@@ -27378,33 +25758,6 @@
    "label": "GLANCE NETWORKS INC",
    "website": "glance.cx",
    "page": "https://www.glance.cx/careers",
-   "src": "h1b"
-  },
-  {
-   "type": "rippling",
-   "token": "gordian-biotechnology",
-   "url": "ats.rippling.com/gordian-biotechnology",
-   "label": "GORDIAN BIOTECHNOLOGY INC",
-   "website": "gordian.bio",
-   "page": "https://www.gordian.bio/careers/",
-   "src": "h1b"
-  },
-  {
-   "type": "ashby",
-   "token": "hackerone",
-   "url": "jobs.ashbyhq.com/hackerone",
-   "label": "HACKERONE INC",
-   "website": "hackerone.com",
-   "page": "https://www.hackerone.com/careers",
-   "src": "h1b"
-  },
-  {
-   "type": "icims",
-   "token": "healthmanagement",
-   "url": "careers-healthmanagement.icims.com",
-   "label": "HEALTH MANAGEMENT ASSOCIATES INC",
-   "website": "healthmanagement.com",
-   "page": "https://www.healthmanagement.com/career-opportunities/",
    "src": "h1b"
   },
   {
@@ -27448,15 +25801,6 @@
    "label": "KEEBO INC",
    "website": "keebo.ai",
    "page": "https://keebo.ai/careers/",
-   "src": "h1b"
-  },
-  {
-   "type": "workable",
-   "token": "mandarich-law",
-   "url": "apply.workable.com/mandarich-law",
-   "label": "MANDARICH LAW GROUP LLP",
-   "website": "mandarichlaw.com",
-   "page": "https://mandarichlaw.com/careers/",
    "src": "h1b"
   },
   {
@@ -27612,15 +25956,6 @@
    "src": "h1b"
   },
   {
-   "type": "bamboohr",
-   "token": "twisthink",
-   "url": "twisthink.bamboohr.com/careers",
-   "label": "TWISTHINK LLC",
-   "website": "twisthink.com",
-   "page": "https://twisthink.com/careers/",
-   "src": "h1b"
-  },
-  {
    "type": "ashby",
    "token": "wistia",
    "url": "jobs.ashbyhq.com/wistia",
@@ -27671,7 +26006,7 @@
    "url": "jobs.ashbyhq.com/base-operations",
    "label": "BASE OPERATIONS INC",
    "website": "baseoperations.com",
-   "page": "https://www.baseoperations.com/careers/enterprise-account-executive",
+   "page": "https://www.baseoperations.com/careers/machine-learning-engineer",
    "src": "h1b"
   },
   {
@@ -27714,15 +26049,6 @@
    "type": "ashby",
    "token": "PAR Technology",
    "url": "jobs.ashbyhq.com/PAR%20Technology",
-   "label": "DELAGET LLC",
-   "website": "delaget.com",
-   "page": "https://partech.com/careers-at-par/",
-   "src": "h1b"
-  },
-  {
-   "type": "ashby",
-   "token": "PAR",
-   "url": "jobs.ashbyhq.com/PAR",
    "label": "DELAGET LLC",
    "website": "delaget.com",
    "page": "https://partech.com/careers-at-par/",
@@ -27859,7 +26185,7 @@
    "url": "boards.greenhouse.io/embed/job_board/js?for=jackmortonworldwide",
    "label": "JACK MORTON WORLDWIDE INC",
    "website": "jackmorton.com",
-   "page": "https://jackmorton.com/culture-careers/",
+   "page": "https://jackmorton.com/about/careers",
    "src": "h1b"
   },
   {
@@ -27905,15 +26231,6 @@
    "label": "OMNIUPDATE INC D/B/A MODERN CAMPUS",
    "website": "moderncampus.com",
    "page": "https://moderncampus.com/careers",
-   "src": "h1b"
-  },
-  {
-   "type": "lever",
-   "token": "objective",
-   "url": "jobs.lever.co/objective",
-   "label": "OBJECTIVE GROUP INC",
-   "website": "objective.com",
-   "page": "https://www.objective.com/about/careers",
    "src": "h1b"
   },
   {
@@ -27995,25 +26312,7 @@
    "url": "boards.greenhouse.io/embed/job_board/js?for=qualifieddigital",
    "label": "QUALIFIED DIGITAL LLC",
    "website": "qualifiedigital.com",
-   "page": "https://qualifiedigital.com/careers",
-   "src": "h1b"
-  },
-  {
-   "type": "lever",
-   "token": "envato-2",
-   "url": "jobs.lever.co/envato-2",
-   "label": "PRISM RESEARCH INC",
-   "website": "prismresearchinc.com",
-   "page": "https://jobs.lever.co/envato-2",
-   "src": "h1b"
-  },
-  {
-   "type": "lever",
-   "token": "envato-2",
-   "url": "jobs.lever.co/envato-2",
-   "label": "PRISM RESEARCH INC",
-   "website": "prismresearchinc.com",
-   "page": "https://jobs.lever.co/envato-2",
+   "page": "https://qualifiedigital.com/careers/",
    "src": "h1b"
   },
   {
@@ -28038,15 +26337,6 @@
    "url": "careers-rovisyseurope.icims.com",
    "label": "ROVISYS COMPANY INC",
    "website": "rovisys.com",
-   "src": "h1b"
-  },
-  {
-   "type": "workable",
-   "token": "hsi-1",
-   "url": "apply.workable.com/hsi-1",
-   "label": "SAFETYSKILLS LLC",
-   "website": "safetyskills.com",
-   "page": "https://hsi.com/solutions/safety-training",
    "src": "h1b"
   },
   {
@@ -28082,7 +26372,7 @@
    "site": "External",
    "label": "STEVENS INSTITUTE OF TECHNOLOGY",
    "website": "stevens.edu",
-   "page": "https://www.stevens.edu/hr/careers-at-stevens",
+   "page": "https://www.stevens.edu/divisions/hr/careers-at-stevens",
    "src": "h1b"
   },
   {
@@ -28120,15 +26410,6 @@
    "label": "ULTIMATE CARE INC",
    "website": "ultimatecareny.com",
    "page": "https://www.ultimatecareny.com/careers",
-   "src": "h1b"
-  },
-  {
-   "type": "bamboohr",
-   "token": "underwatermechanix",
-   "url": "underwatermechanix.bamboohr.com/jobs",
-   "label": "UNDERWATER MECHANIX SERVICES LLC",
-   "website": "underwatermechanix.com",
-   "page": "https://underwatermechanix.com/careers/",
    "src": "h1b"
   },
   {
@@ -28255,16 +26536,6 @@
    "label": "AHA CONSULTING ENGINEERS INC",
    "website": "ahaconsulting.com.au",
    "page": "https://www.aha.com.au/careers/",
-   "src": "h1b"
-  },
-  {
-   "type": "workday",
-   "token": "laalliance.wd5.myworkdayjobs.com",
-   "url": "laalliance.wd5.myworkdayjobs.com/en-US/Alliance_Careers",
-   "site": "Alliance_Careers",
-   "label": "ALLIANCE COLLEGE READY PUBLIC SCHOOLS",
-   "website": "laalliance.org",
-   "page": "https://laalliance.org/careers/",
    "src": "h1b"
   },
   {
@@ -28641,30 +26912,12 @@
    "src": "h1b"
   },
   {
-   "type": "ashby",
-   "token": "graymatter-robotics",
-   "url": "jobs.ashbyhq.com/graymatter-robotics",
-   "label": "GRAYMATTER ROBOTICS INC",
-   "website": "graymatter-robotics.com",
-   "page": "https://factory.graymatter-robotics.com/careers/",
-   "src": "h1b"
-  },
-  {
    "type": "bamboohr",
    "token": "gupta",
    "url": "gupta.bamboohr.com/careers",
    "label": "GUPTA MEDIA HOLDINGS LLC",
    "website": "guptamedia.com",
    "page": "https://www.guptamedia.com/culture-and-careers",
-   "src": "h1b"
-  },
-  {
-   "type": "workable",
-   "token": "joymemories",
-   "url": "apply.workable.com/joymemories",
-   "label": "HAMILTON PLACE STRATEGIES LLC",
-   "website": "hamiltonplace.com",
-   "page": "https://hamiltonplace.com/store/mall_management/job/christmas_photo_set_manager",
    "src": "h1b"
   },
   {
@@ -28875,15 +27128,6 @@
   },
   {
    "type": "bamboohr",
-   "token": "woah",
-   "url": "woah.bamboohr.com/careers",
-   "label": "MICRONESIAN EXOTIC ANIMAL SPECIALTY SVCS P C DBA WISE OWL ANIMAL HOSPITAL",
-   "website": "wiseowl.net",
-   "page": "https://www.wiseowl.net/career-opportunities-at-wise-owl",
-   "src": "h1b"
-  },
-  {
-   "type": "bamboohr",
    "token": "morleybuilders",
    "url": "morleybuilders.bamboohr.com/jobs",
    "label": "MSC SERVICE COMPANY DBA MORLEY BUILDERS INC",
@@ -28898,15 +27142,6 @@
    "label": "NATUVION AMERICAS INC",
    "website": "natuvion.com",
    "page": "https://www.natuvion.com/",
-   "src": "h1b"
-  },
-  {
-   "type": "gh",
-   "token": "developmentseed",
-   "url": "boards.greenhouse.io/developmentseed",
-   "label": "NEW RIGHTS GROUP INC D/B/A DEVELOPMENT SEED",
-   "website": "developmentseed.org",
-   "page": "https://developmentseed.org/careers/general-application/",
    "src": "h1b"
   },
   {
@@ -29370,15 +27605,6 @@
    "src": "h1b"
   },
   {
-   "type": "bamboohr",
-   "token": "zeni",
-   "url": "zeni.bamboohr.com/careers",
-   "label": "ZENI INC",
-   "website": "zeni.ai",
-   "page": "https://www.zeni.ai/careers",
-   "src": "h1b"
-  },
-  {
    "type": "lever",
    "token": "zingtree",
    "url": "jobs.lever.co/zingtree",
@@ -29617,15 +27843,6 @@
    "src": "h1b"
   },
   {
-   "type": "oracle",
-   "token": "egug.fa.us2.oraclecloud.com",
-   "url": "egug.fa.us2.oraclecloud.com",
-   "label": "AMERICAN EXPRESS COMPANY",
-   "website": "americanexpress.com",
-   "page": "https://careers.americanexpress.com/en/sites/CX_1?vanity=americanexpress.com/jobs",
-   "src": "h1b"
-  },
-  {
    "type": "workday",
    "token": "jj.wd5.myworkdayjobs.com",
    "url": "jj.wd5.myworkdayjobs.com/JJ",
@@ -29710,16 +27927,6 @@
    "src": "h1b"
   },
   {
-   "type": "workday",
-   "token": "osv-edf.wd5.myworkdayjobs.com",
-   "url": "osv-edf.wd5.myworkdayjobs.com/EDF_External_Careers",
-   "site": "EDF_External_Careers",
-   "label": "ENVIRONMENTAL DEFENSE FUND INC",
-   "website": "edf.org",
-   "page": "https://www.edf.org/environmental-careers",
-   "src": "h1b"
-  },
-  {
    "type": "gh",
    "token": "aqr",
    "url": "boards.greenhouse.io/embed/job_board/js?for=aqr",
@@ -29746,15 +27953,6 @@
    "label": "CS ENERGY LLC",
    "website": "csenergy.com",
    "page": "https://www.solvenergy.com/careers",
-   "src": "h1b"
-  },
-  {
-   "type": "icims",
-   "token": "pepsico",
-   "url": "careers-pepsico.icims.com",
-   "label": "PEPSICO INC",
-   "website": "pepsico.com",
-   "page": "https://www.pepsicojobs.com/main/",
    "src": "h1b"
   },
   {
@@ -29804,16 +28002,6 @@
    "label": "HAMILTON COLLEGE",
    "website": "hamilton.edu",
    "page": "https://www.hamilton.edu/offices/human-resources/employment/job-opportunities-list?action=display&category=Staff&Go=Go",
-   "src": "h1b"
-  },
-  {
-   "type": "workday",
-   "token": "ffd.wd1.myworkdayjobs.com",
-   "url": "ffd.wd1.myworkdayjobs.com/EmploymentOpportunities",
-   "site": "EmploymentOpportunities",
-   "label": "FAIRFIELD UNIVERSITY",
-   "website": "fairfield.edu",
-   "page": "https://www.fairfield.edu/about/offices-and-departments/human-resources/work-at-fairfield/",
    "src": "h1b"
   },
   {
@@ -30001,26 +28189,6 @@
   },
   {
    "type": "workday",
-   "token": "gorbel.wd501.myworkdayjobs.com",
-   "url": "gorbel.wd501.myworkdayjobs.com/gorbelcareers",
-   "site": "gorbelcareers",
-   "label": "GORBEL INC",
-   "website": "gorbel.com",
-   "page": "https://gorbel.wd501.myworkdayjobs.com/gorbelcareers",
-   "src": "h1b"
-  },
-  {
-   "type": "workday",
-   "token": "gorbel.wd501.myworkdayjobs.com",
-   "url": "gorbel.wd501.myworkdayjobs.com/gorbelcareers",
-   "site": "gorbelcareers",
-   "label": "GORBEL INC",
-   "website": "gorbel.com",
-   "page": "https://gorbel.wd501.myworkdayjobs.com/gorbelcareers",
-   "src": "h1b"
-  },
-  {
-   "type": "workday",
    "token": "mizuho.wd1.myworkdayjobs.com",
    "url": "mizuho.wd1.myworkdayjobs.com/mizuhoamericas",
    "site": "mizuhoamericas",
@@ -30084,15 +28252,6 @@
    "src": "h1b"
   },
   {
-   "type": "icims",
-   "token": "aurobindousa",
-   "url": "careers-aurobindousa.icims.com",
-   "label": "AUROBINDO PHARMA USA INC",
-   "website": "aurobindousa.com",
-   "page": "https://careers.aurobindousa.com/aurobindousa",
-   "src": "h1b"
-  },
-  {
    "type": "eightfold",
    "token": "micron",
    "url": "micron.eightfold.ai",
@@ -30149,15 +28308,6 @@
    "src": "h1b"
   },
   {
-   "type": "gh",
-   "token": "matlensilver",
-   "url": "boards-api.greenhouse.io/v1/boards/matlensilver",
-   "label": "THE MATLEN SILVER GROUP INC",
-   "website": "matlensilver.com",
-   "page": "https://matlensilver.com/careers-ms/",
-   "src": "h1b"
-  },
-  {
    "type": "oracle",
    "token": "tulane-ibqejb.fa.ocs.oraclecloud.com",
    "url": "tulane-ibqejb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001",
@@ -30174,15 +28324,6 @@
    "label": "MEDTRONIC INC",
    "website": "medtronic.com",
    "page": "https://www.medtronic.com/jobs",
-   "src": "h1b"
-  },
-  {
-   "type": "icims",
-   "token": "tuftscareers",
-   "url": "careers-tuftscareers.icims.com",
-   "label": "TUFTS UNIVERSITY",
-   "website": "tufts.edu",
-   "page": "https://jobs.tufts.edu/",
    "src": "h1b"
   },
   {
@@ -30273,26 +28414,6 @@
    "src": "h1b"
   },
   {
-   "type": "workday",
-   "token": "umiami.wd1.myworkdayjobs.com",
-   "url": "umiami.wd1.myworkdayjobs.com/UMCareerStaff",
-   "site": "UMCareerStaff",
-   "label": "UNIVERSITY OF MIAMI",
-   "website": "miami.edu",
-   "page": "https://www.hr.miami.edu/careers/",
-   "src": "h1b"
-  },
-  {
-   "type": "workday",
-   "token": "chop.wd108.myworkdayjobs.com",
-   "url": "chop.wd108.myworkdayjobs.com/CHOPExternalCareers",
-   "site": "CHOPExternalCareers",
-   "label": "THE CHILDREN S HOSPITAL OF PHILADELPHIA",
-   "website": "chop.edu",
-   "page": "https://careers.chop.edu/us/en",
-   "src": "h1b"
-  },
-  {
    "type": "lever",
    "token": "zoox",
    "url": "jobs.lever.co/zoox",
@@ -30332,15 +28453,6 @@
    "src": "h1b"
   },
   {
-   "type": "eightfold",
-   "token": "bostonscientific",
-   "url": "bostonscientific.eightfold.ai",
-   "label": "BOSTON SCIENTIFIC CORPORATION",
-   "website": "bostonscientific.com",
-   "page": "https://www.bostonscientific.com/en-US/careers.html",
-   "src": "h1b"
-  },
-  {
    "type": "workday",
    "token": "motorolasolutions.wd5.myworkdayjobs.com",
    "url": "motorolasolutions.wd5.myworkdayjobs.com/Careers",
@@ -30357,7 +28469,7 @@
    "site": "External",
    "label": "EMBRY RIDDLE AERONAUTICAL UNIVERSITY",
    "website": "erau.edu",
-   "page": "https://careers.erau.edu/",
+   "page": "https://erau.edu/careers",
    "src": "h1b"
   },
   {
@@ -30579,39 +28691,12 @@
    "src": "h1b"
   },
   {
-   "type": "eightfold",
-   "token": "chevron",
-   "url": "chevron.eightfold.ai",
-   "label": "CHEVRON CORP",
-   "website": "chevron.com",
-   "page": "https://careers.chevron.com/",
-   "src": "h1b"
-  },
-  {
    "type": "workday",
    "token": "analogdevices.wd1.myworkdayjobs.com",
    "url": "analogdevices.wd1.myworkdayjobs.com/External",
    "site": "External",
    "label": "ANALOG DEVICES INC",
    "website": "analog.com",
-   "src": "h1b"
-  },
-  {
-   "type": "workday",
-   "token": "hl.wd1.myworkdayjobs.com",
-   "url": "hl.wd1.myworkdayjobs.com",
-   "label": "HOULIHAN LOKEY INC",
-   "website": "hl.com",
-   "page": "https://hl.com/",
-   "src": "h1b"
-  },
-  {
-   "type": "oracle",
-   "token": "ejnd.fa.us2.oraclecloud.com",
-   "url": "ejnd.fa.us2.oraclecloud.com",
-   "label": "HOULIHAN LOKEY INC",
-   "website": "hl.com",
-   "page": "https://hl.com/",
    "src": "h1b"
   },
   {
@@ -30742,15 +28827,6 @@
    "label": "BROADCOM CORPORATION",
    "website": "broadcom.com",
    "page": "https://www.broadcom.com/company/careers",
-   "src": "h1b"
-  },
-  {
-   "type": "eightfold",
-   "token": "vs-errors",
-   "url": "vs-errors.eightfold.ai",
-   "label": "DPR CONSTRUCTION",
-   "website": "dpr.com",
-   "page": "https://careers.dpr.com/careers",
    "src": "h1b"
   },
   {
@@ -30986,7 +29062,7 @@
    "site": "AMH",
    "label": "AMERIHOME MORTGAGE COMPANY LLC",
    "website": "amerihome.com",
-   "page": "https://amerihome.com/careers",
+   "page": "https://www.amerihome.com/careers",
    "src": "h1b"
   },
   {
@@ -30996,15 +29072,6 @@
    "label": "NATIONAL VISION INC",
    "website": "nationalvision.com",
    "page": "https://www.nationalvision.com/careers/doctor-optometry/od-career-opportunities/",
-   "src": "h1b"
-  },
-  {
-   "type": "oracle",
-   "token": "fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com",
-   "url": "fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com",
-   "label": "NAVY FEDERAL CREDIT UNION",
-   "website": "navyfederal.org",
-   "page": "https://www.navyfederal.org/",
    "src": "h1b"
   },
   {
@@ -31175,25 +29242,7 @@
    "url": "fa-evyu-saasfaprod1.fa.ocs.oraclecloud.com",
    "label": "EAST TENNESSEE STATE UNIVERSITY",
    "website": "etsu.edu",
-   "page": "https://www.etsu.edu/ehome/",
-   "src": "h1b"
-  },
-  {
-   "type": "icims",
-   "token": "ozk",
-   "url": "careers-ozk.icims.com",
-   "label": "BANK OZK",
-   "website": "ozk.com",
-   "page": "https://careers.ozk.com/career-home/",
-   "src": "h1b"
-  },
-  {
-   "type": "icims",
-   "token": "rivian",
-   "url": "careers-rivian.icims.com",
-   "label": "RIVIAN LLC",
-   "website": "rivian.com",
-   "page": "https://careers.rivian.com/careers-home/",
+   "page": "https://www.etsu.edu/",
    "src": "h1b"
   },
   {
@@ -31234,15 +29283,6 @@
    "src": "h1b"
   },
   {
-   "type": "icims",
-   "token": "primehealthcare",
-   "url": "careers-primehealthcare.icims.com",
-   "label": "BIO MED SERVICES INC",
-   "website": "biomedservicesinc.com",
-   "page": "https://biomedservicesinc.com/careers/",
-   "src": "h1b"
-  },
-  {
    "type": "oracle",
    "token": "eicl.fa.em5.oraclecloud.com",
    "url": "eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP",
@@ -31259,16 +29299,6 @@
    "label": "NORTHWEST MISSOURI STATE UNIVERSITY",
    "website": "nwmissouri.edu",
    "page": "https://nwmissouri.edu/",
-   "src": "h1b"
-  },
-  {
-   "type": "workday",
-   "token": "saintfrancis.wd115.myworkdayjobs.com",
-   "url": "saintfrancis.wd115.myworkdayjobs.com/External",
-   "site": "External",
-   "label": "SAINT FRANCIS HEALTH SYSTEM",
-   "website": "saintfrancis.com",
-   "page": "https://www.saintfrancis.com/",
    "src": "h1b"
   },
   {
@@ -31315,6 +29345,15 @@
    "label": "WORLD FUEL SERVICES CORPORATION",
    "website": "spireflight.com",
    "page": "https://www.worldfuel.com/careers/",
+   "src": "h1b"
+  },
+  {
+   "type": "eightfold",
+   "token": "vs-errors",
+   "url": "vs-errors.eightfold.ai",
+   "label": "INFINEON TECHNOLOGIES LLC",
+   "website": "infineon.com",
+   "page": "https://jobs.infineon.com/careers",
    "src": "h1b"
   },
   {
@@ -31491,15 +29530,6 @@
    "src": "h1b"
   },
   {
-   "type": "icims",
-   "token": "incyte",
-   "url": "careers-incyte.icims.com",
-   "label": "INCYTE CORPORATION",
-   "website": "incyte.com",
-   "page": "https://careers.incyte.com/jobs",
-   "src": "h1b"
-  },
-  {
    "type": "ashby",
    "token": "sophos",
    "url": "jobs.ashbyhq.com/sophos",
@@ -31586,15 +29616,6 @@
    "label": "HIGHMARK INC",
    "website": "highmark.com",
    "page": "https://careers.highmarkhealth.org/",
-   "src": "h1b"
-  },
-  {
-   "type": "successfactors",
-   "token": "knappag",
-   "url": "career2.successfactors.eu/career?company=knappag",
-   "label": "KNAPP INC",
-   "website": "knapp.com",
-   "page": "https://www.knapp.com/",
    "src": "h1b"
   },
   {
@@ -31785,15 +29806,6 @@
    "src": "h1b"
   },
   {
-   "type": "oracle",
-   "token": "hcwp.fa.us2.oraclecloud.com",
-   "url": "hcwp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Philippines",
-   "label": "II-VI INCORPORATED",
-   "website": "ii-vi.com",
-   "page": "https://www.coherent.com/company/careers/job-search",
-   "src": "h1b"
-  },
-  {
    "type": "workday",
    "token": "miamioh.wd5.myworkdayjobs.com",
    "url": "miamioh.wd5.myworkdayjobs.com/miamioh-staff",
@@ -31869,31 +29881,12 @@
    "src": "h1b"
   },
   {
-   "type": "gh",
-   "token": "insurify",
-   "url": "boards.greenhouse.io/insurify",
-   "label": "INSURIFY INC",
-   "website": "insurify.com",
-   "page": "https://insurify.com/company/careers/",
-   "src": "h1b"
-  },
-  {
    "type": "lever",
    "token": "lendbuzz",
    "url": "jobs.lever.co/lendbuzz",
    "label": "LENDBUZZ INC",
    "website": "lendbuzz.com",
    "page": "https://www.lendbuzz.com/careers",
-   "src": "h1b"
-  },
-  {
-   "type": "workday",
-   "token": "itron.wd5.myworkdayjobs.com",
-   "url": "itron.wd5.myworkdayjobs.com/Early_Careers",
-   "site": "Early_Careers",
-   "label": "ITRON INC",
-   "website": "itron.com",
-   "page": "https://na.itron.com/careers",
    "src": "h1b"
   },
   {
@@ -32058,15 +30051,6 @@
    "src": "h1b"
   },
   {
-   "type": "bamboohr",
-   "token": "eastlandfood",
-   "url": "eastlandfood.bamboohr.com/careers",
-   "label": "EASTLAND FOOD CORPORATION",
-   "website": "eastlandfood.com",
-   "page": "https://eastlandfood.com/careers",
-   "src": "h1b"
-  },
-  {
    "type": "gh",
    "token": "eh2",
    "url": "boards.greenhouse.io/embed/job_board/js?for=eh2",
@@ -32110,16 +30094,6 @@
    "label": "GRAND VALLEY STATE UNIVERSITY",
    "website": "gvsu.edu",
    "page": "https://www.gvsu.edu/hro/jobs-at-grand-valley-state-university-1194.htm",
-   "src": "h1b"
-  },
-  {
-   "type": "workday",
-   "token": "vhr-jazz.wd1.myworkdayjobs.com",
-   "url": "vhr-jazz.wd1.myworkdayjobs.com/JazzPharmaceuticals",
-   "site": "JazzPharmaceuticals",
-   "label": "JAZZ PHARMACEUTICALS INC",
-   "website": "jazzpharma.com",
-   "page": "https://careers.jazzpharma.com/job/palo-alto/associate-director-medical-affairs-evidence-governance-and-portfolio-operations/50396/104389335296",
    "src": "h1b"
   },
   {
@@ -32185,36 +30159,6 @@
    "site": "AirgasExternalCareer",
    "label": "AIRGAS INC",
    "website": "airgas.com",
-   "src": "h1b"
-  },
-  {
-   "type": "workday",
-   "token": "franklintempleton.wd5.myworkdayjobs.com",
-   "url": "franklintempleton.wd5.myworkdayjobs.com/Jobs-WAM",
-   "site": "Jobs-WAM",
-   "label": "WESTERN ASSET MANAGEMENT",
-   "website": "westernasset.com",
-   "page": "https://franklintempleton.wd5.myworkdayjobs.com/Jobs-WAM",
-   "src": "h1b"
-  },
-  {
-   "type": "workday",
-   "token": "franklintempleton.wd5.myworkdayjobs.com",
-   "url": "franklintempleton.wd5.myworkdayjobs.com/Jobs-WAM",
-   "site": "Jobs-WAM",
-   "label": "WESTERN ASSET MANAGEMENT",
-   "website": "westernasset.com",
-   "page": "https://franklintempleton.wd5.myworkdayjobs.com/Jobs-WAM",
-   "src": "h1b"
-  },
-  {
-   "type": "workday",
-   "token": "richmond.wd5.myworkdayjobs.com",
-   "url": "richmond.wd5.myworkdayjobs.com/staff_faculty",
-   "site": "staff_faculty",
-   "label": "UNIVERSITY OF RICHMOND",
-   "website": "richmond.edu",
-   "page": "https://hr.richmond.edu/careers/index.html",
    "src": "h1b"
   },
   {
@@ -32329,25 +30273,6 @@
    "label": "GALILEO FINANCIAL TECHNOLOGIES LLC",
    "website": "galileo-ft.com",
    "page": "https://tech.sofi.com/careers/",
-   "src": "h1b"
-  },
-  {
-   "type": "workday",
-   "token": "saintlukes.wd1.myworkdayjobs.com",
-   "url": "saintlukes.wd1.myworkdayjobs.com/en-US/saintlukeshealthcareers",
-   "site": "saintlukeshealthcareers",
-   "label": "MISSOURI BAPTIST SULLIVAN HOSPITAL",
-   "website": "missouribaptistsullivan.org",
-   "page": "https://www.bjccareers.org/",
-   "src": "h1b"
-  },
-  {
-   "type": "icims",
-   "token": "bjc",
-   "url": "careers-bjc.icims.com",
-   "label": "MISSOURI BAPTIST SULLIVAN HOSPITAL",
-   "website": "missouribaptistsullivan.org",
-   "page": "https://www.bjccareers.org/",
    "src": "h1b"
   },
   {
@@ -32597,15 +30522,6 @@
   },
   {
    "type": "gh",
-   "token": "cascadeloans",
-   "url": "boards.greenhouse.io/embed/job_board/js?for=cascadeloans",
-   "label": "CASCADE FINANCIAL SERVICES",
-   "website": "cascadeloans.com",
-   "page": "https://www.cascadeloans.com/about-us/careers/",
-   "src": "h1b"
-  },
-  {
-   "type": "gh",
    "token": "dynetherapeutics",
    "url": "boards.greenhouse.io/embed/job_board/js?for=dynetherapeutics",
    "label": "DYNE THERAPEUTICS INC",
@@ -32725,7 +30641,7 @@
    "url": "boards.greenhouse.io/embed/job_board/js?for=kymeratherapeutics",
    "label": "KYMERA THERAPEUTICS INC",
    "website": "kymeratx.com",
-   "page": "https://www.kymeratx.com/gh-jobs/associate-director-or-director-clinical-scientist/?gh_jid=7979935003",
+   "page": "https://www.kymeratx.com/gh-jobs/senior-field-director-derm/?gh_jid=8234606003",
    "src": "h1b"
   },
   {
@@ -32774,25 +30690,6 @@
    "label": "NETGEAR INC",
    "website": "netgear.com",
    "page": "https://www.netgear.com/about/careers/sanjose-usa/",
-   "src": "h1b"
-  },
-  {
-   "type": "workday",
-   "token": "saintlukes.wd1.myworkdayjobs.com",
-   "url": "saintlukes.wd1.myworkdayjobs.com/en-US/saintlukeshealthcareers",
-   "site": "saintlukeshealthcareers",
-   "label": "PARKLAND HEALTH CENTER",
-   "website": "parklandhealthcenter.org",
-   "page": "https://www.bjccareers.org/",
-   "src": "h1b"
-  },
-  {
-   "type": "icims",
-   "token": "bjc",
-   "url": "careers-bjc.icims.com",
-   "label": "PARKLAND HEALTH CENTER",
-   "website": "parklandhealthcenter.org",
-   "page": "https://www.bjccareers.org/",
    "src": "h1b"
   },
   {
@@ -40570,6 +38467,20 @@
    "src": "yc",
    "page": "https://www.openunit.com/jobs",
    "crawledAt": 1798097168087
+  },
+  {
+   "title": "Senior Editor",
+   "url": "https://www.business.com/articles/hiring-timeline/#senior-editor",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Flowglad",
+   "website": "flowglad.com",
+   "src": "nyc",
+   "page": "https://www.flowglad.com/compare/flowglad-vs-hiring-a-team",
+   "crawledAt": 1798146729057
   },
   {
    "title": "For Product Designers",
@@ -72556,6 +70467,96 @@
    "crawledAt": 1798100263543
   },
   {
+   "title": "Business Development Representative",
+   "url": "https://www.arzana.com/careers/#business-development-representative",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Arzana",
+   "website": "arzana.com",
+   "src": "nyc",
+   "page": "https://www.arzana.com/careers/",
+   "crawledAt": 1798146721956
+  },
+  {
+   "title": "Account Executive",
+   "url": "https://www.arzana.com/careers/#account-executive",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Arzana",
+   "website": "arzana.com",
+   "src": "nyc",
+   "page": "https://www.arzana.com/careers/",
+   "crawledAt": 1798146721956
+  },
+  {
+   "title": "Senior Account Executive",
+   "url": "https://www.arzana.com/careers/#senior-account-executive",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Arzana",
+   "website": "arzana.com",
+   "src": "nyc",
+   "page": "https://www.arzana.com/careers/",
+   "crawledAt": 1798146721956
+  },
+  {
+   "title": "Forward Deployed Engineer",
+   "url": "https://www.arzana.com/careers/#forward-deployed-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Arzana",
+   "website": "arzana.com",
+   "src": "nyc",
+   "page": "https://www.arzana.com/careers/",
+   "crawledAt": 1798146721956
+  },
+  {
+   "title": "Business Development Representative",
+   "url": "https://www.arzana.com/careers/business-development-representative/",
+   "datePosted": "2026-12-13",
+   "locations": [
+    "New York, NY, US",
+    "Remote"
+   ],
+   "employmentType": "FULL_TIME",
+   "startDate": null,
+   "via": "jsonld",
+   "company": "Arzana",
+   "website": "arzana.com",
+   "src": "nyc",
+   "page": "https://www.arzana.com/careers/",
+   "crawledAt": 1798146721956
+  },
+  {
+   "title": "Account Executive",
+   "url": "https://www.arzana.com/careers/account-executive/",
+   "datePosted": "2026-12-13",
+   "locations": [
+    "New York, NY, US",
+    "Remote"
+   ],
+   "employmentType": "FULL_TIME",
+   "startDate": null,
+   "via": "jsonld",
+   "company": "Arzana",
+   "website": "arzana.com",
+   "src": "nyc",
+   "page": "https://www.arzana.com/careers/",
+   "crawledAt": 1798146721956
+  },
+  {
    "title": "Senior Digital Marketing Associate, Soho Square Solutions",
    "url": "https://pumpgtm.com/solutions/hiring-signals#senior-digital-marketing-associate-soho-square-solutions",
    "datePosted": null,
@@ -98023,6 +96024,20 @@
    "crawledAt": 1798094953968
   },
   {
+   "title": "Warehouse Maintenance Associate",
+   "url": "https://www.linkedin.com/jobs/search?trk=organization_guest_guest_nav_menu_jobs#warehouse-maintenance-associate",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "ColdTrack",
+   "website": "coldtrack.com",
+   "src": "nyc",
+   "page": "https://www.linkedin.com/company/shipcoldtrack",
+   "crawledAt": 1798146727650
+  },
+  {
    "title": "Data Scientist",
    "url": "https://competera.ai/company/careers#data-scientist",
    "datePosted": null,
@@ -100980,6 +98995,20 @@
    "crawledAt": 1798095145352
   },
   {
+   "title": "Warehouse Maintenance Associate",
+   "url": "https://www.linkedin.com/jobs/search?trk=organization_guest_guest_nav_menu_jobs#warehouse-maintenance-associate",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Forecast",
+   "website": "forecast.app",
+   "src": "nyc",
+   "page": "https://www.linkedin.com/company/accelo",
+   "crawledAt": 1798146728644
+  },
+  {
    "title": "IT Operations Engineer - Warsaw",
    "url": "https://www.fresha.com/careers#it-operations-engineer-warsaw",
    "datePosted": null,
@@ -102274,6 +100303,34 @@
    "website": "goodnation.io",
    "src": "nyc",
    "crawledAt": 1798096377153
+  },
+  {
+   "title": "Be a holistic engineer",
+   "url": "https://www.businessinsider.com/how-to-get-job-ai-startup-google-internships-tips-tech-2025-9#be-a-holistic-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Graphite",
+   "website": "graphite.com",
+   "src": "nyc",
+   "page": "https://graphite.com/careers",
+   "crawledAt": 1798146726158
+  },
+  {
+   "title": "holistic engineer",
+   "url": "https://www.businessinsider.com/how-to-get-job-ai-startup-google-internships-tips-tech-2025-9#holistic-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Graphite",
+   "website": "graphite.com",
+   "src": "nyc",
+   "page": "https://graphite.com/careers",
+   "crawledAt": 1798146726158
   },
   {
    "title": "Intern at Gro",
@@ -112801,6 +110858,20 @@
    "src": "nyc",
    "page": "https://recursiveai.co.jp/join-us",
    "crawledAt": 1798095761018
+  },
+  {
+   "title": "Warehouse Maintenance Associate",
+   "url": "https://www.linkedin.com/jobs/search?trk=organization_guest_guest_nav_menu_jobs#warehouse-maintenance-associate",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Refinery29",
+   "website": "refinery29.com",
+   "src": "nyc",
+   "page": "https://www.linkedin.com/company/refinery29",
+   "crawledAt": 1798146746077
   },
   {
    "title": "Telephone Operator cum Customer Care Executive",
@@ -147785,6 +145856,146 @@
    "crawledAt": 1798093898151
   },
   {
+   "title": "Partnerships & Business Development Manager",
+   "url": "https://www.gameloft.com/careers#partnerships-business-development-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "FRESHPLANET INC",
+   "website": "freshplanet.com",
+   "src": "h1b",
+   "page": "https://www.gameloft.com/",
+   "crawledAt": 1798147626160
+  },
+  {
+   "title": "[Dungeons & Dragons PC-Console] Chef de Produit Senior - Senior Product Manager",
+   "url": "https://www.gameloft.com/jobs/%5BDungeons%20%26%20Dragons%20PC-Console%5D%20Chef%20de%20Produit%20Senior%20-%20Senior%20Product%20Manager-8945145",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "FRESHPLANET INC",
+   "website": "freshplanet.com",
+   "src": "h1b",
+   "page": "https://www.gameloft.com/",
+   "crawledAt": 1798147626160
+  },
+  {
+   "title": "[Dungeons & Dragons PC-Console] Chef de Produit Marketing Senior - Senior Product Marketing Manager",
+   "url": "https://www.gameloft.com/jobs/%5BDungeons%20%26%20Dragons%20PC-Console%5D%20Chef%20de%20Produit%20Marketing%20Senior%20-%20Senior%20Product%20Marketing%20Manager-8945098",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "FRESHPLANET INC",
+   "website": "freshplanet.com",
+   "src": "h1b",
+   "page": "https://www.gameloft.com/",
+   "crawledAt": 1798147626160
+  },
+  {
+   "title": "DataLake Data Engineer",
+   "url": "https://www.gameloft.com/jobs/DataLake%20Data%20Engineer-8944142",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "FRESHPLANET INC",
+   "website": "freshplanet.com",
+   "src": "h1b",
+   "page": "https://www.gameloft.com/",
+   "crawledAt": 1798147626160
+  },
+  {
+   "title": "ASO/SEO Manager",
+   "url": "https://www.gameloft.com/jobs/ASO%2FSEO%20Manager-8939189",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "FRESHPLANET INC",
+   "website": "freshplanet.com",
+   "src": "h1b",
+   "page": "https://www.gameloft.com/",
+   "crawledAt": 1798147626160
+  },
+  {
+   "title": "Senior Product Manager",
+   "url": "https://www.gameloft.com/jobs/Senior%20Product%20Manager-8935043",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "FRESHPLANET INC",
+   "website": "freshplanet.com",
+   "src": "h1b",
+   "page": "https://www.gameloft.com/",
+   "crawledAt": 1798147626160
+  },
+  {
+   "title": "Game Designer (Senior)",
+   "url": "https://www.gameloft.com/jobs/Game%20Designer%20(Senior)-8935002",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "FRESHPLANET INC",
+   "website": "freshplanet.com",
+   "src": "h1b",
+   "page": "https://www.gameloft.com/",
+   "crawledAt": 1798147626160
+  },
+  {
+   "title": "3D Artist (Generalist)",
+   "url": "https://www.gameloft.com/jobs/3D%20Artist%20(Generalist)-8934572",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "FRESHPLANET INC",
+   "website": "freshplanet.com",
+   "src": "h1b",
+   "page": "https://www.gameloft.com/",
+   "crawledAt": 1798147626160
+  },
+  {
+   "title": "QA Engineer Intern (Automation QA)",
+   "url": "https://www.gameloft.com/jobs/QA%20Engineer%20Intern%20(Automation%20QA)-8931720",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": "INTERN",
+   "startDate": null,
+   "via": "link",
+   "company": "FRESHPLANET INC",
+   "website": "freshplanet.com",
+   "src": "h1b",
+   "page": "https://www.gameloft.com/",
+   "crawledAt": 1798147626160
+  },
+  {
+   "title": "Digital Project Manager",
+   "url": "https://www.gameloft.com/jobs/Digital%20Project%20Manager-8918600",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "FRESHPLANET INC",
+   "website": "freshplanet.com",
+   "src": "h1b",
+   "page": "https://www.gameloft.com/",
+   "crawledAt": 1798147626160
+  },
+  {
    "title": "Associate",
    "url": "https://elvingerhoss.lu/join-us/your-profile/associate",
    "datePosted": null,
@@ -149396,6 +147607,146 @@
    "src": "h1b",
    "page": "https://www.sillscummis.com/careers/",
    "crawledAt": 1798093875331
+  },
+  {
+   "title": "Partnerships & Business Development Manager",
+   "url": "https://www.gameloft.com/careers#partnerships-business-development-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "GAMELOFT INC",
+   "website": "gameloft.com",
+   "src": "h1b",
+   "page": "https://www.gameloft.com/jobs",
+   "crawledAt": 1798147626555
+  },
+  {
+   "title": "[Dungeons & Dragons PC-Console] Chef de Produit Senior - Senior Product Manager",
+   "url": "https://www.gameloft.com/jobs/%5BDungeons%20%26%20Dragons%20PC-Console%5D%20Chef%20de%20Produit%20Senior%20-%20Senior%20Product%20Manager-8945145",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "GAMELOFT INC",
+   "website": "gameloft.com",
+   "src": "h1b",
+   "page": "https://www.gameloft.com/jobs",
+   "crawledAt": 1798147626555
+  },
+  {
+   "title": "[Dungeons & Dragons PC-Console] Chef de Produit Marketing Senior - Senior Product Marketing Manager",
+   "url": "https://www.gameloft.com/jobs/%5BDungeons%20%26%20Dragons%20PC-Console%5D%20Chef%20de%20Produit%20Marketing%20Senior%20-%20Senior%20Product%20Marketing%20Manager-8945098",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "GAMELOFT INC",
+   "website": "gameloft.com",
+   "src": "h1b",
+   "page": "https://www.gameloft.com/jobs",
+   "crawledAt": 1798147626555
+  },
+  {
+   "title": "DataLake Data Engineer",
+   "url": "https://www.gameloft.com/jobs/DataLake%20Data%20Engineer-8944142",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "GAMELOFT INC",
+   "website": "gameloft.com",
+   "src": "h1b",
+   "page": "https://www.gameloft.com/jobs",
+   "crawledAt": 1798147626555
+  },
+  {
+   "title": "ASO/SEO Manager",
+   "url": "https://www.gameloft.com/jobs/ASO%2FSEO%20Manager-8939189",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "GAMELOFT INC",
+   "website": "gameloft.com",
+   "src": "h1b",
+   "page": "https://www.gameloft.com/jobs",
+   "crawledAt": 1798147626555
+  },
+  {
+   "title": "Senior Product Manager",
+   "url": "https://www.gameloft.com/jobs/Senior%20Product%20Manager-8935043",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "GAMELOFT INC",
+   "website": "gameloft.com",
+   "src": "h1b",
+   "page": "https://www.gameloft.com/jobs",
+   "crawledAt": 1798147626555
+  },
+  {
+   "title": "Game Designer (Senior)",
+   "url": "https://www.gameloft.com/jobs/Game%20Designer%20(Senior)-8935002",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "GAMELOFT INC",
+   "website": "gameloft.com",
+   "src": "h1b",
+   "page": "https://www.gameloft.com/jobs",
+   "crawledAt": 1798147626555
+  },
+  {
+   "title": "3D Artist (Generalist)",
+   "url": "https://www.gameloft.com/jobs/3D%20Artist%20(Generalist)-8934572",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "GAMELOFT INC",
+   "website": "gameloft.com",
+   "src": "h1b",
+   "page": "https://www.gameloft.com/jobs",
+   "crawledAt": 1798147626555
+  },
+  {
+   "title": "QA Engineer Intern (Automation QA)",
+   "url": "https://www.gameloft.com/jobs/QA%20Engineer%20Intern%20(Automation%20QA)-8931720",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": "INTERN",
+   "startDate": null,
+   "via": "link",
+   "company": "GAMELOFT INC",
+   "website": "gameloft.com",
+   "src": "h1b",
+   "page": "https://www.gameloft.com/jobs",
+   "crawledAt": 1798147626555
+  },
+  {
+   "title": "Digital Project Manager",
+   "url": "https://www.gameloft.com/jobs/Digital%20Project%20Manager-8918600",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "GAMELOFT INC",
+   "website": "gameloft.com",
+   "src": "h1b",
+   "page": "https://www.gameloft.com/jobs",
+   "crawledAt": 1798147626555
   },
   {
    "title": "Partner Growth Strategist - UK/Europe",
@@ -198767,6 +197118,510 @@
    "crawledAt": 1798093841785
   },
   {
+   "title": "Data Engineer - Data Platforms",
+   "url": "https://eitacies.com/careers/professionals/#data-engineer-data-platforms",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "EITACIES INC",
+   "website": "eitacies.com",
+   "src": "h1b",
+   "page": "https://eitacies.com/careers/professionals/",
+   "crawledAt": 1798147574328
+  },
+  {
+   "title": "End-to-End Test Engineer",
+   "url": "https://eitacies.com/careers/professionals/#end-to-end-test-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "EITACIES INC",
+   "website": "eitacies.com",
+   "src": "h1b",
+   "page": "https://eitacies.com/careers/professionals/",
+   "crawledAt": 1798147574328
+  },
+  {
+   "title": "Salesforce Developer",
+   "url": "https://eitacies.com/careers/professionals/#salesforce-developer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "EITACIES INC",
+   "website": "eitacies.com",
+   "src": "h1b",
+   "page": "https://eitacies.com/careers/professionals/",
+   "crawledAt": 1798147574328
+  },
+  {
+   "title": "Project Manager - SCM",
+   "url": "https://eitacies.com/careers/professionals/#project-manager-scm",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "EITACIES INC",
+   "website": "eitacies.com",
+   "src": "h1b",
+   "page": "https://eitacies.com/careers/professionals/",
+   "crawledAt": 1798147574328
+  },
+  {
+   "title": "API Developer",
+   "url": "https://eitacies.com/careers/professionals/#api-developer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "EITACIES INC",
+   "website": "eitacies.com",
+   "src": "h1b",
+   "page": "https://eitacies.com/careers/professionals/",
+   "crawledAt": 1798147574328
+  },
+  {
+   "title": "UI Developer",
+   "url": "https://eitacies.com/careers/professionals/#ui-developer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "EITACIES INC",
+   "website": "eitacies.com",
+   "src": "h1b",
+   "page": "https://eitacies.com/careers/professionals/",
+   "crawledAt": 1798147574328
+  },
+  {
+   "title": "Identity & Access Management IAM Security Architect / Consultant",
+   "url": "https://eitacies.com/careers/professionals/#identity-access-management-iam-security-architect-consultant",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "EITACIES INC",
+   "website": "eitacies.com",
+   "src": "h1b",
+   "page": "https://eitacies.com/careers/professionals/",
+   "crawledAt": 1798147574328
+  },
+  {
+   "title": "Senior Maximo Developer",
+   "url": "https://eitacies.com/careers/professionals/#senior-maximo-developer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "EITACIES INC",
+   "website": "eitacies.com",
+   "src": "h1b",
+   "page": "https://eitacies.com/careers/professionals/",
+   "crawledAt": 1798147574328
+  },
+  {
+   "title": "React Engineer",
+   "url": "https://eitacies.com/careers/professionals/#react-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "EITACIES INC",
+   "website": "eitacies.com",
+   "src": "h1b",
+   "page": "https://eitacies.com/careers/professionals/",
+   "crawledAt": 1798147574328
+  },
+  {
+   "title": "AI/ML Engineer",
+   "url": "https://eitacies.com/careers/professionals/#ai-ml-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "EITACIES INC",
+   "website": "eitacies.com",
+   "src": "h1b",
+   "page": "https://eitacies.com/careers/professionals/",
+   "crawledAt": 1798147574328
+  },
+  {
+   "title": "Senior Network Software Engineer - EVPN VXLAN Data Plane",
+   "url": "https://eitacies.com/careers/professionals/#senior-network-software-engineer-evpn-vxlan-data-plane",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "EITACIES INC",
+   "website": "eitacies.com",
+   "src": "h1b",
+   "page": "https://eitacies.com/careers/professionals/",
+   "crawledAt": 1798147574328
+  },
+  {
+   "title": "Java Backend Engineer",
+   "url": "https://eitacies.com/careers/professionals/#java-backend-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "EITACIES INC",
+   "website": "eitacies.com",
+   "src": "h1b",
+   "page": "https://eitacies.com/careers/professionals/",
+   "crawledAt": 1798147574328
+  },
+  {
+   "title": "Saviynt Tech Lead / Architect",
+   "url": "https://eitacies.com/careers/professionals/#saviynt-tech-lead-architect",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "EITACIES INC",
+   "website": "eitacies.com",
+   "src": "h1b",
+   "page": "https://eitacies.com/careers/professionals/",
+   "crawledAt": 1798147574328
+  },
+  {
+   "title": "Mid-Level Full Stack Java Developer",
+   "url": "https://eitacies.com/careers/professionals/#mid-level-full-stack-java-developer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "EITACIES INC",
+   "website": "eitacies.com",
+   "src": "h1b",
+   "page": "https://eitacies.com/careers/professionals/",
+   "crawledAt": 1798147574328
+  },
+  {
+   "title": "Workday Actimize IFM Developer",
+   "url": "https://eitacies.com/careers/professionals/#workday-actimize-ifm-developer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "EITACIES INC",
+   "website": "eitacies.com",
+   "src": "h1b",
+   "page": "https://eitacies.com/careers/professionals/",
+   "crawledAt": 1798147574328
+  },
+  {
+   "title": "Senior Corvision Developer",
+   "url": "https://eitacies.com/careers/professionals/#senior-corvision-developer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "EITACIES INC",
+   "website": "eitacies.com",
+   "src": "h1b",
+   "page": "https://eitacies.com/careers/professionals/",
+   "crawledAt": 1798147574328
+  },
+  {
+   "title": "QA Automation Engineer",
+   "url": "https://eitacies.com/careers/professionals/#qa-automation-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "EITACIES INC",
+   "website": "eitacies.com",
+   "src": "h1b",
+   "page": "https://eitacies.com/careers/professionals/",
+   "crawledAt": 1798147574328
+  },
+  {
+   "title": "GCP Data Engineer",
+   "url": "https://eitacies.com/careers/professionals/#gcp-data-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "EITACIES INC",
+   "website": "eitacies.com",
+   "src": "h1b",
+   "page": "https://eitacies.com/careers/professionals/",
+   "crawledAt": 1798147574328
+  },
+  {
+   "title": "Data Engineer - Data Platforms",
+   "url": "https://www.eitacies.com/careers/professionals/#data-engineer-data-platforms",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "EITACIES INC",
+   "website": "eitacies.com",
+   "src": "h1b",
+   "page": "https://eitacies.com/careers/professionals/",
+   "crawledAt": 1798147574328
+  },
+  {
+   "title": "End-to-End Test Engineer",
+   "url": "https://www.eitacies.com/careers/professionals/#end-to-end-test-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "EITACIES INC",
+   "website": "eitacies.com",
+   "src": "h1b",
+   "page": "https://eitacies.com/careers/professionals/",
+   "crawledAt": 1798147574328
+  },
+  {
+   "title": "Salesforce Developer",
+   "url": "https://www.eitacies.com/careers/professionals/#salesforce-developer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "EITACIES INC",
+   "website": "eitacies.com",
+   "src": "h1b",
+   "page": "https://eitacies.com/careers/professionals/",
+   "crawledAt": 1798147574328
+  },
+  {
+   "title": "Project Manager - SCM",
+   "url": "https://www.eitacies.com/careers/professionals/#project-manager-scm",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "EITACIES INC",
+   "website": "eitacies.com",
+   "src": "h1b",
+   "page": "https://eitacies.com/careers/professionals/",
+   "crawledAt": 1798147574328
+  },
+  {
+   "title": "API Developer",
+   "url": "https://www.eitacies.com/careers/professionals/#api-developer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "EITACIES INC",
+   "website": "eitacies.com",
+   "src": "h1b",
+   "page": "https://eitacies.com/careers/professionals/",
+   "crawledAt": 1798147574328
+  },
+  {
+   "title": "UI Developer",
+   "url": "https://www.eitacies.com/careers/professionals/#ui-developer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "EITACIES INC",
+   "website": "eitacies.com",
+   "src": "h1b",
+   "page": "https://eitacies.com/careers/professionals/",
+   "crawledAt": 1798147574328
+  },
+  {
+   "title": "Identity & Access Management IAM Security Architect / Consultant",
+   "url": "https://www.eitacies.com/careers/professionals/#identity-access-management-iam-security-architect-consultant",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "EITACIES INC",
+   "website": "eitacies.com",
+   "src": "h1b",
+   "page": "https://eitacies.com/careers/professionals/",
+   "crawledAt": 1798147574328
+  },
+  {
+   "title": "Senior Maximo Developer",
+   "url": "https://www.eitacies.com/careers/professionals/#senior-maximo-developer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "EITACIES INC",
+   "website": "eitacies.com",
+   "src": "h1b",
+   "page": "https://eitacies.com/careers/professionals/",
+   "crawledAt": 1798147574328
+  },
+  {
+   "title": "React Engineer",
+   "url": "https://www.eitacies.com/careers/professionals/#react-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "EITACIES INC",
+   "website": "eitacies.com",
+   "src": "h1b",
+   "page": "https://eitacies.com/careers/professionals/",
+   "crawledAt": 1798147574328
+  },
+  {
+   "title": "AI/ML Engineer",
+   "url": "https://www.eitacies.com/careers/professionals/#ai-ml-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "EITACIES INC",
+   "website": "eitacies.com",
+   "src": "h1b",
+   "page": "https://eitacies.com/careers/professionals/",
+   "crawledAt": 1798147574328
+  },
+  {
+   "title": "Senior Network Software Engineer - EVPN VXLAN Data Plane",
+   "url": "https://www.eitacies.com/careers/professionals/#senior-network-software-engineer-evpn-vxlan-data-plane",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "EITACIES INC",
+   "website": "eitacies.com",
+   "src": "h1b",
+   "page": "https://eitacies.com/careers/professionals/",
+   "crawledAt": 1798147574328
+  },
+  {
+   "title": "Java Backend Engineer",
+   "url": "https://www.eitacies.com/careers/professionals/#java-backend-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "EITACIES INC",
+   "website": "eitacies.com",
+   "src": "h1b",
+   "page": "https://eitacies.com/careers/professionals/",
+   "crawledAt": 1798147574328
+  },
+  {
+   "title": "Saviynt Tech Lead / Architect",
+   "url": "https://www.eitacies.com/careers/professionals/#saviynt-tech-lead-architect",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "EITACIES INC",
+   "website": "eitacies.com",
+   "src": "h1b",
+   "page": "https://eitacies.com/careers/professionals/",
+   "crawledAt": 1798147574328
+  },
+  {
+   "title": "Mid-Level Full Stack Java Developer",
+   "url": "https://www.eitacies.com/careers/professionals/#mid-level-full-stack-java-developer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "EITACIES INC",
+   "website": "eitacies.com",
+   "src": "h1b",
+   "page": "https://eitacies.com/careers/professionals/",
+   "crawledAt": 1798147574328
+  },
+  {
+   "title": "Workday Actimize IFM Developer",
+   "url": "https://www.eitacies.com/careers/professionals/#workday-actimize-ifm-developer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "EITACIES INC",
+   "website": "eitacies.com",
+   "src": "h1b",
+   "page": "https://eitacies.com/careers/professionals/",
+   "crawledAt": 1798147574328
+  },
+  {
+   "title": "Senior Corvision Developer",
+   "url": "https://www.eitacies.com/careers/professionals/#senior-corvision-developer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "EITACIES INC",
+   "website": "eitacies.com",
+   "src": "h1b",
+   "page": "https://eitacies.com/careers/professionals/",
+   "crawledAt": 1798147574328
+  },
+  {
+   "title": "QA Automation Engineer",
+   "url": "https://www.eitacies.com/careers/professionals/#qa-automation-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "EITACIES INC",
+   "website": "eitacies.com",
+   "src": "h1b",
+   "page": "https://eitacies.com/careers/professionals/",
+   "crawledAt": 1798147574328
+  },
+  {
+   "title": "GCP Data Engineer",
+   "url": "https://www.eitacies.com/careers/professionals/#gcp-data-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "EITACIES INC",
+   "website": "eitacies.com",
+   "src": "h1b",
+   "page": "https://eitacies.com/careers/professionals/",
+   "crawledAt": 1798147574328
+  },
+  {
    "title": "Senior Interior Designer",
    "url": "https://www.ghafari.com/careers#senior-interior-designer",
    "datePosted": null,
@@ -199789,6 +198644,38 @@
    "src": "h1b",
    "page": "https://www.moffattnichol.com/careers",
    "crawledAt": 1798093850253
+  },
+  {
+   "title": "Controller",
+   "url": "https://nimble.ai/careers/job?id=4555613009",
+   "datePosted": "2026-12-15T19:48:49-05:00",
+   "locations": [
+    "San Francisco, CA, US"
+   ],
+   "employmentType": "",
+   "startDate": null,
+   "via": "jsonld",
+   "company": "NIMBLE ROBOTICS INC",
+   "website": "nimble.ai",
+   "src": "h1b",
+   "page": "https://nimble.ai/careers",
+   "crawledAt": 1798147569050
+  },
+  {
+   "title": "Member of Technical Staff",
+   "url": "https://nimble.ai/careers/job?id=4100984009",
+   "datePosted": "2026-01-19T12:27:04-05:00",
+   "locations": [
+    "San Francisco, CA, US"
+   ],
+   "employmentType": "",
+   "startDate": null,
+   "via": "jsonld",
+   "company": "NIMBLE ROBOTICS INC",
+   "website": "nimble.ai",
+   "src": "h1b",
+   "page": "https://nimble.ai/careers",
+   "crawledAt": 1798147569050
   },
   {
    "title": "SENIOR HEALTH SCIENCE POLICY ANALYST",
@@ -220989,6 +219876,20 @@
    "crawledAt": 1798101717056
   },
   {
+   "title": "Lateral Partners/Counsel",
+   "url": "https://www.nelsonmullins.com/careers/careers_attorneys/careers_attorneys_lateral",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "NELSON MULLINS RILEY & SCARBOROUGH",
+   "website": "nelsonmullins.com",
+   "src": "h1b",
+   "page": "https://www.nelsonmullins.com/careers",
+   "crawledAt": 1798147586950
+  },
+  {
    "title": "Senior Product Marketing Manager",
    "url": "https://www.datacore.com/company/careers/#senior-product-marketing-manager",
    "datePosted": null,
@@ -238039,6 +236940,34 @@
    "src": "h1b",
    "page": "https://www.waltdisney.org/join/membership",
    "crawledAt": 1798093924272
+  },
+  {
+   "title": "ERIC, Sales Engineer",
+   "url": "https://www.zolldata.com/careers#eric-sales-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "ZOLL DATA SYSTEMS",
+   "website": "zolldata.com",
+   "src": "h1b",
+   "page": "https://www.zolldata.com/careers",
+   "crawledAt": 1798147746793
+  },
+  {
+   "title": "DEEKSHITHA, Software Development Manager",
+   "url": "https://www.zolldata.com/careers#deekshitha-software-development-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "ZOLL DATA SYSTEMS",
+   "website": "zolldata.com",
+   "src": "h1b",
+   "page": "https://www.zolldata.com/careers",
+   "crawledAt": 1798147746793
   },
   {
    "title": "Senior Data Scientist",
@@ -267399,6 +266328,62 @@
    "src": "h1b",
    "page": "https://www.tylertech.com/careers/job-openings",
    "crawledAt": 1798102316878
+  },
+  {
+   "title": "Talent Acquisition Manager, APAC",
+   "url": "https://www.rystadenergy.com/career#talent-acquisition-manager-apac",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "RYSTAD ENERGY INC",
+   "website": "rystadenergy.com",
+   "src": "h1b",
+   "page": "https://www.rystadenergy.com/career",
+   "crawledAt": 1798147819044
+  },
+  {
+   "title": "Talent Acquisition Manager, EMEA",
+   "url": "https://www.rystadenergy.com/career#talent-acquisition-manager-emea",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "RYSTAD ENERGY INC",
+   "website": "rystadenergy.com",
+   "src": "h1b",
+   "page": "https://www.rystadenergy.com/career",
+   "crawledAt": 1798147819044
+  },
+  {
+   "title": "Talent Acquisition Manager, Americas",
+   "url": "https://www.rystadenergy.com/career#talent-acquisition-manager-americas",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "RYSTAD ENERGY INC",
+   "website": "rystadenergy.com",
+   "src": "h1b",
+   "page": "https://www.rystadenergy.com/career",
+   "crawledAt": 1798147819044
+  },
+  {
+   "title": "Senior Exploration Analyst",
+   "url": "https://rystadenergy.scalis.ai/jobs?page=1&limit=10&sortBy=SORT_BEST_MATCH&amp%3Blimit=10&amp%3BsortBy=SORT_BEST_MATCH#senior-exploration-analyst",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "RYSTAD ENERGY INC",
+   "website": "rystadenergy.com",
+   "src": "h1b",
+   "page": "https://www.rystadenergy.com/career",
+   "crawledAt": 1798147819044
   },
   {
    "title": "Senior Electrical Engineer",
@@ -307913,6 +306898,34 @@
    "crawledAt": 1798083220026
   },
   {
+   "title": "Manufacturing Transaction Coordinator",
+   "url": "https://www.gorbel.com/about-us/careers#manufacturing-transaction-coordinator",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "GORBEL INC",
+   "website": "gorbel.com",
+   "src": "h1b",
+   "page": "https://www.gorbel.com/about-us/careers",
+   "crawledAt": 1798147564633
+  },
+  {
+   "title": "Customer Service Training Specialist",
+   "url": "https://www.gorbel.com/about-us/careers#customer-service-training-specialist",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "GORBEL INC",
+   "website": "gorbel.com",
+   "src": "h1b",
+   "page": "https://www.gorbel.com/about-us/careers",
+   "crawledAt": 1798147564633
+  },
+  {
    "title": "Career Information Specialist",
    "url": "https://www.niagara.edu/current-students/student-resources/career-services/#career-information-specialist",
    "datePosted": null,
@@ -310047,6 +309060,20 @@
    "src": "h1b",
    "page": "https://www.baylor.edu/",
    "crawledAt": 1798083300610
+  },
+  {
+   "title": "Tanin Haidary, Senior Project Engineer",
+   "url": "https://www.dpr.com/company/careers#tanin-haidary-senior-project-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "DPR CONSTRUCTION",
+   "website": "dpr.com",
+   "src": "h1b",
+   "page": "https://careers.dpr.com/careers",
+   "crawledAt": 1798147568404
   },
   {
    "title": "Find My Recruiter",
@@ -313673,6 +312700,62 @@
    "src": "h1b",
    "page": "https://jobs.dayforcehcm.com/pafc/PEDIATRICASSOCIATESPORTAL",
    "crawledAt": 1798083409995
+  },
+  {
+   "title": "Data Architect, Snowflake & Cloud Platforms",
+   "url": "https://careers.jazzpharma.com/job/palo-alto/data-architect-snowflake-and-cloud-platforms/50396/104989393488",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "JAZZ PHARMACEUTICALS INC",
+   "website": "jazzpharma.com",
+   "src": "h1b",
+   "page": "https://careers.jazzpharma.com/",
+   "crawledAt": 1798147579603
+  },
+  {
+   "title": "Data Architect, Patient Services & Commercial Data Platforms",
+   "url": "https://careers.jazzpharma.com/job/philadelphia/data-architect-patient-services-and-commercial-data-platforms/50396/104989393472",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "JAZZ PHARMACEUTICALS INC",
+   "website": "jazzpharma.com",
+   "src": "h1b",
+   "page": "https://careers.jazzpharma.com/",
+   "crawledAt": 1798147579603
+  },
+  {
+   "title": "Senior Oncology Account Manager, Omaha",
+   "url": "https://careers.jazzpharma.com/job/omaha/senior-oncology-account-manager-omaha/50396/102287578144",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "JAZZ PHARMACEUTICALS INC",
+   "website": "jazzpharma.com",
+   "src": "h1b",
+   "page": "https://careers.jazzpharma.com/",
+   "crawledAt": 1798147579603
+  },
+  {
+   "title": "Senior Manager, Clinical Trial Supply Management (CTSM) (Remote / Home Based)",
+   "url": "https://careers.jazzpharma.com/job/california/senior-manager-clinical-trial-supply-management-ctsm-remote-home-based/50396/104968040000",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "JAZZ PHARMACEUTICALS INC",
+   "website": "jazzpharma.com",
+   "src": "h1b",
+   "page": "https://careers.jazzpharma.com/",
+   "crawledAt": 1798147579603
   },
   {
    "title": "2026-2027 SY: Compensation Specialist - Human Resources Department",
