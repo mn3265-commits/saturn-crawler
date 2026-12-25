@@ -1,6 +1,6 @@
 {
  "_doc": "Employer ATS boards today.mjs polls directly (scripts/board-poll.mjs). Built and verified by scripts/discover-boards.mjs; tier 1 = core target (consumer fintech, telco/media/streaming, banks/cards, marketplaces/travel, MBB/Big4), 2 = other target.",
- "generated": "2026-12-24T06:03:13.132Z",
+ "generated": "2026-12-25T06:02:18.545Z",
  "counts": {
   "workday": 352,
   "ashby": 740,
@@ -26023,6 +26023,18 @@
    "site": "external",
    "verified": "Workday CXS kearney/external answers (141 jobs); linked from the company's own careers page",
    "jobs": 141
+  },
+  {
+   "company": "Crown Castle",
+   "tier": 2,
+   "industry": "S&P 500",
+   "source": "cloud-crawl sp500",
+   "ats": "workday",
+   "tenant": "crowncastle",
+   "wd": "wd115",
+   "site": "CCUSA",
+   "verified": "Workday CXS crowncastle/CCUSA answers (5 jobs); linked from the company's own careers page",
+   "jobs": 5
   }
  ]
 }
