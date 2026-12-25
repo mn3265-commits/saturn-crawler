@@ -1,22 +1,22 @@
 {
- "generated": "2026-12-25T19:37:56.171Z",
+ "generated": "2026-12-25T19:43:28.261Z",
  "companies": 22940,
  "status": {
-  "found": 3316,
-  "no-ats": 15194,
+  "found": 3324,
+  "no-ats": 15186,
   "site": 3844,
   "down": 586
  },
  "byType": {
   "dover": 8,
   "ashby": 718,
-  "workday": 602,
+  "workday": 604,
   "lever": 291,
-  "gh": 890,
+  "gh": 891,
   "gem": 68,
-  "rippling": 153,
-  "workable": 186,
-  "bamboohr": 189,
+  "rippling": 154,
+  "workable": 187,
+  "bamboohr": 192,
   "smartrecruiters": 59,
   "recruitee": 30,
   "eightfold": 37,
@@ -13836,6 +13836,15 @@
    "src": "nyc"
   },
   {
+   "type": "gh",
+   "token": "solsten",
+   "url": "boards-api.greenhouse.io/v1/boards/solsten",
+   "label": "Solsten",
+   "website": "solsten.io",
+   "page": "https://solsten.io/careers",
+   "src": "nyc"
+  },
+  {
    "type": "lever",
    "token": "solutionsjournalism",
    "url": "jobs.lever.co/solutionsjournalism",
@@ -13905,6 +13914,15 @@
    "label": "Spring Fertility",
    "website": "springfertility.com",
    "page": "https://springfertility.com/careers/",
+   "src": "nyc"
+  },
+  {
+   "type": "bamboohr",
+   "token": "squirro",
+   "url": "squirro.bamboohr.com/jobs",
+   "label": "Squirro",
+   "website": "squirro.com",
+   "page": "https://squirro.com/careers",
    "src": "nyc"
   },
   {
@@ -14144,6 +14162,16 @@
    "src": "nyc"
   },
   {
+   "type": "workday",
+   "token": "wwwinc.wd1.myworkdayjobs.com",
+   "url": "wwwinc.wd1.myworkdayjobs.com/WWW",
+   "site": "WWW",
+   "label": "Sweaty Betty",
+   "website": "sweatybetty.com",
+   "page": "https://www.sweatybetty.com/",
+   "src": "nyc"
+  },
+  {
    "type": "ashby",
    "token": "talkiatry",
    "url": "jobs.ashbyhq.com/talkiatry",
@@ -14260,6 +14288,15 @@
   },
   {
    "type": "bamboohr",
+   "token": "theevokeagency",
+   "url": "theevokeagency.bamboohr.com/jobs",
+   "label": "The Evoke Agency",
+   "website": "theevokeagency.com",
+   "page": "https://www.theevokeagency.com/careers",
+   "src": "nyc"
+  },
+  {
+   "type": "bamboohr",
    "token": "thecallgurus",
    "url": "thecallgurus.bamboohr.com/careers",
    "label": "The Call Gurus",
@@ -14285,6 +14322,15 @@
    "src": "nyc"
   },
   {
+   "type": "workable",
+   "token": "j",
+   "url": "apply.workable.com/j",
+   "label": "The Marketing Practice",
+   "website": "themarketingpractice.com",
+   "page": "https://www.tmpb2b.com/en-gb/culture-and-careers",
+   "src": "nyc"
+  },
+  {
    "type": "gh",
    "token": "thesiscareers",
    "url": "boards.greenhouse.io/thesiscareers",
@@ -14299,6 +14345,25 @@
    "url": "ats.rippling.com/theguarantors-open-positions",
    "label": "TheGuarantors",
    "website": "theguarantors.com",
+   "src": "nyc"
+  },
+  {
+   "type": "rippling",
+   "token": "cdn-cgi",
+   "url": "ats.rippling.com/cdn-cgi",
+   "label": "The Publisher Desk",
+   "website": "publisherdesk.com",
+   "page": "https://www.publisherdesk.com/careers/",
+   "src": "nyc"
+  },
+  {
+   "type": "workday",
+   "token": "wnet.wd1.myworkdayjobs.com",
+   "url": "wnet.wd1.myworkdayjobs.com/en-US/WNETCareers",
+   "site": "WNETCareers",
+   "label": "The WNET Group",
+   "website": "wnet.org",
+   "page": "https://www.wnet.org/jobs",
    "src": "nyc"
   },
   {
@@ -14455,6 +14520,15 @@
    "label": "UnboundEd",
    "website": "unbounded.org",
    "page": "https://unbounded.org/careers/",
+   "src": "nyc"
+  },
+  {
+   "type": "bamboohr",
+   "token": "unacast",
+   "url": "unacast.bamboohr.com/jobs",
+   "label": "Unacast",
+   "website": "unacast.com",
+   "page": "https://www.unacast.com/careers",
    "src": "nyc"
   },
   {
