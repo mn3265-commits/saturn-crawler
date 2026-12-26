@@ -1,24 +1,24 @@
 {
- "generated": "2026-12-26T09:19:18.661Z",
+ "generated": "2026-12-26T11:26:47.666Z",
  "companies": 22940,
  "status": {
-  "found": 3273,
-  "no-ats": 15015,
-  "site": 3801,
-  "down": 851
+  "found": 3266,
+  "no-ats": 14970,
+  "site": 3806,
+  "down": 898
  },
  "byType": {
   "dover": 8,
   "ashby": 707,
   "workday": 605,
   "lever": 287,
-  "gh": 875,
+  "gh": 874,
   "gem": 67,
-  "workable": 181,
+  "workable": 179,
   "rippling": 148,
-  "bamboohr": 189,
-  "smartrecruiters": 57,
-  "recruitee": 30,
+  "bamboohr": 187,
+  "smartrecruiters": 56,
+  "recruitee": 29,
   "eightfold": 37,
   "icims": 119,
   "successfactors": 17,
@@ -16927,15 +16927,6 @@
    "src": "h1b"
   },
   {
-   "type": "workable",
-   "token": "samsung-sds-america",
-   "url": "apply.workable.com/samsung-sds-america",
-   "label": "SAMSUNG SDS AMERICA INC",
-   "website": "samsungsds.com",
-   "page": "http://www.samsungsds.com/en/etc/error/error.html",
-   "src": "h1b"
-  },
-  {
    "type": "ashby",
    "token": "statista",
    "url": "jobs.ashbyhq.com/statista",
@@ -16951,15 +16942,6 @@
    "label": "STATISTA INC",
    "website": "statista.com",
    "page": "https://jobs.ashbyhq.com/statista",
-   "src": "h1b"
-  },
-  {
-   "type": "recruitee",
-   "token": "transperfect",
-   "url": "transperfect.recruitee.com",
-   "label": "TRANSPERFECT INC",
-   "website": "transperfect.com",
-   "page": "https://www.transperfect.com/careers/",
    "src": "h1b"
   },
   {
@@ -17037,15 +17019,6 @@
    "src": "h1b"
   },
   {
-   "type": "smartrecruiters",
-   "token": "BlueOptima",
-   "url": "jobs.smartrecruiters.com/BlueOptima",
-   "label": "BLUEOPTIMA INC",
-   "website": "blueoptima.com",
-   "page": "https://www.blueoptima.com/company/careers",
-   "src": "h1b"
-  },
-  {
    "type": "bamboohr",
    "token": "ecolectro",
    "url": "ecolectro.bamboohr.com/careers",
@@ -17110,15 +17083,6 @@
    "src": "h1b"
   },
   {
-   "type": "gh",
-   "token": "bursonglobalcareers",
-   "url": "boards-api.greenhouse.io/v1/boards/bursonglobalcareers",
-   "label": "HILL KNOWLTON STRATEGIES LLC",
-   "website": "hkstrategies.in",
-   "page": "https://www.bursonglobal.com/careers",
-   "src": "h1b"
-  },
-  {
    "type": "workable",
    "token": "modaramo",
    "url": "apply.workable.com/modaramo",
@@ -17152,15 +17116,6 @@
    "label": "PICASSO LABS INC DBA CREATIVEX",
    "website": "creativex.com",
    "page": "https://www.creativex.com/careers",
-   "src": "h1b"
-  },
-  {
-   "type": "bamboohr",
-   "token": "andromeda",
-   "url": "andromeda.bamboohr.com/jobs",
-   "label": "ANDROMEDA ADVANTAGE INC",
-   "website": "andromeda.nyc",
-   "page": "https://andromeda.nyc/about-us/careers/",
    "src": "h1b"
   },
   {
@@ -17216,24 +17171,6 @@
    "label": "NGDATA US INC",
    "website": "ngdata.com",
    "page": "https://ngdata.com/careers",
-   "src": "h1b"
-  },
-  {
-   "type": "bamboohr",
-   "token": "malbek",
-   "url": "malbek.bamboohr.com/jobs",
-   "label": "MALBEC SOLUTIONS INC DBA MALBEK",
-   "website": "malbek.io",
-   "page": "https://www.malbek.io/careers",
-   "src": "h1b"
-  },
-  {
-   "type": "workable",
-   "token": "j",
-   "url": "apply.workable.com/j",
-   "label": "NOBLE PEOPLE LLC",
-   "website": "noblepeople.co",
-   "page": "https://www.noblepeople.com/people",
    "src": "h1b"
   },
   {
@@ -149231,6 +149168,34 @@
    "crawledAt": 1798265985017
   },
   {
+   "title": "Content Lead (Remote - Turkey)",
+   "url": "https://grapelaw.peopleforce.io/careers#content-lead-remote-turkey-",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "GRAPE LAW FIRM PLLC",
+   "website": "grapelaw.com",
+   "src": "h1b",
+   "page": "https://grapelaw.peopleforce.io/careers",
+   "crawledAt": 1798284283711
+  },
+  {
+   "title": "Senior Software Engineer",
+   "url": "https://grapelaw.peopleforce.io/careers#senior-software-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "GRAPE LAW FIRM PLLC",
+   "website": "grapelaw.com",
+   "src": "h1b",
+   "page": "https://grapelaw.peopleforce.io/careers",
+   "crawledAt": 1798284283711
+  },
+  {
    "title": "Social Media and Marketing Coordinator",
    "url": "https://hillwest.com/careers/#social-media-and-marketing-coordinator",
    "datePosted": null,
@@ -150626,6 +150591,20 @@
    "crawledAt": 1798275667613
   },
   {
+   "title": "Warehouse Maintenance Associate",
+   "url": "https://www.linkedin.com/jobs/search?trk=organization_guest_guest_nav_menu_jobs#warehouse-maintenance-associate",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "UNEARTHLY MATERIALS INC",
+   "website": "unearthlymaterials.com",
+   "src": "h1b",
+   "page": "https://www.linkedin.com/company/unearthly-materials",
+   "crawledAt": 1798284295867
+  },
+  {
    "title": "LEAD MECHANICAL ENGINEER",
    "url": "https://realengineering.com/careers/#lead-mechanical-engineer",
    "datePosted": null,
@@ -151874,6 +151853,34 @@
    "crawledAt": 1798265996400
   },
   {
+   "title": "Marketing & Growth Manager",
+   "url": "https://www.rsvp.com.au/careers#marketing-growth-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "JALARAM PRODUCTION INC D/B/A RSV P",
+   "website": "rsvp.com.au",
+   "src": "h1b",
+   "page": "https://www.rsvp.com.au/careers?src=footer",
+   "crawledAt": 1798284335916
+  },
+  {
+   "title": "Marketing & Growth Manager",
+   "url": "https://www.rsvp.com.au/careers?src=footer#marketing-growth-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "JALARAM PRODUCTION INC D/B/A RSV P",
+   "website": "rsvp.com.au",
+   "src": "h1b",
+   "page": "https://www.rsvp.com.au/careers?src=footer",
+   "crawledAt": 1798284335916
+  },
+  {
    "title": "Account Director - Corporate Lifestyle & Real Estate",
    "url": "https://nikecommunicationsinc.applytojob.com/apply/HfpSuRavsv/Account-Director-Corporate-Lifestyle-Real-Estate",
    "datePosted": "2026-10-30",
@@ -152377,6 +152384,20 @@
    "crawledAt": 1798265995860
   },
   {
+   "title": "Marketing Cloud Salesforce Consultant",
+   "url": "https://app.trinethire.com/companies/29872-arkus-inc/jobs/126249-marketing-cloud-salesforce-consultant",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "ARKUS INC",
+   "website": "arkusinc.com",
+   "src": "h1b",
+   "page": "https://www.arkusinc.com/careers",
+   "crawledAt": 1798284329658
+  },
+  {
    "title": "Senior SEO Analyst",
    "url": "https://www.aroopatech.com/careers#senior-seo-analyst",
    "datePosted": null,
@@ -152575,6 +152596,20 @@
    "src": "h1b",
    "page": "https://www.bighuman.com/careers",
    "crawledAt": 1798265998858
+  },
+  {
+   "title": "Managing Editor – Oncology & Cardiology",
+   "url": "https://www.linkedin.com/jobs/search/?f_C=98473295&geoId=92000000&origin=COMPANY_PAGE_JOBS_CLUSTER_EXPANSION&originToLandingJobPostings=4089526269%2C4064880262%2C4083516812&lipi=urn%3Ali%3Apage%3Ad_flagship3_company%3BbIffc8CVSFmLcwAXY4ZCOg%3D%3D#managing-editor-oncology-cardiology",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "BROADCASTMED LLC",
+   "website": "broadcastmed.com",
+   "src": "h1b",
+   "page": "https://conexiant.com/",
+   "crawledAt": 1798284333116
   },
   {
    "title": "Business Sales Representative",
