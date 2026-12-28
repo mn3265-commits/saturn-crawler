@@ -1,18 +1,18 @@
 {
- "generated": "2026-12-28T09:56:07.842Z",
+ "generated": "2026-12-28T12:16:17.110Z",
  "companies": 22940,
  "status": {
-  "found": 3262,
-  "down": 969,
-  "site": 3729,
-  "no-ats": 14980
+  "found": 3258,
+  "down": 971,
+  "site": 3732,
+  "no-ats": 14979
  },
  "byType": {
   "dover": 8,
-  "ashby": 703,
+  "ashby": 700,
   "workday": 604,
   "lever": 288,
-  "gh": 873,
+  "gh": 872,
   "gem": 67,
   "workable": 180,
   "rippling": 146,
@@ -3178,15 +3178,6 @@
    "src": "yc"
   },
   {
-   "type": "ashby",
-   "token": "aurelian",
-   "url": "jobs.ashbyhq.com/aurelian",
-   "label": "Aurelian",
-   "website": "aurelian.com",
-   "page": "https://www.aurelian.com/",
-   "src": "yc"
-  },
-  {
    "type": "gem",
    "token": "aviary",
    "url": "jobs.gem.com/aviary",
@@ -4214,15 +4205,6 @@
   },
   {
    "type": "ashby",
-   "token": "dmodel",
-   "url": "jobs.ashbyhq.com/dmodel",
-   "label": "d_model",
-   "website": "dmodel.ai",
-   "page": "https://dmodel.ai/",
-   "src": "yc"
-  },
-  {
-   "type": "ashby",
    "token": "Kastle",
    "url": "jobs.ashbyhq.com/Kastle",
    "label": "Kastle",
@@ -4371,15 +4353,6 @@
    "label": "Capy",
    "website": "capy.ai",
    "page": "https://capy.ai/careers",
-   "src": "yc"
-  },
-  {
-   "type": "ashby",
-   "token": "innate",
-   "url": "jobs.ashbyhq.com/innate",
-   "label": "Innate",
-   "website": "innate.bot",
-   "page": "https://www.innate.bot/",
    "src": "yc"
   },
   {
@@ -25967,15 +25940,6 @@
    "label": "WALKER MILLER ENERGY SERVICES LLC",
    "website": "wmenergy.com",
    "page": "https://wmenergy.com/careers/",
-   "src": "h1b"
-  },
-  {
-   "type": "gh",
-   "token": "acme",
-   "url": "boards.greenhouse.io/acme",
-   "label": "ASCENDO.AI, INC.",
-   "website": "ascendo.ai",
-   "page": "https://www.ascendo.ai/community/jobs/post",
    "src": "h1b"
   },
   {
@@ -48819,6 +48783,90 @@
    "crawledAt": 1798445353486
   },
   {
+   "title": "Recruiter",
+   "url": "https://www.ycombinator.com/companies/aurelian/jobs/W17doYK-recruiter",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Aurelian",
+   "website": "aurelian.com",
+   "src": "yc",
+   "page": "https://www.ycombinator.com/companies/aurelian/jobs",
+   "crawledAt": 1798460173092
+  },
+  {
+   "title": "Forward Deployed Engineer",
+   "url": "https://www.ycombinator.com/companies/aurelian/jobs/iyUFNiC-forward-deployed-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Aurelian",
+   "website": "aurelian.com",
+   "src": "yc",
+   "page": "https://www.ycombinator.com/companies/aurelian/jobs",
+   "crawledAt": 1798460173092
+  },
+  {
+   "title": "Software Engineer (New Grad)",
+   "url": "https://www.ycombinator.com/companies/aurelian/jobs/yGDonoZ-software-engineer-new-grad",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Aurelian",
+   "website": "aurelian.com",
+   "src": "yc",
+   "page": "https://www.ycombinator.com/companies/aurelian/jobs",
+   "crawledAt": 1798460173092
+  },
+  {
+   "title": "Engineering Manager",
+   "url": "https://www.ycombinator.com/companies/aurelian/jobs/eQQYFEq-engineering-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Aurelian",
+   "website": "aurelian.com",
+   "src": "yc",
+   "page": "https://www.ycombinator.com/companies/aurelian/jobs",
+   "crawledAt": 1798460173092
+  },
+  {
+   "title": "Product Engineer (Senior to Staff Level)",
+   "url": "https://www.ycombinator.com/companies/aurelian/jobs/pNc7D9L-product-engineer-senior-to-staff-level",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Aurelian",
+   "website": "aurelian.com",
+   "src": "yc",
+   "page": "https://www.ycombinator.com/companies/aurelian/jobs",
+   "crawledAt": 1798460173092
+  },
+  {
+   "title": "Founding Product Manager",
+   "url": "https://www.ycombinator.com/companies/aurelian/jobs/Hzna1vE-founding-product-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Aurelian",
+   "website": "aurelian.com",
+   "src": "yc",
+   "page": "https://www.ycombinator.com/companies/aurelian/jobs",
+   "crawledAt": 1798460173092
+  },
+  {
    "title": "Founding Product Operations",
    "url": "https://www.ycombinator.com/companies/solum-health/jobs/QEUI0oZ-founding-product-operations",
    "datePosted": null,
@@ -57931,6 +57979,34 @@
    "crawledAt": 1798446013226
   },
   {
+   "title": "Customer Success Engineer",
+   "url": "https://autumnlabs.io/careers/customer-success-engineer#customer-success-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Autumn Labs",
+   "website": "autumnlabs.io",
+   "src": "yc",
+   "page": "https://autumnlabs.io/careers",
+   "crawledAt": 1798460173513
+  },
+  {
+   "title": "Software Engineer",
+   "url": "https://autumnlabs.io/careers/software-engineer#software-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "Autumn Labs",
+   "website": "autumnlabs.io",
+   "src": "yc",
+   "page": "https://autumnlabs.io/careers",
+   "crawledAt": 1798460173513
+  },
+  {
    "title": "Senior Software Engineer, Product",
    "url": "https://mineflow.ai/careers#senior-software-engineer-product",
    "datePosted": null,
@@ -59940,6 +60016,34 @@
    "src": "yc",
    "page": "https://www.ycombinator.com/companies/unusual/jobs",
    "crawledAt": 1798446257336
+  },
+  {
+   "title": "Mechatronics Engineer",
+   "url": "https://www.ycombinator.com/companies/innate/jobs/AoTR6iU-mechatronics-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "Innate",
+   "website": "innate.bot",
+   "src": "yc",
+   "page": "https://www.ycombinator.com/companies/innate/jobs",
+   "crawledAt": 1798460172750
+  },
+  {
+   "title": "Content & Marketing Intern",
+   "url": "https://www.ycombinator.com/companies/innate/jobs/PZV8HFZ-content-marketing-intern",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": "INTERN",
+   "startDate": null,
+   "via": "link",
+   "company": "Innate",
+   "website": "innate.bot",
+   "src": "yc",
+   "page": "https://www.ycombinator.com/companies/innate/jobs",
+   "crawledAt": 1798460172750
   },
   {
    "title": "Founding MEP Software Engineer",
