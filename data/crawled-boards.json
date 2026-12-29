@@ -1,23 +1,23 @@
 {
- "generated": "2026-12-29T11:23:29.756Z",
+ "generated": "2026-12-29T13:27:19.065Z",
  "companies": 22940,
  "status": {
-  "found": 3161,
-  "down": 1157,
-  "site": 3782,
-  "no-ats": 14840
+  "found": 3143,
+  "down": 1195,
+  "site": 3790,
+  "no-ats": 14812
  },
  "byType": {
   "dover": 7,
-  "ashby": 689,
-  "workday": 595,
-  "gh": 836,
-  "lever": 277,
+  "ashby": 687,
+  "workday": 593,
+  "gh": 835,
+  "lever": 272,
   "gem": 64,
   "workable": 176,
-  "rippling": 136,
-  "bamboohr": 179,
-  "smartrecruiters": 55,
+  "rippling": 133,
+  "bamboohr": 175,
+  "smartrecruiters": 54,
   "recruitee": 29,
   "eightfold": 37,
   "icims": 118,
@@ -22588,15 +22588,6 @@
   },
   {
    "type": "bamboohr",
-   "token": "ascendanalytics",
-   "url": "ascendanalytics.bamboohr.com/jobs",
-   "label": "ASCEND ANALYTICS LLC",
-   "website": "ascendanalytics.com",
-   "page": "https://www.ascendanalytics.com/about-us/careers",
-   "src": "h1b"
-  },
-  {
-   "type": "bamboohr",
    "token": "biobridgeglobal",
    "url": "biobridgeglobal.bamboohr.com/careers",
    "label": "BIOBRIDGE GLOBAL",
@@ -22827,24 +22818,6 @@
    "src": "h1b"
   },
   {
-   "type": "smartrecruiters",
-   "token": "REDICASystems",
-   "url": "jobs.smartrecruiters.com/REDICASystems",
-   "label": "REDICA SYSTEMS INC",
-   "website": "redica.com",
-   "page": "https://www.redica.com/company",
-   "src": "h1b"
-  },
-  {
-   "type": "ashby",
-   "token": "sensor-tower",
-   "url": "jobs.ashbyhq.com/sensor-tower",
-   "label": "SENSORTOWER INC",
-   "website": "sensortower.com",
-   "page": "https://sensortower.com/careers",
-   "src": "h1b"
-  },
-  {
    "type": "lever",
    "token": "sprymethods",
    "url": "jobs.lever.co/sprymethods",
@@ -23047,24 +23020,6 @@
   },
   {
    "type": "gh",
-   "token": "appiabio",
-   "url": "boards-api.greenhouse.io/v1/boards/appiabio",
-   "label": "APPIA BIO, INC.",
-   "website": "appiabio.com",
-   "page": "https://www.appiabio.com/",
-   "src": "h1b"
-  },
-  {
-   "type": "lever",
-   "token": "appia-bio",
-   "url": "jobs.lever.co/appia-bio",
-   "label": "APPIA BIO, INC.",
-   "website": "appiabio.com",
-   "page": "https://www.appiabio.com/",
-   "src": "h1b"
-  },
-  {
-   "type": "gh",
    "token": "dynotherapeutics",
    "url": "boards-api.greenhouse.io/v1/boards/dynotherapeutics",
    "label": "DYNO THERAPEUTICS INC",
@@ -23089,30 +23044,12 @@
    "src": "h1b"
   },
   {
-   "type": "bamboohr",
-   "token": "emeraldcloudlab",
-   "url": "emeraldcloudlab.bamboohr.com/jobs",
-   "label": "EMERALD CLOUD LAB INC",
-   "website": "emeraldcloudlab.com",
-   "page": "https://www.emeraldcloudlab.com/careers/",
-   "src": "h1b"
-  },
-  {
    "type": "lever",
    "token": "fireworkhq",
    "url": "jobs.lever.co/fireworkhq",
    "label": "LOOP NOW TECHNOLOGIES INC D B A FIREWORK",
    "website": "firework.com",
    "page": "https://firework.com/careers",
-   "src": "h1b"
-  },
-  {
-   "type": "rippling",
-   "token": "cdn-cgi",
-   "url": "ats.rippling.com/cdn-cgi",
-   "label": "LATENTAI INC",
-   "website": "latentai.com",
-   "page": "https://latentai.com/careers/",
    "src": "h1b"
   },
   {
@@ -23191,15 +23128,6 @@
    "src": "h1b"
   },
   {
-   "type": "lever",
-   "token": "agiloft",
-   "url": "jobs.lever.co/agiloft",
-   "label": "AGILOFT INC",
-   "website": "agiloft.com",
-   "page": "https://www.agiloft.com/careers",
-   "src": "h1b"
-  },
-  {
    "type": "workday",
    "token": "amynta.wd5.myworkdayjobs.com",
    "url": "amynta.wd5.myworkdayjobs.com/global",
@@ -23207,6 +23135,24 @@
    "label": "AMYNTA AGENCY INC DBA AMYNTA GROUP",
    "website": "amyntagroup.com",
    "page": "https://www.amyntagroup.com/",
+   "src": "h1b"
+  },
+  {
+   "type": "workable",
+   "token": "huggingface",
+   "url": "apply.workable.com/huggingface",
+   "label": "ALECTIO INC",
+   "website": "alectio.com",
+   "page": "https://huggingface.co/MABOSBET",
+   "src": "h1b"
+  },
+  {
+   "type": "gh",
+   "token": "zinnov",
+   "url": "job-boards.greenhouse.io/zinnov",
+   "label": "ZINNOV LLC",
+   "website": "zinnov.com",
+   "page": "https://zinnov.com/careers/",
    "src": "h1b"
   },
   {
@@ -23317,15 +23263,6 @@
    "src": "h1b"
   },
   {
-   "type": "workable",
-   "token": "eluvio",
-   "url": "apply.workable.com/eluvio",
-   "label": "ELUVIO INC",
-   "website": "eluv.io",
-   "page": "https://eluv.io/jobs",
-   "src": "h1b"
-  },
-  {
    "type": "workday",
    "token": "epicorsoftware.wd5.myworkdayjobs.com",
    "url": "epicorsoftware.wd5.myworkdayjobs.com/epicorjobs",
@@ -23351,25 +23288,6 @@
    "src": "h1b"
   },
   {
-   "type": "workday",
-   "token": "jci.wd5.myworkdayjobs.com",
-   "url": "jci.wd5.myworkdayjobs.com/en-US/JCI",
-   "site": "JCI",
-   "label": "FM SYSTEMS GROUP LLC",
-   "website": "fmsystems.com",
-   "page": "https://openblue.johnsoncontrols.com/",
-   "src": "h1b"
-  },
-  {
-   "type": "gh",
-   "token": "graphcore-early-careers",
-   "url": "boards-api.greenhouse.io/v1/boards/graphcore-early-careers",
-   "label": "GRAPHCORE INC",
-   "website": "graphcore.ai",
-   "page": "https://www.graphcore.ai/early-careers",
-   "src": "h1b"
-  },
-  {
    "type": "bamboohr",
    "token": "frostsullivan",
    "url": "frostsullivan.bamboohr.com/careers",
@@ -23384,15 +23302,6 @@
    "site": "HealthOneAlliance",
    "label": "HEALTH ONE ALLIANCE LLC",
    "website": "healthonellc.com",
-   "src": "h1b"
-  },
-  {
-   "type": "lever",
-   "token": "cprime",
-   "url": "jobs.lever.co/cprime",
-   "label": "INTEGRHYTHM INC DBA INRY",
-   "website": "inry.com",
-   "page": "https://www.cprime.com/careers/",
    "src": "h1b"
   },
   {
@@ -23418,15 +23327,6 @@
    "url": "boards.greenhouse.io/embed/job_board/js?for=methodsandmastery",
    "label": "METHODS MASTERY LLC",
    "website": "methodsandmastery.com",
-   "src": "h1b"
-  },
-  {
-   "type": "lever",
-   "token": "mindtickle",
-   "url": "jobs.lever.co/mindtickle",
-   "label": "MINDTICKLE INC",
-   "website": "mindtickle.com",
-   "page": "https://mindtickle.com/jobs",
    "src": "h1b"
   },
   {
@@ -23460,15 +23360,6 @@
    "site": "Precision_Task_Group_External_Careers",
    "label": "PRECISION TASK GROUP INC",
    "website": "ptg.com",
-   "src": "h1b"
-  },
-  {
-   "type": "rippling",
-   "token": "cdn-cgi",
-   "url": "ats.rippling.com/cdn-cgi",
-   "label": "PREVEIL INC",
-   "website": "preveil.com",
-   "page": "https://www.preveil.com/careers/",
    "src": "h1b"
   },
   {
@@ -23637,15 +23528,6 @@
    "src": "h1b"
   },
   {
-   "type": "lever",
-   "token": "ambirobotics",
-   "url": "jobs.lever.co/ambirobotics",
-   "label": "AMBI ROBOTICS INC",
-   "website": "ambirobotics.com",
-   "page": "https://www.ambirobotics.com/careers/",
-   "src": "h1b"
-  },
-  {
    "type": "gh",
    "token": "britive",
    "url": "boards.greenhouse.io/britive",
@@ -23713,7 +23595,7 @@
    "url": "apply.workable.com/slate-medicines",
    "label": "FULCRUM THERAPEUTICS INC",
    "website": "fulcrumtx.com",
-   "page": "https://www.fulcrumtx.com/careers/",
+   "page": "https://slatemedicines.com/",
    "src": "h1b"
   },
   {
@@ -23733,15 +23615,6 @@
    "label": "HEALTH GORILLA INC",
    "website": "healthgorilla.com",
    "page": "https://healthgorilla.com/home/company/careers/job-openings",
-   "src": "h1b"
-  },
-  {
-   "type": "rippling",
-   "token": "cdn-cgi",
-   "url": "ats.rippling.com/cdn-cgi",
-   "label": "LEAPFROG PRODUCT DEVELOPMENT LLC DOING BUSINESS AS DBA LEAPFROG BRANDS",
-   "website": "leapfrogbrands.com",
-   "page": "https://www.leapfrogbrands.com/careers",
    "src": "h1b"
   },
   {
@@ -23881,15 +23754,6 @@
    "src": "h1b"
   },
   {
-   "type": "bamboohr",
-   "token": "visiquate",
-   "url": "visiquate.bamboohr.com/jobs",
-   "label": "VISIQUATE INC",
-   "website": "visiquate.com",
-   "page": "https://www.visiquate.com/about/careers",
-   "src": "h1b"
-  },
-  {
    "type": "workday",
    "token": "workiva.wd503.myworkdayjobs.com",
    "url": "workiva.wd503.myworkdayjobs.com/careers",
@@ -23897,15 +23761,6 @@
    "label": "WORKIVA INC",
    "website": "workiva.com",
    "page": "https://www.workiva.com/",
-   "src": "h1b"
-  },
-  {
-   "type": "bamboohr",
-   "token": "vmdo",
-   "url": "vmdo.bamboohr.com/jobs",
-   "label": "VMDO ARCHITECTS PC",
-   "website": "vmdo.com",
-   "page": "https://www.vmdo.com/firm/careers/",
    "src": "h1b"
   },
   {
@@ -23958,16 +23813,6 @@
    "url": "boards.greenhouse.io/ooma",
    "label": "2600HZ INC",
    "website": "2600hz.com",
-   "src": "h1b"
-  },
-  {
-   "type": "workday",
-   "token": "teamwass.wd5.myworkdayjobs.com",
-   "url": "teamwass.wd5.myworkdayjobs.com/wassermancareers",
-   "site": "wassermancareers",
-   "label": "247 GROUP LLC DBA LAUNDRY SERVICE",
-   "website": "247laundryservice.com",
-   "page": "https://247laundryservice.com/",
    "src": "h1b"
   },
   {
@@ -24034,15 +23879,6 @@
    "label": "BIDGELY INC",
    "website": "bidgely.com",
    "page": "https://www.bidgely.com/careers",
-   "src": "h1b"
-  },
-  {
-   "type": "ashby",
-   "token": "blockstream",
-   "url": "jobs.ashbyhq.com/blockstream",
-   "label": "BLOCKSTREAM USA CORPORATION",
-   "website": "blockstream.info",
-   "page": "https://blockstream.info/jobs",
    "src": "h1b"
   },
   {
@@ -248362,6 +248198,48 @@
    "crawledAt": 1798531177816
   },
   {
+   "title": "HR Coordinator, Office Administrator, Executive Assistant,",
+   "url": "https://careers.vantage.com/careers-at-iseek-ai#hr-coordinator-office-administrator-executive-assistant-",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "VANTAGE LABS LLC",
+   "website": "vantage.com",
+   "src": "h1b",
+   "page": "https://careers.vantage.com/",
+   "crawledAt": 1798550730835
+  },
+  {
+   "title": "Jr Account Executive, Higher Education",
+   "url": "https://careers.vantage.com/careers-at-iseek-ai#jr-account-executive-higher-education",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "VANTAGE LABS LLC",
+   "website": "vantage.com",
+   "src": "h1b",
+   "page": "https://careers.vantage.com/",
+   "crawledAt": 1798550730835
+  },
+  {
+   "title": "Growth Account Executive",
+   "url": "https://careers.vantage.com/careers-at-iseek-ai#growth-account-executive",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "VANTAGE LABS LLC",
+   "website": "vantage.com",
+   "src": "h1b",
+   "page": "https://careers.vantage.com/",
+   "crawledAt": 1798550730835
+  },
+  {
    "title": "Product Manager (1 year of experience)",
    "url": "https://www.datasafeguard.ai/careers#product-manager-1-year-of-experience-",
    "datePosted": null,
@@ -249415,6 +249293,48 @@
    "src": "h1b",
    "page": "https://www.lanternpharma.com/lantern-careers",
    "crawledAt": 1798531168252
+  },
+  {
+   "title": "Transit Platform Door Engineer",
+   "url": "https://www.leaelliott.com/work-with-us/#transit-platform-door-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "LEA ELLIOTT INC",
+   "website": "leaelliott.com",
+   "src": "h1b",
+   "page": "https://www.leaelliott.com/work-with-us/",
+   "crawledAt": 1798550704008
+  },
+  {
+   "title": "LRT/Transit Vehicle Oversight Engineer (Rolling Stock)",
+   "url": "https://www.leaelliott.com/work-with-us/#lrt-transit-vehicle-oversight-engineer-rolling-stock-",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "LEA ELLIOTT INC",
+   "website": "leaelliott.com",
+   "src": "h1b",
+   "page": "https://www.leaelliott.com/work-with-us/",
+   "crawledAt": 1798550704008
+  },
+  {
+   "title": "Vehicle System Engineer (Installation & Commissioning)",
+   "url": "https://www.leaelliott.com/work-with-us/#vehicle-system-engineer-installation-commissioning-",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "LEA ELLIOTT INC",
+   "website": "leaelliott.com",
+   "src": "h1b",
+   "page": "https://www.leaelliott.com/work-with-us/",
+   "crawledAt": 1798550704008
   },
   {
    "title": "Solutions Architect",
@@ -254458,6 +254378,20 @@
    "crawledAt": 1798531181443
   },
   {
+   "title": "Warehouse Maintenance Associate",
+   "url": "https://www.linkedin.com/jobs/search?trk=organization_guest_guest_nav_menu_jobs#warehouse-maintenance-associate",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "BLUE CHIP TALENT INC",
+   "website": "bctalent.com",
+   "src": "h1b",
+   "page": "https://www.linkedin.com/company/blue-chip-talent",
+   "crawledAt": 1798550725310
+  },
+  {
    "title": "Payroll Specialist",
    "url": "https://www.deque.com/careers/payroll-specialist-with-hr-operations-support/",
    "datePosted": null,
@@ -255661,6 +255595,20 @@
    "crawledAt": 1798531181867
   },
   {
+   "title": "Senior Scientist, Meteorology",
+   "url": "https://www.athenium.com/about/careers/#senior-scientist-meteorology",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "ATHENIUM LLC DBA ATHENIUM ANALYTIC",
+   "website": "athenium.com",
+   "src": "h1b",
+   "page": "https://www.athenium.com/about/careers/",
+   "crawledAt": 1798550735746
+  },
+  {
    "title": "Computer Systems Analyst",
    "url": "https://part11solutions.com/careers/#computer-systems-analyst",
    "datePosted": null,
@@ -256391,6 +256339,34 @@
    "crawledAt": 1798539792511
   },
   {
+   "title": "Embedded Software Engineer",
+   "url": "https://elementalmachines.com/about/careers/all-career-openings/#embedded-software-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "ELEMENTAL MACHINES INC",
+   "website": "elementalmachines.com",
+   "src": "h1b",
+   "page": "https://elementalmachines.com/about/careers/",
+   "crawledAt": 1798550735329
+  },
+  {
+   "title": "Agentic AI Solutions Consultant",
+   "url": "https://elementalmachines.com/about/careers/all-career-openings/#agentic-ai-solutions-consultant",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "ELEMENTAL MACHINES INC",
+   "website": "elementalmachines.com",
+   "src": "h1b",
+   "page": "https://elementalmachines.com/about/careers/",
+   "crawledAt": 1798550735329
+  },
+  {
    "title": "Careers at DerbySoft",
    "url": "https://www.derbysoft.com/careers/",
    "datePosted": null,
@@ -256471,6 +256447,20 @@
    "website": "fireflygames.com",
    "src": "h1b",
    "crawledAt": 1798475802180
+  },
+  {
+   "title": "Senior Software Developer",
+   "url": "https://deepiq.com/job-posting/#senior-software-developer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "DEEPIQ LLC",
+   "website": "deepiq.com",
+   "src": "h1b",
+   "page": "https://deepiq.com/job-posting/",
+   "crawledAt": 1798550739522
   },
   {
    "title": "Generalist Engineer",
@@ -257156,6 +257146,412 @@
    "src": "h1b",
    "page": "https://www.grlengineers.com/careers/",
    "crawledAt": 1798531180895
+  },
+  {
+   "title": "MANUFACTURING & OPERATIONS",
+   "url": "https://jobs.lincolnelectric.com/go/Manufacturing-&amp;-Ops-Jobs/2374100/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "FORI AUTOMATION INC",
+   "website": "foriauto.com",
+   "src": "h1b",
+   "page": "https://foriauto.com/careers",
+   "crawledAt": 1798550742244
+  },
+  {
+   "title": "SALES & MARKETING",
+   "url": "https://jobs.lincolnelectric.com/go/Sales-&amp;-Marketing-Jobs/2374200/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "FORI AUTOMATION INC",
+   "website": "foriauto.com",
+   "src": "h1b",
+   "page": "https://foriauto.com/careers",
+   "crawledAt": 1798550742244
+  },
+  {
+   "title": "Manager, IT Platform Engineering",
+   "url": "https://jobs.lincolnelectric.com/job/Cleveland-Manager%2C-IT-Platform-Engineering-OH-44117/1461927533/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "FORI AUTOMATION INC",
+   "website": "foriauto.com",
+   "src": "h1b",
+   "page": "https://foriauto.com/careers",
+   "crawledAt": 1798550742244
+  },
+  {
+   "title": "Strategic Sourcing Manager",
+   "url": "https://jobs.lincolnelectric.com/job/Cleveland-Strategic-Sourcing-Manager-OH-44117/1461852133/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "FORI AUTOMATION INC",
+   "website": "foriauto.com",
+   "src": "h1b",
+   "page": "https://foriauto.com/careers",
+   "crawledAt": 1798550742244
+  },
+  {
+   "title": "Business Development - Applications Engineer",
+   "url": "https://jobs.lincolnelectric.com/job/Fort-Collins-Business-Development-Applications-Engineer-CO-80525/1461943933/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "FORI AUTOMATION INC",
+   "website": "foriauto.com",
+   "src": "h1b",
+   "page": "https://foriauto.com/careers",
+   "crawledAt": 1798550742244
+  },
+  {
+   "title": "Production Lead",
+   "url": "https://jobs.lincolnelectric.com/job/Carthage-Production-Lead-TN-37030/1443999333/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "FORI AUTOMATION INC",
+   "website": "foriauto.com",
+   "src": "h1b",
+   "page": "https://foriauto.com/careers",
+   "crawledAt": 1798550742244
+  },
+  {
+   "title": "Senior Strategic Sourcing Specialist - Logistics & Transportation",
+   "url": "https://jobs.lincolnelectric.com/job/Cleveland-Senior-Strategic-Sourcing-Specialist-Logistics-&amp;-Transportation-OH-44117/1444047333/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "FORI AUTOMATION INC",
+   "website": "foriauto.com",
+   "src": "h1b",
+   "page": "https://foriauto.com/careers",
+   "crawledAt": 1798550742244
+  },
+  {
+   "title": "Electrical Engineering Assistant-Intern",
+   "url": "https://jobs.lincolnelectric.com/job/Coldwater-Electrical-Engineering-Assistant-Intern-OH-45828/1423592433/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": "INTERN",
+   "startDate": null,
+   "via": "link",
+   "company": "FORI AUTOMATION INC",
+   "website": "foriauto.com",
+   "src": "h1b",
+   "page": "https://foriauto.com/careers",
+   "crawledAt": 1798550742244
+  },
+  {
+   "title": "Controls Engineer",
+   "url": "https://jobs.lincolnelectric.com/job/Shelby-Township-Controls-Engineer-MI-48315/1423133933/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "FORI AUTOMATION INC",
+   "website": "foriauto.com",
+   "src": "h1b",
+   "page": "https://foriauto.com/careers",
+   "crawledAt": 1798550742244
+  },
+  {
+   "title": "Industrial Automation Software Developer",
+   "url": "https://jobs.lincolnelectric.com/job/Hamilton-Industrial-Automation-Software-Developer-ON-L9H-7L8/1422962633/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "FORI AUTOMATION INC",
+   "website": "foriauto.com",
+   "src": "h1b",
+   "page": "https://foriauto.com/careers",
+   "crawledAt": 1798550742244
+  },
+  {
+   "title": "Technical Support Specialist",
+   "url": "https://jobs.lincolnelectric.com/job/Technical-Support-Specialist-OH/1452661633/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "FORI AUTOMATION INC",
+   "website": "foriauto.com",
+   "src": "h1b",
+   "page": "https://foriauto.com/careers",
+   "crawledAt": 1798550742244
+  },
+  {
+   "title": "Software Engineering Team Lead - Industrial Automation & Robotics Platform",
+   "url": "https://jobs.lincolnelectric.com/job/Hamilton-Software-Engineering-Team-Lead-Industrial-Automation-&amp;-Robotics-Platform-ON-L9H-7L8/1452650733/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "FORI AUTOMATION INC",
+   "website": "foriauto.com",
+   "src": "h1b",
+   "page": "https://foriauto.com/careers",
+   "crawledAt": 1798550742244
+  },
+  {
+   "title": "Sales Support Representative",
+   "url": "https://jobs.lincolnelectric.com/job/Michigan-City-Sales-Support-Representative-IN-46360/1452313733/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "FORI AUTOMATION INC",
+   "website": "foriauto.com",
+   "src": "h1b",
+   "page": "https://foriauto.com/careers",
+   "crawledAt": 1798550742244
+  },
+  {
+   "title": "On-Site Support, Analyst II",
+   "url": "https://jobs.lincolnelectric.com/job/Michigan-City-On-Site-Support%2C-Analyst-II-IN-46360/1432006833/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "FORI AUTOMATION INC",
+   "website": "foriauto.com",
+   "src": "h1b",
+   "page": "https://foriauto.com/careers",
+   "crawledAt": 1798550742244
+  },
+  {
+   "title": "Windows Client Security Specialist",
+   "url": "https://jobs.lincolnelectric.com/job/Windows-Client-Security-Specialist-OH/1460818533/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "FORI AUTOMATION INC",
+   "website": "foriauto.com",
+   "src": "h1b",
+   "page": "https://foriauto.com/careers",
+   "crawledAt": 1798550742244
+  },
+  {
+   "title": "Senior Controls Engineer",
+   "url": "https://jobs.lincolnelectric.com/job/Plymouth-Senior-Controls-Engineer-MI-48170/1451834733/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "FORI AUTOMATION INC",
+   "website": "foriauto.com",
+   "src": "h1b",
+   "page": "https://foriauto.com/careers",
+   "crawledAt": 1798550742244
+  },
+  {
+   "title": "Associate Panel Build Tech",
+   "url": "https://jobs.lincolnelectric.com/job/Plymouth-Associate-Panel-Build-Tech-MI-48170/1451675533/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "FORI AUTOMATION INC",
+   "website": "foriauto.com",
+   "src": "h1b",
+   "page": "https://foriauto.com/careers",
+   "crawledAt": 1798550742244
+  },
+  {
+   "title": "Associate Panel Build Tech",
+   "url": "https://jobs.lincolnelectric.com/job/Plymouth-Associate-Panel-Build-Tech-MI-48170/1451675733/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "FORI AUTOMATION INC",
+   "website": "foriauto.com",
+   "src": "h1b",
+   "page": "https://foriauto.com/careers",
+   "crawledAt": 1798550742244
+  },
+  {
+   "title": "Controls Engineer",
+   "url": "https://jobs.lincolnelectric.com/job/Plymouth-Controls-Engineer-MI-48170/1451840833/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "FORI AUTOMATION INC",
+   "website": "foriauto.com",
+   "src": "h1b",
+   "page": "https://foriauto.com/careers",
+   "crawledAt": 1798550742244
+  },
+  {
+   "title": "Associate Panel Build Tech",
+   "url": "https://jobs.lincolnelectric.com/job/Plymouth-Associate-Panel-Build-Tech-MI-48170/1451424033/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "FORI AUTOMATION INC",
+   "website": "foriauto.com",
+   "src": "h1b",
+   "page": "https://foriauto.com/careers",
+   "crawledAt": 1798550742244
+  },
+  {
+   "title": "Product Specialist - Tech Support",
+   "url": "https://jobs.lincolnelectric.com/job/Reno-Product-Specialist-Tech-Support-NV-27530/1451412033/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "FORI AUTOMATION INC",
+   "website": "foriauto.com",
+   "src": "h1b",
+   "page": "https://foriauto.com/careers",
+   "crawledAt": 1798550742244
+  },
+  {
+   "title": "Business Development - Application Engineer",
+   "url": "https://jobs.lincolnelectric.com/job/Bettendorf-Business-Development-Application-Engineer-IA-52722/1460412433/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "FORI AUTOMATION INC",
+   "website": "foriauto.com",
+   "src": "h1b",
+   "page": "https://foriauto.com/careers",
+   "crawledAt": 1798550742244
+  },
+  {
+   "title": "Technical Sales Fall 2027 Co-op (Houston, Tx)",
+   "url": "https://jobs.lincolnelectric.com/job/Houston-Technical-Sales-Fall-2027-Co-op-%28Houston%2C-Tx%29-TX-77086/1468780833/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": "INTERN",
+   "startDate": "Fall 2027",
+   "via": "link",
+   "company": "FORI AUTOMATION INC",
+   "website": "foriauto.com",
+   "src": "h1b",
+   "page": "https://foriauto.com/careers",
+   "crawledAt": 1798550742244
+  },
+  {
+   "title": "Field Service Representative",
+   "url": "https://jobs.lincolnelectric.com/job/Mississauga-Field-Service-Representative-ON-L5S-1N9/1468730933/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "FORI AUTOMATION INC",
+   "website": "foriauto.com",
+   "src": "h1b",
+   "page": "https://foriauto.com/careers",
+   "crawledAt": 1798550742244
+  },
+  {
+   "title": "Customer Service Specialist Automation (m/f/d)",
+   "url": "https://jobs.lincolnelectric.com/job/Customer-Service-Specialist-Automation-%28mfd%29/1468498733/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "FORI AUTOMATION INC",
+   "website": "foriauto.com",
+   "src": "h1b",
+   "page": "https://foriauto.com/careers",
+   "crawledAt": 1798550742244
+  },
+  {
+   "title": "Mechanical Design Engineer",
+   "url": "https://jobs.lincolnelectric.com/job/Coldwater-Mechanical-Design-Engineer-OH-45828/1468720333/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "FORI AUTOMATION INC",
+   "website": "foriauto.com",
+   "src": "h1b",
+   "page": "https://foriauto.com/careers",
+   "crawledAt": 1798550742244
+  },
+  {
+   "title": "Design Engineer",
+   "url": "https://jobs.lincolnelectric.com/job/Chennai-Design-Engineer-TN-603004/1468460533/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "FORI AUTOMATION INC",
+   "website": "foriauto.com",
+   "src": "h1b",
+   "page": "https://foriauto.com/careers",
+   "crawledAt": 1798550742244
+  },
+  {
+   "title": "Junior Associate - IT Site support",
+   "url": "https://jobs.lincolnelectric.com/job/Chennai-Junior-Associate-IT-Site-support-TN-603004/1430932233/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "FORI AUTOMATION INC",
+   "website": "foriauto.com",
+   "src": "h1b",
+   "page": "https://foriauto.com/careers",
+   "crawledAt": 1798550742244
+  },
+  {
+   "title": "Associate Panel Build Technician",
+   "url": "https://jobs.lincolnelectric.com/job/Plymouth-Associate-Panel-Build-Technician-MI-48170/1468410633/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "FORI AUTOMATION INC",
+   "website": "foriauto.com",
+   "src": "h1b",
+   "page": "https://foriauto.com/careers",
+   "crawledAt": 1798550742244
   },
   {
    "title": "CoMET(Construction Materials Engineering & Testing) Engineer",
@@ -263361,6 +263757,34 @@
    "src": "h1b",
    "page": "https://www.ghilotti.com/careers/",
    "crawledAt": 1798531193388
+  },
+  {
+   "title": "Student Recruiting Manager",
+   "url": "https://fbtgibbons.com/careers/law-students/#student-recruiting-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "FROST BROWN TODD LLC",
+   "website": "frostbrowntodd.com",
+   "src": "h1b",
+   "page": "https://fbtgibbons.com/careers/graduates/",
+   "crawledAt": 1798550772405
+  },
+  {
+   "title": "Law School and Student Relations Specialist",
+   "url": "https://fbtgibbons.com/careers/law-students/#law-school-and-student-relations-specialist",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "FROST BROWN TODD LLC",
+   "website": "frostbrowntodd.com",
+   "src": "h1b",
+   "page": "https://fbtgibbons.com/careers/graduates/",
+   "crawledAt": 1798550772405
   },
   {
    "title": "CHIEF HUMAN RESOURCES OFFICER",
