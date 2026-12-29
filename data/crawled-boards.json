@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-29T10:04:57.010Z",
+ "generated": "2026-12-29T10:10:25.649Z",
  "companies": 22940,
  "status": {
-  "found": 3188,
-  "down": 1119,
-  "site": 3781,
-  "no-ats": 14852
+  "found": 3186,
+  "down": 1120,
+  "site": 3780,
+  "no-ats": 14854
  },
  "byType": {
   "dover": 7,
@@ -15,7 +15,7 @@
   "lever": 282,
   "gem": 64,
   "workable": 176,
-  "rippling": 144,
+  "rippling": 142,
   "bamboohr": 183,
   "smartrecruiters": 55,
   "recruitee": 29,
@@ -20659,15 +20659,6 @@
    "src": "h1b"
   },
   {
-   "type": "rippling",
-   "token": "cintal",
-   "url": "ats.rippling.com/cintal",
-   "label": "CINTAL INC",
-   "website": "cintal.com",
-   "page": "https://cintal.com/careers.html",
-   "src": "h1b"
-  },
-  {
    "type": "gh",
    "token": "elementbiosciences",
    "url": "boards-api.greenhouse.io/v1/boards/elementbiosciences",
@@ -20686,12 +20677,12 @@
    "src": "h1b"
   },
   {
-   "type": "rippling",
-   "token": "cdn-cgi",
-   "url": "ats.rippling.com/cdn-cgi",
-   "label": "ANALOG BITS INC",
-   "website": "analogbits.com",
-   "page": "https://www.analogbits.com/career/",
+   "type": "gh",
+   "token": "foleyhoag",
+   "url": "job-boards.greenhouse.io/foleyhoag",
+   "label": "FOLEY HOAG LLP",
+   "website": "foleyhoag.com",
+   "page": "https://foleyhoag.com/careers/current-openings/",
    "src": "h1b"
   },
   {
@@ -20745,15 +20736,6 @@
    "label": "PINGER INC",
    "website": "pinger.com",
    "page": "https://www.pinger.com/careers/",
-   "src": "h1b"
-  },
-  {
-   "type": "gh",
-   "token": "tebra",
-   "url": "boards-api.greenhouse.io/v1/boards/tebra",
-   "label": "PATIENTPOP INC",
-   "website": "patientpop.com",
-   "page": "https://www.tebra.com/jobs",
    "src": "h1b"
   },
   {
@@ -160384,7 +160366,7 @@
    "website": "waymo.com",
    "src": "h1b",
    "page": "https://careers.withwaymo.com/working-at-waymo",
-   "crawledAt": 1798448024537
+   "crawledAt": 1798538784212
   },
   {
    "title": "Product & Design",
@@ -160398,7 +160380,7 @@
    "website": "waymo.com",
    "src": "h1b",
    "page": "https://careers.withwaymo.com/working-at-waymo",
-   "crawledAt": 1798448024537
+   "crawledAt": 1798538784212
   },
   {
    "title": "Sr. Executive Assistant San Francisco, California",
@@ -160412,7 +160394,7 @@
    "website": "databricks.com",
    "src": "h1b",
    "page": "https://www.databricks.com/company/careers/open-positions",
-   "crawledAt": 1798448027275
+   "crawledAt": 1798538783606
   },
   {
    "title": "Director, Strategic Partnerships New York City, New York; San Francisco, California; Seattle, Washington; United States",
@@ -160426,7 +160408,7 @@
    "website": "databricks.com",
    "src": "h1b",
    "page": "https://www.databricks.com/company/careers/open-positions",
-   "crawledAt": 1798448027275
+   "crawledAt": 1798538783606
   },
   {
    "title": "Sr. Technology Partner Director, Product Partnerships Remote - California; Remote - New York",
@@ -160440,7 +160422,7 @@
    "website": "databricks.com",
    "src": "h1b",
    "page": "https://www.databricks.com/company/careers/open-positions",
-   "crawledAt": 1798448027275
+   "crawledAt": 1798538783606
   },
   {
    "title": "Sr. Technology Partner Director, Security & Observability ISV Partnerships United States",
@@ -160454,7 +160436,7 @@
    "website": "databricks.com",
    "src": "h1b",
    "page": "https://www.databricks.com/company/careers/open-positions",
-   "crawledAt": 1798448027275
+   "crawledAt": 1798538783606
   },
   {
    "title": "Staff Partner Engineer, Azure New York City, New York; San Francisco, California; Seattle, Washington",
@@ -160468,7 +160450,7 @@
    "website": "databricks.com",
    "src": "h1b",
    "page": "https://www.databricks.com/company/careers/open-positions",
-   "crawledAt": 1798448027275
+   "crawledAt": 1798538783606
   },
   {
    "title": "Technical Business Development Manager, Startup & VC Ecosystem San Francisco, California",
@@ -160482,7 +160464,7 @@
    "website": "databricks.com",
    "src": "h1b",
    "page": "https://www.databricks.com/company/careers/open-positions",
-   "crawledAt": 1798448027275
+   "crawledAt": 1798538783606
   },
   {
    "title": "Customer Enablement Architect United States",
@@ -160496,7 +160478,7 @@
    "website": "databricks.com",
    "src": "h1b",
    "page": "https://www.databricks.com/company/careers/open-positions",
-   "crawledAt": 1798448027275
+   "crawledAt": 1798538783606
   },
   {
    "title": "Field Capability Manager Seoul, South Korea",
@@ -160510,7 +160492,7 @@
    "website": "databricks.com",
    "src": "h1b",
    "page": "https://www.databricks.com/company/careers/open-positions",
-   "crawledAt": 1798448027275
+   "crawledAt": 1798538783606
   },
   {
    "title": "Incident Manager United States",
@@ -160524,7 +160506,7 @@
    "website": "databricks.com",
    "src": "h1b",
    "page": "https://www.databricks.com/company/careers/open-positions",
-   "crawledAt": 1798448027275
+   "crawledAt": 1798538783606
   },
   {
    "title": "Manager, Technical Solutions Spark Bengaluru, India",
@@ -160538,7 +160520,7 @@
    "website": "databricks.com",
    "src": "h1b",
    "page": "https://www.databricks.com/company/careers/open-positions",
-   "crawledAt": 1798448027275
+   "crawledAt": 1798538783606
   },
   {
    "title": "Scale Solution Engineer Heredia, Costa Rica",
@@ -160552,7 +160534,7 @@
    "website": "databricks.com",
    "src": "h1b",
    "page": "https://www.databricks.com/company/careers/open-positions",
-   "crawledAt": 1798448027275
+   "crawledAt": 1798538783606
   },
   {
    "title": "Senior ML & AI Technical Solutions Engineer Bengaluru, India",
@@ -160566,7 +160548,7 @@
    "website": "databricks.com",
    "src": "h1b",
    "page": "https://www.databricks.com/company/careers/open-positions",
-   "crawledAt": 1798448027275
+   "crawledAt": 1798538783606
   },
   {
    "title": "Senior Manager - Technical Solutions (Big Data / AI) Bengaluru, India",
@@ -160580,7 +160562,7 @@
    "website": "databricks.com",
    "src": "h1b",
    "page": "https://www.databricks.com/company/careers/open-positions",
-   "crawledAt": 1798448027275
+   "crawledAt": 1798538783606
   },
   {
    "title": "Senior Manager, Capability Engineering & Customer Training, EMEA Munich, Germany",
@@ -160594,7 +160576,7 @@
    "website": "databricks.com",
    "src": "h1b",
    "page": "https://www.databricks.com/company/careers/open-positions",
-   "crawledAt": 1798448027275
+   "crawledAt": 1798538783606
   },
   {
    "title": "Senior Manager, Capability Engineering & Customer Training, EMEA Amsterdam, Netherlands",
@@ -160608,7 +160590,7 @@
    "website": "databricks.com",
    "src": "h1b",
    "page": "https://www.databricks.com/company/careers/open-positions",
-   "crawledAt": 1798448027275
+   "crawledAt": 1798538783606
   },
   {
    "title": "Senior Manager, Capability Engineering & Customer Training, EMEA Paris, France",
@@ -160622,7 +160604,7 @@
    "website": "databricks.com",
    "src": "h1b",
    "page": "https://www.databricks.com/company/careers/open-positions",
-   "crawledAt": 1798448027275
+   "crawledAt": 1798538783606
   },
   {
    "title": "Senior Manager, Capability Engineering & Customer Training, EMEA London, United Kingdom",
@@ -160636,7 +160618,7 @@
    "website": "databricks.com",
    "src": "h1b",
    "page": "https://www.databricks.com/company/careers/open-positions",
-   "crawledAt": 1798448027275
+   "crawledAt": 1798538783606
   },
   {
    "title": "Senior Manager, Global Premier Support New York City, New York; Plano, Texas",
@@ -160650,7 +160632,7 @@
    "website": "databricks.com",
    "src": "h1b",
    "page": "https://www.databricks.com/company/careers/open-positions",
-   "crawledAt": 1798448027275
+   "crawledAt": 1798538783606
   },
   {
    "title": "Senior Scale Solution Engineer (Korean-speaking; English required) Tokyo, Japan",
@@ -160664,7 +160646,7 @@
    "website": "databricks.com",
    "src": "h1b",
    "page": "https://www.databricks.com/company/careers/open-positions",
-   "crawledAt": 1798448027275
+   "crawledAt": 1798538783606
   },
   {
    "title": "Sr Platform Monitoring Engineer United States",
@@ -160678,7 +160660,7 @@
    "website": "databricks.com",
    "src": "h1b",
    "page": "https://www.databricks.com/company/careers/open-positions",
-   "crawledAt": 1798448027275
+   "crawledAt": 1798538783606
   },
   {
    "title": "Sr. Designated Support Engineer Sao Paulo, Brazil",
@@ -160692,7 +160674,7 @@
    "website": "databricks.com",
    "src": "h1b",
    "page": "https://www.databricks.com/company/careers/open-positions",
-   "crawledAt": 1798448027275
+   "crawledAt": 1798538783606
   },
   {
    "title": "Sr. Designated Support Engineer Amsterdam, Netherlands",
@@ -160706,7 +160688,7 @@
    "website": "databricks.com",
    "src": "h1b",
    "page": "https://www.databricks.com/company/careers/open-positions",
-   "crawledAt": 1798448027275
+   "crawledAt": 1798538783606
   },
   {
    "title": "Sr. Designated Support Engineer - Spark Singapore",
@@ -160720,7 +160702,7 @@
    "website": "databricks.com",
    "src": "h1b",
    "page": "https://www.databricks.com/company/careers/open-positions",
-   "crawledAt": 1798448027275
+   "crawledAt": 1798538783606
   },
   {
    "title": "Sr. Designated Support Engineer - Spark Seoul, South Korea",
@@ -160734,7 +160716,7 @@
    "website": "databricks.com",
    "src": "h1b",
    "page": "https://www.databricks.com/company/careers/open-positions",
-   "crawledAt": 1798448027275
+   "crawledAt": 1798538783606
   },
   {
    "title": "Sr. Staff Certification Platform Engineer United States",
@@ -160748,7 +160730,7 @@
    "website": "databricks.com",
    "src": "h1b",
    "page": "https://www.databricks.com/company/careers/open-positions",
-   "crawledAt": 1798448027275
+   "crawledAt": 1798538783606
   },
   {
    "title": "Sr. Staff Global Customer Enablement Partnership Lead United States",
@@ -160762,7 +160744,7 @@
    "website": "databricks.com",
    "src": "h1b",
    "page": "https://www.databricks.com/company/careers/open-positions",
-   "crawledAt": 1798448027275
+   "crawledAt": 1798538783606
   },
   {
    "title": "Sr. Technical Solutions Engineer Tokyo, Japan",
@@ -160776,7 +160758,7 @@
    "website": "databricks.com",
    "src": "h1b",
    "page": "https://www.databricks.com/company/careers/open-positions",
-   "crawledAt": 1798448027275
+   "crawledAt": 1798538783606
   },
   {
    "title": "Staff Backline Engineer – ML/AI Bellevue, Washington; San Francisco, California",
@@ -160790,7 +160772,7 @@
    "website": "databricks.com",
    "src": "h1b",
    "page": "https://www.databricks.com/company/careers/open-positions",
-   "crawledAt": 1798448027275
+   "crawledAt": 1798538783606
   },
   {
    "title": "Staff Production Engineer - Realtime Products Mountain View, California",
@@ -160804,7 +160786,7 @@
    "website": "databricks.com",
    "src": "h1b",
    "page": "https://www.databricks.com/company/careers/open-positions",
-   "crawledAt": 1798448027275
+   "crawledAt": 1798538783606
   },
   {
    "title": "Staff Technical Solutions Engineer (Platform) Bengaluru, India",
@@ -160818,7 +160800,7 @@
    "website": "databricks.com",
    "src": "h1b",
    "page": "https://www.databricks.com/company/careers/open-positions",
-   "crawledAt": 1798448027275
+   "crawledAt": 1798538783606
   },
   {
    "title": "Team Lead - Platform Monitoring Engineer Bengaluru, India",
@@ -160832,7 +160814,7 @@
    "website": "databricks.com",
    "src": "h1b",
    "page": "https://www.databricks.com/company/careers/open-positions",
-   "crawledAt": 1798448027275
+   "crawledAt": 1798538783606
   },
   {
    "title": "Applied AI Engineer Belgrade, Serbia",
@@ -160846,7 +160828,7 @@
    "website": "databricks.com",
    "src": "h1b",
    "page": "https://www.databricks.com/company/careers/open-positions",
-   "crawledAt": 1798448027275
+   "crawledAt": 1798538783606
   },
   {
    "title": "Data Science Intern (2027 Start) Mountain View, California; San Francisco, California",
@@ -160860,7 +160842,7 @@
    "website": "databricks.com",
    "src": "h1b",
    "page": "https://www.databricks.com/company/careers/open-positions",
-   "crawledAt": 1798448027275
+   "crawledAt": 1798538783606
   },
   {
    "title": "Director of Engineering - Databricks Commercialization & Marketplace Bellevue, Washington",
@@ -160874,7 +160856,7 @@
    "website": "databricks.com",
    "src": "h1b",
    "page": "https://www.databricks.com/company/careers/open-positions",
-   "crawledAt": 1798448027275
+   "crawledAt": 1798538783606
   },
   {
    "title": "Engineering Manager - Compute Infra Mountain View, California; San Francisco, California",
@@ -160888,7 +160870,7 @@
    "website": "databricks.com",
    "src": "h1b",
    "page": "https://www.databricks.com/company/careers/open-positions",
-   "crawledAt": 1798448027275
+   "crawledAt": 1798538783606
   },
   {
    "title": "Engineering Manager - Databricks SQL Control Plane Mountain View, California",
@@ -160902,7 +160884,7 @@
    "website": "databricks.com",
    "src": "h1b",
    "page": "https://www.databricks.com/company/careers/open-positions",
-   "crawledAt": 1798448027275
+   "crawledAt": 1798538783606
   },
   {
    "title": "Engineering Manager - Notebook Dataplane Mountain View, California",
@@ -160916,7 +160898,7 @@
    "website": "databricks.com",
    "src": "h1b",
    "page": "https://www.databricks.com/company/careers/open-positions",
-   "crawledAt": 1798448027275
+   "crawledAt": 1798538783606
   },
   {
    "title": "Engineering Manager - Streaming Bellevue, Washington",
@@ -160930,7 +160912,7 @@
    "website": "databricks.com",
    "src": "h1b",
    "page": "https://www.databricks.com/company/careers/open-positions",
-   "crawledAt": 1798448027275
+   "crawledAt": 1798538783606
   },
   {
    "title": "Engineering Manager - UI Platform Seattle, Washington",
@@ -160944,7 +160926,7 @@
    "website": "databricks.com",
    "src": "h1b",
    "page": "https://www.databricks.com/company/careers/open-positions",
-   "crawledAt": 1798448027275
+   "crawledAt": 1798538783606
   },
   {
    "title": "Engineering Manager, CustomerLake Profile Agents New York City, New York",
@@ -160958,7 +160940,7 @@
    "website": "databricks.com",
    "src": "h1b",
    "page": "https://www.databricks.com/company/careers/open-positions",
-   "crawledAt": 1798448027275
+   "crawledAt": 1798538783606
   },
   {
    "title": "Forward Deployed Engineer (FDE) Remote - India",
@@ -160972,7 +160954,7 @@
    "website": "databricks.com",
    "src": "h1b",
    "page": "https://www.databricks.com/company/careers/open-positions",
-   "crawledAt": 1798448027275
+   "crawledAt": 1798538783606
   },
   {
    "title": "Founding Engineer (Staff level), Stealth AI Product New York City, New York",
@@ -160986,7 +160968,7 @@
    "website": "databricks.com",
    "src": "h1b",
    "page": "https://www.databricks.com/company/careers/open-positions",
-   "crawledAt": 1798448027275
+   "crawledAt": 1798538783606
   },
   {
    "title": "Manager, Engineering - AI/BI Vancouver, Canada",
@@ -161000,7 +160982,7 @@
    "website": "databricks.com",
    "src": "h1b",
    "page": "https://www.databricks.com/company/careers/open-positions",
-   "crawledAt": 1798448027275
+   "crawledAt": 1798538783606
   },
   {
    "title": "Senior Engineering Manager - Backend Bengaluru, India",
@@ -161014,7 +160996,7 @@
    "website": "databricks.com",
    "src": "h1b",
    "page": "https://www.databricks.com/company/careers/open-positions",
-   "crawledAt": 1798448027275
+   "crawledAt": 1798538783606
   },
   {
    "title": "Senior Engineering Manager - Managed Tables Sunnyvale, California",
@@ -161028,7 +161010,7 @@
    "website": "databricks.com",
    "src": "h1b",
    "page": "https://www.databricks.com/company/careers/open-positions",
-   "crawledAt": 1798448027275
+   "crawledAt": 1798538783606
   },
   {
    "title": "Senior Engineering Manager - Notebook Dataplane San Francisco, California",
@@ -161042,7 +161024,7 @@
    "website": "databricks.com",
    "src": "h1b",
    "page": "https://www.databricks.com/company/careers/open-positions",
-   "crawledAt": 1798448027275
+   "crawledAt": 1798538783606
   },
   {
    "title": "Senior Engineering Manager for Self-Serve (Learning) Mountain View, California",
@@ -161056,7 +161038,7 @@
    "website": "databricks.com",
    "src": "h1b",
    "page": "https://www.databricks.com/company/careers/open-positions",
-   "crawledAt": 1798448027275
+   "crawledAt": 1798538783606
   },
   {
    "title": "Senior Engineering Manager for Workspace Platform San Francisco, California",
@@ -161070,7 +161052,7 @@
    "website": "databricks.com",
    "src": "h1b",
    "page": "https://www.databricks.com/company/careers/open-positions",
-   "crawledAt": 1798448027275
+   "crawledAt": 1798538783606
   },
   {
    "title": "Senior Manager, Global Premier Support Sydney, Australia",
@@ -161084,7 +161066,7 @@
    "website": "databricks.com",
    "src": "h1b",
    "page": "https://www.databricks.com/company/careers/open-positions",
-   "crawledAt": 1798448027275
+   "crawledAt": 1798538783606
   },
   {
    "title": "Senior Manager, Infrastructure Data Science San Francisco, California",
@@ -161098,7 +161080,7 @@
    "website": "databricks.com",
    "src": "h1b",
    "page": "https://www.databricks.com/company/careers/open-positions",
-   "crawledAt": 1798448027275
+   "crawledAt": 1798538783606
   },
   {
    "title": "Senior Manager, Infrastructure Data Science Mountain View, California",
@@ -161112,7 +161094,7 @@
    "website": "databricks.com",
    "src": "h1b",
    "page": "https://www.databricks.com/company/careers/open-positions",
-   "crawledAt": 1798448027275
+   "crawledAt": 1798538783606
   },
   {
    "title": "Senior Software Engineer - Access Management Bellevue, Washington",
@@ -161126,7 +161108,7 @@
    "website": "databricks.com",
    "src": "h1b",
    "page": "https://www.databricks.com/company/careers/open-positions",
-   "crawledAt": 1798448027275
+   "crawledAt": 1798538783606
   },
   {
    "title": "Senior Software Engineer - Backend Amsterdam, Netherlands",
@@ -161140,7 +161122,7 @@
    "website": "databricks.com",
    "src": "h1b",
    "page": "https://www.databricks.com/company/careers/open-positions",
-   "crawledAt": 1798448027275
+   "crawledAt": 1798538783606
   },
   {
    "title": "Senior Software Engineer - Backend Belgrade, Serbia",
@@ -161154,7 +161136,7 @@
    "website": "databricks.com",
    "src": "h1b",
    "page": "https://www.databricks.com/company/careers/open-positions",
-   "crawledAt": 1798448027275
+   "crawledAt": 1798538783606
   },
   {
    "title": "Senior Software Engineer - Backend Berlin, Germany",
@@ -161168,7 +161150,7 @@
    "website": "databricks.com",
    "src": "h1b",
    "page": "https://www.databricks.com/company/careers/open-positions",
-   "crawledAt": 1798448027275
+   "crawledAt": 1798538783606
   },
   {
    "title": "Senior Software Engineer - Database Engine Internals Belgrade, Serbia",
@@ -161182,7 +161164,7 @@
    "website": "databricks.com",
    "src": "h1b",
    "page": "https://www.databricks.com/company/careers/open-positions",
-   "crawledAt": 1798448027275
+   "crawledAt": 1798538783606
   },
   {
    "title": "Senior Software Engineer - Database Engine Internals Mountain View, California",
@@ -161196,7 +161178,7 @@
    "website": "databricks.com",
    "src": "h1b",
    "page": "https://www.databricks.com/company/careers/open-positions",
-   "crawledAt": 1798448027275
+   "crawledAt": 1798538783606
   },
   {
    "title": "Senior Software Engineer - Database Engine Internals San Francisco, California",
@@ -161210,7 +161192,7 @@
    "website": "databricks.com",
    "src": "h1b",
    "page": "https://www.databricks.com/company/careers/open-positions",
-   "crawledAt": 1798448027275
+   "crawledAt": 1798538783606
   },
   {
    "title": "Senior Software Engineer - Distributed Data Systems Belgrade, Serbia",
@@ -161224,7 +161206,7 @@
    "website": "databricks.com",
    "src": "h1b",
    "page": "https://www.databricks.com/company/careers/open-positions",
-   "crawledAt": 1798448027275
+   "crawledAt": 1798538783606
   },
   {
    "title": "Senior Software Engineer - Distributed Data Systems Mountain View, California",
@@ -161238,7 +161220,7 @@
    "website": "databricks.com",
    "src": "h1b",
    "page": "https://www.databricks.com/company/careers/open-positions",
-   "crawledAt": 1798448027275
+   "crawledAt": 1798538783606
   },
   {
    "title": "Senior Software Engineer - Distributed Data Systems San Francisco, California",
@@ -161252,7 +161234,7 @@
    "website": "databricks.com",
    "src": "h1b",
    "page": "https://www.databricks.com/company/careers/open-positions",
-   "crawledAt": 1798448027275
+   "crawledAt": 1798538783606
   },
   {
    "title": "Senior Software Engineer - Fullstack Amsterdam, Netherlands",
@@ -161266,7 +161248,7 @@
    "website": "databricks.com",
    "src": "h1b",
    "page": "https://www.databricks.com/company/careers/open-positions",
-   "crawledAt": 1798448027275
+   "crawledAt": 1798538783606
   },
   {
    "title": "Senior Software Engineer, AI Native Web Platform Mountain View, California",
@@ -161280,7 +161262,7 @@
    "website": "databricks.com",
    "src": "h1b",
    "page": "https://www.databricks.com/company/careers/open-positions",
-   "crawledAt": 1798448027275
+   "crawledAt": 1798538783606
   },
   {
    "title": "Senior Staff Software Engineer (Backend) Bengaluru, India",
@@ -161294,7 +161276,7 @@
    "website": "databricks.com",
    "src": "h1b",
    "page": "https://www.databricks.com/company/careers/open-positions",
-   "crawledAt": 1798448027275
+   "crawledAt": 1798538783606
   },
   {
    "title": "Senior Staff Software Engineer - App and Partner Ecosystem Seattle, Washington",
@@ -161308,7 +161290,7 @@
    "website": "databricks.com",
    "src": "h1b",
    "page": "https://www.databricks.com/company/careers/open-positions",
-   "crawledAt": 1798448027275
+   "crawledAt": 1798538783606
   },
   {
    "title": "Senior Staff Software Engineer - Backend Bengaluru, India",
@@ -161322,7 +161304,7 @@
    "website": "databricks.com",
    "src": "h1b",
    "page": "https://www.databricks.com/company/careers/open-positions",
-   "crawledAt": 1798448027275
+   "crawledAt": 1798538783606
   },
   {
    "title": "Senior Staff Software Engineer - Delta London, United Kingdom",
@@ -161336,7 +161318,7 @@
    "website": "databricks.com",
    "src": "h1b",
    "page": "https://www.databricks.com/company/careers/open-positions",
-   "crawledAt": 1798448027275
+   "crawledAt": 1798538783606
   },
   {
    "title": "Senior Staff Software Engineer - Delta Zürich, Switzerland",
@@ -161350,7 +161332,7 @@
    "website": "databricks.com",
    "src": "h1b",
    "page": "https://www.databricks.com/company/careers/open-positions",
-   "crawledAt": 1798448027275
+   "crawledAt": 1798538783606
   },
   {
    "title": "Senior Staff Software Engineer - Delta Amsterdam, Netherlands",
@@ -161364,7 +161346,7 @@
    "website": "databricks.com",
    "src": "h1b",
    "page": "https://www.databricks.com/company/careers/open-positions",
-   "crawledAt": 1798448027275
+   "crawledAt": 1798538783606
   },
   {
    "title": "Senior Staff Software Engineer - Delta Aarhus, Denmark",
@@ -161378,7 +161360,7 @@
    "website": "databricks.com",
    "src": "h1b",
    "page": "https://www.databricks.com/company/careers/open-positions",
-   "crawledAt": 1798448027275
+   "crawledAt": 1798538783606
   },
   {
    "title": "Senior Staff Software Engineer - Delta Berlin, Germany",
@@ -161392,7 +161374,7 @@
    "website": "databricks.com",
    "src": "h1b",
    "page": "https://www.databricks.com/company/careers/open-positions",
-   "crawledAt": 1798448027275
+   "crawledAt": 1798538783606
   },
   {
    "title": "Senior Staff Software Engineer - Enzyme Mountain View, California",
@@ -161406,7 +161388,7 @@
    "website": "databricks.com",
    "src": "h1b",
    "page": "https://www.databricks.com/company/careers/open-positions",
-   "crawledAt": 1798448027275
+   "crawledAt": 1798538783606
   },
   {
    "title": "Senior Staff Software Engineer - IAM Mountain View, California",
@@ -161420,7 +161402,7 @@
    "website": "databricks.com",
    "src": "h1b",
    "page": "https://www.databricks.com/company/careers/open-positions",
-   "crawledAt": 1798448027275
+   "crawledAt": 1798538783606
   },
   {
    "title": "Senior Staff Software Engineer - IAM Seattle, Washington",
@@ -161434,7 +161416,7 @@
    "website": "databricks.com",
    "src": "h1b",
    "page": "https://www.databricks.com/company/careers/open-positions",
-   "crawledAt": 1798448027275
+   "crawledAt": 1798538783606
   },
   {
    "title": "Senior Staff Software Engineer - Lakeflow Pipelines Datasets Mountain View, California; San Francisco, California",
@@ -161448,7 +161430,7 @@
    "website": "databricks.com",
    "src": "h1b",
    "page": "https://www.databricks.com/company/careers/open-positions",
-   "crawledAt": 1798448027275
+   "crawledAt": 1798538783606
   },
   {
    "title": "Senior Staff Software Engineer - Security Infrastructure Mountain View, California",
@@ -161462,7 +161444,7 @@
    "website": "databricks.com",
    "src": "h1b",
    "page": "https://www.databricks.com/company/careers/open-positions",
-   "crawledAt": 1798448027275
+   "crawledAt": 1798538783606
   },
   {
    "title": "Senior Staff Software Engineer - Security Infrastructure Bellevue, Washington",
@@ -161476,7 +161458,7 @@
    "website": "databricks.com",
    "src": "h1b",
    "page": "https://www.databricks.com/company/careers/open-positions",
-   "crawledAt": 1798448027275
+   "crawledAt": 1798538783606
   },
   {
    "title": "Senior Staff Software Engineer, AI Runtime Mountain View, California; San Francisco, California",
@@ -161490,7 +161472,7 @@
    "website": "databricks.com",
    "src": "h1b",
    "page": "https://www.databricks.com/company/careers/open-positions",
-   "crawledAt": 1798448027275
+   "crawledAt": 1798538783606
   },
   {
    "title": "Senior Staff Software Engineer- Networking Bengaluru, India",
@@ -161504,7 +161486,7 @@
    "website": "databricks.com",
    "src": "h1b",
    "page": "https://www.databricks.com/company/careers/open-positions",
-   "crawledAt": 1798448027275
+   "crawledAt": 1798538783606
   },
   {
    "title": "Senior Support Engineer (GovOps) McLean, Virginia",
@@ -161518,7 +161500,7 @@
    "website": "databricks.com",
    "src": "h1b",
    "page": "https://www.databricks.com/company/careers/open-positions",
-   "crawledAt": 1798448027275
+   "crawledAt": 1798538783606
   },
   {
    "title": "AI, Engineering, & Product",
@@ -161684,7 +161666,7 @@
    "website": "thermofisher.com",
    "src": "h1b",
    "page": "https://jobs.thermofisher.com/global/en",
-   "crawledAt": 1798448031718
+   "crawledAt": 1798538791976
   },
   {
    "title": "Operations",
@@ -161698,7 +161680,7 @@
    "website": "thermofisher.com",
    "src": "h1b",
    "page": "https://jobs.thermofisher.com/global/en",
-   "crawledAt": 1798448031718
+   "crawledAt": 1798538791976
   },
   {
    "title": "Sales & Business Development",
@@ -161712,7 +161694,7 @@
    "website": "thermofisher.com",
    "src": "h1b",
    "page": "https://jobs.thermofisher.com/global/en",
-   "crawledAt": 1798448031718
+   "crawledAt": 1798538791976
   },
   {
    "title": "Senior IT Recruiter",
@@ -161934,7 +161916,7 @@
    "website": "ventois.com",
    "src": "h1b",
    "page": "https://www.ventois.com/careers",
-   "crawledAt": 1798448030893
+   "crawledAt": 1798538788410
   },
   {
    "title": "Azure Data Engineer",
@@ -161948,7 +161930,7 @@
    "website": "ventois.com",
    "src": "h1b",
    "page": "https://www.ventois.com/careers",
-   "crawledAt": 1798448030893
+   "crawledAt": 1798538788410
   },
   {
    "title": "Ruby on Rails Developer",
@@ -161962,7 +161944,7 @@
    "website": "ventois.com",
    "src": "h1b",
    "page": "https://www.ventois.com/careers",
-   "crawledAt": 1798448030893
+   "crawledAt": 1798538788410
   },
   {
    "title": "Project and Delivery Manager, USA",
@@ -162312,7 +162294,7 @@
    "website": "confluent.io",
    "src": "h1b",
    "page": "https://www.ibm.com/careers/search?q=confluent",
-   "crawledAt": 1798448044770
+   "crawledAt": 1798538804856
   },
   {
    "title": "Staff Product Marketing Manager - Confluent",
@@ -162326,7 +162308,7 @@
    "website": "confluent.io",
    "src": "h1b",
    "page": "https://www.ibm.com/careers/search?q=confluent",
-   "crawledAt": 1798448044770
+   "crawledAt": 1798538804856
   },
   {
    "title": "Confluent - Staff Designer, Processing + AI",
@@ -162340,7 +162322,7 @@
    "website": "confluent.io",
    "src": "h1b",
    "page": "https://www.ibm.com/careers/search?q=confluent",
-   "crawledAt": 1798448044770
+   "crawledAt": 1798538804856
   },
   {
    "title": "Confluent - Growth Marketing Manager (B2B SaaS)",
@@ -162354,7 +162336,7 @@
    "website": "confluent.io",
    "src": "h1b",
    "page": "https://www.ibm.com/careers/search?q=confluent",
-   "crawledAt": 1798448044770
+   "crawledAt": 1798538804856
   },
   {
    "title": "Account Executive - Confluent",
@@ -162368,7 +162350,7 @@
    "website": "confluent.io",
    "src": "h1b",
    "page": "https://www.ibm.com/careers/search?q=confluent",
-   "crawledAt": 1798448044770
+   "crawledAt": 1798538804856
   },
   {
    "title": "Confluent - Principal Engineer",
@@ -162382,21 +162364,7 @@
    "website": "confluent.io",
    "src": "h1b",
    "page": "https://www.ibm.com/careers/search?q=confluent",
-   "crawledAt": 1798448044770
-  },
-  {
-   "title": "Software Developer - Confluent",
-   "url": "https://www.ibm.com/careers/search?q=confluent#software-developer-confluent",
-   "datePosted": null,
-   "locations": [],
-   "employmentType": null,
-   "startDate": null,
-   "via": "text",
-   "company": "CONFLUENT INC",
-   "website": "confluent.io",
-   "src": "h1b",
-   "page": "https://www.ibm.com/careers/search?q=confluent",
-   "crawledAt": 1798448044770
+   "crawledAt": 1798538804856
   },
   {
    "title": "Principal Engineer - Confluent",
@@ -162410,7 +162378,21 @@
    "website": "confluent.io",
    "src": "h1b",
    "page": "https://www.ibm.com/careers/search?q=confluent",
-   "crawledAt": 1798448044770
+   "crawledAt": 1798538804856
+  },
+  {
+   "title": "Software Developer - Confluent",
+   "url": "https://www.ibm.com/careers/search?q=confluent#software-developer-confluent",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "CONFLUENT INC",
+   "website": "confluent.io",
+   "src": "h1b",
+   "page": "https://www.ibm.com/careers/search?q=confluent",
+   "crawledAt": 1798538804856
   },
   {
    "title": "Solution Engineer - Confluent",
@@ -162424,7 +162406,7 @@
    "website": "confluent.io",
    "src": "h1b",
    "page": "https://www.ibm.com/careers/search?q=confluent",
-   "crawledAt": 1798448044770
+   "crawledAt": 1798538804856
   },
   {
    "title": "Enterprise Account Executive - Confluent",
@@ -162438,7 +162420,7 @@
    "website": "confluent.io",
    "src": "h1b",
    "page": "https://www.ibm.com/careers/search?q=confluent",
-   "crawledAt": 1798448044770
+   "crawledAt": 1798538804856
   },
   {
    "title": "Account Executive - Confluent - SLED",
@@ -162452,7 +162434,7 @@
    "website": "confluent.io",
    "src": "h1b",
    "page": "https://www.ibm.com/careers/search?q=confluent",
-   "crawledAt": 1798448044770
+   "crawledAt": 1798538804856
   },
   {
    "title": "Confluent - Staff Product Manager",
@@ -162466,21 +162448,7 @@
    "website": "confluent.io",
    "src": "h1b",
    "page": "https://www.ibm.com/careers/search?q=confluent",
-   "crawledAt": 1798448044770
-  },
-  {
-   "title": "Confluent - Staff Software Engineer",
-   "url": "https://www.ibm.com/careers/search?q=confluent#confluent-staff-software-engineer",
-   "datePosted": null,
-   "locations": [],
-   "employmentType": null,
-   "startDate": null,
-   "via": "text",
-   "company": "CONFLUENT INC",
-   "website": "confluent.io",
-   "src": "h1b",
-   "page": "https://www.ibm.com/careers/search?q=confluent",
-   "crawledAt": 1798448044770
+   "crawledAt": 1798538804856
   },
   {
    "title": "Staff Software Engineer - Confluent",
@@ -162494,11 +162462,11 @@
    "website": "confluent.io",
    "src": "h1b",
    "page": "https://www.ibm.com/careers/search?q=confluent",
-   "crawledAt": 1798448044770
+   "crawledAt": 1798538804856
   },
   {
-   "title": "Staff Solutions Engineer - Confluent",
-   "url": "https://www.ibm.com/careers/search?q=confluent#staff-solutions-engineer-confluent",
+   "title": "Confluent - Staff Software Engineer",
+   "url": "https://www.ibm.com/careers/search?q=confluent#confluent-staff-software-engineer",
    "datePosted": null,
    "locations": [],
    "employmentType": null,
@@ -162508,49 +162476,7 @@
    "website": "confluent.io",
    "src": "h1b",
    "page": "https://www.ibm.com/careers/search?q=confluent",
-   "crawledAt": 1798448044770
-  },
-  {
-   "title": "Confluent - Technical Support Specialist",
-   "url": "https://www.ibm.com/careers/search?q=confluent#confluent-technical-support-specialist",
-   "datePosted": null,
-   "locations": [],
-   "employmentType": null,
-   "startDate": null,
-   "via": "text",
-   "company": "CONFLUENT INC",
-   "website": "confluent.io",
-   "src": "h1b",
-   "page": "https://www.ibm.com/careers/search?q=confluent",
-   "crawledAt": 1798448044770
-  },
-  {
-   "title": "Senior Solution Engineer - Confluent",
-   "url": "https://www.ibm.com/careers/search?q=confluent#senior-solution-engineer-confluent",
-   "datePosted": null,
-   "locations": [],
-   "employmentType": null,
-   "startDate": null,
-   "via": "text",
-   "company": "CONFLUENT INC",
-   "website": "confluent.io",
-   "src": "h1b",
-   "page": "https://www.ibm.com/careers/search?q=confluent",
-   "crawledAt": 1798448044770
-  },
-  {
-   "title": "Senior Solutions Engineer - Confluent",
-   "url": "https://www.ibm.com/careers/search?q=confluent#senior-solutions-engineer-confluent",
-   "datePosted": null,
-   "locations": [],
-   "employmentType": null,
-   "startDate": null,
-   "via": "text",
-   "company": "CONFLUENT INC",
-   "website": "confluent.io",
-   "src": "h1b",
-   "page": "https://www.ibm.com/careers/search?q=confluent",
-   "crawledAt": 1798448044770
+   "crawledAt": 1798538804856
   },
   {
    "title": "Confluent - Staff Software Developer",
@@ -162564,11 +162490,11 @@
    "website": "confluent.io",
    "src": "h1b",
    "page": "https://www.ibm.com/careers/search?q=confluent",
-   "crawledAt": 1798448044770
+   "crawledAt": 1798538804856
   },
   {
-   "title": "Senior Software Developer - Confluent",
-   "url": "https://www.ibm.com/careers/search?q=confluent#senior-software-developer-confluent",
+   "title": "Staff Solutions Engineer - Confluent",
+   "url": "https://www.ibm.com/careers/search?q=confluent#staff-solutions-engineer-confluent",
    "datePosted": null,
    "locations": [],
    "employmentType": null,
@@ -162578,7 +162504,49 @@
    "website": "confluent.io",
    "src": "h1b",
    "page": "https://www.ibm.com/careers/search?q=confluent",
-   "crawledAt": 1798448044770
+   "crawledAt": 1798538804856
+  },
+  {
+   "title": "Senior Solutions Engineer - Confluent",
+   "url": "https://www.ibm.com/careers/search?q=confluent#senior-solutions-engineer-confluent",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "CONFLUENT INC",
+   "website": "confluent.io",
+   "src": "h1b",
+   "page": "https://www.ibm.com/careers/search?q=confluent",
+   "crawledAt": 1798538804856
+  },
+  {
+   "title": "Confluent - Technical Support Specialist",
+   "url": "https://www.ibm.com/careers/search?q=confluent#confluent-technical-support-specialist",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "CONFLUENT INC",
+   "website": "confluent.io",
+   "src": "h1b",
+   "page": "https://www.ibm.com/careers/search?q=confluent",
+   "crawledAt": 1798538804856
+  },
+  {
+   "title": "Senior Solution Engineer - Confluent",
+   "url": "https://www.ibm.com/careers/search?q=confluent#senior-solution-engineer-confluent",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "CONFLUENT INC",
+   "website": "confluent.io",
+   "src": "h1b",
+   "page": "https://www.ibm.com/careers/search?q=confluent",
+   "crawledAt": 1798538804856
   },
   {
    "title": "Create Account",
@@ -163382,7 +163350,7 @@
    "website": "srsconsultinginc.com",
    "src": "h1b",
    "page": "https://srsconsultinginc.com/",
-   "crawledAt": 1798448038140
+   "crawledAt": 1798538798002
   },
   {
    "title": "Project Manager (SRS46)",
@@ -163396,7 +163364,7 @@
    "website": "srsconsultinginc.com",
    "src": "h1b",
    "page": "https://srsconsultinginc.com/",
-   "crawledAt": 1798448038140
+   "crawledAt": 1798538798002
   },
   {
    "title": "Software Developer (SRS48)",
@@ -163410,7 +163378,7 @@
    "website": "srsconsultinginc.com",
    "src": "h1b",
    "page": "https://srsconsultinginc.com/",
-   "crawledAt": 1798448038140
+   "crawledAt": 1798538798002
   },
   {
    "title": "Lead Software Developer (SRS49)",
@@ -163424,7 +163392,7 @@
    "website": "srsconsultinginc.com",
    "src": "h1b",
    "page": "https://srsconsultinginc.com/",
-   "crawledAt": 1798448038140
+   "crawledAt": 1798538798002
   },
   {
    "title": "IT Security Analyst (SRS51)",
@@ -163438,7 +163406,7 @@
    "website": "srsconsultinginc.com",
    "src": "h1b",
    "page": "https://srsconsultinginc.com/",
-   "crawledAt": 1798448038140
+   "crawledAt": 1798538798002
   },
   {
    "title": "Software Developer (Job Code: 1104)",
@@ -163452,7 +163420,7 @@
    "website": "federalsoftsystems.com",
    "src": "h1b",
    "page": "https://federalsoftsystems.com/careers",
-   "crawledAt": 1798448048224
+   "crawledAt": 1798538808358
   },
   {
    "title": "Software Developer (Job Code: 1103)",
@@ -163466,7 +163434,7 @@
    "website": "federalsoftsystems.com",
    "src": "h1b",
    "page": "https://federalsoftsystems.com/careers",
-   "crawledAt": 1798448048224
+   "crawledAt": 1798538808358
   },
   {
    "title": "Senior Electronics Systems Engineer (Job Code: 1102)",
@@ -163480,7 +163448,7 @@
    "website": "federalsoftsystems.com",
    "src": "h1b",
    "page": "https://federalsoftsystems.com/careers",
-   "crawledAt": 1798448048224
+   "crawledAt": 1798538808358
   },
   {
    "title": "Software Developer (Job Code: 1101)",
@@ -163494,7 +163462,7 @@
    "website": "federalsoftsystems.com",
    "src": "h1b",
    "page": "https://federalsoftsystems.com/careers",
-   "crawledAt": 1798448048224
+   "crawledAt": 1798538808358
   },
   {
    "title": "Software Developer (Job Code: 1100)",
@@ -163508,7 +163476,7 @@
    "website": "federalsoftsystems.com",
    "src": "h1b",
    "page": "https://federalsoftsystems.com/careers",
-   "crawledAt": 1798448048224
+   "crawledAt": 1798538808358
   },
   {
    "title": "Database Administrator (Job Code: 1099)",
@@ -163522,7 +163490,7 @@
    "website": "federalsoftsystems.com",
    "src": "h1b",
    "page": "https://federalsoftsystems.com/careers",
-   "crawledAt": 1798448048224
+   "crawledAt": 1798538808358
   },
   {
    "title": "Software Developer (Job Code: 1096)",
@@ -163536,7 +163504,7 @@
    "website": "federalsoftsystems.com",
    "src": "h1b",
    "page": "https://federalsoftsystems.com/careers",
-   "crawledAt": 1798448048224
+   "crawledAt": 1798538808358
   },
   {
    "title": "Senior Software Developer (Job Code: 1095)",
@@ -163550,7 +163518,7 @@
    "website": "federalsoftsystems.com",
    "src": "h1b",
    "page": "https://federalsoftsystems.com/careers",
-   "crawledAt": 1798448048224
+   "crawledAt": 1798538808358
   },
   {
    "title": "Software Developer (Job Code: 1094)",
@@ -163564,7 +163532,7 @@
    "website": "federalsoftsystems.com",
    "src": "h1b",
    "page": "https://federalsoftsystems.com/careers",
-   "crawledAt": 1798448048224
+   "crawledAt": 1798538808358
   },
   {
    "title": "Software Developer (Job Code: 1093)",
@@ -163578,7 +163546,7 @@
    "website": "federalsoftsystems.com",
    "src": "h1b",
    "page": "https://federalsoftsystems.com/careers",
-   "crawledAt": 1798448048224
+   "crawledAt": 1798538808358
   },
   {
    "title": "Software Developer (Job Code: 1092)",
@@ -163592,7 +163560,7 @@
    "website": "federalsoftsystems.com",
    "src": "h1b",
    "page": "https://federalsoftsystems.com/careers",
-   "crawledAt": 1798448048224
+   "crawledAt": 1798538808358
   },
   {
    "title": "Software Developer (Job Code: 1091)",
@@ -163606,7 +163574,7 @@
    "website": "federalsoftsystems.com",
    "src": "h1b",
    "page": "https://federalsoftsystems.com/careers",
-   "crawledAt": 1798448048224
+   "crawledAt": 1798538808358
   },
   {
    "title": "Software Developer (Job Code: 1090)",
@@ -163620,7 +163588,7 @@
    "website": "federalsoftsystems.com",
    "src": "h1b",
    "page": "https://federalsoftsystems.com/careers",
-   "crawledAt": 1798448048224
+   "crawledAt": 1798538808358
   },
   {
    "title": "Software Developer (Job Code: 1086)",
@@ -163634,7 +163602,7 @@
    "website": "federalsoftsystems.com",
    "src": "h1b",
    "page": "https://federalsoftsystems.com/careers",
-   "crawledAt": 1798448048224
+   "crawledAt": 1798538808358
   },
   {
    "title": "Software Developer (Job Code: 1087)",
@@ -163648,7 +163616,7 @@
    "website": "federalsoftsystems.com",
    "src": "h1b",
    "page": "https://federalsoftsystems.com/careers",
-   "crawledAt": 1798448048224
+   "crawledAt": 1798538808358
   },
   {
    "title": "Software Developer (Job Code: 1088)",
@@ -163662,7 +163630,7 @@
    "website": "federalsoftsystems.com",
    "src": "h1b",
    "page": "https://federalsoftsystems.com/careers",
-   "crawledAt": 1798448048224
+   "crawledAt": 1798538808358
   },
   {
    "title": "Software Developer (Job Code: 1089)",
@@ -163676,7 +163644,7 @@
    "website": "federalsoftsystems.com",
    "src": "h1b",
    "page": "https://federalsoftsystems.com/careers",
-   "crawledAt": 1798448048224
+   "crawledAt": 1798538808358
   },
   {
    "title": "Senior sales manager",
@@ -164222,7 +164190,7 @@
    "website": "box.com",
    "src": "h1b",
    "page": "https://www.box.com/",
-   "crawledAt": 1798448051597
+   "crawledAt": 1798538813392
   },
   {
    "title": "Product Design",
@@ -164236,7 +164204,7 @@
    "website": "box.com",
    "src": "h1b",
    "page": "https://www.box.com/",
-   "crawledAt": 1798448051597
+   "crawledAt": 1798538813392
   },
   {
    "title": "Finance, Business Operations, and Legal",
@@ -164250,7 +164218,7 @@
    "website": "box.com",
    "src": "h1b",
    "page": "https://www.box.com/",
-   "crawledAt": 1798448051597
+   "crawledAt": 1798538813392
   },
   {
    "title": "Marketing",
@@ -164264,7 +164232,7 @@
    "website": "box.com",
    "src": "h1b",
    "page": "https://www.box.com/",
-   "crawledAt": 1798448051597
+   "crawledAt": 1798538813392
   },
   {
    "title": "Product",
@@ -164278,7 +164246,21 @@
    "website": "box.com",
    "src": "h1b",
    "page": "https://www.box.com/",
-   "crawledAt": 1798448051597
+   "crawledAt": 1798538813392
+  },
+  {
+   "title": "Senior Engineering Manager, Desktop",
+   "url": "https://careers.box.com/en/jobs/8512848/senior-engineering-manager-desktop/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "BOX INC",
+   "website": "box.com",
+   "src": "h1b",
+   "page": "https://www.box.com/",
+   "crawledAt": 1798538813392
   },
   {
    "title": "Enterprise Account Executive (Osaka)",
@@ -164292,7 +164274,7 @@
    "website": "box.com",
    "src": "h1b",
    "page": "https://www.box.com/",
-   "crawledAt": 1798448051597
+   "crawledAt": 1798538813392
   },
   {
    "title": "Enterprise Account Executive",
@@ -164306,21 +164288,7 @@
    "website": "box.com",
    "src": "h1b",
    "page": "https://www.box.com/",
-   "crawledAt": 1798448051597
-  },
-  {
-   "title": "Enterprise Account Executive (Finance)",
-   "url": "https://careers.box.com/en/jobs/8493935/enterprise-account-executive-finance/",
-   "datePosted": null,
-   "locations": [],
-   "employmentType": null,
-   "startDate": null,
-   "via": "link",
-   "company": "BOX INC",
-   "website": "box.com",
-   "src": "h1b",
-   "page": "https://www.box.com/",
-   "crawledAt": 1798448051597
+   "crawledAt": 1798538813392
   },
   {
    "title": "Civil/Structural Field Engineer - Combined Cycle – Oklahoma",
@@ -167520,7 +167488,7 @@
    "website": "metrixit.com",
    "src": "h1b",
    "page": "https://metrixit.com/current-openings.html",
-   "crawledAt": 1798448052188
+   "crawledAt": 1798538812267
   },
   {
    "title": "Lead Data Engineer",
@@ -167534,7 +167502,7 @@
    "website": "metrixit.com",
    "src": "h1b",
    "page": "https://metrixit.com/current-openings.html",
-   "crawledAt": 1798448052188
+   "crawledAt": 1798538812267
   },
   {
    "title": "Check out our intern opportunities",
@@ -168134,7 +168102,7 @@
    "website": "lillitechnology.com",
    "src": "h1b",
    "page": "https://lillitechnology.com/wp-content/plugins/wp-job-manager/assets/dist/css/job-listings.css?ver=1c1a8f58321a2cbdf7e6",
-   "crawledAt": 1798448058414
+   "crawledAt": 1798538819288
   },
   {
    "title": "Java Developer",
@@ -168148,7 +168116,7 @@
    "website": "lillitechnology.com",
    "src": "h1b",
    "page": "https://lillitechnology.com/wp-content/plugins/wp-job-manager/assets/dist/css/job-listings.css?ver=1c1a8f58321a2cbdf7e6",
-   "crawledAt": 1798448058414
+   "crawledAt": 1798538819288
   },
   {
    "title": "QA Engineer (LQE23)",
@@ -168162,7 +168130,7 @@
    "website": "lillitechnology.com",
    "src": "h1b",
    "page": "https://lillitechnology.com/wp-content/plugins/wp-job-manager/assets/dist/css/job-listings.css?ver=1c1a8f58321a2cbdf7e6",
-   "crawledAt": 1798448058414
+   "crawledAt": 1798538819288
   },
   {
    "title": "Automotive Recruiter",
@@ -168176,7 +168144,7 @@
    "website": "hindujatech.com",
    "src": "h1b",
    "page": "https://hindujatech.com/work-with-us",
-   "crawledAt": 1798448071080
+   "crawledAt": 1798538832727
   },
   {
    "title": "Body Closure Lead Engineer",
@@ -168190,7 +168158,7 @@
    "website": "hindujatech.com",
    "src": "h1b",
    "page": "https://hindujatech.com/work-with-us",
-   "crawledAt": 1798448071080
+   "crawledAt": 1798538832727
   },
   {
    "title": "Senior Engineer",
@@ -168204,7 +168172,7 @@
    "website": "hindujatech.com",
    "src": "h1b",
    "page": "https://hindujatech.com/work-with-us",
-   "crawledAt": 1798448071080
+   "crawledAt": 1798538832727
   },
   {
    "title": "Design Engineer",
@@ -168218,7 +168186,7 @@
    "website": "hindujatech.com",
    "src": "h1b",
    "page": "https://hindujatech.com/work-with-us",
-   "crawledAt": 1798448071080
+   "crawledAt": 1798538832727
   },
   {
    "title": "SAP VSS Consultant",
@@ -168232,7 +168200,7 @@
    "website": "hindujatech.com",
    "src": "h1b",
    "page": "https://hindujatech.com/work-with-us",
-   "crawledAt": 1798448071080
+   "crawledAt": 1798538832727
   },
   {
    "title": "SAP Success Factors Consultant- EC",
@@ -168246,7 +168214,7 @@
    "website": "hindujatech.com",
    "src": "h1b",
    "page": "https://hindujatech.com/work-with-us",
-   "crawledAt": 1798448071080
+   "crawledAt": 1798538832727
   },
   {
    "title": "SAP Success Factors Consultant- RCM",
@@ -168260,7 +168228,7 @@
    "website": "hindujatech.com",
    "src": "h1b",
    "page": "https://hindujatech.com/work-with-us",
-   "crawledAt": 1798448071080
+   "crawledAt": 1798538832727
   },
   {
    "title": "SAP SuccessFactors Consultant - RCM",
@@ -168274,7 +168242,7 @@
    "website": "hindujatech.com",
    "src": "h1b",
    "page": "https://hindujatech.com/work-with-us",
-   "crawledAt": 1798448071080
+   "crawledAt": 1798538832727
   },
   {
    "title": "SAP Success Factors Consultant - LMS ONB",
@@ -168288,7 +168256,7 @@
    "website": "hindujatech.com",
    "src": "h1b",
    "page": "https://hindujatech.com/work-with-us",
-   "crawledAt": 1798448071080
+   "crawledAt": 1798538832727
   },
   {
    "title": "React Js Developer",
@@ -168302,7 +168270,7 @@
    "website": "hindujatech.com",
    "src": "h1b",
    "page": "https://hindujatech.com/work-with-us",
-   "crawledAt": 1798448071080
+   "crawledAt": 1798538832727
   },
   {
    "title": "Python Data Analyst",
@@ -168316,7 +168284,7 @@
    "website": "hindujatech.com",
    "src": "h1b",
    "page": "https://hindujatech.com/work-with-us",
-   "crawledAt": 1798448071080
+   "crawledAt": 1798538832727
   },
   {
    "title": "Automation Engineer (PLC / SCADA) Pantngar",
@@ -168330,7 +168298,7 @@
    "website": "hindujatech.com",
    "src": "h1b",
    "page": "https://hindujatech.com/work-with-us",
-   "crawledAt": 1798448071080
+   "crawledAt": 1798538832727
   },
   {
    "title": "PLC Developer (PLC / SCADA) Chennai",
@@ -168344,7 +168312,7 @@
    "website": "hindujatech.com",
    "src": "h1b",
    "page": "https://hindujatech.com/work-with-us",
-   "crawledAt": 1798448071080
+   "crawledAt": 1798538832727
   },
   {
    "title": "PLC Developer (PLC / SCADA) Hosur2",
@@ -168358,7 +168326,7 @@
    "website": "hindujatech.com",
    "src": "h1b",
    "page": "https://hindujatech.com/work-with-us",
-   "crawledAt": 1798448071080
+   "crawledAt": 1798538832727
   },
   {
    "title": "PLC Developer (PLC / SCADA) Hosur1",
@@ -168372,7 +168340,7 @@
    "website": "hindujatech.com",
    "src": "h1b",
    "page": "https://hindujatech.com/work-with-us",
-   "crawledAt": 1798448071080
+   "crawledAt": 1798538832727
   },
   {
    "title": "Customer Support Lead - Hindi Speaking",
@@ -168386,7 +168354,7 @@
    "website": "hindujatech.com",
    "src": "h1b",
    "page": "https://hindujatech.com/work-with-us",
-   "crawledAt": 1798448071080
+   "crawledAt": 1798538832727
   },
   {
    "title": "Trainee Engineer",
@@ -168400,7 +168368,7 @@
    "website": "hindujatech.com",
    "src": "h1b",
    "page": "https://hindujatech.com/work-with-us",
-   "crawledAt": 1798448071080
+   "crawledAt": 1798538832727
   },
   {
    "title": "Lead Electrical Product Developer",
@@ -168414,7 +168382,7 @@
    "website": "hindujatech.com",
    "src": "h1b",
    "page": "https://hindujatech.com/work-with-us",
-   "crawledAt": 1798448071080
+   "crawledAt": 1798538832727
   },
   {
    "title": "PLC L3 Support Engineer",
@@ -168428,7 +168396,7 @@
    "website": "hindujatech.com",
    "src": "h1b",
    "page": "https://hindujatech.com/work-with-us",
-   "crawledAt": 1798448071080
+   "crawledAt": 1798538832727
   },
   {
    "title": "Design Engineer - Interior trims",
@@ -168442,7 +168410,7 @@
    "website": "hindujatech.com",
    "src": "h1b",
    "page": "https://hindujatech.com/work-with-us",
-   "crawledAt": 1798448071080
+   "crawledAt": 1798538832727
   },
   {
    "title": "Design Engineer - Exterior trims",
@@ -168456,7 +168424,7 @@
    "website": "hindujatech.com",
    "src": "h1b",
    "page": "https://hindujatech.com/work-with-us",
-   "crawledAt": 1798448071080
+   "crawledAt": 1798538832727
   },
   {
    "title": "Full Stack AI Engineer- Palantir",
@@ -168470,7 +168438,7 @@
    "website": "hindujatech.com",
    "src": "h1b",
    "page": "https://hindujatech.com/work-with-us",
-   "crawledAt": 1798448071080
+   "crawledAt": 1798538832727
   },
   {
    "title": "HIL Validation Engineer",
@@ -168484,7 +168452,7 @@
    "website": "hindujatech.com",
    "src": "h1b",
    "page": "https://hindujatech.com/work-with-us",
-   "crawledAt": 1798448071080
+   "crawledAt": 1798538832727
   },
   {
    "title": "Wiring Harness Design Engineer",
@@ -168498,7 +168466,7 @@
    "website": "hindujatech.com",
    "src": "h1b",
    "page": "https://hindujatech.com/work-with-us",
-   "crawledAt": 1798448071080
+   "crawledAt": 1798538832727
   },
   {
    "title": "SAP ABAP Developer",
@@ -168512,7 +168480,7 @@
    "website": "hindujatech.com",
    "src": "h1b",
    "page": "https://hindujatech.com/work-with-us",
-   "crawledAt": 1798448071080
+   "crawledAt": 1798538832727
   },
   {
    "title": "SAP Security Consultant",
@@ -168802,7 +168770,7 @@
    "website": "procore.com",
    "src": "h1b",
    "page": "https://careers.procore.com/homepage",
-   "crawledAt": 1798448069908
+   "crawledAt": 1798538832929
   },
   {
    "title": "Automation Analyst",
@@ -170234,8 +170202,8 @@
    "crawledAt": 1798529490651
   },
   {
-   "title": "Technical Business Analyst(119095-1)",
-   "url": "https://flexontechnologies.com/jobs/?job=6b2c49172e61c1e95e1429d1#technical-business-analyst-119095-1-",
+   "title": "SAP ABAP Consultant(119218-1)",
+   "url": "https://flexontechnologies.com/jobs/?job=6b32c96416869f5e2ea2940f#sap-abap-consultant-119218-1-",
    "datePosted": null,
    "locations": [],
    "employmentType": null,
@@ -170245,11 +170213,11 @@
    "website": "flexontechnologies.com",
    "src": "h1b",
    "page": "https://flexontechnologies.com/",
-   "crawledAt": 1798448074573
+   "crawledAt": 1798538837524
   },
   {
    "title": "SAP EWM Consultant- ECC",
-   "url": "https://flexontechnologies.com/jobs/?job=6b2c49172e61c1e95e1429d1#sap-ewm-consultant-ecc",
+   "url": "https://flexontechnologies.com/jobs/?job=6b32c96416869f5e2ea2940f#sap-ewm-consultant-ecc",
    "datePosted": null,
    "locations": [],
    "employmentType": null,
@@ -170259,11 +170227,11 @@
    "website": "flexontechnologies.com",
    "src": "h1b",
    "page": "https://flexontechnologies.com/",
-   "crawledAt": 1798448074573
+   "crawledAt": 1798538837524
   },
   {
    "title": "Network Engineer - USC/GC",
-   "url": "https://flexontechnologies.com/jobs/?job=6b2c49172e61c1e95e1429d1#network-engineer-usc-gc",
+   "url": "https://flexontechnologies.com/jobs/?job=6b32c96416869f5e2ea2940f#network-engineer-usc-gc",
    "datePosted": null,
    "locations": [],
    "employmentType": null,
@@ -170273,11 +170241,11 @@
    "website": "flexontechnologies.com",
    "src": "h1b",
    "page": "https://flexontechnologies.com/",
-   "crawledAt": 1798448074573
+   "crawledAt": 1798538837524
   },
   {
    "title": "Network Project Manager - USC/GC",
-   "url": "https://flexontechnologies.com/jobs/?job=6b2c49172e61c1e95e1429d1#network-project-manager-usc-gc",
+   "url": "https://flexontechnologies.com/jobs/?job=6b32c96416869f5e2ea2940f#network-project-manager-usc-gc",
    "datePosted": null,
    "locations": [],
    "employmentType": null,
@@ -170287,11 +170255,11 @@
    "website": "flexontechnologies.com",
    "src": "h1b",
    "page": "https://flexontechnologies.com/",
-   "crawledAt": 1798448074573
+   "crawledAt": 1798538837524
   },
   {
-   "title": "Data Engineer / Power BI Developer(118727-1)",
-   "url": "https://flexontechnologies.com/jobs/?job=6b2c49172e61c1e95e1429d1#data-engineer-power-bi-developer-118727-1-",
+   "title": "Software Engineer - Go Lang(117452-1)",
+   "url": "https://flexontechnologies.com/jobs/?job=6b32c96416869f5e2ea2940f#software-engineer-go-lang-117452-1-",
    "datePosted": null,
    "locations": [],
    "employmentType": null,
@@ -170301,11 +170269,11 @@
    "website": "flexontechnologies.com",
    "src": "h1b",
    "page": "https://flexontechnologies.com/",
-   "crawledAt": 1798448074573
+   "crawledAt": 1798538837524
   },
   {
    "title": "Director of Sales Executive",
-   "url": "https://flexontechnologies.com/jobs/?job=6b2c49172e61c1e95e1429d1#director-of-sales-executive",
+   "url": "https://flexontechnologies.com/jobs/?job=6b32c96416869f5e2ea2940f#director-of-sales-executive",
    "datePosted": null,
    "locations": [],
    "employmentType": null,
@@ -170315,21 +170283,7 @@
    "website": "flexontechnologies.com",
    "src": "h1b",
    "page": "https://flexontechnologies.com/",
-   "crawledAt": 1798448074573
-  },
-  {
-   "title": "Release Manager(119015-1)",
-   "url": "https://flexontechnologies.com/jobs/?job=6b2c49172e61c1e95e1429d1#release-manager-119015-1-",
-   "datePosted": null,
-   "locations": [],
-   "employmentType": null,
-   "startDate": null,
-   "via": "text",
-   "company": "FLEXON TECHNOLOGIES INC",
-   "website": "flexontechnologies.com",
-   "src": "h1b",
-   "page": "https://flexontechnologies.com/",
-   "crawledAt": 1798448074573
+   "crawledAt": 1798538837524
   },
   {
    "title": "SAP Security Analyst",
@@ -170395,7 +170349,7 @@
    "website": "americanitinc.com",
    "src": "h1b",
    "page": "https://americanitinc.com/",
-   "crawledAt": 1798448109162
+   "crawledAt": 1798538836207
   },
   {
    "title": "SAP Software Developer",
@@ -170409,7 +170363,7 @@
    "website": "americanitinc.com",
    "src": "h1b",
    "page": "https://americanitinc.com/",
-   "crawledAt": 1798448109162
+   "crawledAt": 1798538836207
   },
   {
    "title": "Software Developer",
@@ -170983,7 +170937,7 @@
    "website": "micantech.net",
    "src": "h1b",
    "page": "https://micantech.net/",
-   "crawledAt": 1798448091042
+   "crawledAt": 1798538853360
   },
   {
    "title": "Cloud Engineer (REF#ME 10011)",
@@ -170997,7 +170951,7 @@
    "website": "micantech.net",
    "src": "h1b",
    "page": "https://micantech.net/",
-   "crawledAt": 1798448091042
+   "crawledAt": 1798538853360
   },
   {
    "title": "Principal IT Developer (REF#PID 10012)",
@@ -171011,7 +170965,7 @@
    "website": "micantech.net",
    "src": "h1b",
    "page": "https://micantech.net/",
-   "crawledAt": 1798448091042
+   "crawledAt": 1798538853360
   },
   {
    "title": "Policy and Education Manager",
@@ -171025,7 +170979,7 @@
    "website": "icemortgagetechnology.com",
    "src": "h1b",
    "page": "https://www.ice.com/careers",
-   "crawledAt": 1798448099241
+   "crawledAt": 1798538844275
   },
   {
    "title": "IT & Cloud Operations",
@@ -172590,7 +172544,7 @@
    "website": "hulu.com",
    "src": "h1b",
    "page": "https://join.disneycareers.com/global/en",
-   "crawledAt": 1798448110132
+   "crawledAt": 1798538855464
   },
   {
    "title": "Sales & Business Development",
@@ -172604,7 +172558,7 @@
    "website": "hulu.com",
    "src": "h1b",
    "page": "https://join.disneycareers.com/global/en",
-   "crawledAt": 1798448110132
+   "crawledAt": 1798538855464
   },
   {
    "title": "Marketing & Communications",
@@ -172618,7 +172572,7 @@
    "website": "hulu.com",
    "src": "h1b",
    "page": "https://join.disneycareers.com/global/en",
-   "crawledAt": 1798448110132
+   "crawledAt": 1798538855464
   },
   {
    "title": "Costume CAM Specialist 2 (Pattern Maker)- Full Time, Walt Disney World",
@@ -172632,7 +172586,7 @@
    "website": "hulu.com",
    "src": "h1b",
    "page": "https://join.disneycareers.com/global/en",
-   "crawledAt": 1798448110132
+   "crawledAt": 1798538855464
   },
   {
    "title": "Disney Store: Sales Associate (Seasonal)",
@@ -172646,7 +172600,7 @@
    "website": "hulu.com",
    "src": "h1b",
    "page": "https://join.disneycareers.com/global/en",
-   "crawledAt": 1798448110132
+   "crawledAt": 1798538855464
   },
   {
    "title": "PHP Developer",
@@ -172702,7 +172656,7 @@
    "website": "mediatek.com",
    "src": "h1b",
    "page": "https://www.mediatek.com/",
-   "crawledAt": 1798448117559
+   "crawledAt": 1798538861894
   },
   {
    "title": "Technical Consultant (Rolling Meadows, IL)",
@@ -174664,7 +174618,7 @@
    "website": "exesg.us",
    "src": "h1b",
    "page": "https://exesg.us/careers.html",
-   "crawledAt": 1798448115271
+   "crawledAt": 1798538860518
   },
   {
    "title": "Software Developer",
@@ -174678,7 +174632,7 @@
    "website": "exesg.us",
    "src": "h1b",
    "page": "https://exesg.us/careers.html",
-   "crawledAt": 1798448115271
+   "crawledAt": 1798538860518
   },
   {
    "title": "Software Engineer",
@@ -174692,7 +174646,7 @@
    "website": "exesg.us",
    "src": "h1b",
    "page": "https://exesg.us/careers.html",
-   "crawledAt": 1798448115271
+   "crawledAt": 1798538860518
   },
   {
    "title": "SQL Database Administrator",
@@ -174972,7 +174926,7 @@
    "website": "symphony.com",
    "src": "h1b",
    "page": "https://symphony.com/company/careers/",
-   "crawledAt": 1798448123720
+   "crawledAt": 1798538869317
   },
   {
    "title": "Professional Services Specialist",
@@ -174986,7 +174940,7 @@
    "website": "symphony.com",
    "src": "h1b",
    "page": "https://symphony.com/company/careers/",
-   "crawledAt": 1798448123720
+   "crawledAt": 1798538869317
   },
   {
    "title": "Lead Site Reliability Engineer",
@@ -175000,7 +174954,7 @@
    "website": "symphony.com",
    "src": "h1b",
    "page": "https://symphony.com/company/careers/",
-   "crawledAt": 1798448123720
+   "crawledAt": 1798538869317
   },
   {
    "title": "Client Communications and Operations Specialist",
@@ -175014,7 +174968,7 @@
    "website": "symphony.com",
    "src": "h1b",
    "page": "https://symphony.com/company/careers/",
-   "crawledAt": 1798448123720
+   "crawledAt": 1798538869317
   },
   {
    "title": "Technical Support Engineer",
@@ -175028,7 +174982,7 @@
    "website": "symphony.com",
    "src": "h1b",
    "page": "https://symphony.com/company/careers/",
-   "crawledAt": 1798448123720
+   "crawledAt": 1798538869317
   },
   {
    "title": "Technical Account Management Senior Specialist",
@@ -175042,7 +174996,7 @@
    "website": "symphony.com",
    "src": "h1b",
    "page": "https://symphony.com/company/careers/",
-   "crawledAt": 1798448123720
+   "crawledAt": 1798538869317
   },
   {
    "title": "Lead Software Engineer, Media",
@@ -175056,7 +175010,7 @@
    "website": "symphony.com",
    "src": "h1b",
    "page": "https://symphony.com/company/careers/",
-   "crawledAt": 1798448123720
+   "crawledAt": 1798538869317
   },
   {
    "title": "Billing Specialist",
@@ -175070,7 +175024,7 @@
    "website": "symphony.com",
    "src": "h1b",
    "page": "https://symphony.com/company/careers/",
-   "crawledAt": 1798448123720
+   "crawledAt": 1798538869317
   },
   {
    "title": "IT Support Specialist",
@@ -175084,7 +175038,7 @@
    "website": "symphony.com",
    "src": "h1b",
    "page": "https://symphony.com/company/careers/",
-   "crawledAt": 1798448123720
+   "crawledAt": 1798538869317
   },
   {
    "title": "Associate Director, Business Development",
@@ -175098,7 +175052,7 @@
    "website": "symphony.com",
    "src": "h1b",
    "page": "https://symphony.com/company/careers/",
-   "crawledAt": 1798448123720
+   "crawledAt": 1798538869317
   },
   {
    "title": "Business Development Manager",
@@ -175112,7 +175066,7 @@
    "website": "symphony.com",
    "src": "h1b",
    "page": "https://symphony.com/company/careers/",
-   "crawledAt": 1798448123720
+   "crawledAt": 1798538869317
   },
   {
    "title": "Account Manager",
@@ -175126,7 +175080,7 @@
    "website": "symphony.com",
    "src": "h1b",
    "page": "https://symphony.com/company/careers/",
-   "crawledAt": 1798448123720
+   "crawledAt": 1798538869317
   },
   {
    "title": "Business Development Senior Specialist",
@@ -175140,7 +175094,7 @@
    "website": "symphony.com",
    "src": "h1b",
    "page": "https://symphony.com/company/careers/",
-   "crawledAt": 1798448123720
+   "crawledAt": 1798538869317
   },
   {
    "title": "Workplace Specialist",
@@ -175154,7 +175108,7 @@
    "website": "symphony.com",
    "src": "h1b",
    "page": "https://symphony.com/company/careers/",
-   "crawledAt": 1798448123720
+   "crawledAt": 1798538869317
   },
   {
    "title": "Senior Director, Sales",
@@ -175208,7 +175162,7 @@
    "website": "slesha.com",
    "src": "h1b",
    "page": "https://slesha.com/careers/",
-   "crawledAt": 1798448122045
+   "crawledAt": 1798538866484
   },
   {
    "title": "Data Engineer",
@@ -175222,7 +175176,7 @@
    "website": "slesha.com",
    "src": "h1b",
    "page": "https://slesha.com/careers/",
-   "crawledAt": 1798448122045
+   "crawledAt": 1798538866484
   },
   {
    "title": "Software Developer",
@@ -175236,7 +175190,7 @@
    "website": "slesha.com",
    "src": "h1b",
    "page": "https://slesha.com/careers/",
-   "crawledAt": 1798448122045
+   "crawledAt": 1798538866484
   },
   {
    "title": "Application Developer Lead (.NET)",
@@ -175380,7 +175334,7 @@
    "website": "hissinc.com",
    "src": "h1b",
    "page": "https://hissinc.com/",
-   "crawledAt": 1798448126725
+   "crawledAt": 1798538871177
   },
   {
    "title": "AI/ML Engineer",
@@ -175394,7 +175348,7 @@
    "website": "hissinc.com",
    "src": "h1b",
    "page": "https://hissinc.com/",
-   "crawledAt": 1798448126725
+   "crawledAt": 1798538871177
   },
   {
    "title": "Data Engineer",
@@ -175408,7 +175362,7 @@
    "website": "hissinc.com",
    "src": "h1b",
    "page": "https://hissinc.com/",
-   "crawledAt": 1798448126725
+   "crawledAt": 1798538871177
   },
   {
    "title": "Computer Systems Analyst (Java / Spring / Oracle)",
@@ -175422,7 +175376,7 @@
    "website": "hissinc.com",
    "src": "h1b",
    "page": "https://hissinc.com/",
-   "crawledAt": 1798448126725
+   "crawledAt": 1798538871177
   },
   {
    "title": "Computer Systems Analyst (ITIL / ITSM / ServiceNow)",
@@ -175436,7 +175390,7 @@
    "website": "hissinc.com",
    "src": "h1b",
    "page": "https://hissinc.com/",
-   "crawledAt": 1798448126725
+   "crawledAt": 1798538871177
   },
   {
    "title": "Computer Systems Analyst (C# / ASP.NET)",
@@ -175450,7 +175404,7 @@
    "website": "hissinc.com",
    "src": "h1b",
    "page": "https://hissinc.com/",
-   "crawledAt": 1798448126725
+   "crawledAt": 1798538871177
   },
   {
    "title": "Apigee Developer",
@@ -175464,7 +175418,7 @@
    "website": "hissinc.com",
    "src": "h1b",
    "page": "https://hissinc.com/",
-   "crawledAt": 1798448126725
+   "crawledAt": 1798538871177
   },
   {
    "title": "Engineering Graduate with 2 Years Experience as Order Analyst",
@@ -177296,7 +177250,7 @@
    "website": "decisionsix.com",
    "src": "h1b",
    "page": "https://decisionsix.com/jobs",
-   "crawledAt": 1798448126384
+   "crawledAt": 1798538872222
   },
   {
    "title": "Software Engineer",
@@ -177674,7 +177628,7 @@
    "website": "mergenit.com",
    "src": "h1b",
    "page": "https://mergenit.com/open-positions",
-   "crawledAt": 1798448129758
+   "crawledAt": 1798538874755
   },
   {
    "title": "Salesforce Consultant",
@@ -177688,7 +177642,7 @@
    "website": "mergenit.com",
    "src": "h1b",
    "page": "https://mergenit.com/open-positions",
-   "crawledAt": 1798448129758
+   "crawledAt": 1798538874755
   },
   {
    "title": "ServiceNow Developer",
@@ -177702,7 +177656,7 @@
    "website": "mergenit.com",
    "src": "h1b",
    "page": "https://mergenit.com/open-positions",
-   "crawledAt": 1798448129758
+   "crawledAt": 1798538874755
   },
   {
    "title": "QA Automation Engineer",
@@ -177716,7 +177670,7 @@
    "website": "mergenit.com",
    "src": "h1b",
    "page": "https://mergenit.com/open-positions",
-   "crawledAt": 1798448129758
+   "crawledAt": 1798538874755
   },
   {
    "title": "UX Designer",
@@ -177730,7 +177684,7 @@
    "website": "mergenit.com",
    "src": "h1b",
    "page": "https://mergenit.com/open-positions",
-   "crawledAt": 1798448129758
+   "crawledAt": 1798538874755
   },
   {
    "title": "Senior Project Manager",
@@ -178921,7 +178875,7 @@
    "website": "intellativ.com",
    "src": "h1b",
    "page": "https://www.intellativ.com/jobs",
-   "crawledAt": 1798448130328
+   "crawledAt": 1798538876191
   },
   {
    "title": "MBA Finance Intern",
@@ -178935,7 +178889,7 @@
    "website": "intellativ.com",
    "src": "h1b",
    "page": "https://www.intellativ.com/jobs",
-   "crawledAt": 1798448130328
+   "crawledAt": 1798538876191
   },
   {
    "title": "UI/UX Designer",
@@ -178949,7 +178903,7 @@
    "website": "intellativ.com",
    "src": "h1b",
    "page": "https://www.intellativ.com/jobs",
-   "crawledAt": 1798448130328
+   "crawledAt": 1798538876191
   },
   {
    "title": "UI/UX Design Intern",
@@ -178963,7 +178917,7 @@
    "website": "intellativ.com",
    "src": "h1b",
    "page": "https://www.intellativ.com/jobs",
-   "crawledAt": 1798448130328
+   "crawledAt": 1798538876191
   },
   {
    "title": "Pega Developer",
@@ -178977,7 +178931,7 @@
    "website": "intellativ.com",
    "src": "h1b",
    "page": "https://www.intellativ.com/jobs",
-   "crawledAt": 1798448130328
+   "crawledAt": 1798538876191
   },
   {
    "title": "Java Full Stack Developer",
@@ -178991,7 +178945,7 @@
    "website": "intellativ.com",
    "src": "h1b",
    "page": "https://www.intellativ.com/jobs",
-   "crawledAt": 1798448130328
+   "crawledAt": 1798538876191
   },
   {
    "title": "Java Backend Developer",
@@ -179005,7 +178959,7 @@
    "website": "intellativ.com",
    "src": "h1b",
    "page": "https://www.intellativ.com/jobs",
-   "crawledAt": 1798448130328
+   "crawledAt": 1798538876191
   },
   {
    "title": "Pega Lead System Architect (LSA)",
@@ -179019,7 +178973,7 @@
    "website": "intellativ.com",
    "src": "h1b",
    "page": "https://www.intellativ.com/jobs",
-   "crawledAt": 1798448130328
+   "crawledAt": 1798538876191
   },
   {
    "title": "QA Engineer (Manual & Automation)",
@@ -179033,7 +178987,7 @@
    "website": "intellativ.com",
    "src": "h1b",
    "page": "https://www.intellativ.com/jobs",
-   "crawledAt": 1798448130328
+   "crawledAt": 1798538876191
   },
   {
    "title": "Software Architect",
@@ -179047,7 +179001,7 @@
    "website": "intellativ.com",
    "src": "h1b",
    "page": "https://www.intellativ.com/jobs",
-   "crawledAt": 1798448130328
+   "crawledAt": 1798538876191
   },
   {
    "title": "Programmer Analyst",
@@ -179061,7 +179015,7 @@
    "website": "intellativ.com",
    "src": "h1b",
    "page": "https://www.intellativ.com/jobs",
-   "crawledAt": 1798448130328
+   "crawledAt": 1798538876191
   },
   {
    "title": "Sales & Marketing Analyst",
@@ -179075,7 +179029,7 @@
    "website": "intellativ.com",
    "src": "h1b",
    "page": "https://www.intellativ.com/jobs",
-   "crawledAt": 1798448130328
+   "crawledAt": 1798538876191
   },
   {
    "title": "Finance & Accounting Analyst",
@@ -179089,7 +179043,7 @@
    "website": "intellativ.com",
    "src": "h1b",
    "page": "https://www.intellativ.com/jobs",
-   "crawledAt": 1798448130328
+   "crawledAt": 1798538876191
   },
   {
    "title": "Multi-Cloud Engineer",
@@ -179103,7 +179057,7 @@
    "website": "intellativ.com",
    "src": "h1b",
    "page": "https://www.intellativ.com/jobs",
-   "crawledAt": 1798448130328
+   "crawledAt": 1798538876191
   },
   {
    "title": "Python Web Developer",
@@ -179117,7 +179071,7 @@
    "website": "intellativ.com",
    "src": "h1b",
    "page": "https://www.intellativ.com/jobs",
-   "crawledAt": 1798448130328
+   "crawledAt": 1798538876191
   },
   {
    "title": "Java Microservices Architect",
@@ -179131,7 +179085,7 @@
    "website": "intellativ.com",
    "src": "h1b",
    "page": "https://www.intellativ.com/jobs",
-   "crawledAt": 1798448130328
+   "crawledAt": 1798538876191
   },
   {
    "title": "Python Data Engineer",
@@ -179145,7 +179099,7 @@
    "website": "intellativ.com",
    "src": "h1b",
    "page": "https://www.intellativ.com/jobs",
-   "crawledAt": 1798448130328
+   "crawledAt": 1798538876191
   },
   {
    "title": "Python AI/ML Engineer",
@@ -179159,7 +179113,7 @@
    "website": "intellativ.com",
    "src": "h1b",
    "page": "https://www.intellativ.com/jobs",
-   "crawledAt": 1798448130328
+   "crawledAt": 1798538876191
   },
   {
    "title": "React JS & Java Developer",
@@ -179173,7 +179127,7 @@
    "website": "intellativ.com",
    "src": "h1b",
    "page": "https://www.intellativ.com/jobs",
-   "crawledAt": 1798448130328
+   "crawledAt": 1798538876191
   },
   {
    "title": "Pega Lead System Architect",
@@ -179187,7 +179141,7 @@
    "website": "intellativ.com",
    "src": "h1b",
    "page": "https://www.intellativ.com/jobs",
-   "crawledAt": 1798448130328
+   "crawledAt": 1798538876191
   },
   {
    "title": "Senior Pega CDH Developer",
@@ -179201,7 +179155,7 @@
    "website": "intellativ.com",
    "src": "h1b",
    "page": "https://www.intellativ.com/jobs",
-   "crawledAt": 1798448130328
+   "crawledAt": 1798538876191
   },
   {
    "title": "Senior Python Developer",
@@ -179215,7 +179169,7 @@
    "website": "intellativ.com",
    "src": "h1b",
    "page": "https://www.intellativ.com/jobs",
-   "crawledAt": 1798448130328
+   "crawledAt": 1798538876191
   },
   {
    "title": "ServiceNow Developer",
@@ -179229,7 +179183,7 @@
    "website": "intellativ.com",
    "src": "h1b",
    "page": "https://www.intellativ.com/jobs",
-   "crawledAt": 1798448130328
+   "crawledAt": 1798538876191
   },
   {
    "title": "Senior iOS Developer",
@@ -179243,7 +179197,7 @@
    "website": "intellativ.com",
    "src": "h1b",
    "page": "https://www.intellativ.com/jobs",
-   "crawledAt": 1798448130328
+   "crawledAt": 1798538876191
   },
   {
    "title": "AEP Developer / Tagging Engineer",
@@ -179257,7 +179211,7 @@
    "website": "intellativ.com",
    "src": "h1b",
    "page": "https://www.intellativ.com/jobs",
-   "crawledAt": 1798448130328
+   "crawledAt": 1798538876191
   },
   {
    "title": "Senior AEM Developer",
@@ -179271,7 +179225,7 @@
    "website": "intellativ.com",
    "src": "h1b",
    "page": "https://www.intellativ.com/jobs",
-   "crawledAt": 1798448130328
+   "crawledAt": 1798538876191
   },
   {
    "title": "Senior Java Developer",
@@ -179285,7 +179239,7 @@
    "website": "intellativ.com",
    "src": "h1b",
    "page": "https://www.intellativ.com/jobs",
-   "crawledAt": 1798448130328
+   "crawledAt": 1798538876191
   },
   {
    "title": "Data Engineer",
@@ -179369,7 +179323,7 @@
    "website": "intelliprogroup.com",
    "src": "h1b",
    "page": "https://www.intelliprogroup.com/jobs",
-   "crawledAt": 1798448134115
+   "crawledAt": 1798538879723
   },
   {
    "title": "Financial Analyst",
@@ -179383,7 +179337,7 @@
    "website": "intelliprogroup.com",
    "src": "h1b",
    "page": "https://www.intelliprogroup.com/jobs",
-   "crawledAt": 1798448134115
+   "crawledAt": 1798538879723
   },
   {
    "title": "Business Development Manager - BPO",
@@ -179397,7 +179351,7 @@
    "website": "intelliprogroup.com",
    "src": "h1b",
    "page": "https://www.intelliprogroup.com/jobs",
-   "crawledAt": 1798448134115
+   "crawledAt": 1798538879723
   },
   {
    "title": "Business Engagement Manager - National Accounts",
@@ -179411,7 +179365,7 @@
    "website": "intelliprogroup.com",
    "src": "h1b",
    "page": "https://www.intelliprogroup.com/jobs",
-   "crawledAt": 1798448134115
+   "crawledAt": 1798538879723
   },
   {
    "title": "Recruitment Team Manager",
@@ -179425,7 +179379,7 @@
    "website": "intelliprogroup.com",
    "src": "h1b",
    "page": "https://www.intelliprogroup.com/jobs",
-   "crawledAt": 1798448134115
+   "crawledAt": 1798538879723
   },
   {
    "title": "Full-Cycle Technical Recruiter",
@@ -179439,7 +179393,7 @@
    "website": "intelliprogroup.com",
    "src": "h1b",
    "page": "https://www.intelliprogroup.com/jobs",
-   "crawledAt": 1798448134115
+   "crawledAt": 1798538879723
   },
   {
    "title": "Entry Level Technical Recruiter",
@@ -179453,7 +179407,7 @@
    "website": "intelliprogroup.com",
    "src": "h1b",
    "page": "https://www.intelliprogroup.com/jobs",
-   "crawledAt": 1798448134115
+   "crawledAt": 1798538879723
   },
   {
    "title": "Business Development Manager",
@@ -179467,7 +179421,7 @@
    "website": "intelliprogroup.com",
    "src": "h1b",
    "page": "https://www.intelliprogroup.com/jobs",
-   "crawledAt": 1798448134115
+   "crawledAt": 1798538879723
   },
   {
    "title": "Business Engagement Manager",
@@ -179481,7 +179435,7 @@
    "website": "intelliprogroup.com",
    "src": "h1b",
    "page": "https://www.intelliprogroup.com/jobs",
-   "crawledAt": 1798448134115
+   "crawledAt": 1798538879723
   },
   {
    "title": "Dot Net Developer",
@@ -179591,7 +179545,7 @@
    "website": "jeevantechnologies.com",
    "src": "h1b",
    "page": "https://talent.noblq.com/jobs/Careers",
-   "crawledAt": 1798448144618
+   "crawledAt": 1798538890610
   },
   {
    "title": "Fresher (Batch 2026) | Software Developer",
@@ -179605,7 +179559,7 @@
    "website": "jeevantechnologies.com",
    "src": "h1b",
    "page": "https://talent.noblq.com/jobs/Careers",
-   "crawledAt": 1798448144618
+   "crawledAt": 1798538890610
   },
   {
    "title": "SAP Solution Architect",
@@ -179619,7 +179573,7 @@
    "website": "jeevantechnologies.com",
    "src": "h1b",
    "page": "https://talent.noblq.com/jobs/Careers",
-   "crawledAt": 1798448144618
+   "crawledAt": 1798538890610
   },
   {
    "title": "SAP Project Manager - S/4 HANA",
@@ -179633,7 +179587,7 @@
    "website": "jeevantechnologies.com",
    "src": "h1b",
    "page": "https://talent.noblq.com/jobs/Careers",
-   "crawledAt": 1798448144618
+   "crawledAt": 1798538890610
   },
   {
    "title": "Bilingual ServiceNow Functional Project Manager (Spanish)",
@@ -179647,7 +179601,7 @@
    "website": "jeevantechnologies.com",
    "src": "h1b",
    "page": "https://talent.noblq.com/jobs/Careers",
-   "crawledAt": 1798448144618
+   "crawledAt": 1798538890610
   },
   {
    "title": "Senior SAP Delivery Manager",
@@ -179661,7 +179615,7 @@
    "website": "jeevantechnologies.com",
    "src": "h1b",
    "page": "https://talent.noblq.com/jobs/Careers",
-   "crawledAt": 1798448144618
+   "crawledAt": 1798538890610
   },
   {
    "title": "ServiceNow Solution Architect",
@@ -179675,7 +179629,7 @@
    "website": "jeevantechnologies.com",
    "src": "h1b",
    "page": "https://talent.noblq.com/jobs/Careers",
-   "crawledAt": 1798448144618
+   "crawledAt": 1798538890610
   },
   {
    "title": "C++ Developer",
@@ -179689,7 +179643,7 @@
    "website": "jeevantechnologies.com",
    "src": "h1b",
    "page": "https://talent.noblq.com/jobs/Careers",
-   "crawledAt": 1798448144618
+   "crawledAt": 1798538890610
   },
   {
    "title": "Software Developer",
@@ -180113,7 +180067,7 @@
    "website": "indepthengsol.com",
    "src": "h1b",
    "page": "https://indepthengsol.com/jobs.html",
-   "crawledAt": 1798448138683
+   "crawledAt": 1798538884593
   },
   {
    "title": "Powertrain Engine Calibration Engineer",
@@ -180127,7 +180081,7 @@
    "website": "indepthengsol.com",
    "src": "h1b",
    "page": "https://indepthengsol.com/jobs.html",
-   "crawledAt": 1798448138683
+   "crawledAt": 1798538884593
   },
   {
    "title": "Product Design Engineer-Cockpit",
@@ -180141,7 +180095,7 @@
    "website": "indepthengsol.com",
    "src": "h1b",
    "page": "https://indepthengsol.com/jobs.html",
-   "crawledAt": 1798448138683
+   "crawledAt": 1798538884593
   },
   {
    "title": "Chassis Functional Safety Engineer",
@@ -180155,7 +180109,7 @@
    "website": "indepthengsol.com",
    "src": "h1b",
    "page": "https://indepthengsol.com/jobs.html",
-   "crawledAt": 1798448138683
+   "crawledAt": 1798538884593
   },
   {
    "title": "Steering Systems Simulation Engineer",
@@ -180169,7 +180123,7 @@
    "website": "indepthengsol.com",
    "src": "h1b",
    "page": "https://indepthengsol.com/jobs.html",
-   "crawledAt": 1798448138683
+   "crawledAt": 1798538884593
   },
   {
    "title": "EE Component Design and Release Engineer",
@@ -180183,7 +180137,7 @@
    "website": "indepthengsol.com",
    "src": "h1b",
    "page": "https://indepthengsol.com/jobs.html",
-   "crawledAt": 1798448138683
+   "crawledAt": 1798538884593
   },
   {
    "title": "Electrical Root Cause and Launch Support Engineer - Associate",
@@ -180197,7 +180151,7 @@
    "website": "indepthengsol.com",
    "src": "h1b",
    "page": "https://indepthengsol.com/jobs.html",
-   "crawledAt": 1798448138683
+   "crawledAt": 1798538884593
   },
   {
    "title": "Human Resources Labor Relations Generalist",
@@ -180211,7 +180165,7 @@
    "website": "indepthengsol.com",
    "src": "h1b",
    "page": "https://indepthengsol.com/jobs.html",
-   "crawledAt": 1798448138683
+   "crawledAt": 1798538884593
   },
   {
    "title": "Recall Service Remedy Specialist",
@@ -180225,7 +180179,7 @@
    "website": "indepthengsol.com",
    "src": "h1b",
    "page": "https://indepthengsol.com/jobs.html",
-   "crawledAt": 1798448138683
+   "crawledAt": 1798538884593
   },
   {
    "title": "Product Quality Engineer",
@@ -180239,7 +180193,7 @@
    "website": "indepthengsol.com",
    "src": "h1b",
    "page": "https://indepthengsol.com/jobs.html",
-   "crawledAt": 1798448138683
+   "crawledAt": 1798538884593
   },
   {
    "title": "Body, Chassis, Interior Launch Quality Engineer",
@@ -180253,7 +180207,7 @@
    "website": "indepthengsol.com",
    "src": "h1b",
    "page": "https://indepthengsol.com/jobs.html",
-   "crawledAt": 1798448138683
+   "crawledAt": 1798538884593
   },
   {
    "title": "Exterior Engineer",
@@ -180267,7 +180221,7 @@
    "website": "indepthengsol.com",
    "src": "h1b",
    "page": "https://indepthengsol.com/jobs.html",
-   "crawledAt": 1798448138683
+   "crawledAt": 1798538884593
   },
   {
    "title": "Electrical Engineer",
@@ -180281,7 +180235,7 @@
    "website": "indepthengsol.com",
    "src": "h1b",
    "page": "https://indepthengsol.com/jobs.html",
-   "crawledAt": 1798448138683
+   "crawledAt": 1798538884593
   },
   {
    "title": "Supplier Quality & Purchasing Engineer",
@@ -180295,7 +180249,7 @@
    "website": "indepthengsol.com",
    "src": "h1b",
    "page": "https://indepthengsol.com/jobs.html",
-   "crawledAt": 1798448138683
+   "crawledAt": 1798538884593
   },
   {
    "title": "Interior Component Engineer",
@@ -180309,7 +180263,7 @@
    "website": "indepthengsol.com",
    "src": "h1b",
    "page": "https://indepthengsol.com/jobs.html",
-   "crawledAt": 1798448138683
+   "crawledAt": 1798538884593
   },
   {
    "title": "Hybrid Emissions Calibration Engineer",
@@ -180323,7 +180277,7 @@
    "website": "indepthengsol.com",
    "src": "h1b",
    "page": "https://indepthengsol.com/jobs.html",
-   "crawledAt": 1798448138683
+   "crawledAt": 1798538884593
   },
   {
    "title": "Maintenance Technical Lead",
@@ -180337,7 +180291,7 @@
    "website": "indepthengsol.com",
    "src": "h1b",
    "page": "https://indepthengsol.com/jobs.html",
-   "crawledAt": 1798448138683
+   "crawledAt": 1798538884593
   },
   {
    "title": "Vehicle Manufacturing Quality Analyst",
@@ -180351,7 +180305,7 @@
    "website": "indepthengsol.com",
    "src": "h1b",
    "page": "https://indepthengsol.com/jobs.html",
-   "crawledAt": 1798448138683
+   "crawledAt": 1798538884593
   },
   {
    "title": "Controls Specialist",
@@ -180365,7 +180319,7 @@
    "website": "indepthengsol.com",
    "src": "h1b",
    "page": "https://indepthengsol.com/jobs.html",
-   "crawledAt": 1798448138683
+   "crawledAt": 1798538884593
   },
   {
    "title": "Test Lead",
@@ -180630,7 +180584,7 @@
    "website": "acclaimsystems.com",
    "src": "h1b",
    "page": "https://acclaimsystems.com/inner-pages/job/openings.html",
-   "crawledAt": 1798448143523
+   "crawledAt": 1798538888716
   },
   {
    "title": "Software QA Analyst -",
@@ -180644,7 +180598,7 @@
    "website": "acclaimsystems.com",
    "src": "h1b",
    "page": "https://acclaimsystems.com/inner-pages/job/openings.html",
-   "crawledAt": 1798448143523
+   "crawledAt": 1798538888716
   },
   {
    "title": "Information Security Analysts/Security Analyst",
@@ -181138,7 +181092,7 @@
    "website": "nityainc.com",
    "src": "h1b",
    "page": "https://nityainc.com/jobs",
-   "crawledAt": 1798448149442
+   "crawledAt": 1798538895476
   },
   {
    "title": "Software Engineer",
@@ -181152,7 +181106,7 @@
    "website": "nityainc.com",
    "src": "h1b",
    "page": "https://nityainc.com/jobs",
-   "crawledAt": 1798448149442
+   "crawledAt": 1798538895476
   },
   {
    "title": "Software Developer",
@@ -181166,7 +181120,7 @@
    "website": "nityainc.com",
    "src": "h1b",
    "page": "https://nityainc.com/jobs",
-   "crawledAt": 1798448149442
+   "crawledAt": 1798538895476
   },
   {
    "title": "Software eCommerce Architect",
@@ -181180,7 +181134,7 @@
    "website": "nityainc.com",
    "src": "h1b",
    "page": "https://nityainc.com/jobs",
-   "crawledAt": 1798448149442
+   "crawledAt": 1798538895476
   },
   {
    "title": "Database Administrator(Hadoop Administrator)",
@@ -181194,7 +181148,7 @@
    "website": "nityainc.com",
    "src": "h1b",
    "page": "https://nityainc.com/jobs",
-   "crawledAt": 1798448149442
+   "crawledAt": 1798538895476
   },
   {
    "title": "SAP Systems Analyst (multiple openings)",
@@ -181390,7 +181344,7 @@
    "website": "valourusa.com",
    "src": "h1b",
    "page": "https://www.valourusa.com/jobs",
-   "crawledAt": 1798448147721
+   "crawledAt": 1798538893850
   },
   {
    "title": "Python Developer",
@@ -181404,7 +181358,7 @@
    "website": "valourusa.com",
    "src": "h1b",
    "page": "https://www.valourusa.com/jobs",
-   "crawledAt": 1798448147721
+   "crawledAt": 1798538893850
   },
   {
    "title": "Salesforce Admin / Developer",
@@ -181418,7 +181372,7 @@
    "website": "valourusa.com",
    "src": "h1b",
    "page": "https://www.valourusa.com/jobs",
-   "crawledAt": 1798448147721
+   "crawledAt": 1798538893850
   },
   {
    "title": "Bigdata / Hadoop Developer",
@@ -181432,7 +181386,7 @@
    "website": "valourusa.com",
    "src": "h1b",
    "page": "https://www.valourusa.com/jobs",
-   "crawledAt": 1798448147721
+   "crawledAt": 1798538893850
   },
   {
    "title": "Data Analyst",
@@ -181446,7 +181400,7 @@
    "website": "valourusa.com",
    "src": "h1b",
    "page": "https://www.valourusa.com/jobs",
-   "crawledAt": 1798448147721
+   "crawledAt": 1798538893850
   },
   {
    "title": "DevOps Engineer",
@@ -181460,7 +181414,7 @@
    "website": "valourusa.com",
    "src": "h1b",
    "page": "https://www.valourusa.com/jobs",
-   "crawledAt": 1798448147721
+   "crawledAt": 1798538893850
   },
   {
    "title": "ETL Developer",
@@ -181474,7 +181428,7 @@
    "website": "valourusa.com",
    "src": "h1b",
    "page": "https://www.valourusa.com/jobs",
-   "crawledAt": 1798448147721
+   "crawledAt": 1798538893850
   },
   {
    "title": "Front End Developer",
@@ -181488,7 +181442,7 @@
    "website": "valourusa.com",
    "src": "h1b",
    "page": "https://www.valourusa.com/jobs",
-   "crawledAt": 1798448147721
+   "crawledAt": 1798538893850
   },
   {
    "title": "Java Backend Developer",
@@ -181502,7 +181456,7 @@
    "website": "valourusa.com",
    "src": "h1b",
    "page": "https://www.valourusa.com/jobs",
-   "crawledAt": 1798448147721
+   "crawledAt": 1798538893850
   },
   {
    "title": "ServiceNow Admin/Developer",
@@ -181516,7 +181470,7 @@
    "website": "valourusa.com",
    "src": "h1b",
    "page": "https://www.valourusa.com/jobs",
-   "crawledAt": 1798448147721
+   "crawledAt": 1798538893850
   },
   {
    "title": "Software Engineer",
@@ -181530,7 +181484,7 @@
    "website": "valourusa.com",
    "src": "h1b",
    "page": "https://www.valourusa.com/jobs",
-   "crawledAt": 1798448147721
+   "crawledAt": 1798538893850
   },
   {
    "title": "SAP Developer",
@@ -181544,7 +181498,7 @@
    "website": "valourusa.com",
    "src": "h1b",
    "page": "https://www.valourusa.com/jobs",
-   "crawledAt": 1798448147721
+   "crawledAt": 1798538893850
   },
   {
    "title": "SAP EWM Consultant",
@@ -181558,7 +181512,7 @@
    "website": "valourusa.com",
    "src": "h1b",
    "page": "https://www.valourusa.com/jobs",
-   "crawledAt": 1798448147721
+   "crawledAt": 1798538893850
   },
   {
    "title": "Senior Developer",
@@ -181572,7 +181526,7 @@
    "website": "valourusa.com",
    "src": "h1b",
    "page": "https://www.valourusa.com/jobs",
-   "crawledAt": 1798448147721
+   "crawledAt": 1798538893850
   },
   {
    "title": "Cloud Solutions Architect",
@@ -181586,7 +181540,7 @@
    "website": "valourusa.com",
    "src": "h1b",
    "page": "https://www.valourusa.com/jobs",
-   "crawledAt": 1798448147721
+   "crawledAt": 1798538893850
   },
   {
    "title": "Product Manager",
@@ -181600,7 +181554,7 @@
    "website": "valourusa.com",
    "src": "h1b",
    "page": "https://www.valourusa.com/jobs",
-   "crawledAt": 1798448147721
+   "crawledAt": 1798538893850
   },
   {
    "title": "Senior IT Project Manager",
@@ -182252,7 +182206,7 @@
    "website": "rwaltz.com",
    "src": "h1b",
    "page": "https://www.rwaltz.com/jobs",
-   "crawledAt": 1798448160270
+   "crawledAt": 1798538906914
   },
   {
    "title": "Senior Business Analyst",
@@ -182266,7 +182220,7 @@
    "website": "rwaltz.com",
    "src": "h1b",
    "page": "https://www.rwaltz.com/jobs",
-   "crawledAt": 1798448160270
+   "crawledAt": 1798538906914
   },
   {
    "title": "Quality Assurance Engineer",
@@ -182280,7 +182234,7 @@
    "website": "rwaltz.com",
    "src": "h1b",
    "page": "https://www.rwaltz.com/jobs",
-   "crawledAt": 1798448160270
+   "crawledAt": 1798538906914
   },
   {
    "title": "Quality Assurance Analyst /Engineer",
@@ -182294,7 +182248,7 @@
    "website": "rwaltz.com",
    "src": "h1b",
    "page": "https://www.rwaltz.com/jobs",
-   "crawledAt": 1798448160270
+   "crawledAt": 1798538906914
   },
   {
    "title": "IT Analyst",
@@ -182308,7 +182262,7 @@
    "website": "rwaltz.com",
    "src": "h1b",
    "page": "https://www.rwaltz.com/jobs",
-   "crawledAt": 1798448160270
+   "crawledAt": 1798538906914
   },
   {
    "title": "Business Analyst",
@@ -182322,7 +182276,7 @@
    "website": "rwaltz.com",
    "src": "h1b",
    "page": "https://www.rwaltz.com/jobs",
-   "crawledAt": 1798448160270
+   "crawledAt": 1798538906914
   },
   {
    "title": "Software Engineer",
@@ -182336,7 +182290,7 @@
    "website": "rwaltz.com",
    "src": "h1b",
    "page": "https://www.rwaltz.com/jobs",
-   "crawledAt": 1798448160270
+   "crawledAt": 1798538906914
   },
   {
    "title": "Software Developer",
@@ -182350,7 +182304,7 @@
    "website": "rwaltz.com",
    "src": "h1b",
    "page": "https://www.rwaltz.com/jobs",
-   "crawledAt": 1798448160270
+   "crawledAt": 1798538906914
   },
   {
    "title": "Senior Software Engineer",
@@ -182364,7 +182318,7 @@
    "website": "rwaltz.com",
    "src": "h1b",
    "page": "https://www.rwaltz.com/jobs",
-   "crawledAt": 1798448160270
+   "crawledAt": 1798538906914
   },
   {
    "title": "Senior IT Analyst",
@@ -182378,7 +182332,7 @@
    "website": "rwaltz.com",
    "src": "h1b",
    "page": "https://www.rwaltz.com/jobs",
-   "crawledAt": 1798448160270
+   "crawledAt": 1798538906914
   },
   {
    "title": "Software Developer (MERN Stack)",
@@ -182392,7 +182346,7 @@
    "website": "rwaltz.com",
    "src": "h1b",
    "page": "https://www.rwaltz.com/jobs",
-   "crawledAt": 1798448160270
+   "crawledAt": 1798538906914
   },
   {
    "title": "Senior Java Developer",
@@ -186171,7 +186125,7 @@
    "website": "sbasetech.net",
    "src": "h1b",
    "page": "https://www.sbasetech.net/career",
-   "crawledAt": 1798448157280
+   "crawledAt": 1798538903624
   },
   {
    "title": "ETL Developer",
@@ -186185,7 +186139,7 @@
    "website": "sbasetech.net",
    "src": "h1b",
    "page": "https://www.sbasetech.net/career",
-   "crawledAt": 1798448157280
+   "crawledAt": 1798538903624
   },
   {
    "title": "SAP BI/BO Developer-Data Engineer",
@@ -186199,7 +186153,7 @@
    "website": "sbasetech.net",
    "src": "h1b",
    "page": "https://www.sbasetech.net/career",
-   "crawledAt": 1798448157280
+   "crawledAt": 1798538903624
   },
   {
    "title": "Senior Java Application Developer",
@@ -186213,7 +186167,7 @@
    "website": "sbasetech.net",
    "src": "h1b",
    "page": "https://www.sbasetech.net/career",
-   "crawledAt": 1798448157280
+   "crawledAt": 1798538903624
   },
   {
    "title": "Software Development Engineer -SRE(Offshore)",
@@ -186227,7 +186181,7 @@
    "website": "sbasetech.net",
    "src": "h1b",
    "page": "https://www.sbasetech.net/career",
-   "crawledAt": 1798448157280
+   "crawledAt": 1798538903624
   },
   {
    "title": "Devops Tech-Lead",
@@ -186241,7 +186195,7 @@
    "website": "sbasetech.net",
    "src": "h1b",
    "page": "https://www.sbasetech.net/career",
-   "crawledAt": 1798448157280
+   "crawledAt": 1798538903624
   },
   {
    "title": "Devops Engineer-Team Member",
@@ -186255,7 +186209,7 @@
    "website": "sbasetech.net",
    "src": "h1b",
    "page": "https://www.sbasetech.net/career",
-   "crawledAt": 1798448157280
+   "crawledAt": 1798538903624
   },
   {
    "title": "Oracle Apps Finance Functional Consultant",
@@ -186269,7 +186223,7 @@
    "website": "sbasetech.net",
    "src": "h1b",
    "page": "https://www.sbasetech.net/career",
-   "crawledAt": 1798448157280
+   "crawledAt": 1798538903624
   },
   {
    "title": "HCM Technical Lead- PS HR & Payroll",
@@ -186283,7 +186237,7 @@
    "website": "sbasetech.net",
    "src": "h1b",
    "page": "https://www.sbasetech.net/career",
-   "crawledAt": 1798448157280
+   "crawledAt": 1798538903624
   },
   {
    "title": "HCM Technical Consultant-HCM Integrations",
@@ -186297,7 +186251,7 @@
    "website": "sbasetech.net",
    "src": "h1b",
    "page": "https://www.sbasetech.net/career",
-   "crawledAt": 1798448157280
+   "crawledAt": 1798538903624
   },
   {
    "title": "FIN Functional Consultant-Finance GL, Reporting",
@@ -186311,7 +186265,7 @@
    "website": "sbasetech.net",
    "src": "h1b",
    "page": "https://www.sbasetech.net/career",
-   "crawledAt": 1798448157280
+   "crawledAt": 1798538903624
   },
   {
    "title": "FIN Technical Lead - PS FIN",
@@ -186325,7 +186279,7 @@
    "website": "sbasetech.net",
    "src": "h1b",
    "page": "https://www.sbasetech.net/career",
-   "crawledAt": 1798448157280
+   "crawledAt": 1798538903624
   },
   {
    "title": "Full Stack Software Development Engineer",
@@ -186339,7 +186293,7 @@
    "website": "sbasetech.net",
    "src": "h1b",
    "page": "https://www.sbasetech.net/career",
-   "crawledAt": 1798448157280
+   "crawledAt": 1798538903624
   },
   {
    "title": "ODI Lead Engineer Developer",
@@ -186353,7 +186307,7 @@
    "website": "sbasetech.net",
    "src": "h1b",
    "page": "https://www.sbasetech.net/career",
-   "crawledAt": 1798448157280
+   "crawledAt": 1798538903624
   },
   {
    "title": "Business Analyst",
@@ -186367,7 +186321,7 @@
    "website": "sbasetech.net",
    "src": "h1b",
    "page": "https://www.sbasetech.net/career",
-   "crawledAt": 1798448157280
+   "crawledAt": 1798538903624
   },
   {
    "title": "SAP HANA Developer",
@@ -186381,7 +186335,7 @@
    "website": "sbasetech.net",
    "src": "h1b",
    "page": "https://www.sbasetech.net/career",
-   "crawledAt": 1798448157280
+   "crawledAt": 1798538903624
   },
   {
    "title": "Java Developer (Java,Angular,NoSQL)",
@@ -186395,7 +186349,7 @@
    "website": "sbasetech.net",
    "src": "h1b",
    "page": "https://www.sbasetech.net/career",
-   "crawledAt": 1798448157280
+   "crawledAt": 1798538903624
   },
   {
    "title": "DevOps Engineer",
@@ -186409,7 +186363,7 @@
    "website": "sbasetech.net",
    "src": "h1b",
    "page": "https://www.sbasetech.net/career",
-   "crawledAt": 1798448157280
+   "crawledAt": 1798538903624
   },
   {
    "title": "AI Engineer",
@@ -186940,7 +186894,7 @@
    "website": "dataloretech.com",
    "src": "h1b",
    "page": "https://dataloretech.com/career.html",
-   "crawledAt": 1798448160136
+   "crawledAt": 1798538908582
   },
   {
    "title": "Software Engineer",
@@ -186954,7 +186908,7 @@
    "website": "dataloretech.com",
    "src": "h1b",
    "page": "https://dataloretech.com/career.html",
-   "crawledAt": 1798448160136
+   "crawledAt": 1798538908582
   },
   {
    "title": "Global Intern Programs",
@@ -186968,7 +186922,7 @@
    "website": "warnerbros.com",
    "src": "h1b",
    "page": "https://careers.wbd.com/global/en",
-   "crawledAt": 1798448167633
+   "crawledAt": 1798538915842
   },
   {
    "title": "Oliver Chivers: From Tech Services Technician to Tech Services Team Lead",
@@ -186982,7 +186936,7 @@
    "website": "warnerbros.com",
    "src": "h1b",
    "page": "https://careers.wbd.com/global/en",
-   "crawledAt": 1798448167633
+   "crawledAt": 1798538915842
   },
   {
    "title": "Conor Kimber: From Interactor to Studio Operations Assistant",
@@ -186996,7 +186950,7 @@
    "website": "warnerbros.com",
    "src": "h1b",
    "page": "https://careers.wbd.com/global/en",
-   "crawledAt": 1798448167633
+   "crawledAt": 1798538915842
   },
   {
    "title": "Operations",
@@ -187010,7 +186964,7 @@
    "website": "paylocity.com",
    "src": "h1b",
    "page": "https://www.paylocity.com/jobs/",
-   "crawledAt": 1798448174990
+   "crawledAt": 1798538923668
   },
   {
    "title": "Product & Technology",
@@ -187024,7 +186978,7 @@
    "website": "paylocity.com",
    "src": "h1b",
    "page": "https://www.paylocity.com/jobs/",
-   "crawledAt": 1798448174990
+   "crawledAt": 1798538923668
   },
   {
    "title": "Sales & Marketing",
@@ -187038,7 +186992,7 @@
    "website": "paylocity.com",
    "src": "h1b",
    "page": "https://www.paylocity.com/jobs/",
-   "crawledAt": 1798448174990
+   "crawledAt": 1798538923668
   },
   {
    "title": "Software Engineer",
@@ -187178,7 +187132,7 @@
    "website": "unicorntek.com",
    "src": "h1b",
    "page": "https://unicorntek.com/",
-   "crawledAt": 1798448178694
+   "crawledAt": 1798538919830
   },
   {
    "title": "Full Stack Java Developer",
@@ -187569,7 +187523,7 @@
    "website": "kronsys.com",
    "src": "h1b",
    "page": "https://kronsys.com/careers/",
-   "crawledAt": 1798448179812
+   "crawledAt": 1798538924319
   },
   {
    "title": "Healthcare Architect London, United Kingdom",
@@ -187902,7 +187856,7 @@
    "website": "vrntech.us",
    "src": "h1b",
    "page": "https://www.vrntech.us/jobs",
-   "crawledAt": 1798448181968
+   "crawledAt": 1798538926916
   },
   {
    "title": "Senior ServiceNow Solution Architect",
@@ -187916,7 +187870,7 @@
    "website": "vrntech.us",
    "src": "h1b",
    "page": "https://www.vrntech.us/jobs",
-   "crawledAt": 1798448181968
+   "crawledAt": 1798538926916
   },
   {
    "title": "SAP S/4HANA Finance Lead",
@@ -187930,7 +187884,7 @@
    "website": "vrntech.us",
    "src": "h1b",
    "page": "https://www.vrntech.us/jobs",
-   "crawledAt": 1798448181968
+   "crawledAt": 1798538926916
   },
   {
    "title": "Enterprise Cybersecurity Consultant",
@@ -187944,7 +187898,7 @@
    "website": "vrntech.us",
    "src": "h1b",
    "page": "https://www.vrntech.us/jobs",
-   "crawledAt": 1798448181968
+   "crawledAt": 1798538926916
   },
   {
    "title": "Machine Learning Pipelines Engineer",
@@ -187958,7 +187912,7 @@
    "website": "vrntech.us",
    "src": "h1b",
    "page": "https://www.vrntech.us/jobs",
-   "crawledAt": 1798448181968
+   "crawledAt": 1798538926916
   },
   {
    "title": "Lead React Native Developer",
@@ -187972,7 +187926,7 @@
    "website": "vrntech.us",
    "src": "h1b",
    "page": "https://www.vrntech.us/jobs",
-   "crawledAt": 1798448181968
+   "crawledAt": 1798538926916
   },
   {
    "title": "Owner's Representative",
@@ -188000,7 +187954,7 @@
    "website": "atc.xyz",
    "src": "h1b",
    "page": "https://atc.xyz/company/careers/",
-   "crawledAt": 1798448188847
+   "crawledAt": 1798538932674
   },
   {
    "title": "UX Designer",
@@ -188014,7 +187968,7 @@
    "website": "atc.xyz",
    "src": "h1b",
    "page": "https://atc.xyz/company/careers/",
-   "crawledAt": 1798448188847
+   "crawledAt": 1798538932674
   },
   {
    "title": "Product Manager",
@@ -188028,7 +187982,7 @@
    "website": "atc.xyz",
    "src": "h1b",
    "page": "https://atc.xyz/company/careers/",
-   "crawledAt": 1798448188847
+   "crawledAt": 1798538932674
   },
   {
    "title": "Front-end developer-React.js (Hyderabad/Remote)",
@@ -188042,7 +187996,7 @@
    "website": "atc.xyz",
    "src": "h1b",
    "page": "https://atc.xyz/company/careers/",
-   "crawledAt": 1798448188847
+   "crawledAt": 1798538932674
   },
   {
    "title": "Junior Software Automation Engineer (Testing)",
@@ -188056,7 +188010,7 @@
    "website": "atc.xyz",
    "src": "h1b",
    "page": "https://atc.xyz/company/careers/",
-   "crawledAt": 1798448188847
+   "crawledAt": 1798538932674
   },
   {
    "title": "Senior Dot Net Developer",
@@ -188070,7 +188024,7 @@
    "website": "atc.xyz",
    "src": "h1b",
    "page": "https://atc.xyz/company/careers/",
-   "crawledAt": 1798448188847
+   "crawledAt": 1798538932674
   },
   {
    "title": "RFP Sourcing Specialist",
@@ -188084,7 +188038,7 @@
    "website": "atc.xyz",
    "src": "h1b",
    "page": "https://atc.xyz/company/careers/",
-   "crawledAt": 1798448188847
+   "crawledAt": 1798538932674
   },
   {
    "title": "User Experience Designer (UX/UI)",
@@ -188098,7 +188052,7 @@
    "website": "atc.xyz",
    "src": "h1b",
    "page": "https://atc.xyz/company/careers/",
-   "crawledAt": 1798448188847
+   "crawledAt": 1798538932674
   },
   {
    "title": "Ruby on Rails Developer",
@@ -188112,7 +188066,7 @@
    "website": "atc.xyz",
    "src": "h1b",
    "page": "https://atc.xyz/company/careers/",
-   "crawledAt": 1798448188847
+   "crawledAt": 1798538932674
   },
   {
    "title": "Graphic Designer",
@@ -188126,7 +188080,7 @@
    "website": "atc.xyz",
    "src": "h1b",
    "page": "https://atc.xyz/company/careers/",
-   "crawledAt": 1798448188847
+   "crawledAt": 1798538932674
   },
   {
    "title": "Junior Graphic Designer",
@@ -188140,7 +188094,7 @@
    "website": "atc.xyz",
    "src": "h1b",
    "page": "https://atc.xyz/company/careers/",
-   "crawledAt": 1798448188847
+   "crawledAt": 1798538932674
   },
   {
    "title": "Junior Video Editor",
@@ -188154,7 +188108,7 @@
    "website": "atc.xyz",
    "src": "h1b",
    "page": "https://atc.xyz/company/careers/",
-   "crawledAt": 1798448188847
+   "crawledAt": 1798538932674
   },
   {
    "title": "Cloud Engineer",
@@ -188168,7 +188122,7 @@
    "website": "atc.xyz",
    "src": "h1b",
    "page": "https://atc.xyz/company/careers/",
-   "crawledAt": 1798448188847
+   "crawledAt": 1798538932674
   },
   {
    "title": "Software Engineer (Automation Engineer)",
@@ -188182,7 +188136,7 @@
    "website": "atc.xyz",
    "src": "h1b",
    "page": "https://atc.xyz/company/careers/",
-   "crawledAt": 1798448188847
+   "crawledAt": 1798538932674
   },
   {
    "title": "Mobile (Flutter) Developer",
@@ -188196,7 +188150,7 @@
    "website": "atc.xyz",
    "src": "h1b",
    "page": "https://atc.xyz/company/careers/",
-   "crawledAt": 1798448188847
+   "crawledAt": 1798538932674
   },
   {
    "title": "Mobile (Flutter) Developer (Mid level)",
@@ -188210,7 +188164,7 @@
    "website": "atc.xyz",
    "src": "h1b",
    "page": "https://atc.xyz/company/careers/",
-   "crawledAt": 1798448188847
+   "crawledAt": 1798538932674
   },
   {
    "title": "Community Engagement Specialist",
@@ -188224,7 +188178,7 @@
    "website": "atc.xyz",
    "src": "h1b",
    "page": "https://atc.xyz/company/careers/",
-   "crawledAt": 1798448188847
+   "crawledAt": 1798538932674
   },
   {
    "title": "Emergency Preparedness Coordinator",
@@ -188238,7 +188192,7 @@
    "website": "atc.xyz",
    "src": "h1b",
    "page": "https://atc.xyz/company/careers/",
-   "crawledAt": 1798448188847
+   "crawledAt": 1798538932674
   },
   {
    "title": "Adobe Developer",
@@ -188252,7 +188206,7 @@
    "website": "atc.xyz",
    "src": "h1b",
    "page": "https://atc.xyz/company/careers/",
-   "crawledAt": 1798448188847
+   "crawledAt": 1798538932674
   },
   {
    "title": "Technical Support Analyst",
@@ -188266,7 +188220,7 @@
    "website": "atc.xyz",
    "src": "h1b",
    "page": "https://atc.xyz/company/careers/",
-   "crawledAt": 1798448188847
+   "crawledAt": 1798538932674
   },
   {
    "title": "Procurement Coordinator",
@@ -188280,7 +188234,7 @@
    "website": "atc.xyz",
    "src": "h1b",
    "page": "https://atc.xyz/company/careers/",
-   "crawledAt": 1798448188847
+   "crawledAt": 1798538932674
   },
   {
    "title": "Program Coordinator (Accounts/Financial)",
@@ -188294,7 +188248,7 @@
    "website": "atc.xyz",
    "src": "h1b",
    "page": "https://atc.xyz/company/careers/",
-   "crawledAt": 1798448188847
+   "crawledAt": 1798538932674
   },
   {
    "title": "QC Analyst",
@@ -188308,7 +188262,7 @@
    "website": "atc.xyz",
    "src": "h1b",
    "page": "https://atc.xyz/company/careers/",
-   "crawledAt": 1798448188847
+   "crawledAt": 1798538932674
   },
   {
    "title": "Juvenile Detention Officer",
@@ -188322,7 +188276,7 @@
    "website": "atc.xyz",
    "src": "h1b",
    "page": "https://atc.xyz/company/careers/",
-   "crawledAt": 1798448188847
+   "crawledAt": 1798538932674
   },
   {
    "title": "Public Assistance Program Specialist",
@@ -188336,7 +188290,7 @@
    "website": "atc.xyz",
    "src": "h1b",
    "page": "https://atc.xyz/company/careers/",
-   "crawledAt": 1798448188847
+   "crawledAt": 1798538932674
   },
   {
    "title": "Emergency Management Grants Specialist",
@@ -188350,7 +188304,7 @@
    "website": "atc.xyz",
    "src": "h1b",
    "page": "https://atc.xyz/company/careers/",
-   "crawledAt": 1798448188847
+   "crawledAt": 1798538932674
   },
   {
    "title": "FEMA Grants Specialist",
@@ -188364,7 +188318,7 @@
    "website": "atc.xyz",
    "src": "h1b",
    "page": "https://atc.xyz/company/careers/",
-   "crawledAt": 1798448188847
+   "crawledAt": 1798538932674
   },
   {
    "title": "Public Safety Program Specialist",
@@ -188378,7 +188332,7 @@
    "website": "atc.xyz",
    "src": "h1b",
    "page": "https://atc.xyz/company/careers/",
-   "crawledAt": 1798448188847
+   "crawledAt": 1798538932674
   },
   {
    "title": "ArcGIS Developer",
@@ -188392,7 +188346,7 @@
    "website": "atc.xyz",
    "src": "h1b",
    "page": "https://atc.xyz/company/careers/",
-   "crawledAt": 1798448188847
+   "crawledAt": 1798538932674
   },
   {
    "title": "Senior Salesforce Developer (Only locals)",
@@ -188406,7 +188360,7 @@
    "website": "atc.xyz",
    "src": "h1b",
    "page": "https://atc.xyz/company/careers/",
-   "crawledAt": 1798448188847
+   "crawledAt": 1798538932674
   },
   {
    "title": "Leasing Specialist",
@@ -188420,7 +188374,7 @@
    "website": "atc.xyz",
    "src": "h1b",
    "page": "https://atc.xyz/company/careers/",
-   "crawledAt": 1798448188847
+   "crawledAt": 1798538932674
   },
   {
    "title": "Network Engineer",
@@ -188434,7 +188388,7 @@
    "website": "atc.xyz",
    "src": "h1b",
    "page": "https://atc.xyz/company/careers/",
-   "crawledAt": 1798448188847
+   "crawledAt": 1798538932674
   },
   {
    "title": "Public Health Program Coordinator",
@@ -188448,7 +188402,7 @@
    "website": "atc.xyz",
    "src": "h1b",
    "page": "https://atc.xyz/company/careers/",
-   "crawledAt": 1798448188847
+   "crawledAt": 1798538932674
   },
   {
    "title": "Public Health Preparedness Field Coordinator",
@@ -188462,7 +188416,7 @@
    "website": "atc.xyz",
    "src": "h1b",
    "page": "https://atc.xyz/company/careers/",
-   "crawledAt": 1798448188847
+   "crawledAt": 1798538932674
   },
   {
    "title": "SEO Executive",
@@ -188476,7 +188430,7 @@
    "website": "atc.xyz",
    "src": "h1b",
    "page": "https://atc.xyz/company/careers/",
-   "crawledAt": 1798448188847
+   "crawledAt": 1798538932674
   },
   {
    "title": "Contract Development Specialist",
@@ -188490,7 +188444,7 @@
    "website": "atc.xyz",
    "src": "h1b",
    "page": "https://atc.xyz/company/careers/",
-   "crawledAt": 1798448188847
+   "crawledAt": 1798538932674
   },
   {
    "title": "Workstation Specialist",
@@ -188504,7 +188458,7 @@
    "website": "atc.xyz",
    "src": "h1b",
    "page": "https://atc.xyz/company/careers/",
-   "crawledAt": 1798448188847
+   "crawledAt": 1798538932674
   },
   {
    "title": "Budget Coordinator",
@@ -188518,7 +188472,7 @@
    "website": "atc.xyz",
    "src": "h1b",
    "page": "https://atc.xyz/company/careers/",
-   "crawledAt": 1798448188847
+   "crawledAt": 1798538932674
   },
   {
    "title": "Oracle SCP Consultant",
@@ -188532,7 +188486,7 @@
    "website": "atc.xyz",
    "src": "h1b",
    "page": "https://atc.xyz/company/careers/",
-   "crawledAt": 1798448188847
+   "crawledAt": 1798538932674
   },
   {
    "title": "Validation Engineer",
@@ -188689,7 +188643,7 @@
    "website": "radixlink.com",
    "src": "h1b",
    "page": "https://radixlink.com/careers/",
-   "crawledAt": 1798448201644
+   "crawledAt": 1798538946347
   },
   {
    "title": "QA / SDET Lead",
@@ -188703,7 +188657,7 @@
    "website": "radixlink.com",
    "src": "h1b",
    "page": "https://radixlink.com/careers/",
-   "crawledAt": 1798448201644
+   "crawledAt": 1798538946347
   },
   {
    "title": "Enterprise Sales Executive",
@@ -188717,7 +188671,7 @@
    "website": "radixlink.com",
    "src": "h1b",
    "page": "https://radixlink.com/careers/",
-   "crawledAt": 1798448201644
+   "crawledAt": 1798538946347
   },
   {
    "title": "Middleware Engineer",
@@ -188731,7 +188685,7 @@
    "website": "radixlink.com",
    "src": "h1b",
    "page": "https://radixlink.com/careers/",
-   "crawledAt": 1798448201644
+   "crawledAt": 1798538946347
   },
   {
    "title": "Axway Developer",
@@ -188745,7 +188699,7 @@
    "website": "radixlink.com",
    "src": "h1b",
    "page": "https://radixlink.com/careers/",
-   "crawledAt": 1798448201644
+   "crawledAt": 1798538946347
   },
   {
    "title": "Software Developer (Axway)",
@@ -188759,7 +188713,7 @@
    "website": "radixlink.com",
    "src": "h1b",
    "page": "https://radixlink.com/careers/",
-   "crawledAt": 1798448201644
+   "crawledAt": 1798538946347
   },
   {
    "title": "Operations Leaders improving operational workflows",
@@ -189155,7 +189109,7 @@
    "website": "itprofound.com",
    "src": "h1b",
    "page": "https://careers.itprofound.com/jobs/Careers",
-   "crawledAt": 1798448192025
+   "crawledAt": 1798538936446
   },
   {
    "title": "Technical Business Analyst – AI",
@@ -189169,7 +189123,7 @@
    "website": "itprofound.com",
    "src": "h1b",
    "page": "https://careers.itprofound.com/jobs/Careers",
-   "crawledAt": 1798448192025
+   "crawledAt": 1798538936446
   },
   {
    "title": "Senior PL/SQL Developer – Oracle 19c",
@@ -189183,7 +189137,7 @@
    "website": "itprofound.com",
    "src": "h1b",
    "page": "https://careers.itprofound.com/jobs/Careers",
-   "crawledAt": 1798448192025
+   "crawledAt": 1798538936446
   },
   {
    "title": "UX Designer",
@@ -189197,7 +189151,7 @@
    "website": "itprofound.com",
    "src": "h1b",
    "page": "https://careers.itprofound.com/jobs/Careers",
-   "crawledAt": 1798448192025
+   "crawledAt": 1798538936446
   },
   {
    "title": "Full Stack Developer",
@@ -189211,7 +189165,7 @@
    "website": "itprofound.com",
    "src": "h1b",
    "page": "https://careers.itprofound.com/jobs/Careers",
-   "crawledAt": 1798448192025
+   "crawledAt": 1798538936446
   },
   {
    "title": "Senior .NET Core / Azure Developer",
@@ -189225,7 +189179,7 @@
    "website": "itprofound.com",
    "src": "h1b",
    "page": "https://careers.itprofound.com/jobs/Careers",
-   "crawledAt": 1798448192025
+   "crawledAt": 1798538936446
   },
   {
    "title": "Product Sales Executive",
@@ -189239,49 +189193,7 @@
    "website": "itprofound.com",
    "src": "h1b",
    "page": "https://careers.itprofound.com/jobs/Careers",
-   "crawledAt": 1798448192025
-  },
-  {
-   "title": "Munazza Aamir, Regional Sales Operations Lead",
-   "url": "https://www.ixl.com/company/careers#munazza-aamir-regional-sales-operations-lead",
-   "datePosted": null,
-   "locations": [],
-   "employmentType": null,
-   "startDate": null,
-   "via": "text",
-   "company": "IXL LEARNING INC",
-   "website": "ixl.com",
-   "src": "h1b",
-   "page": "https://www.ixl.com/company/careers",
-   "crawledAt": 1798448198503
-  },
-  {
-   "title": "Ryan Perryman, Sales Director",
-   "url": "https://www.ixl.com/company/careers#ryan-perryman-sales-director",
-   "datePosted": null,
-   "locations": [],
-   "employmentType": null,
-   "startDate": null,
-   "via": "text",
-   "company": "IXL LEARNING INC",
-   "website": "ixl.com",
-   "src": "h1b",
-   "page": "https://www.ixl.com/company/careers",
-   "crawledAt": 1798448198503
-  },
-  {
-   "title": "Jenna Dornes, Educational Sales Consultant",
-   "url": "https://www.ixl.com/company/careers#jenna-dornes-educational-sales-consultant",
-   "datePosted": null,
-   "locations": [],
-   "employmentType": null,
-   "startDate": null,
-   "via": "text",
-   "company": "IXL LEARNING INC",
-   "website": "ixl.com",
-   "src": "h1b",
-   "page": "https://www.ixl.com/company/careers",
-   "crawledAt": 1798448198503
+   "crawledAt": 1798538936446
   },
   {
    "title": "Jeremy Mejia, Technical Quality Assurance Manager",
@@ -189295,11 +189207,11 @@
    "website": "ixl.com",
    "src": "h1b",
    "page": "https://www.ixl.com/company/careers",
-   "crawledAt": 1798448198503
+   "crawledAt": 1798538943613
   },
   {
-   "title": "Ian Yeh, Software Engineer",
-   "url": "https://www.ixl.com/company/careers#ian-yeh-software-engineer",
+   "title": "Ryan Perryman, Sales Director",
+   "url": "https://www.ixl.com/company/careers#ryan-perryman-sales-director",
    "datePosted": null,
    "locations": [],
    "employmentType": null,
@@ -189309,21 +189221,7 @@
    "website": "ixl.com",
    "src": "h1b",
    "page": "https://www.ixl.com/company/careers",
-   "crawledAt": 1798448198503
-  },
-  {
-   "title": "Chanrica Newsome, Associate Curriculum Designer",
-   "url": "https://www.ixl.com/company/careers#chanrica-newsome-associate-curriculum-designer",
-   "datePosted": null,
-   "locations": [],
-   "employmentType": null,
-   "startDate": null,
-   "via": "text",
-   "company": "IXL LEARNING INC",
-   "website": "ixl.com",
-   "src": "h1b",
-   "page": "https://www.ixl.com/company/careers",
-   "crawledAt": 1798448198503
+   "crawledAt": 1798538943613
   },
   {
    "title": "Huan Liu, Research Scientist",
@@ -189337,7 +189235,63 @@
    "website": "ixl.com",
    "src": "h1b",
    "page": "https://www.ixl.com/company/careers",
-   "crawledAt": 1798448198503
+   "crawledAt": 1798538943613
+  },
+  {
+   "title": "Jenna Dornes, Educational Sales Consultant",
+   "url": "https://www.ixl.com/company/careers#jenna-dornes-educational-sales-consultant",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "IXL LEARNING INC",
+   "website": "ixl.com",
+   "src": "h1b",
+   "page": "https://www.ixl.com/company/careers",
+   "crawledAt": 1798538943613
+  },
+  {
+   "title": "Chanrica Newsome, Associate Curriculum Designer",
+   "url": "https://www.ixl.com/company/careers#chanrica-newsome-associate-curriculum-designer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "IXL LEARNING INC",
+   "website": "ixl.com",
+   "src": "h1b",
+   "page": "https://www.ixl.com/company/careers",
+   "crawledAt": 1798538943613
+  },
+  {
+   "title": "Ian Yeh, Software Engineer",
+   "url": "https://www.ixl.com/company/careers#ian-yeh-software-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "IXL LEARNING INC",
+   "website": "ixl.com",
+   "src": "h1b",
+   "page": "https://www.ixl.com/company/careers",
+   "crawledAt": 1798538943613
+  },
+  {
+   "title": "Munazza Aamir, Regional Sales Operations Lead",
+   "url": "https://www.ixl.com/company/careers#munazza-aamir-regional-sales-operations-lead",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "IXL LEARNING INC",
+   "website": "ixl.com",
+   "src": "h1b",
+   "page": "https://www.ixl.com/company/careers",
+   "crawledAt": 1798538943613
   },
   {
    "title": "Product Manager",
@@ -189351,7 +189305,7 @@
    "website": "ixl.com",
    "src": "h1b",
    "page": "https://www.ixl.com/company/careers",
-   "crawledAt": 1798448198503
+   "crawledAt": 1798538943613
   },
   {
    "title": "Professional Learning Specialist Lead",
@@ -189365,7 +189319,7 @@
    "website": "ixl.com",
    "src": "h1b",
    "page": "https://www.ixl.com/company/careers",
-   "crawledAt": 1798448198503
+   "crawledAt": 1798538943613
   },
   {
    "title": "Senior Curriculum Designer",
@@ -189379,7 +189333,7 @@
    "website": "ixl.com",
    "src": "h1b",
    "page": "https://www.ixl.com/company/careers",
-   "crawledAt": 1798448198503
+   "crawledAt": 1798538943613
   },
   {
    "title": "Professional Learning Lead",
@@ -189393,7 +189347,7 @@
    "website": "ixl.com",
    "src": "h1b",
    "page": "https://www.ixl.com/company/careers",
-   "crawledAt": 1798448198503
+   "crawledAt": 1798538943613
   },
   {
    "title": "Security Engineer, Vulnerability Management",
@@ -189407,7 +189361,7 @@
    "website": "ixl.com",
    "src": "h1b",
    "page": "https://www.ixl.com/company/careers",
-   "crawledAt": 1798448198503
+   "crawledAt": 1798538943613
   },
   {
    "title": "Senior Site Reliability Engineer",
@@ -189421,7 +189375,7 @@
    "website": "ixl.com",
    "src": "h1b",
    "page": "https://www.ixl.com/company/careers",
-   "crawledAt": 1798448198503
+   "crawledAt": 1798538943613
   },
   {
    "title": "Senior Software Engineer, CI/CD Platform",
@@ -189435,7 +189389,7 @@
    "website": "ixl.com",
    "src": "h1b",
    "page": "https://www.ixl.com/company/careers",
-   "crawledAt": 1798448198503
+   "crawledAt": 1798538943613
   },
   {
    "title": "Senior Software Engineer, Core Technology",
@@ -189449,7 +189403,7 @@
    "website": "ixl.com",
    "src": "h1b",
    "page": "https://www.ixl.com/company/careers",
-   "crawledAt": 1798448198503
+   "crawledAt": 1798538943613
   },
   {
    "title": "Senior Software Engineer, DevOps",
@@ -189463,7 +189417,7 @@
    "website": "ixl.com",
    "src": "h1b",
    "page": "https://www.ixl.com/company/careers",
-   "crawledAt": 1798448198503
+   "crawledAt": 1798538943613
   },
   {
    "title": "Senior Software Engineer, Platform Engineering",
@@ -189477,7 +189431,7 @@
    "website": "ixl.com",
    "src": "h1b",
    "page": "https://www.ixl.com/company/careers",
-   "crawledAt": 1798448198503
+   "crawledAt": 1798538943613
   },
   {
    "title": "Software Engineer, Core Technology",
@@ -189491,7 +189445,7 @@
    "website": "ixl.com",
    "src": "h1b",
    "page": "https://www.ixl.com/company/careers",
-   "crawledAt": 1798448198503
+   "crawledAt": 1798538943613
   },
   {
    "title": "Associate Math Curriculum Designer, Takeoff",
@@ -189505,7 +189459,7 @@
    "website": "ixl.com",
    "src": "h1b",
    "page": "https://www.ixl.com/company/careers",
-   "crawledAt": 1798448198503
+   "crawledAt": 1798538943613
   },
   {
    "title": "Content Production Manager",
@@ -189519,7 +189473,7 @@
    "website": "ixl.com",
    "src": "h1b",
    "page": "https://www.ixl.com/company/careers",
-   "crawledAt": 1798448198503
+   "crawledAt": 1798538943613
   },
   {
    "title": "Language Arts Curriculum Designer, Grades 6-12",
@@ -189533,7 +189487,7 @@
    "website": "ixl.com",
    "src": "h1b",
    "page": "https://www.ixl.com/company/careers",
-   "crawledAt": 1798448198503
+   "crawledAt": 1798538943613
   },
   {
    "title": "Math Curriculum Designer, Grades 6-12",
@@ -189547,7 +189501,7 @@
    "website": "ixl.com",
    "src": "h1b",
    "page": "https://www.ixl.com/company/careers",
-   "crawledAt": 1798448198503
+   "crawledAt": 1798538943613
   },
   {
    "title": "Production Associate, Takeoff",
@@ -189561,7 +189515,7 @@
    "website": "ixl.com",
    "src": "h1b",
    "page": "https://www.ixl.com/company/careers",
-   "crawledAt": 1798448198503
+   "crawledAt": 1798538943613
   },
   {
    "title": "Science Curriculum Designer, Biology",
@@ -189575,7 +189529,7 @@
    "website": "ixl.com",
    "src": "h1b",
    "page": "https://www.ixl.com/company/careers",
-   "crawledAt": 1798448198503
+   "crawledAt": 1798538943613
   },
   {
    "title": "Associate Customer Support Analyst, New Grad",
@@ -189589,7 +189543,7 @@
    "website": "ixl.com",
    "src": "h1b",
    "page": "https://www.ixl.com/company/careers",
-   "crawledAt": 1798448198503
+   "crawledAt": 1798538943613
   },
   {
    "title": "Customer Operations Executive, MyTutor",
@@ -189603,7 +189557,7 @@
    "website": "ixl.com",
    "src": "h1b",
    "page": "https://www.ixl.com/company/careers",
-   "crawledAt": 1798448198503
+   "crawledAt": 1798538943613
   },
   {
    "title": "Front-End Software Engineer, IXL Product",
@@ -189617,7 +189571,7 @@
    "website": "ixl.com",
    "src": "h1b",
    "page": "https://www.ixl.com/company/careers",
-   "crawledAt": 1798448198503
+   "crawledAt": 1798538943613
   },
   {
    "title": "Lead Software Engineer",
@@ -189631,7 +189585,7 @@
    "website": "ixl.com",
    "src": "h1b",
    "page": "https://www.ixl.com/company/careers",
-   "crawledAt": 1798448198503
+   "crawledAt": 1798538943613
   },
   {
    "title": "Senior Software Engineer",
@@ -189645,7 +189599,7 @@
    "website": "ixl.com",
    "src": "h1b",
    "page": "https://www.ixl.com/company/careers",
-   "crawledAt": 1798448198503
+   "crawledAt": 1798538943613
   },
   {
    "title": "Senior Software Engineer, Education.com",
@@ -189659,7 +189613,7 @@
    "website": "ixl.com",
    "src": "h1b",
    "page": "https://www.ixl.com/company/careers",
-   "crawledAt": 1798448198503
+   "crawledAt": 1798538943613
   },
   {
    "title": "Senior Software Engineer, Rosetta Stone",
@@ -189673,7 +189627,7 @@
    "website": "ixl.com",
    "src": "h1b",
    "page": "https://www.ixl.com/company/careers",
-   "crawledAt": 1798448198503
+   "crawledAt": 1798538943613
   },
   {
    "title": "Software Engineer",
@@ -189687,7 +189641,7 @@
    "website": "ixl.com",
    "src": "h1b",
    "page": "https://www.ixl.com/company/careers",
-   "crawledAt": 1798448198503
+   "crawledAt": 1798538943613
   },
   {
    "title": "Software Engineer, Dictionary.com",
@@ -189701,7 +189655,7 @@
    "website": "ixl.com",
    "src": "h1b",
    "page": "https://www.ixl.com/company/careers",
-   "crawledAt": 1798448198503
+   "crawledAt": 1798538943613
   },
   {
    "title": "Software Engineer, Education.com",
@@ -189715,7 +189669,7 @@
    "website": "ixl.com",
    "src": "h1b",
    "page": "https://www.ixl.com/company/careers",
-   "crawledAt": 1798448198503
+   "crawledAt": 1798538943613
   },
   {
    "title": "Software Engineer, Intern",
@@ -189729,7 +189683,7 @@
    "website": "ixl.com",
    "src": "h1b",
    "page": "https://www.ixl.com/company/careers",
-   "crawledAt": 1798448198503
+   "crawledAt": 1798538943613
   },
   {
    "title": "Software Engineer, New Grad",
@@ -189743,7 +189697,7 @@
    "website": "ixl.com",
    "src": "h1b",
    "page": "https://www.ixl.com/company/careers",
-   "crawledAt": 1798448198503
+   "crawledAt": 1798538943613
   },
   {
    "title": "Software Engineer, Rosetta Stone",
@@ -189757,7 +189711,7 @@
    "website": "ixl.com",
    "src": "h1b",
    "page": "https://www.ixl.com/company/careers",
-   "crawledAt": 1798448198503
+   "crawledAt": 1798538943613
   },
   {
    "title": "Software Engineering Manager",
@@ -189771,7 +189725,7 @@
    "website": "ixl.com",
    "src": "h1b",
    "page": "https://www.ixl.com/company/careers",
-   "crawledAt": 1798448198503
+   "crawledAt": 1798538943613
   },
   {
    "title": "Technical Lead, Software Engineering",
@@ -189785,7 +189739,7 @@
    "website": "ixl.com",
    "src": "h1b",
    "page": "https://www.ixl.com/company/careers",
-   "crawledAt": 1798448198503
+   "crawledAt": 1798538943613
   },
   {
    "title": "Associate University Recruiter",
@@ -189799,7 +189753,7 @@
    "website": "ixl.com",
    "src": "h1b",
    "page": "https://www.ixl.com/company/careers",
-   "crawledAt": 1798448198503
+   "crawledAt": 1798538943613
   },
   {
    "title": "HR Systems & Operations Analyst",
@@ -189813,7 +189767,7 @@
    "website": "ixl.com",
    "src": "h1b",
    "page": "https://www.ixl.com/company/careers",
-   "crawledAt": 1798448198503
+   "crawledAt": 1798538943613
   },
   {
    "title": "Human Resources Business Partner / Generalist",
@@ -189827,7 +189781,7 @@
    "website": "ixl.com",
    "src": "h1b",
    "page": "https://www.ixl.com/company/careers",
-   "crawledAt": 1798448198503
+   "crawledAt": 1798538943613
   },
   {
    "title": "Associate IT Help Desk Specialist",
@@ -189841,7 +189795,7 @@
    "website": "ixl.com",
    "src": "h1b",
    "page": "https://www.ixl.com/company/careers",
-   "crawledAt": 1798448198503
+   "crawledAt": 1798538943613
   },
   {
    "title": "IT Help Desk Specialist",
@@ -189855,7 +189809,7 @@
    "website": "ixl.com",
    "src": "h1b",
    "page": "https://www.ixl.com/company/careers",
-   "crawledAt": 1798448198503
+   "crawledAt": 1798538943613
   },
   {
    "title": "Digital Marketing Analyst",
@@ -189869,7 +189823,7 @@
    "website": "ixl.com",
    "src": "h1b",
    "page": "https://www.ixl.com/company/careers",
-   "crawledAt": 1798448198503
+   "crawledAt": 1798538943613
   },
   {
    "title": "Marketing Associate",
@@ -189883,7 +189837,7 @@
    "website": "ixl.com",
    "src": "h1b",
    "page": "https://www.ixl.com/company/careers",
-   "crawledAt": 1798448198503
+   "crawledAt": 1798538943613
   },
   {
    "title": "Marketing Associate, Takeoff by IXL",
@@ -189897,7 +189851,7 @@
    "website": "ixl.com",
    "src": "h1b",
    "page": "https://www.ixl.com/company/careers",
-   "crawledAt": 1798448198503
+   "crawledAt": 1798538943613
   },
   {
    "title": "Marketing Lead",
@@ -189911,7 +189865,7 @@
    "website": "ixl.com",
    "src": "h1b",
    "page": "https://www.ixl.com/company/careers",
-   "crawledAt": 1798448198503
+   "crawledAt": 1798538943613
   },
   {
    "title": "Regional Marketing Associate",
@@ -189925,7 +189879,7 @@
    "website": "ixl.com",
    "src": "h1b",
    "page": "https://www.ixl.com/company/careers",
-   "crawledAt": 1798448198503
+   "crawledAt": 1798538943613
   },
   {
    "title": "Senior Marketing Associate, Rosetta Stone Consumer",
@@ -189939,7 +189893,7 @@
    "website": "ixl.com",
    "src": "h1b",
    "page": "https://www.ixl.com/company/careers",
-   "crawledAt": 1798448198503
+   "crawledAt": 1798538943613
   },
   {
    "title": "Associate Digital Designer",
@@ -189953,7 +189907,7 @@
    "website": "ixl.com",
    "src": "h1b",
    "page": "https://www.ixl.com/company/careers",
-   "crawledAt": 1798448198503
+   "crawledAt": 1798538943613
   },
   {
    "title": "Associate Product Manager, New Grad",
@@ -189967,7 +189921,7 @@
    "website": "ixl.com",
    "src": "h1b",
    "page": "https://www.ixl.com/company/careers",
-   "crawledAt": 1798448198503
+   "crawledAt": 1798538943613
   },
   {
    "title": "Associate Product Manager, Rosetta Stone",
@@ -189981,7 +189935,7 @@
    "website": "ixl.com",
    "src": "h1b",
    "page": "https://www.ixl.com/company/careers",
-   "crawledAt": 1798448198503
+   "crawledAt": 1798538943613
   },
   {
    "title": "IXL Associate Product Manager",
@@ -189995,7 +189949,7 @@
    "website": "ixl.com",
    "src": "h1b",
    "page": "https://www.ixl.com/company/careers",
-   "crawledAt": 1798448198503
+   "crawledAt": 1798538943613
   },
   {
    "title": "IXL Product Manager",
@@ -190009,7 +189963,7 @@
    "website": "ixl.com",
    "src": "h1b",
    "page": "https://www.ixl.com/company/careers",
-   "crawledAt": 1798448198503
+   "crawledAt": 1798538943613
   },
   {
    "title": "Product Manager, Digital Marketing Enablement",
@@ -190023,7 +189977,7 @@
    "website": "ixl.com",
    "src": "h1b",
    "page": "https://www.ixl.com/company/careers",
-   "crawledAt": 1798448198503
+   "crawledAt": 1798538943613
   },
   {
    "title": "Product Manager, District Integrations",
@@ -190037,7 +189991,7 @@
    "website": "ixl.com",
    "src": "h1b",
    "page": "https://www.ixl.com/company/careers",
-   "crawledAt": 1798448198503
+   "crawledAt": 1798538943613
   },
   {
    "title": "Product Manager, Education.com",
@@ -190051,7 +190005,7 @@
    "website": "ixl.com",
    "src": "h1b",
    "page": "https://www.ixl.com/company/careers",
-   "crawledAt": 1798448198503
+   "crawledAt": 1798538943613
   },
   {
    "title": "Product Manager, Wyzant",
@@ -190065,7 +190019,7 @@
    "website": "ixl.com",
    "src": "h1b",
    "page": "https://www.ixl.com/company/careers",
-   "crawledAt": 1798448198503
+   "crawledAt": 1798538943613
   },
   {
    "title": "District Partnership Specialist, Cleveland",
@@ -190079,7 +190033,7 @@
    "website": "ixl.com",
    "src": "h1b",
    "page": "https://www.ixl.com/company/careers",
-   "crawledAt": 1798448198503
+   "crawledAt": 1798538943613
   },
   {
    "title": "District Partnership Specialist, Dallas",
@@ -190093,7 +190047,7 @@
    "website": "ixl.com",
    "src": "h1b",
    "page": "https://www.ixl.com/company/careers",
-   "crawledAt": 1798448198503
+   "crawledAt": 1798538943613
   },
   {
    "title": "District Partnership Specialist, Denver",
@@ -190107,7 +190061,7 @@
    "website": "ixl.com",
    "src": "h1b",
    "page": "https://www.ixl.com/company/careers",
-   "crawledAt": 1798448198503
+   "crawledAt": 1798538943613
   },
   {
    "title": "District Partnership Specialist, Hampton Roads",
@@ -190121,7 +190075,7 @@
    "website": "ixl.com",
    "src": "h1b",
    "page": "https://www.ixl.com/company/careers",
-   "crawledAt": 1798448198503
+   "crawledAt": 1798538943613
   },
   {
    "title": "District Partnership Specialist, Little Rock",
@@ -190135,7 +190089,7 @@
    "website": "ixl.com",
    "src": "h1b",
    "page": "https://www.ixl.com/company/careers",
-   "crawledAt": 1798448198503
+   "crawledAt": 1798538943613
   },
   {
    "title": "District Partnership Specialist, Los Angeles",
@@ -190149,7 +190103,7 @@
    "website": "ixl.com",
    "src": "h1b",
    "page": "https://www.ixl.com/company/careers",
-   "crawledAt": 1798448198503
+   "crawledAt": 1798538943613
   },
   {
    "title": "District Partnership Specialist, New England (Boston)",
@@ -190163,7 +190117,7 @@
    "website": "ixl.com",
    "src": "h1b",
    "page": "https://www.ixl.com/company/careers",
-   "crawledAt": 1798448198503
+   "crawledAt": 1798538943613
   },
   {
    "title": "District Partnership Specialist, New England (Connecticut)",
@@ -190177,7 +190131,7 @@
    "website": "ixl.com",
    "src": "h1b",
    "page": "https://www.ixl.com/company/careers",
-   "crawledAt": 1798448198503
+   "crawledAt": 1798538943613
   },
   {
    "title": "District Partnership Specialist, Oklahoma",
@@ -190191,7 +190145,7 @@
    "website": "ixl.com",
    "src": "h1b",
    "page": "https://www.ixl.com/company/careers",
-   "crawledAt": 1798448198503
+   "crawledAt": 1798538943613
   },
   {
    "title": "District Partnership Specialist, Omaha",
@@ -190205,7 +190159,7 @@
    "website": "ixl.com",
    "src": "h1b",
    "page": "https://www.ixl.com/company/careers",
-   "crawledAt": 1798448198503
+   "crawledAt": 1798538943613
   },
   {
    "title": "District Partnership Specialist, Philadelphia",
@@ -190219,7 +190173,7 @@
    "website": "ixl.com",
    "src": "h1b",
    "page": "https://www.ixl.com/company/careers",
-   "crawledAt": 1798448198503
+   "crawledAt": 1798538943613
   },
   {
    "title": "District Partnership Specialist, Rochester",
@@ -190233,7 +190187,7 @@
    "website": "ixl.com",
    "src": "h1b",
    "page": "https://www.ixl.com/company/careers",
-   "crawledAt": 1798448198503
+   "crawledAt": 1798538943613
   },
   {
    "title": "District Partnership Specialist, West Texas",
@@ -190247,7 +190201,7 @@
    "website": "ixl.com",
    "src": "h1b",
    "page": "https://www.ixl.com/company/careers",
-   "crawledAt": 1798448198503
+   "crawledAt": 1798538943613
   },
   {
    "title": "Implementation Specialist, Chicago",
@@ -190261,7 +190215,7 @@
    "website": "ixl.com",
    "src": "h1b",
    "page": "https://www.ixl.com/company/careers",
-   "crawledAt": 1798448198503
+   "crawledAt": 1798538943613
   },
   {
    "title": "Implementation Specialist, Northern California",
@@ -190275,7 +190229,7 @@
    "website": "ixl.com",
    "src": "h1b",
    "page": "https://www.ixl.com/company/careers",
-   "crawledAt": 1798448198503
+   "crawledAt": 1798538943613
   },
   {
    "title": "Implementation Specialist, Pittsburgh",
@@ -190289,7 +190243,7 @@
    "website": "ixl.com",
    "src": "h1b",
    "page": "https://www.ixl.com/company/careers",
-   "crawledAt": 1798448198503
+   "crawledAt": 1798538943613
   },
   {
    "title": "Implementation Specialist, Stockton / Modesto",
@@ -190303,21 +190257,7 @@
    "website": "ixl.com",
    "src": "h1b",
    "page": "https://www.ixl.com/company/careers",
-   "crawledAt": 1798448198503
-  },
-  {
-   "title": "Professional Learning Lead, Operations",
-   "url": "https://www.ixl.com/company/careers#professional-learning-lead-operations",
-   "datePosted": null,
-   "locations": [],
-   "employmentType": null,
-   "startDate": null,
-   "via": "text",
-   "company": "IXL LEARNING INC",
-   "website": "ixl.com",
-   "src": "h1b",
-   "page": "https://www.ixl.com/company/careers",
-   "crawledAt": 1798448198503
+   "crawledAt": 1798538943613
   },
   {
    "title": "Professional Learning Specialist, Central (Phoenix)",
@@ -190331,7 +190271,7 @@
    "website": "ixl.com",
    "src": "h1b",
    "page": "https://www.ixl.com/company/careers",
-   "crawledAt": 1798448198503
+   "crawledAt": 1798538943613
   },
   {
    "title": "Professional Learning Specialist, Midwest (Chicago)",
@@ -190345,7 +190285,7 @@
    "website": "ixl.com",
    "src": "h1b",
    "page": "https://www.ixl.com/company/careers",
-   "crawledAt": 1798448198503
+   "crawledAt": 1798538943613
   },
   {
    "title": "Professional Learning Specialist, Midwest (Kansas City)",
@@ -190359,7 +190299,21 @@
    "website": "ixl.com",
    "src": "h1b",
    "page": "https://www.ixl.com/company/careers",
-   "crawledAt": 1798448198503
+   "crawledAt": 1798538943613
+  },
+  {
+   "title": "Professional Learning Specialist, Texas",
+   "url": "https://www.ixl.com/company/careers#professional-learning-specialist-texas",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "IXL LEARNING INC",
+   "website": "ixl.com",
+   "src": "h1b",
+   "page": "https://www.ixl.com/company/careers",
+   "crawledAt": 1798538943613
   },
   {
    "title": "Senior Data Engineer More Details",
@@ -190386,7 +190340,7 @@
    "website": "digitas.com",
    "src": "h1b",
    "page": "https://www.digitas.com/en-us/careers",
-   "crawledAt": 1798448205321
+   "crawledAt": 1798538950359
   },
   {
    "title": "Associate Director, Data and Analysis",
@@ -190400,7 +190354,7 @@
    "website": "digitas.com",
    "src": "h1b",
    "page": "https://www.digitas.com/en-us/careers",
-   "crawledAt": 1798448205321
+   "crawledAt": 1798538950359
   },
   {
    "title": "Associate Director, Commerce Media",
@@ -190414,7 +190368,7 @@
    "website": "digitas.com",
    "src": "h1b",
    "page": "https://www.digitas.com/en-us/careers",
-   "crawledAt": 1798448205321
+   "crawledAt": 1798538950359
   },
   {
    "title": "Account Manager",
@@ -190428,7 +190382,7 @@
    "website": "digitas.com",
    "src": "h1b",
    "page": "https://www.digitas.com/en-us/careers",
-   "crawledAt": 1798448205321
+   "crawledAt": 1798538950359
   },
   {
    "title": "Senior Associate, Project Management",
@@ -190442,7 +190396,7 @@
    "website": "digitas.com",
    "src": "h1b",
    "page": "https://www.digitas.com/en-us/careers",
-   "crawledAt": 1798448205321
+   "crawledAt": 1798538950359
   },
   {
    "title": "Associate Director, Social Creative",
@@ -190456,7 +190410,7 @@
    "website": "digitas.com",
    "src": "h1b",
    "page": "https://www.digitas.com/en-us/careers",
-   "crawledAt": 1798448205321
+   "crawledAt": 1798538950359
   },
   {
    "title": "Senior Digital Producer",
@@ -190470,7 +190424,7 @@
    "website": "digitas.com",
    "src": "h1b",
    "page": "https://www.digitas.com/en-us/careers",
-   "crawledAt": 1798448205321
+   "crawledAt": 1798538950359
   },
   {
    "title": "Vice President Director, Social Creative",
@@ -190484,7 +190438,7 @@
    "website": "digitas.com",
    "src": "h1b",
    "page": "https://www.digitas.com/en-us/careers",
-   "crawledAt": 1798448205321
+   "crawledAt": 1798538950359
   },
   {
    "title": "Senior Producer",
@@ -190498,7 +190452,7 @@
    "website": "digitas.com",
    "src": "h1b",
    "page": "https://www.digitas.com/en-us/careers",
-   "crawledAt": 1798448205321
+   "crawledAt": 1798538950359
   },
   {
    "title": "Senior Experience Designer",
@@ -190512,7 +190466,7 @@
    "website": "digitas.com",
    "src": "h1b",
    "page": "https://www.digitas.com/en-us/careers",
-   "crawledAt": 1798448205321
+   "crawledAt": 1798538950359
   },
   {
    "title": "Senior Analyst, Commerce Media",
@@ -190526,7 +190480,7 @@
    "website": "digitas.com",
    "src": "h1b",
    "page": "https://www.digitas.com/en-us/careers",
-   "crawledAt": 1798448205321
+   "crawledAt": 1798538950359
   },
   {
    "title": "Associate Director, Media Investment",
@@ -190540,7 +190494,7 @@
    "website": "digitas.com",
    "src": "h1b",
    "page": "https://www.digitas.com/en-us/careers",
-   "crawledAt": 1798448205321
+   "crawledAt": 1798538950359
   },
   {
    "title": "Associate Director, Media",
@@ -190554,7 +190508,7 @@
    "website": "digitas.com",
    "src": "h1b",
    "page": "https://www.digitas.com/en-us/careers",
-   "crawledAt": 1798448205321
+   "crawledAt": 1798538950359
   },
   {
    "title": "Associate Director, Precision",
@@ -190568,7 +190522,7 @@
    "website": "digitas.com",
    "src": "h1b",
    "page": "https://www.digitas.com/en-us/careers",
-   "crawledAt": 1798448205321
+   "crawledAt": 1798538950359
   },
   {
    "title": "Account Director (Media Focus)",
@@ -190582,7 +190536,7 @@
    "website": "digitas.com",
    "src": "h1b",
    "page": "https://www.digitas.com/en-us/careers",
-   "crawledAt": 1798448205321
+   "crawledAt": 1798538950359
   },
   {
    "title": "Associate Director, Social Strategy",
@@ -190596,7 +190550,7 @@
    "website": "digitas.com",
    "src": "h1b",
    "page": "https://www.digitas.com/en-us/careers",
-   "crawledAt": 1798448205321
+   "crawledAt": 1798538950359
   },
   {
    "title": "Senior Analyst, Data and Analysis",
@@ -190610,7 +190564,7 @@
    "website": "digitas.com",
    "src": "h1b",
    "page": "https://www.digitas.com/en-us/careers",
-   "crawledAt": 1798448205321
+   "crawledAt": 1798538950359
   },
   {
    "title": "Vice President Director, Commerce Media",
@@ -190624,7 +190578,7 @@
    "website": "digitas.com",
    "src": "h1b",
    "page": "https://www.digitas.com/en-us/careers",
-   "crawledAt": 1798448205321
+   "crawledAt": 1798538950359
   },
   {
    "title": "Senior Connections Strategist",
@@ -190638,7 +190592,7 @@
    "website": "digitas.com",
    "src": "h1b",
    "page": "https://www.digitas.com/en-us/careers",
-   "crawledAt": 1798448205321
+   "crawledAt": 1798538950359
   },
   {
    "title": "Associate Planner, Video Investment",
@@ -190652,7 +190606,7 @@
    "website": "digitas.com",
    "src": "h1b",
    "page": "https://www.digitas.com/en-us/careers",
-   "crawledAt": 1798448205321
+   "crawledAt": 1798538950359
   },
   {
    "title": "Vice President Director, Media",
@@ -190666,7 +190620,7 @@
    "website": "digitas.com",
    "src": "h1b",
    "page": "https://www.digitas.com/en-us/careers",
-   "crawledAt": 1798448205321
+   "crawledAt": 1798538950359
   },
   {
    "title": "Account Director",
@@ -190680,7 +190634,7 @@
    "website": "digitas.com",
    "src": "h1b",
    "page": "https://www.digitas.com/en-us/careers",
-   "crawledAt": 1798448205321
+   "crawledAt": 1798538950359
   },
   {
    "title": "Freelance Associate Director, Commerce Media - TikTok Shop",
@@ -190694,7 +190648,7 @@
    "website": "digitas.com",
    "src": "h1b",
    "page": "https://www.digitas.com/en-us/careers",
-   "crawledAt": 1798448205321
+   "crawledAt": 1798538950359
   },
   {
    "title": "Senior Analyst, Precision (Programmatic)",
@@ -190708,7 +190662,7 @@
    "website": "digitas.com",
    "src": "h1b",
    "page": "https://www.digitas.com/en-us/careers",
-   "crawledAt": 1798448205321
+   "crawledAt": 1798538950359
   },
   {
    "title": "Vice President Director, Media Business Operations",
@@ -190722,7 +190676,7 @@
    "website": "digitas.com",
    "src": "h1b",
    "page": "https://www.digitas.com/en-us/careers",
-   "crawledAt": 1798448205321
+   "crawledAt": 1798538950359
   },
   {
    "title": "Vice President Director, Paid Social",
@@ -190736,7 +190690,7 @@
    "website": "digitas.com",
    "src": "h1b",
    "page": "https://www.digitas.com/en-us/careers",
-   "crawledAt": 1798448205321
+   "crawledAt": 1798538950359
   },
   {
    "title": "Associate Director, Paid Social",
@@ -190750,7 +190704,7 @@
    "website": "digitas.com",
    "src": "h1b",
    "page": "https://www.digitas.com/en-us/careers",
-   "crawledAt": 1798448205321
+   "crawledAt": 1798538950359
   },
   {
    "title": "Senior Analyst, Precision",
@@ -190764,7 +190718,7 @@
    "website": "digitas.com",
    "src": "h1b",
    "page": "https://www.digitas.com/en-us/careers",
-   "crawledAt": 1798448205321
+   "crawledAt": 1798538950359
   },
   {
    "title": "Vice President Group Director, Media Investment",
@@ -190778,7 +190732,7 @@
    "website": "digitas.com",
    "src": "h1b",
    "page": "https://www.digitas.com/en-us/careers",
-   "crawledAt": 1798448205321
+   "crawledAt": 1798538950359
   },
   {
    "title": "Senior Data Scientist",
@@ -190792,7 +190746,7 @@
    "website": "digitas.com",
    "src": "h1b",
    "page": "https://www.digitas.com/en-us/careers",
-   "crawledAt": 1798448205321
+   "crawledAt": 1798538950359
   },
   {
    "title": "Tye Lawrence - Director, Strategic Partnerships",
@@ -192246,6 +192200,20 @@
    "crawledAt": 1798529516322
   },
   {
+   "title": "Service Desk Analyst",
+   "url": "https://jobs.revelit.com/job/1070146-service-desk-analyst-columbus-ohio/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "REVEL IT INC",
+   "website": "revelit.com",
+   "src": "h1b",
+   "page": "https://revelit.com/jobs",
+   "crawledAt": 1798538950408
+  },
+  {
    "title": "Full-Stack .NET Microservice / Web UI Developer",
    "url": "https://jobs.revelit.com/job/1070111-full-stack-net-microservice-web-ui-developer-columbus-ohio/",
    "datePosted": null,
@@ -192257,7 +192225,7 @@
    "website": "revelit.com",
    "src": "h1b",
    "page": "https://revelit.com/jobs",
-   "crawledAt": 1798448206030
+   "crawledAt": 1798538950408
   },
   {
    "title": "Public-Facing Web Application Developer (.NET / Optimizely)",
@@ -192271,7 +192239,7 @@
    "website": "revelit.com",
    "src": "h1b",
    "page": "https://revelit.com/jobs",
-   "crawledAt": 1798448206030
+   "crawledAt": 1798538950408
   },
   {
    "title": "Internal Web Application Developer (.NET / Web Forms)",
@@ -192285,7 +192253,7 @@
    "website": "revelit.com",
    "src": "h1b",
    "page": "https://revelit.com/jobs",
-   "crawledAt": 1798448206030
+   "crawledAt": 1798538950408
   },
   {
    "title": "Director, Cloud Infrastructure & Platform Engineering - hybrid",
@@ -192299,7 +192267,7 @@
    "website": "revelit.com",
    "src": "h1b",
    "page": "https://revelit.com/jobs",
-   "crawledAt": 1798448206030
+   "crawledAt": 1798538950408
   },
   {
    "title": "Senior Cloud Platform Architect - hybrid",
@@ -192313,7 +192281,7 @@
    "website": "revelit.com",
    "src": "h1b",
    "page": "https://revelit.com/jobs",
-   "crawledAt": 1798448206030
+   "crawledAt": 1798538950408
   },
   {
    "title": "Cybersecurity Engineer - hybrid",
@@ -192327,7 +192295,7 @@
    "website": "revelit.com",
    "src": "h1b",
    "page": "https://revelit.com/jobs",
-   "crawledAt": 1798448206030
+   "crawledAt": 1798538950408
   },
   {
    "title": "Cybersecurity Engineer - hybrid",
@@ -192341,7 +192309,7 @@
    "website": "revelit.com",
    "src": "h1b",
    "page": "https://revelit.com/jobs",
-   "crawledAt": 1798448206030
+   "crawledAt": 1798538950408
   },
   {
    "title": "Software Engineer - remote",
@@ -192355,7 +192323,7 @@
    "website": "revelit.com",
    "src": "h1b",
    "page": "https://revelit.com/jobs",
-   "crawledAt": 1798448206030
+   "crawledAt": 1798538950408
   },
   {
    "title": "Digital Platform Developer - remote",
@@ -192369,7 +192337,7 @@
    "website": "revelit.com",
    "src": "h1b",
    "page": "https://revelit.com/jobs",
-   "crawledAt": 1798448206030
+   "crawledAt": 1798538950408
   },
   {
    "title": "Quality Engineer",
@@ -192383,7 +192351,7 @@
    "website": "revelit.com",
    "src": "h1b",
    "page": "https://revelit.com/jobs",
-   "crawledAt": 1798448206030
+   "crawledAt": 1798538950408
   },
   {
    "title": "Quality Engineer",
@@ -192397,7 +192365,7 @@
    "website": "revelit.com",
    "src": "h1b",
    "page": "https://revelit.com/jobs",
-   "crawledAt": 1798448206030
+   "crawledAt": 1798538950408
   },
   {
    "title": "Voice Engineer - remote",
@@ -192411,7 +192379,7 @@
    "website": "revelit.com",
    "src": "h1b",
    "page": "https://revelit.com/jobs",
-   "crawledAt": 1798448206030
+   "crawledAt": 1798538950408
   },
   {
    "title": "Project Coordinator, Infrastructure Solutions",
@@ -192425,7 +192393,7 @@
    "website": "revelit.com",
    "src": "h1b",
    "page": "https://revelit.com/jobs",
-   "crawledAt": 1798448206030
+   "crawledAt": 1798538950408
   },
   {
    "title": "Full Stack Engineer - remote",
@@ -192439,7 +192407,7 @@
    "website": "revelit.com",
    "src": "h1b",
    "page": "https://revelit.com/jobs",
-   "crawledAt": 1798448206030
+   "crawledAt": 1798538950408
   },
   {
    "title": "Platform Engineer - hybrid",
@@ -192453,7 +192421,7 @@
    "website": "revelit.com",
    "src": "h1b",
    "page": "https://revelit.com/jobs",
-   "crawledAt": 1798448206030
+   "crawledAt": 1798538950408
   },
   {
    "title": "Senior Platform Engineer - hybrid",
@@ -192467,7 +192435,7 @@
    "website": "revelit.com",
    "src": "h1b",
    "page": "https://revelit.com/jobs",
-   "crawledAt": 1798448206030
+   "crawledAt": 1798538950408
   },
   {
    "title": "Senior Credit Risk Analyst - hybrid",
@@ -192481,7 +192449,7 @@
    "website": "revelit.com",
    "src": "h1b",
    "page": "https://revelit.com/jobs",
-   "crawledAt": 1798448206030
+   "crawledAt": 1798538950408
   },
   {
    "title": "C# / .NET Developer",
@@ -192495,7 +192463,7 @@
    "website": "revelit.com",
    "src": "h1b",
    "page": "https://revelit.com/jobs",
-   "crawledAt": 1798448206030
+   "crawledAt": 1798538950408
   },
   {
    "title": "DevOps / Site Reliability Engineer (SRE)",
@@ -192509,7 +192477,7 @@
    "website": "revelit.com",
    "src": "h1b",
    "page": "https://revelit.com/jobs",
-   "crawledAt": 1798448206030
+   "crawledAt": 1798538950408
   },
   {
    "title": "Expert IAM Architect - remote",
@@ -192523,7 +192491,7 @@
    "website": "revelit.com",
    "src": "h1b",
    "page": "https://revelit.com/jobs",
-   "crawledAt": 1798448206030
+   "crawledAt": 1798538950408
   },
   {
    "title": "ML Data Scientist - remote",
@@ -192537,7 +192505,7 @@
    "website": "revelit.com",
    "src": "h1b",
    "page": "https://revelit.com/jobs",
-   "crawledAt": 1798448206030
+   "crawledAt": 1798538950408
   },
   {
    "title": "Data Center Infrastructure Systems Consultant",
@@ -192551,21 +192519,7 @@
    "website": "revelit.com",
    "src": "h1b",
    "page": "https://revelit.com/jobs",
-   "crawledAt": 1798448206030
-  },
-  {
-   "title": "Site Lead / Office Manager - onsite",
-   "url": "https://jobs.revelit.com/job/1065563-site-lead-office-manager-onsite-columbus/",
-   "datePosted": null,
-   "locations": [],
-   "employmentType": null,
-   "startDate": null,
-   "via": "link",
-   "company": "REVEL IT INC",
-   "website": "revelit.com",
-   "src": "h1b",
-   "page": "https://revelit.com/jobs",
-   "crawledAt": 1798448206030
+   "crawledAt": 1798538950408
   },
   {
    "title": "System Administrator",
@@ -192579,7 +192533,7 @@
    "website": "isolvers.com",
    "src": "h1b",
    "page": "https://isolvers.com/",
-   "crawledAt": 1798448209686
+   "crawledAt": 1798538954421
   },
   {
    "title": "Senior ML Engineer / AI Specialist",
@@ -193041,7 +192995,7 @@
    "website": "testengeer.com",
    "src": "h1b",
    "page": "https://www.taurusig.com/engineering-testing",
-   "crawledAt": 1798448213434
+   "crawledAt": 1798538957649
   },
   {
    "title": "Engineering Manager",
@@ -193055,7 +193009,7 @@
    "website": "testengeer.com",
    "src": "h1b",
    "page": "https://www.taurusig.com/engineering-testing",
-   "crawledAt": 1798448213434
+   "crawledAt": 1798538957649
   },
   {
    "title": "Software Engineer (Port Lavaca)",
@@ -193069,7 +193023,7 @@
    "website": "testengeer.com",
    "src": "h1b",
    "page": "https://www.taurusig.com/engineering-testing",
-   "crawledAt": 1798448213434
+   "crawledAt": 1798538957649
   },
   {
    "title": "IT Project Manager",
@@ -193083,7 +193037,7 @@
    "website": "themesoft.com",
    "src": "h1b",
    "page": "https://www.themesoft.com/jobs/",
-   "crawledAt": 1798448215031
+   "crawledAt": 1798538960312
   },
   {
    "title": "Senior Software Engineer/Data Engineer",
@@ -193097,7 +193051,7 @@
    "website": "canopyone.com",
    "src": "h1b",
    "page": "https://canopyone.com/",
-   "crawledAt": 1798448221440
+   "crawledAt": 1798538965832
   },
   {
    "title": "Senior Software Engineer/Data Engineer (6 Openings)",
@@ -193111,7 +193065,7 @@
    "website": "canopyone.com",
    "src": "h1b",
    "page": "https://canopyone.com/",
-   "crawledAt": 1798448221440
+   "crawledAt": 1798538965832
   },
   {
    "title": "Software Engineer",
@@ -193209,7 +193163,7 @@
    "website": "siliconspectra.com",
    "src": "h1b",
    "page": "https://siliconspectra.com/career/openings/",
-   "crawledAt": 1798448227901
+   "crawledAt": 1798538973053
   },
   {
    "title": "UI Developer",
@@ -193223,7 +193177,7 @@
    "website": "siliconspectra.com",
    "src": "h1b",
    "page": "https://siliconspectra.com/career/openings/",
-   "crawledAt": 1798448227901
+   "crawledAt": 1798538973053
   },
   {
    "title": "Proofpoint Email Security Engineer",
@@ -193397,7 +193351,7 @@
    "website": "maxary.com",
    "src": "h1b",
    "page": "https://maxary.com/",
-   "crawledAt": 1798448225844
+   "crawledAt": 1798538969864
   },
   {
    "title": "Design Engineer",
@@ -193638,7 +193592,7 @@
    "website": "dekaresearch.com",
    "src": "h1b",
    "page": "https://dekaresearch.com/careers/",
-   "crawledAt": 1798448239275
+   "crawledAt": 1798538983748
   },
   {
    "title": "Quality Management Systems Manager",
@@ -193652,7 +193606,7 @@
    "website": "dekaresearch.com",
    "src": "h1b",
    "page": "https://dekaresearch.com/careers/",
-   "crawledAt": 1798448239275
+   "crawledAt": 1798538983748
   },
   {
    "title": "Senior Electrical Engineer",
@@ -193666,7 +193620,7 @@
    "website": "dekaresearch.com",
    "src": "h1b",
    "page": "https://dekaresearch.com/careers/",
-   "crawledAt": 1798448239275
+   "crawledAt": 1798538983748
   },
   {
    "title": "Product Complaints Engineer",
@@ -193680,7 +193634,7 @@
    "website": "dekaresearch.com",
    "src": "h1b",
    "page": "https://dekaresearch.com/careers/",
-   "crawledAt": 1798448239275
+   "crawledAt": 1798538983748
   },
   {
    "title": "Product Complaints Engineer - Team Lead",
@@ -193694,7 +193648,7 @@
    "website": "dekaresearch.com",
    "src": "h1b",
    "page": "https://dekaresearch.com/careers/",
-   "crawledAt": 1798448239275
+   "crawledAt": 1798538983748
   },
   {
    "title": "Quality Systems Engineer – CAPA and Process Improvement",
@@ -193708,7 +193662,7 @@
    "website": "dekaresearch.com",
    "src": "h1b",
    "page": "https://dekaresearch.com/careers/",
-   "crawledAt": 1798448239275
+   "crawledAt": 1798538983748
   },
   {
    "title": "Medical Device Software Engineering Lead",
@@ -193722,7 +193676,7 @@
    "website": "dekaresearch.com",
    "src": "h1b",
    "page": "https://dekaresearch.com/careers/",
-   "crawledAt": 1798448239275
+   "crawledAt": 1798538983748
   },
   {
    "title": "Verification & Validation Test Engineer",
@@ -193736,7 +193690,7 @@
    "website": "dekaresearch.com",
    "src": "h1b",
    "page": "https://dekaresearch.com/careers/",
-   "crawledAt": 1798448239275
+   "crawledAt": 1798538983748
   },
   {
    "title": "Digital Marketing Manager (d/m/w)",
@@ -194007,7 +193961,7 @@
    "website": "collabriumsystems.com",
    "src": "h1b",
    "page": "https://collabriumsystems.com/",
-   "crawledAt": 1798448231101
+   "crawledAt": 1798538976320
   },
   {
    "title": "Software Developer",
@@ -194021,7 +193975,7 @@
    "website": "collabriumsystems.com",
    "src": "h1b",
    "page": "https://collabriumsystems.com/",
-   "crawledAt": 1798448231101
+   "crawledAt": 1798538976320
   },
   {
    "title": "Lead DevOps Engineer",
@@ -195097,7 +195051,7 @@
    "website": "datafactz.com",
    "src": "h1b",
    "page": "https://datafactz.ai/jobs",
-   "crawledAt": 1798448234690
+   "crawledAt": 1798538979900
   },
   {
    "title": "AI Engineer",
@@ -195111,7 +195065,7 @@
    "website": "datafactz.com",
    "src": "h1b",
    "page": "https://datafactz.ai/jobs",
-   "crawledAt": 1798448234690
+   "crawledAt": 1798538979900
   },
   {
    "title": "Gen AI Specialist",
@@ -195125,7 +195079,7 @@
    "website": "datafactz.com",
    "src": "h1b",
    "page": "https://datafactz.ai/jobs",
-   "crawledAt": 1798448234690
+   "crawledAt": 1798538979900
   },
   {
    "title": "AI Architect",
@@ -195139,7 +195093,7 @@
    "website": "datafactz.com",
    "src": "h1b",
    "page": "https://datafactz.ai/jobs",
-   "crawledAt": 1798448234690
+   "crawledAt": 1798538979900
   },
   {
    "title": "Databricks / Azure Engineer",
@@ -195153,7 +195107,7 @@
    "website": "datafactz.com",
    "src": "h1b",
    "page": "https://datafactz.ai/jobs",
-   "crawledAt": 1798448234690
+   "crawledAt": 1798538979900
   },
   {
    "title": "Power BI Developer",
@@ -195167,7 +195121,7 @@
    "website": "datafactz.com",
    "src": "h1b",
    "page": "https://datafactz.ai/jobs",
-   "crawledAt": 1798448234690
+   "crawledAt": 1798538979900
   },
   {
    "title": "Data Governance Engineer",
@@ -195181,7 +195135,7 @@
    "website": "datafactz.com",
    "src": "h1b",
    "page": "https://datafactz.ai/jobs",
-   "crawledAt": 1798448234690
+   "crawledAt": 1798538979900
   },
   {
    "title": "Commercial Sales Development Representative",
@@ -196713,7 +196667,7 @@
    "website": "pilvisystems.com",
    "src": "h1b",
    "page": "https://pilvisystems.com/career.php",
-   "crawledAt": 1798448299935
+   "crawledAt": 1798538983965
   },
   {
    "title": "Azure DevOps Engineer",
@@ -196727,7 +196681,7 @@
    "website": "pilvisystems.com",
    "src": "h1b",
    "page": "https://pilvisystems.com/career.php",
-   "crawledAt": 1798448299935
+   "crawledAt": 1798538983965
   },
   {
    "title": "Infrastructure and Systems Engineer",
@@ -196741,7 +196695,7 @@
    "website": "pilvisystems.com",
    "src": "h1b",
    "page": "https://pilvisystems.com/career.php",
-   "crawledAt": 1798448299935
+   "crawledAt": 1798538983965
   },
   {
    "title": "Solution Architect",
@@ -196755,7 +196709,7 @@
    "website": "pilvisystems.com",
    "src": "h1b",
    "page": "https://pilvisystems.com/career.php",
-   "crawledAt": 1798448299935
+   "crawledAt": 1798538983965
   },
   {
    "title": "Infrastructure or IAM Engineer",
@@ -196769,7 +196723,7 @@
    "website": "pilvisystems.com",
    "src": "h1b",
    "page": "https://pilvisystems.com/career.php",
-   "crawledAt": 1798448299935
+   "crawledAt": 1798538983965
   },
   {
    "title": "Be a W-2 hourly consultant",
@@ -197091,7 +197045,7 @@
    "website": "intouchreceipting.com",
    "src": "h1b",
    "page": "https://intouchreceipting.com/jobs",
-   "crawledAt": 1798448300119
+   "crawledAt": 1798538989771
   },
   {
    "title": "Oracle ERP Analyst",
@@ -197161,7 +197115,7 @@
    "website": "drivestream.com",
    "src": "h1b",
    "page": "https://drivestream.com/",
-   "crawledAt": 1798448306434
+   "crawledAt": 1798538990404
   },
   {
    "title": "Works on engagement teams led by a change lead",
@@ -197175,7 +197129,7 @@
    "website": "drivestream.com",
    "src": "h1b",
    "page": "https://drivestream.com/",
-   "crawledAt": 1798448306434
+   "crawledAt": 1798538990404
   },
   {
    "title": "Change Manager",
@@ -197189,7 +197143,7 @@
    "website": "drivestream.com",
    "src": "h1b",
    "page": "https://drivestream.com/",
-   "crawledAt": 1798448306434
+   "crawledAt": 1798538990404
   },
   {
    "title": "AI Engineer / Machine Learning (ML) Engineer",
@@ -197564,7 +197518,7 @@
    "website": "authright.com",
    "src": "h1b",
    "page": "https://www.authright.com/",
-   "crawledAt": 1798448303186
+   "crawledAt": 1798538992753
   },
   {
    "title": "Identity and Access Management (IAM) Consultant - Hybrid",
@@ -197578,7 +197532,7 @@
    "website": "authright.com",
    "src": "h1b",
    "page": "https://www.authright.com/",
-   "crawledAt": 1798448303186
+   "crawledAt": 1798538992753
   },
   {
    "title": "Full-time Identity and Access Management (IAM) Sales",
@@ -197592,7 +197546,7 @@
    "website": "authright.com",
    "src": "h1b",
    "page": "https://www.authright.com/",
-   "crawledAt": 1798448303186
+   "crawledAt": 1798538992753
   },
   {
    "title": "Full-time Accounting and Human Resources Manager",
@@ -197606,7 +197560,7 @@
    "website": "authright.com",
    "src": "h1b",
    "page": "https://www.authright.com/",
-   "crawledAt": 1798448303186
+   "crawledAt": 1798538992753
   },
   {
    "title": "Identity and Access Management (IAM) Intern",
@@ -197620,7 +197574,7 @@
    "website": "authright.com",
    "src": "h1b",
    "page": "https://www.authright.com/",
-   "crawledAt": 1798448303186
+   "crawledAt": 1798538992753
   },
   {
    "title": "Aircraft Operations",
@@ -197660,20 +197614,6 @@
    "website": "bechtel.com",
    "src": "h1b",
    "crawledAt": 1798450442153
-  },
-  {
-   "title": "Automation Sales Specialist",
-   "url": "https://www.ibm.com/careers/search?q=APPTIO#automation-sales-specialist",
-   "datePosted": null,
-   "locations": [],
-   "employmentType": null,
-   "startDate": null,
-   "via": "text",
-   "company": "APPTIO INC",
-   "website": "apptio.com",
-   "src": "h1b",
-   "page": "https://www.ibm.com/careers",
-   "crawledAt": 1798448324360
   },
   {
    "title": "Full Stack Java Developer",
@@ -198247,7 +198187,7 @@
    "website": "datum-consulting.com",
    "src": "h1b",
    "page": "https://datum-consulting.com/careers",
-   "crawledAt": 1798448316164
+   "crawledAt": 1798539010837
   },
   {
    "title": "Level 1 Technician",
@@ -198263,7 +198203,7 @@
    "website": "datum-consulting.com",
    "src": "h1b",
    "page": "https://datum-consulting.com/careers",
-   "crawledAt": 1798448316164
+   "crawledAt": 1798539010837
   },
   {
    "title": "Office Manager",
@@ -198279,7 +198219,7 @@
    "website": "datum-consulting.com",
    "src": "h1b",
    "page": "https://datum-consulting.com/careers",
-   "crawledAt": 1798448316164
+   "crawledAt": 1798539010837
   },
   {
    "title": "Cloud Operations Consultant",
