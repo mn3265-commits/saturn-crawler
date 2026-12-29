@@ -1,28 +1,28 @@
 {
- "generated": "2026-12-29T13:32:26.992Z",
+ "generated": "2026-12-29T20:23:02.340Z",
  "companies": 22940,
  "status": {
-  "found": 3143,
-  "down": 1195,
-  "site": 3790,
-  "no-ats": 14812
+  "found": 3105,
+  "down": 1329,
+  "site": 3822,
+  "no-ats": 14684
  },
  "byType": {
   "dover": 7,
-  "ashby": 687,
-  "workday": 593,
-  "gh": 835,
-  "lever": 272,
-  "gem": 64,
-  "workable": 176,
-  "rippling": 133,
-  "bamboohr": 175,
-  "smartrecruiters": 54,
-  "recruitee": 29,
+  "ashby": 685,
+  "workday": 591,
+  "gh": 827,
+  "lever": 266,
+  "gem": 63,
+  "workable": 173,
+  "rippling": 131,
+  "bamboohr": 164,
+  "smartrecruiters": 53,
+  "recruitee": 27,
   "eightfold": 37,
-  "icims": 118,
+  "icims": 117,
   "successfactors": 16,
-  "oracle": 99
+  "oracle": 100
  },
  "boards": [
   {
@@ -23952,15 +23952,6 @@
    "src": "h1b"
   },
   {
-   "type": "gh",
-   "token": "energysolutions",
-   "url": "job-boards.greenhouse.io/energysolutions",
-   "label": "ENERGYSOLUTIONS LLC",
-   "website": "energy-solution.com",
-   "page": "https://energy-solution.com/careers/",
-   "src": "h1b"
-  },
-  {
    "type": "workable",
    "token": "felsburg-holt-and-ullevig",
    "url": "apply.workable.com/felsburg-holt-and-ullevig",
@@ -24121,15 +24112,6 @@
    "src": "h1b"
   },
   {
-   "type": "bamboohr",
-   "token": "opalrt",
-   "url": "opalrt.bamboohr.com/jobs",
-   "label": "OPAL RT CORPORATION",
-   "website": "opal-rt.com",
-   "page": "https://www.opal-rt.com/careers/",
-   "src": "h1b"
-  },
-  {
    "type": "lever",
    "token": "pingwind",
    "url": "jobs.lever.co/pingwind",
@@ -24175,39 +24157,12 @@
    "src": "h1b"
   },
   {
-   "type": "lever",
-   "token": "purchasingplatform",
-   "url": "jobs.lever.co/purchasingplatform",
-   "label": "PURCHASING PLATFORM INC",
-   "website": "purchasingplatform.com",
-   "page": "https://home.purchasingplatform.com/",
-   "src": "h1b"
-  },
-  {
    "type": "smartrecruiters",
    "token": "LGCGroup",
    "url": "careers.smartrecruiters.com/LGCGroup",
    "label": "RAPID GENOMICS LLC",
    "website": "rapid-genomics.com",
    "page": "https://www.biosearchtech.com/services/genotyping-services/targeted-genotyping-sequencing",
-   "src": "h1b"
-  },
-  {
-   "type": "gem",
-   "token": "actabl",
-   "url": "jobs.gem.com/actabl",
-   "label": "PROFITSWORD LLC",
-   "website": "profitsword.com",
-   "page": "https://actabl.com/careers/",
-   "src": "h1b"
-  },
-  {
-   "type": "workable",
-   "token": "j",
-   "url": "apply.workable.com/j",
-   "label": "OPENSYMMETRY LLC",
-   "website": "opensymmetry.com",
-   "page": "https://www.opensymmetry.com/about/careers/",
    "src": "h1b"
   },
   {
@@ -24337,24 +24292,6 @@
    "src": "h1b"
   },
   {
-   "type": "lever",
-   "token": "valgenesis",
-   "url": "jobs.lever.co/valgenesis",
-   "label": "VALGENESIS INC",
-   "website": "valgenesis.com",
-   "page": "https://www.valgenesis.com/careers",
-   "src": "h1b"
-  },
-  {
-   "type": "smartrecruiters",
-   "token": "Eurofins",
-   "url": "jobs.smartrecruiters.com/Eurofins",
-   "label": "TRANSPLANT GENOMICS INC",
-   "website": "transplantgenomics.com",
-   "page": "https://careers.eurofins.com/us/jobs/?countryId=us&",
-   "src": "h1b"
-  },
-  {
    "type": "gh",
    "token": "voxieinc",
    "url": "boards.greenhouse.io/voxieinc",
@@ -24406,15 +24343,6 @@
    "label": "ZEPTO LIFE TECHNOLOGY LLC",
    "website": "zeptolife.com",
    "page": "https://zeptolife.com/our-people/",
-   "src": "h1b"
-  },
-  {
-   "type": "lever",
-   "token": "15five",
-   "url": "jobs.lever.co/15five",
-   "label": "15FIVE INC",
-   "website": "15five.com",
-   "page": "https://www.15five.com/about/careers",
    "src": "h1b"
   },
   {
@@ -24554,6 +24482,15 @@
    "src": "h1b"
   },
   {
+   "type": "rippling",
+   "token": "covalent",
+   "url": "ats.rippling.com/covalent",
+   "label": "COVALENT METROLOGY SERVICES INC",
+   "website": "covalentmetrology.com",
+   "page": "https://covalent.com/careers/",
+   "src": "h1b"
+  },
+  {
    "type": "workday",
    "token": "destinationpet.wd5.myworkdayjobs.com",
    "url": "destinationpet.wd5.myworkdayjobs.com/DPEC",
@@ -24574,24 +24511,6 @@
   },
   {
    "type": "bamboohr",
-   "token": "retsci",
-   "url": "retsci.bamboohr.com/jobs",
-   "label": "COGNIRA ASSOCIATES INC",
-   "website": "cogniraassociates.com",
-   "page": "https://retsci.com/careers/",
-   "src": "h1b"
-  },
-  {
-   "type": "workable",
-   "token": "docmatter-inc-2",
-   "url": "apply.workable.com/docmatter-inc-2",
-   "label": "DOCMATTER INC",
-   "website": "docmatter.com",
-   "page": "https://www.docmatter.com/",
-   "src": "h1b"
-  },
-  {
-   "type": "bamboohr",
    "token": "dileonardo",
    "url": "dileonardo.bamboohr.com/careers",
    "label": "DILEONARDO INTERNATIONAL INC",
@@ -24608,29 +24527,11 @@
    "src": "h1b"
   },
   {
-   "type": "gh",
-   "token": "enavatecareers",
-   "url": "boards-api.greenhouse.io/v1/boards/enavatecareers",
-   "label": "ENAVATE INC",
-   "website": "enavate.com",
-   "page": "https://www.enavate.com/about-us/careers/",
-   "src": "h1b"
-  },
-  {
    "type": "bamboohr",
    "token": "globalenergymonitor",
    "url": "globalenergymonitor.bamboohr.com/jobs",
    "label": "GLOBAL ENERGY MONITOR",
    "website": "globalenergymonitor.org",
-   "src": "h1b"
-  },
-  {
-   "type": "bamboohr",
-   "token": "glancenetworks",
-   "url": "glancenetworks.bamboohr.com/jobs",
-   "label": "GLANCE NETWORKS INC",
-   "website": "glance.cx",
-   "page": "https://www.glance.cx/careers",
    "src": "h1b"
   },
   {
@@ -24765,15 +24666,6 @@
    "src": "h1b"
   },
   {
-   "type": "icims",
-   "token": "meadhunt",
-   "url": "careers-meadhunt.icims.com",
-   "label": "MEAD HUNT INC",
-   "website": "meadhunt.com",
-   "page": "https://careers.meadhunt.com/jobs",
-   "src": "h1b"
-  },
-  {
    "type": "workable",
    "token": "pxo",
    "url": "apply.workable.com/pxo",
@@ -24825,15 +24717,6 @@
    "src": "h1b"
   },
   {
-   "type": "rippling",
-   "token": "cdn-cgi",
-   "url": "ats.rippling.com/cdn-cgi",
-   "label": "STAFL SYSTEMS LLC",
-   "website": "staflsystems.com",
-   "page": "https://www.staflsystems.com/careers",
-   "src": "h1b"
-  },
-  {
    "type": "lever",
    "token": "sustaera",
    "url": "jobs.lever.co/sustaera",
@@ -24859,6 +24742,24 @@
    "label": "TWISTHINK LLC",
    "website": "twisthink.com",
    "page": "https://twisthink.com/jobs",
+   "src": "h1b"
+  },
+  {
+   "type": "gh",
+   "token": "visitingmedia",
+   "url": "job-boards.greenhouse.io/visitingmedia",
+   "label": "VISITING MEDIA LLC",
+   "website": "visitingmedia.com",
+   "page": "https://job-boards.greenhouse.io/visitingmedia",
+   "src": "h1b"
+  },
+  {
+   "type": "gh",
+   "token": "visitingmedia",
+   "url": "job-boards.greenhouse.io/visitingmedia",
+   "label": "VISITING MEDIA LLC",
+   "website": "visitingmedia.com",
+   "page": "https://job-boards.greenhouse.io/visitingmedia",
    "src": "h1b"
   },
   {
@@ -24915,15 +24816,6 @@
    "src": "h1b"
   },
   {
-   "type": "gh",
-   "token": "awardco",
-   "url": "boards-api.greenhouse.io/v1/boards/awardco",
-   "label": "AWARDCO INC",
-   "website": "awardco.com",
-   "page": "https://www.awardco.com/careers",
-   "src": "h1b"
-  },
-  {
    "type": "workday",
    "token": "paloaltonetworks.wd5.myworkdayjobs.com",
    "url": "paloaltonetworks.wd5.myworkdayjobs.com/en-US/panwexternalcareers",
@@ -24958,15 +24850,6 @@
    "label": "DP WORLD AMERICAS RO INC",
    "website": "dpworld.com",
    "page": "https://www.dpworld.com/en/careers/vacancies",
-   "src": "h1b"
-  },
-  {
-   "type": "workable",
-   "token": "j",
-   "url": "apply.workable.com/j",
-   "label": "EJAM INC",
-   "website": "ejam.com",
-   "page": "https://ejam.com/",
    "src": "h1b"
   },
   {
@@ -25095,15 +24978,6 @@
    "src": "h1b"
   },
   {
-   "type": "gh",
-   "token": "jobsmckinneycom",
-   "url": "job-boards.greenhouse.io/embed/job_board?for=jobsmckinneycom",
-   "label": "MCKINNEY VENTURES LLC DBA MCKINNEY",
-   "website": "mckinney.com",
-   "page": "https://mckinney.com/careers/",
-   "src": "h1b"
-  },
-  {
    "type": "bamboohr",
    "token": "nbteamconsulting",
    "url": "nbteamconsulting.bamboohr.com/jobs",
@@ -25131,16 +25005,6 @@
    "src": "h1b"
   },
   {
-   "type": "workday",
-   "token": "gehc.wd5.myworkdayjobs.com",
-   "url": "gehc.wd5.myworkdayjobs.com/en-US/GEHC_ExternalSite",
-   "site": "GEHC_ExternalSite",
-   "label": "MIM SOFTWARE INC",
-   "website": "mimsoftware.com",
-   "page": "https://careers.gehealthcare.com/global/en",
-   "src": "h1b"
-  },
-  {
    "type": "workable",
    "token": "ogarajets",
    "url": "apply.workable.com/ogarajets",
@@ -25156,15 +25020,6 @@
    "label": "ORDERFUL INC",
    "website": "orderful.com",
    "page": "https://www.orderful.com/about/careers",
-   "src": "h1b"
-  },
-  {
-   "type": "gh",
-   "token": "karat",
-   "url": "job-boards.greenhouse.io/karat",
-   "label": "KARAT INC",
-   "website": "karat.com",
-   "page": "https://karat.com/solutions/hiring-in-india/",
    "src": "h1b"
   },
   {
@@ -25186,15 +25041,6 @@
    "src": "h1b"
   },
   {
-   "type": "ashby",
-   "token": "phonic",
-   "url": "jobs.ashbyhq.com/phonic",
-   "label": "PHONIC INC",
-   "website": "phonic.ai",
-   "page": "https://phonic.ai/careers",
-   "src": "h1b"
-  },
-  {
    "type": "workable",
    "token": "pixelogicmedia",
    "url": "apply.workable.com/pixelogicmedia",
@@ -25210,6 +25056,15 @@
    "label": "QUALIFIED DIGITAL LLC",
    "website": "qualifiedigital.com",
    "page": "https://qualifiedigital.com/careers/",
+   "src": "h1b"
+  },
+  {
+   "type": "oracle",
+   "token": "edyy.fa.us2.oraclecloud.com",
+   "url": "edyy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002",
+   "label": "RANKER INC",
+   "website": "ranker.com",
+   "page": "https://katu.com/news/entertainment/in-the-time-it-takes-to-tweet-roseanne-barr-loses-her-job",
    "src": "h1b"
   },
   {
@@ -25237,29 +25092,11 @@
    "src": "h1b"
   },
   {
-   "type": "bamboohr",
-   "token": "responsemedia",
-   "url": "responsemedia.bamboohr.com/jobs",
-   "label": "RESPONSE MEDIA INC",
-   "website": "responsemedia.com",
-   "page": "https://www.responsemedia.com/about/careers/",
-   "src": "h1b"
-  },
-  {
    "type": "ashby",
    "token": "sewer-ai",
    "url": "jobs.ashbyhq.com/sewer-ai",
    "label": "SEWERAI CORPORATION INC",
    "website": "sewerai.com",
-   "src": "h1b"
-  },
-  {
-   "type": "bamboohr",
-   "token": "shiftleft",
-   "url": "shiftleft.bamboohr.com/careers",
-   "label": "SHIFTLEFT INC",
-   "website": "shiftleftja.com",
-   "page": "https://shiftleftja.com/jobs",
    "src": "h1b"
   },
   {
@@ -25292,30 +25129,12 @@
    "src": "h1b"
   },
   {
-   "type": "rippling",
-   "token": "cdn-cgi",
-   "url": "ats.rippling.com/cdn-cgi",
-   "label": "TRUSTLAYER INC",
-   "website": "trustlayer.io",
-   "page": "https://www.trustlayer.io/pages/careers",
-   "src": "h1b"
-  },
-  {
    "type": "workable",
    "token": "yelm-us-associates",
    "url": "apply.workable.com/yelm-us-associates",
    "label": "ULTIMATE CARE INC",
    "website": "ultimatecareny.com",
    "page": "https://www.ultimatecareny.com/careers",
-   "src": "h1b"
-  },
-  {
-   "type": "bamboohr",
-   "token": "softerware",
-   "url": "softerware.bamboohr.com/jobs",
-   "label": "SOFTERWARE INC",
-   "website": "softerware.com",
-   "page": "https://www.donorperfect.com/company/careers/",
    "src": "h1b"
   },
   {
@@ -25465,6 +25284,16 @@
   },
   {
    "type": "workday",
+   "token": "cbh.wd12.myworkdayjobs.com",
+   "url": "cbh.wd12.myworkdayjobs.com/CherryBekaertEarlyCareers",
+   "site": "CherryBekaertEarlyCareers",
+   "label": "ARCHERPOINT INC",
+   "website": "archerpoint.com",
+   "page": "https://careers.cbh.com/",
+   "src": "h1b"
+  },
+  {
+   "type": "workday",
    "token": "aveva.wd3.myworkdayjobs.com",
    "url": "aveva.wd3.myworkdayjobs.com/AVEVA_careers",
    "site": "AVEVA_careers",
@@ -25498,15 +25327,6 @@
    "label": "BLUE LABS ANALYTICS INC",
    "website": "bluelabs.com",
    "page": "https://bluelabs.com/careers/",
-   "src": "h1b"
-  },
-  {
-   "type": "gh",
-   "token": "blurstudio",
-   "url": "job-boards.greenhouse.io/blurstudio",
-   "label": "BLUR STUDIO INC",
-   "website": "blur.com",
-   "page": "https://blur.com/careers",
    "src": "h1b"
   },
   {
@@ -25601,24 +25421,6 @@
    "src": "h1b"
   },
   {
-   "type": "ashby",
-   "token": "FSH",
-   "url": "jobs.ashbyhq.com/FSH",
-   "label": "CONTENDA INC",
-   "website": "contenda.co",
-   "page": "https://fsh.org/jobs",
-   "src": "h1b"
-  },
-  {
-   "type": "gh",
-   "token": "contentstack",
-   "url": "job-boards.greenhouse.io/embed/job_board?for=contentstack",
-   "label": "CONTENTSTACK LLC",
-   "website": "contentstack.com",
-   "page": "https://www.contentstack.com/company/careers",
-   "src": "h1b"
-  },
-  {
    "type": "oracle",
    "token": "fa-esau-saasfaprod1.fa.ocs.oraclecloud.com",
    "url": "fa-esau-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/crawco",
@@ -25647,30 +25449,12 @@
    "src": "h1b"
   },
   {
-   "type": "lever",
-   "token": "coalescence",
-   "url": "jobs.lever.co/coalescence",
-   "label": "COALESCENCE CLOUD CONSULTING LLC",
-   "website": "coalescence.us",
-   "page": "https://coalescence.us/",
-   "src": "h1b"
-  },
-  {
    "type": "rippling",
    "token": "decisions",
    "url": "ats.rippling.com/decisions",
    "label": "DECISIONS LLC",
    "website": "decisions.com",
    "page": "https://decisions.com/careers",
-   "src": "h1b"
-  },
-  {
-   "type": "gh",
-   "token": "discmedicine",
-   "url": "boards-api.greenhouse.io/v1/boards/discmedicine",
-   "label": "DISC MEDICINE INC",
-   "website": "discmedicine.com",
-   "page": "https://www.discmedicine.com/culture-careers",
    "src": "h1b"
   },
   {
@@ -25698,43 +25482,6 @@
    "label": "EAC DESIGN INC DBA EAC PRODUCT DEVELOPMENT SOLUTIONS",
    "website": "eacpds.com",
    "page": "https://www.eacpds.com/careers/sales-executive-outside-sales/",
-   "src": "h1b"
-  },
-  {
-   "type": "recruitee",
-   "token": "career",
-   "url": "career.recruitee.com",
-   "label": "ELEPHANT TECHNOLOGIES, INC.",
-   "website": "elephant-technologies.fr",
-   "page": "https://www.elephant-technologies.fr/",
-   "src": "h1b"
-  },
-  {
-   "type": "recruitee",
-   "token": "elephanttechnologies",
-   "url": "elephanttechnologies.recruitee.com",
-   "label": "ELEPHANT TECHNOLOGIES, INC.",
-   "website": "elephant-technologies.fr",
-   "page": "https://www.elephant-technologies.fr/",
-   "src": "h1b"
-  },
-  {
-   "type": "workday",
-   "token": "campaignmonitor.wd5.myworkdayjobs.com",
-   "url": "campaignmonitor.wd5.myworkdayjobs.com/marigold",
-   "site": "marigold",
-   "label": "EMMA INC",
-   "website": "myemma.com",
-   "page": "https://myemma.com/",
-   "src": "h1b"
-  },
-  {
-   "type": "lever",
-   "token": "entefy",
-   "url": "jobs.lever.co/entefy",
-   "label": "ENTEFY INC",
-   "website": "entefy.com",
-   "page": "https://www.entefy.com/careers/",
    "src": "h1b"
   },
   {
@@ -25853,15 +25600,6 @@
    "src": "h1b"
   },
   {
-   "type": "bamboohr",
-   "token": "hwmedia",
-   "url": "hwmedia.bamboohr.com/jobs",
-   "label": "HW MEDIA LLC",
-   "website": "hwmedia.com",
-   "page": "https://www.housingwire.com/job-openings/",
-   "src": "h1b"
-  },
-  {
    "type": "gh",
    "token": "onepath",
    "url": "boards.greenhouse.io/onepath",
@@ -25904,15 +25642,6 @@
    "label": "INTELLUM INC",
    "website": "intellum.com",
    "page": "https://www.intellum.com/company/careers",
-   "src": "h1b"
-  },
-  {
-   "type": "lever",
-   "token": "jam-loop",
-   "url": "jobs.lever.co/jam-loop",
-   "label": "JAMLOOP LLC",
-   "website": "jamloop.com",
-   "page": "https://jamloop.com/careers",
    "src": "h1b"
   },
   {
@@ -26015,15 +25744,6 @@
    "src": "h1b"
   },
   {
-   "type": "bamboohr",
-   "token": "tecusa",
-   "url": "tecusa.bamboohr.com/jobs",
-   "label": "MATERIALS TESTING OF ARKANSAS INC",
-   "website": "tec-materialstesting.com",
-   "page": "https://tec-usa.com/career-opportunities/",
-   "src": "h1b"
-  },
-  {
    "type": "lever",
    "token": "megaport",
    "url": "jobs.lever.co/megaport",
@@ -26056,15 +25776,6 @@
    "url": "jobs.smartrecruiters.com/Vizrt1",
    "label": "NEWTEK INC",
    "website": "newtek.com",
-   "src": "h1b"
-  },
-  {
-   "type": "bamboohr",
-   "token": "michaelsenergy",
-   "url": "michaelsenergy.bamboohr.com/jobs",
-   "label": "MICHAELS ENERGY INC",
-   "website": "michaelsenergy.com",
-   "page": "https://michaelsenergy.com/careers/",
    "src": "h1b"
   },
   {
@@ -26310,24 +26021,6 @@
   },
   {
    "type": "gh",
-   "token": "sweetlabs",
-   "url": "boards-api.greenhouse.io/v1/boards/sweetlabs",
-   "label": "SWEETLABS INC",
-   "website": "sweetlabs.com",
-   "page": "https://sweetlabs.com/en/careers/",
-   "src": "h1b"
-  },
-  {
-   "type": "bamboohr",
-   "token": "synatabio",
-   "url": "synatabio.bamboohr.com/jobs",
-   "label": "SYNATA BIO INC",
-   "website": "synatabio.com",
-   "page": "https://synatabio.com/careers/",
-   "src": "h1b"
-  },
-  {
-   "type": "gh",
    "token": "pedestalhealth",
    "url": "job-boards.greenhouse.io/pedestalhealth",
    "label": "TARGET PHARMASOLUTIONS, INC. DBA TARGET RWE",
@@ -26462,15 +26155,6 @@
    "label": "VAXESS TECHNOLOGIES INC",
    "website": "vaxess.com",
    "page": "https://www.terrestrialbio.com/careers",
-   "src": "h1b"
-  },
-  {
-   "type": "rippling",
-   "token": "cdn-cgi",
-   "url": "ats.rippling.com/cdn-cgi",
-   "label": "VOLTAIQ, INC.",
-   "website": "voltaiq.com",
-   "page": "https://www.voltaiq.com/careers",
    "src": "h1b"
   },
   {
@@ -26644,15 +26328,6 @@
    "src": "h1b"
   },
   {
-   "type": "bamboohr",
-   "token": "vennbio",
-   "url": "vennbio.bamboohr.com/careers",
-   "label": "VENN BIOSCIENCES CORP D/B/A INTERVENN BIOSCIENCES",
-   "website": "intervenn.com",
-   "page": "https://intervenn.com/jobs",
-   "src": "h1b"
-  },
-  {
    "type": "workday",
    "token": "teladoc.wd503.myworkdayjobs.com",
    "url": "teladoc.wd503.myworkdayjobs.com/en-US/teladochealth_is_hiring",
@@ -26808,16 +26483,6 @@
    "url": "job-boards.greenhouse.io/bridgewater89",
    "label": "BRIDGEWATER ASSOCIATES LP",
    "website": "bridgewater.com",
-   "src": "h1b"
-  },
-  {
-   "type": "workday",
-   "token": "theirc.wd1.myworkdayjobs.com",
-   "url": "theirc.wd1.myworkdayjobs.com/en-US/External_Careers",
-   "site": "External_Careers",
-   "label": "INTERNATIONAL RESCUE COMMITTEE INC",
-   "website": "rescue.org",
-   "page": "https://careers.rescue.org/",
    "src": "h1b"
   },
   {
@@ -26980,15 +26645,6 @@
    "site": "Stanley_Black_Decker_Career_Site",
    "label": "STANLEY BLACK & DECKER INC",
    "website": "stanleyblackanddecker.com",
-   "src": "h1b"
-  },
-  {
-   "type": "gh",
-   "token": "nasdaq",
-   "url": "job-boards.greenhouse.io/embed/job_board?for=nasdaq",
-   "label": "NASDAQ INC",
-   "website": "nasdaq.com",
-   "page": "https://www.nasdaq.com/about/careers",
    "src": "h1b"
   },
   {
@@ -269479,6 +269135,20 @@
    "crawledAt": 1798475959185
   },
   {
+   "title": "Software Engineer II",
+   "url": "https://recruitingbypaycor.com/career/JobIntroduction.action",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "GRIDPOINT INC",
+   "website": "gridpoint.com",
+   "src": "h1b",
+   "page": "https://gridpoint.com/careers",
+   "crawledAt": 1798575354947
+  },
+  {
    "title": "SOC Analyst",
    "url": "https://hurricanelabs.com/careers#soc-analyst",
    "datePosted": null,
@@ -270791,6 +270461,20 @@
    "website": "officeuntitled.com",
    "src": "h1b",
    "crawledAt": 1798476006055
+  },
+  {
+   "title": "Warehouse Maintenance Associate",
+   "url": "https://www.linkedin.com/jobs/search?trk=organization_guest_guest_nav_menu_jobs#warehouse-maintenance-associate",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "PARASCRIPT LLC",
+   "website": "parascript.com",
+   "src": "h1b",
+   "page": "https://www.linkedin.com/company/parascript",
+   "crawledAt": 1798575412497
   },
   {
    "title": "Lead Designer",
@@ -274035,6 +273719,22 @@
    "crawledAt": 1798476220022
   },
   {
+   "title": "Product Manager / Project Coordinator",
+   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/3973109",
+   "datePosted": "2026-04-21T15:32:05-05:00",
+   "locations": [
+    "Baton Rouge, LA, US"
+   ],
+   "employmentType": "",
+   "startDate": null,
+   "via": "jsonld",
+   "company": "HIGH POWER CONSULTING D/B/A ENVOC",
+   "website": "envoc.com",
+   "src": "h1b",
+   "page": "https://envoc.com/careers/",
+   "crawledAt": 1798575454668
+  },
+  {
    "title": "Associate Engineer",
    "url": "https://hesperosinc.com/careers/#associate-engineer",
    "datePosted": null,
@@ -274085,6 +273785,20 @@
    "website": "hesperosinc.com",
    "src": "h1b",
    "crawledAt": 1798476223620
+  },
+  {
+   "title": "Full Stack Developer",
+   "url": "https://intellisystechnology.com/current-openings.php#full-stack-developer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "INTELLISYS TECHNOLOGY LLC",
+   "website": "intellisystechnology.com",
+   "src": "h1b",
+   "page": "https://intellisystechnology.com/careers.php",
+   "crawledAt": 1798575452243
   },
   {
    "title": "Customer Support Specialist",
@@ -274989,6 +274703,34 @@
    "website": "phillipspart.com",
    "src": "h1b",
    "crawledAt": 1798476244260
+  },
+  {
+   "title": "CMOA Construction Manager - Remote",
+   "url": "https://meadhunt.com/careers-26/#cmoa-construction-manager-remote",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "MEAD HUNT INC",
+   "website": "meadhunt.com",
+   "src": "h1b",
+   "page": "https://meadhunt.com/careers-26/",
+   "crawledAt": 1798575555358
+  },
+  {
+   "title": "Senior Water-Wastewater Engineer-PM - Tampa, FL",
+   "url": "https://meadhunt.com/careers-26/#senior-water-wastewater-engineer-pm-tampa-fl",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "MEAD HUNT INC",
+   "website": "meadhunt.com",
+   "src": "h1b",
+   "page": "https://meadhunt.com/careers-26/",
+   "crawledAt": 1798575555358
   },
   {
    "title": "Real Estate Writer",
@@ -277065,6 +276807,202 @@
    "src": "h1b",
    "page": "https://giggso.com/jobs",
    "crawledAt": 1798540207210
+  },
+  {
+   "title": "SQL Data Analyst (i019)",
+   "url": "https://fortunetit.com/current-openings/#sql-data-analyst-i019-",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "FORTUNET TECHNOLOGIES INC",
+   "website": "fortunetit.com",
+   "src": "h1b",
+   "page": "https://fortunetit.com/current-openings/",
+   "crawledAt": 1798575540293
+  },
+  {
+   "title": "Big Data Engineer (i018)",
+   "url": "https://fortunetit.com/current-openings/#big-data-engineer-i018-",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "FORTUNET TECHNOLOGIES INC",
+   "website": "fortunetit.com",
+   "src": "h1b",
+   "page": "https://fortunetit.com/current-openings/",
+   "crawledAt": 1798575540293
+  },
+  {
+   "title": "Infomatica Developer (i017)",
+   "url": "https://fortunetit.com/current-openings/#infomatica-developer-i017-",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "FORTUNET TECHNOLOGIES INC",
+   "website": "fortunetit.com",
+   "src": "h1b",
+   "page": "https://fortunetit.com/current-openings/",
+   "crawledAt": 1798575540293
+  },
+  {
+   "title": "Data Analyst (i016)",
+   "url": "https://fortunetit.com/current-openings/#data-analyst-i016-",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "FORTUNET TECHNOLOGIES INC",
+   "website": "fortunetit.com",
+   "src": "h1b",
+   "page": "https://fortunetit.com/current-openings/",
+   "crawledAt": 1798575540293
+  },
+  {
+   "title": "Financial Analyst (i015)",
+   "url": "https://fortunetit.com/current-openings/#financial-analyst-i015-",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "FORTUNET TECHNOLOGIES INC",
+   "website": "fortunetit.com",
+   "src": "h1b",
+   "page": "https://fortunetit.com/current-openings/",
+   "crawledAt": 1798575540293
+  },
+  {
+   "title": "Java Full Stack Developer (i014)",
+   "url": "https://fortunetit.com/current-openings/#java-full-stack-developer-i014-",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "FORTUNET TECHNOLOGIES INC",
+   "website": "fortunetit.com",
+   "src": "h1b",
+   "page": "https://fortunetit.com/current-openings/",
+   "crawledAt": 1798575540293
+  },
+  {
+   "title": "Java Developer (i013)",
+   "url": "https://fortunetit.com/current-openings/#java-developer-i013-",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "FORTUNET TECHNOLOGIES INC",
+   "website": "fortunetit.com",
+   "src": "h1b",
+   "page": "https://fortunetit.com/current-openings/",
+   "crawledAt": 1798575540293
+  },
+  {
+   "title": "System Engineer (i012)",
+   "url": "https://fortunetit.com/current-openings/#system-engineer-i012-",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "FORTUNET TECHNOLOGIES INC",
+   "website": "fortunetit.com",
+   "src": "h1b",
+   "page": "https://fortunetit.com/current-openings/",
+   "crawledAt": 1798575540293
+  },
+  {
+   "title": "Java Developer (i011)",
+   "url": "https://fortunetit.com/current-openings/#java-developer-i011-",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "FORTUNET TECHNOLOGIES INC",
+   "website": "fortunetit.com",
+   "src": "h1b",
+   "page": "https://fortunetit.com/current-openings/",
+   "crawledAt": 1798575540293
+  },
+  {
+   "title": "Full Stack Java Developer (i010)",
+   "url": "https://fortunetit.com/current-openings/#full-stack-java-developer-i010-",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "FORTUNET TECHNOLOGIES INC",
+   "website": "fortunetit.com",
+   "src": "h1b",
+   "page": "https://fortunetit.com/current-openings/",
+   "crawledAt": 1798575540293
+  },
+  {
+   "title": "Functional Consultant (i009)",
+   "url": "https://fortunetit.com/current-openings/#functional-consultant-i009-",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "FORTUNET TECHNOLOGIES INC",
+   "website": "fortunetit.com",
+   "src": "h1b",
+   "page": "https://fortunetit.com/current-openings/",
+   "crawledAt": 1798575540293
+  },
+  {
+   "title": "UI Developer (i007)",
+   "url": "https://fortunetit.com/current-openings/#ui-developer-i007-",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "FORTUNET TECHNOLOGIES INC",
+   "website": "fortunetit.com",
+   "src": "h1b",
+   "page": "https://fortunetit.com/current-openings/",
+   "crawledAt": 1798575540293
+  },
+  {
+   "title": "SOftware Developer (i006)",
+   "url": "https://fortunetit.com/current-openings/#software-developer-i006-",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "FORTUNET TECHNOLOGIES INC",
+   "website": "fortunetit.com",
+   "src": "h1b",
+   "page": "https://fortunetit.com/current-openings/",
+   "crawledAt": 1798575540293
+  },
+  {
+   "title": "System Developer (i005)",
+   "url": "https://fortunetit.com/current-openings/#system-developer-i005-",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "FORTUNET TECHNOLOGIES INC",
+   "website": "fortunetit.com",
+   "src": "h1b",
+   "page": "https://fortunetit.com/current-openings/",
+   "crawledAt": 1798575540293
   },
   {
    "title": "IT Technology Services Senior Specialist | SAP BASIS",
@@ -279295,6 +279233,62 @@
    "crawledAt": 1798476522638
   },
   {
+   "title": "PHP / Laravel Developer",
+   "url": "https://www.elitedigital.co.in/careers/#php-laravel-developer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "E LOGISTICS INC DBA ELITE DIGITAL",
+   "website": "elitedigital.co.in",
+   "src": "h1b",
+   "page": "https://www.elitedigital.co.in/careers/",
+   "crawledAt": 1798575557259
+  },
+  {
+   "title": "UI/UX Designer",
+   "url": "https://www.elitedigital.co.in/careers/#ui-ux-designer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "E LOGISTICS INC DBA ELITE DIGITAL",
+   "website": "elitedigital.co.in",
+   "src": "h1b",
+   "page": "https://www.elitedigital.co.in/careers/",
+   "crawledAt": 1798575557259
+  },
+  {
+   "title": "QA Engineer",
+   "url": "https://www.elitedigital.co.in/careers/#qa-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "E LOGISTICS INC DBA ELITE DIGITAL",
+   "website": "elitedigital.co.in",
+   "src": "h1b",
+   "page": "https://www.elitedigital.co.in/careers/",
+   "crawledAt": 1798575557259
+  },
+  {
+   "title": "Business Development Executive",
+   "url": "https://www.elitedigital.co.in/careers/#business-development-executive",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "E LOGISTICS INC DBA ELITE DIGITAL",
+   "website": "elitedigital.co.in",
+   "src": "h1b",
+   "page": "https://www.elitedigital.co.in/careers/",
+   "crawledAt": 1798575557259
+  },
+  {
    "title": "Senior Mechanical Engineer",
    "url": "https://www.ecotope.com/careers/#senior-mechanical-engineer",
    "datePosted": null,
@@ -280390,6 +280384,62 @@
    "crawledAt": 1798476673580
   },
   {
+   "title": "Project manager",
+   "url": "https://www.unitedbusiness.in/careers/#project-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "INTERNATIONAL UNITED BUSINESS INC",
+   "website": "unitedbusiness.in",
+   "src": "h1b",
+   "page": "https://www.unitedbusiness.in/careers/",
+   "crawledAt": 1798575567868
+  },
+  {
+   "title": "Marketing analyst",
+   "url": "https://www.unitedbusiness.in/careers/#marketing-analyst",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "INTERNATIONAL UNITED BUSINESS INC",
+   "website": "unitedbusiness.in",
+   "src": "h1b",
+   "page": "https://www.unitedbusiness.in/careers/",
+   "crawledAt": 1798575567868
+  },
+  {
+   "title": "Vendor manager",
+   "url": "https://www.unitedbusiness.in/careers/#vendor-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "INTERNATIONAL UNITED BUSINESS INC",
+   "website": "unitedbusiness.in",
+   "src": "h1b",
+   "page": "https://www.unitedbusiness.in/careers/",
+   "crawledAt": 1798575567868
+  },
+  {
+   "title": "Legal intern",
+   "url": "https://www.unitedbusiness.in/careers/#legal-intern",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": "INTERN",
+   "startDate": null,
+   "via": "text",
+   "company": "INTERNATIONAL UNITED BUSINESS INC",
+   "website": "unitedbusiness.in",
+   "src": "h1b",
+   "page": "https://www.unitedbusiness.in/careers/",
+   "crawledAt": 1798575567868
+  },
+  {
    "title": "Sales Executive – Data Management and Analytics",
    "url": "https://intellitide.com/jobs/sales-executive/",
    "datePosted": null,
@@ -280506,6 +280556,76 @@
    "src": "h1b",
    "page": "https://justslidemedia.com/",
    "crawledAt": 1798540234691
+  },
+  {
+   "title": "Senior Land Surveyor / Team Lead",
+   "url": "https://www.leakeengineering.com/careers#senior-land-surveyor-team-lead",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "LEAKE ENGINEERING LLC",
+   "website": "leakeengineering.com",
+   "src": "h1b",
+   "page": "https://www.leakeengineering.com/careers",
+   "crawledAt": 1798575571644
+  },
+  {
+   "title": "CIVIL Engineer",
+   "url": "https://www.leakeengineering.com/careers#civil-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "LEAKE ENGINEERING LLC",
+   "website": "leakeengineering.com",
+   "src": "h1b",
+   "page": "https://www.leakeengineering.com/careers",
+   "crawledAt": 1798575571644
+  },
+  {
+   "title": "Senior Structural Engineer",
+   "url": "https://www.leakeengineering.com/careers#senior-structural-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "LEAKE ENGINEERING LLC",
+   "website": "leakeengineering.com",
+   "src": "h1b",
+   "page": "https://www.leakeengineering.com/careers",
+   "crawledAt": 1798575571644
+  },
+  {
+   "title": "Structural Engineer",
+   "url": "https://www.leakeengineering.com/careers#structural-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "LEAKE ENGINEERING LLC",
+   "website": "leakeengineering.com",
+   "src": "h1b",
+   "page": "https://www.leakeengineering.com/careers",
+   "crawledAt": 1798575571644
+  },
+  {
+   "title": "Residential Structural Engineer",
+   "url": "https://www.leakeengineering.com/careers#residential-structural-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "LEAKE ENGINEERING LLC",
+   "website": "leakeengineering.com",
+   "src": "h1b",
+   "page": "https://www.leakeengineering.com/careers",
+   "crawledAt": 1798575571644
   },
   {
    "title": "Senior Solution Engineer, Health Tech Products",
@@ -281584,6 +281704,34 @@
    "crawledAt": 1798540274372
   },
   {
+   "title": "Technology Consultant",
+   "url": "https://invensity.com/career/working-at-invensity/office-hamburg/#technology-consultant",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "INVENSITY INC",
+   "website": "invensity.com",
+   "src": "h1b",
+   "page": "https://invensity.com/career/working-at-invensity/office-munich/",
+   "crawledAt": 1798575589627
+  },
+  {
+   "title": "Technology Consultant",
+   "url": "https://invensity.com/career/working-at-invensity/office-hamburg/?lang=de#technology-consultant",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "INVENSITY INC",
+   "website": "invensity.com",
+   "src": "h1b",
+   "page": "https://invensity.com/career/working-at-invensity/office-munich/",
+   "crawledAt": 1798575589627
+  },
+  {
    "title": "Clinical Content Strategy Manager",
    "url": "https://rialtic.com/careers#clinical-content-strategy-manager",
    "datePosted": null,
@@ -282485,6 +282633,20 @@
    "crawledAt": 1798476745095
   },
   {
+   "title": "Warehouse Maintenance Associate",
+   "url": "https://www.linkedin.com/jobs/search/#warehouse-maintenance-associate",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "SMIOTA INC",
+   "website": "smiota.com",
+   "src": "h1b",
+   "page": "https://smiota.com/work-with-us/",
+   "crawledAt": 1798575592116
+  },
+  {
    "title": "Marketing Manager",
    "url": "https://retailsuccess.com/careers/#marketing-manager",
    "datePosted": null,
@@ -283252,6 +283414,22 @@
    "crawledAt": 1798476765505
   },
   {
+   "title": "IAM Architect – SailPoint/Okta Senior Consultant",
+   "url": "https://us.trabajo.org/job-4111-66ea7e8fe90be19f5d09539031d589f2",
+   "datePosted": "2026-12-24T00:00:00+01:00",
+   "locations": [
+    "Arlington, Virginia, US"
+   ],
+   "employmentType": "FULL_TIME",
+   "startDate": null,
+   "via": "jsonld",
+   "company": "TECHFIOS INCORPORATED",
+   "website": "techfios.com",
+   "src": "h1b",
+   "page": "https://techfios.com/",
+   "crawledAt": 1798575600793
+  },
+  {
    "title": "Software Development Engineer",
    "url": "https://sovasage.com/about_careers/#software-development-engineer",
    "datePosted": null,
@@ -283688,6 +283866,34 @@
    "crawledAt": 1798476785222
   },
   {
+   "title": "Carter College of Business - Graduate Program Director",
+   "url": "https://www.harding.edu/about/offices-departments/hr/faculty-jobs/#carter-college-of-business-graduate-program-director",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "THE HARDING GROUP INC",
+   "website": "harding.edu",
+   "src": "h1b",
+   "page": "https://harding.edu/about/offices-departments/hr/staff-jobs/",
+   "crawledAt": 1798575600433
+  },
+  {
+   "title": "College of Nursing - PMHNP Coordinator",
+   "url": "https://www.harding.edu/about/offices-departments/hr/faculty-jobs/#college-of-nursing-pmhnp-coordinator",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "THE HARDING GROUP INC",
+   "website": "harding.edu",
+   "src": "h1b",
+   "page": "https://harding.edu/about/offices-departments/hr/staff-jobs/",
+   "crawledAt": 1798575600433
+  },
+  {
    "title": "Enterprise Sales Representative",
    "url": "https://tradesun.com/careers/#enterprise-sales-representative",
    "datePosted": null,
@@ -284042,6 +284248,62 @@
    "crawledAt": 1798476802336
   },
   {
+   "title": "Do not hold an active Professional Engineer (PE) license",
+   "url": "https://120degreez.com/careers#do-not-hold-an-active-professional-engineer-pe-license",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "120 DEGREEZ ENGINEERING",
+   "website": "120degreez.com",
+   "src": "h1b",
+   "page": "https://120degreez.com/careers/",
+   "crawledAt": 1798575608772
+  },
+  {
+   "title": "Do not hold an active Professional Engineer (PE) license",
+   "url": "https://120degreez.com/careers/#do-not-hold-an-active-professional-engineer-pe-license",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "120 DEGREEZ ENGINEERING",
+   "website": "120degreez.com",
+   "src": "h1b",
+   "page": "https://120degreez.com/careers/",
+   "crawledAt": 1798575608772
+  },
+  {
+   "title": "Do not hold an active Professional Engineer (PE) license",
+   "url": "https://120degreez.com/careers/?role=Mechanical%20Engineer#do-not-hold-an-active-professional-engineer-pe-license",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "120 DEGREEZ ENGINEERING",
+   "website": "120degreez.com",
+   "src": "h1b",
+   "page": "https://120degreez.com/careers/",
+   "crawledAt": 1798575608772
+  },
+  {
+   "title": "Do not hold an active Professional Engineer (PE) license",
+   "url": "https://120degreez.com/careers/?role=Electrical%20Engineer#do-not-hold-an-active-professional-engineer-pe-license",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "120 DEGREEZ ENGINEERING",
+   "website": "120degreez.com",
+   "src": "h1b",
+   "page": "https://120degreez.com/careers/",
+   "crawledAt": 1798575608772
+  },
+  {
    "title": "Product Manager",
    "url": "https://accushield.com/company/were-hiring/#product-manager",
    "datePosted": null,
@@ -284094,6 +284356,38 @@
    "src": "h1b",
    "page": "https://www.addiguru.com/",
    "crawledAt": 1798540301522
+  },
+  {
+   "title": "Management Traineeship",
+   "url": "https://jobs.werkenbijbelsimpel.nl/vacature-traineeship-management",
+   "datePosted": "2026-10-09",
+   "locations": [
+    "Groningen, Groningen, NL"
+   ],
+   "employmentType": "OTHER",
+   "startDate": null,
+   "via": "jsonld",
+   "company": "VERIFAI INC",
+   "website": "verifai.com",
+   "src": "h1b",
+   "page": "https://werkenbijbelsimpel.nl/",
+   "crawledAt": 1798575620719
+  },
+  {
+   "title": "Talent Acquisition Specialist",
+   "url": "https://jobs.werkenbijbelsimpel.nl/vacature-hrm-talent-recruitment-specialist-fulltime",
+   "datePosted": "2026-09-24",
+   "locations": [
+    "Groningen, Groningen, NL"
+   ],
+   "employmentType": "FULL_TIME",
+   "startDate": null,
+   "via": "jsonld",
+   "company": "VERIFAI INC",
+   "website": "verifai.com",
+   "src": "h1b",
+   "page": "https://werkenbijbelsimpel.nl/",
+   "crawledAt": 1798575620719
   },
   {
    "title": "Business Development Manager (Government IT)",
@@ -284411,6 +284705,34 @@
    "src": "h1b",
    "page": "https://www.altium.com/",
    "crawledAt": 1798540319810
+  },
+  {
+   "title": "Email/SMS Marketing Coordinator",
+   "url": "https://www.apollointeractive.com/careers/apply-form.php?pos=emailsms-coordinator#email-sms-marketing-coordinator",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "APOLLO INTERACTIVE INC",
+   "website": "apollointeractive.com",
+   "src": "h1b",
+   "page": "https://www.apollointeractive.com/contact/",
+   "crawledAt": 1798575614760
+  },
+  {
+   "title": "Account Manager",
+   "url": "https://www.apollointeractive.com/careers/apply-form.php?pos=account-manager#account-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "APOLLO INTERACTIVE INC",
+   "website": "apollointeractive.com",
+   "src": "h1b",
+   "page": "https://www.apollointeractive.com/contact/",
+   "crawledAt": 1798575614760
   },
   {
    "title": "Water Resources Consulting Engineer",
@@ -285392,6 +285714,20 @@
    "crawledAt": 1798540333503
   },
   {
+   "title": "Warehouse Maintenance Associate",
+   "url": "https://www.linkedin.com/jobs/search?trk=organization_guest_guest_nav_menu_jobs#warehouse-maintenance-associate",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "BREK ELECTRONICS CORPORATION",
+   "website": "brekelectronics.com",
+   "src": "h1b",
+   "page": "https://www.linkedin.com/company/brekelectronics",
+   "crawledAt": 1798575625612
+  },
+  {
    "title": "Lead - Full Stack Software Developer",
    "url": "https://www.calpion.com/career#lead-full-stack-software-developer",
    "datePosted": null,
@@ -285832,6 +286168,20 @@
    "website": "canton.edu",
    "src": "h1b",
    "crawledAt": 1798476913581
+  },
+  {
+   "title": "Competitive Intelligence Manager",
+   "url": "https://www.cascadeinsights.com/service/b2b-market-research/b2b-customer-experience-research/b2b-jobs-to-be-done-research/#competitive-intelligence-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "CASCADE INSIGHTS LLC",
+   "website": "cascadeinsights.com",
+   "src": "h1b",
+   "page": "https://www.cascadeinsights.com/careers/",
+   "crawledAt": 1798575623921
   },
   {
    "title": "2027 Graduate Software Engineer – Healthcare (2027 start)",
@@ -286313,6 +286663,34 @@
    "website": "cecil.edu",
    "src": "h1b",
    "crawledAt": 1798476920391
+  },
+  {
+   "title": "Marketing and Communications",
+   "url": "https://jobs.corbion.com/go/Marketing-and-Communications/4149701/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "CARAVAN INGREDIENTS INC D B A CORBION",
+   "website": "corbion.com",
+   "src": "h1b",
+   "page": "https://www.corbion.com/about-us/our-company/careers",
+   "crawledAt": 1798575631017
+  },
+  {
+   "title": "Operations and Production",
+   "url": "https://jobs.corbion.com/go/Operations-and-Production/4150001/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "CARAVAN INGREDIENTS INC D B A CORBION",
+   "website": "corbion.com",
+   "src": "h1b",
+   "page": "https://www.corbion.com/about-us/our-company/careers",
+   "crawledAt": 1798575631017
   },
   {
    "title": "Senior Consultant",
@@ -287095,6 +287473,20 @@
    "website": "difeilogistics.com",
    "src": "h1b",
    "crawledAt": 1798476967548
+  },
+  {
+   "title": "Where it could lead",
+   "url": "https://www.belengineering.co.uk/job/machining-technician-apprentice-bel-engineering/#where-it-could-lead",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "BEL ENGINEERING LLC",
+   "website": "belengineering.co.uk",
+   "src": "h1b",
+   "page": "https://www.belengineering.co.uk/about-us/careers/",
+   "crawledAt": 1798575644333
   },
   {
    "title": "Business Development Manager",
@@ -290337,6 +290729,62 @@
    "crawledAt": 1798477222382
   },
   {
+   "title": "Engineering Director, Automotive · Teledyne FLIR",
+   "url": "https://muncasterconsulting.com/careers#engineering-director-automotive-teledyne-flir",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "MUNCASTER CONSULTING LLC",
+   "website": "muncasterconsulting.com",
+   "src": "h1b",
+   "page": "https://muncasterconsulting.com/jobs",
+   "crawledAt": 1798575668082
+  },
+  {
+   "title": "AI Director, Teledyne FLIR",
+   "url": "https://muncasterconsulting.com/careers#ai-director-teledyne-flir",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "MUNCASTER CONSULTING LLC",
+   "website": "muncasterconsulting.com",
+   "src": "h1b",
+   "page": "https://muncasterconsulting.com/jobs",
+   "crawledAt": 1798575668082
+  },
+  {
+   "title": "Engineering Director, Automotive · Teledyne FLIR",
+   "url": "https://muncasterconsulting.com/jobs#engineering-director-automotive-teledyne-flir",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "MUNCASTER CONSULTING LLC",
+   "website": "muncasterconsulting.com",
+   "src": "h1b",
+   "page": "https://muncasterconsulting.com/jobs",
+   "crawledAt": 1798575668082
+  },
+  {
+   "title": "AI Director, Teledyne FLIR",
+   "url": "https://muncasterconsulting.com/jobs#ai-director-teledyne-flir",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "MUNCASTER CONSULTING LLC",
+   "website": "muncasterconsulting.com",
+   "src": "h1b",
+   "page": "https://muncasterconsulting.com/jobs",
+   "crawledAt": 1798575668082
+  },
+  {
    "title": "Simulation Consultant – Northern Virginia",
    "url": "https://mosimtec.com/about-us/careers/#simulation-consultant-northern-virginia",
    "datePosted": null,
@@ -290482,6 +290930,62 @@
    "src": "h1b",
    "page": "https://www.okwarchitects.com/",
    "crawledAt": 1798474977141
+  },
+  {
+   "title": "Communications Intern—Forums",
+   "url": "https://www.orfonline.org/work-with-us#communications-intern-forums",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": "INTERN",
+   "startDate": null,
+   "via": "text",
+   "company": "OBSERVER RESEARCH FOUNDATION AMERICA",
+   "website": "orfonline.org",
+   "src": "h1b",
+   "page": "https://www.orfonline.org/work-with-us",
+   "crawledAt": 1798575679429
+  },
+  {
+   "title": "Intern - Graphic Designer",
+   "url": "https://www.orfonline.org/work-with-us#intern-graphic-designer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": "INTERN",
+   "startDate": null,
+   "via": "text",
+   "company": "OBSERVER RESEARCH FOUNDATION AMERICA",
+   "website": "orfonline.org",
+   "src": "h1b",
+   "page": "https://www.orfonline.org/work-with-us",
+   "crawledAt": 1798575679429
+  },
+  {
+   "title": "Hindi Intern",
+   "url": "https://www.orfonline.org/work-with-us#hindi-intern",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": "INTERN",
+   "startDate": null,
+   "via": "text",
+   "company": "OBSERVER RESEARCH FOUNDATION AMERICA",
+   "website": "orfonline.org",
+   "src": "h1b",
+   "page": "https://www.orfonline.org/work-with-us",
+   "crawledAt": 1798575679429
+  },
+  {
+   "title": "Communications Intern—Forums",
+   "url": "https://www.orfonline.org/work-with-us/communications-intern-forums#communications-intern-forums",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": "INTERN",
+   "startDate": null,
+   "via": "text",
+   "company": "OBSERVER RESEARCH FOUNDATION AMERICA",
+   "website": "orfonline.org",
+   "src": "h1b",
+   "page": "https://www.orfonline.org/work-with-us",
+   "crawledAt": 1798575679429
   },
   {
    "title": "Process Scientist",
@@ -290734,6 +291238,146 @@
    "crawledAt": 1798477398733
   },
   {
+   "title": "Finance Manager",
+   "url": "https://hollandmountain.com/careers/#finance-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "PE STACK LLC",
+   "website": "pestack.com",
+   "src": "h1b",
+   "page": "https://hollandmountain.com/pe-stack/",
+   "crawledAt": 1798575689613
+  },
+  {
+   "title": "BI Developer",
+   "url": "https://hollandmountain.com/careers/#bi-developer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "PE STACK LLC",
+   "website": "pestack.com",
+   "src": "h1b",
+   "page": "https://hollandmountain.com/pe-stack/",
+   "crawledAt": 1798575689613
+  },
+  {
+   "title": "Business Analyst",
+   "url": "https://hollandmountain.com/careers/#business-analyst",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "PE STACK LLC",
+   "website": "pestack.com",
+   "src": "h1b",
+   "page": "https://hollandmountain.com/pe-stack/",
+   "crawledAt": 1798575689613
+  },
+  {
+   "title": "Senior Business Analyst",
+   "url": "https://hollandmountain.com/careers/#senior-business-analyst",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "PE STACK LLC",
+   "website": "pestack.com",
+   "src": "h1b",
+   "page": "https://hollandmountain.com/pe-stack/",
+   "crawledAt": 1798575689613
+  },
+  {
+   "title": "Project Manager",
+   "url": "https://hollandmountain.com/careers/#project-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "PE STACK LLC",
+   "website": "pestack.com",
+   "src": "h1b",
+   "page": "https://hollandmountain.com/pe-stack/",
+   "crawledAt": 1798575689613
+  },
+  {
+   "title": "Full Stack Developer",
+   "url": "https://hollandmountain.com/careers/#full-stack-developer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "PE STACK LLC",
+   "website": "pestack.com",
+   "src": "h1b",
+   "page": "https://hollandmountain.com/pe-stack/",
+   "crawledAt": 1798575689613
+  },
+  {
+   "title": "Client executive, business development",
+   "url": "https://hollandmountain.com/careers/#client-executive-business-development",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "PE STACK LLC",
+   "website": "pestack.com",
+   "src": "h1b",
+   "page": "https://hollandmountain.com/pe-stack/",
+   "crawledAt": 1798575689613
+  },
+  {
+   "title": "Business Development Representative",
+   "url": "https://hollandmountain.com/careers/#business-development-representative",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "PE STACK LLC",
+   "website": "pestack.com",
+   "src": "h1b",
+   "page": "https://hollandmountain.com/pe-stack/",
+   "crawledAt": 1798575689613
+  },
+  {
+   "title": "Client Development Director",
+   "url": "https://hollandmountain.com/careers/#client-development-director",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "PE STACK LLC",
+   "website": "pestack.com",
+   "src": "h1b",
+   "page": "https://hollandmountain.com/pe-stack/",
+   "crawledAt": 1798575689613
+  },
+  {
+   "title": "Pre-sales Engineer",
+   "url": "https://hollandmountain.com/careers/#pre-sales-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "PE STACK LLC",
+   "website": "pestack.com",
+   "src": "h1b",
+   "page": "https://hollandmountain.com/pe-stack/",
+   "crawledAt": 1798575689613
+  },
+  {
    "title": "Senior Accountant- Accounting Manager",
    "url": "https://prettybooks.com/careers#senior-accountant-accounting-manager",
    "datePosted": null,
@@ -290746,6 +291390,34 @@
    "src": "h1b",
    "page": "https://prettybooks.com/careers",
    "crawledAt": 1798531229385
+  },
+  {
+   "title": "Web Developer and Site Administrator",
+   "url": "https://www.psi.edu/about/jobs/#web-developer-and-site-administrator",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "PLANETARY SCIENCE INSTITUTE",
+   "website": "psi.edu",
+   "src": "h1b",
+   "page": "https://www.psi.edu/about/jobs/",
+   "crawledAt": 1798575684117
+  },
+  {
+   "title": "Cloud Platform Engineer",
+   "url": "https://outcomelogix.com/workforce-solutions/talent-marketplace/find-jobs/#cloud-platform-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "OUTCOME LOGIX LLC",
+   "website": "outcomelogix.com",
+   "src": "h1b",
+   "page": "https://outcomelogix.com/workforce-solutions/talent-marketplace/find-jobs/",
+   "crawledAt": 1798575677468
   },
   {
    "title": "Architect",
@@ -291423,6 +292095,20 @@
    "website": "spearhead.global",
    "src": "h1b",
    "crawledAt": 1798477433497
+  },
+  {
+   "title": "Electrical Engineer",
+   "url": "https://recruitingbypaycor.com/career/JobIntroduction.action",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "SOLARCRAFT INC",
+   "website": "solarcraft.net",
+   "src": "h1b",
+   "page": "https://www.solarcraft.net/about/careers",
+   "crawledAt": 1798575727150
   },
   {
    "title": "Application Engineer",
@@ -292258,6 +292944,146 @@
    "website": "vincesolutions.com",
    "src": "h1b",
    "crawledAt": 1798477459587
+  },
+  {
+   "title": "Live-Ops Game Designer - Mobile F2P",
+   "url": "https://userwise.io/career/#live-ops-game-designer-mobile-f2p",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "USERWISE INC",
+   "website": "userwise.io",
+   "src": "h1b",
+   "page": "https://userwise.io/career/",
+   "crawledAt": 1798575740071
+  },
+  {
+   "title": "Game Designer - Product Builder (AI Games)",
+   "url": "https://userwise.io/career/#game-designer-product-builder-ai-games-",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "USERWISE INC",
+   "website": "userwise.io",
+   "src": "h1b",
+   "page": "https://userwise.io/career/",
+   "crawledAt": 1798575740071
+  },
+  {
+   "title": "Principal Server Engineer (PK)",
+   "url": "https://userwise.io/career/#principal-server-engineer-pk-",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "USERWISE INC",
+   "website": "userwise.io",
+   "src": "h1b",
+   "page": "https://userwise.io/career/",
+   "crawledAt": 1798575740071
+  },
+  {
+   "title": "Principal Server Engineer",
+   "url": "https://userwise.io/career/#principal-server-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "USERWISE INC",
+   "website": "userwise.io",
+   "src": "h1b",
+   "page": "https://userwise.io/career/",
+   "crawledAt": 1798575740071
+  },
+  {
+   "title": "Product Manager, Mobile Games Portfolio",
+   "url": "https://userwise.io/career/#product-manager-mobile-games-portfolio",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "USERWISE INC",
+   "website": "userwise.io",
+   "src": "h1b",
+   "page": "https://userwise.io/career/",
+   "crawledAt": 1798575740071
+  },
+  {
+   "title": "Senior QA Engineer",
+   "url": "https://userwise.io/career/#senior-qa-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "USERWISE INC",
+   "website": "userwise.io",
+   "src": "h1b",
+   "page": "https://userwise.io/career/",
+   "crawledAt": 1798575740071
+  },
+  {
+   "title": "Associate QA Engineer",
+   "url": "https://userwise.io/career/#associate-qa-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "USERWISE INC",
+   "website": "userwise.io",
+   "src": "h1b",
+   "page": "https://userwise.io/career/",
+   "crawledAt": 1798575740071
+  },
+  {
+   "title": "Senior Researcher",
+   "url": "https://www.upjohn.org/research-highlights/10-lessons-mid-sized-cities-public-private-partnerships-and-good-jobs#senior-researcher",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "W E UPJOHN INSTITUTE FOR EMPLOYMENT RESEARCH",
+   "website": "upjohn.org",
+   "src": "h1b",
+   "page": "https://www.upjohn.org/quality-jobs?termid=254",
+   "crawledAt": 1798575748690
+  },
+  {
+   "title": "Research Analyst",
+   "url": "https://www.upjohn.org/research-highlights/10-lessons-mid-sized-cities-public-private-partnerships-and-good-jobs#research-analyst",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "W E UPJOHN INSTITUTE FOR EMPLOYMENT RESEARCH",
+   "website": "upjohn.org",
+   "src": "h1b",
+   "page": "https://www.upjohn.org/quality-jobs?termid=254",
+   "crawledAt": 1798575748690
+  },
+  {
+   "title": "Senior Project Consultant",
+   "url": "https://www.upjohn.org/research-highlights/10-lessons-mid-sized-cities-public-private-partnerships-and-good-jobs#senior-project-consultant",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "W E UPJOHN INSTITUTE FOR EMPLOYMENT RESEARCH",
+   "website": "upjohn.org",
+   "src": "h1b",
+   "page": "https://www.upjohn.org/quality-jobs?termid=254",
+   "crawledAt": 1798575748690
   },
   {
    "title": "OTR Truck Driving Job | Dallas, TX | $2,150.00 per week",
@@ -293656,6 +294482,20 @@
    "src": "h1b",
    "page": "https://mira.prediktive.com/jobs/",
    "crawledAt": 1798540662719
+  },
+  {
+   "title": "Business Development Manager",
+   "url": "https://oneiroiconsulting.com/career/open-positions/#business-development-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "ONEIROI CONSULTING SERVICES INC",
+   "website": "oneiroiconsulting.com",
+   "src": "h1b",
+   "page": "https://oneiroiconsulting.com/career/submit-resume/",
+   "crawledAt": 1798575772743
   },
   {
    "title": "Corporate Marketing",
@@ -295746,6 +296586,20 @@
    "website": "deshaw.com",
    "src": "h1b",
    "crawledAt": 1798550852272
+  },
+  {
+   "title": "Clinical Lab Scientist",
+   "url": "https://jobs.rcmhealthcare.com/job/342128-clinical-lab-scientist-san-francisco-california/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "RCM TECHNOLOGIES INC",
+   "website": "rcmt.com",
+   "src": "h1b",
+   "page": "https://jobs.rcmhealthcare.com/",
+   "crawledAt": 1798575290109
   },
   {
    "title": "AI Scientist",
@@ -297878,6 +298732,20 @@
    "crawledAt": 1798475011986
   },
   {
+   "title": "Bot Manager",
+   "url": "https://www.radware.com/careers/#bot-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "RADWARE INC",
+   "website": "radware.com",
+   "src": "h1b",
+   "page": "http://validate.perfdrive.com/?ssa=dc0b41f5-df64-4f32-8dd9-d538b6df39e8&ssb=08415291157&ssc=https%3A%2F%2Fwww.radware.com%2Fcareers%2F&ssi=bee63809-bsff-4ce0-8940-3ac188cfe5d0&ssk=support@shieldsquare.com&ssm=38386172460626850107491051000881&ssn=4c8f42908d4048561c02d4e580119a4c228fc97eef5f-d9d1-4e3a-ad8476&sso=5657f6bd-4d4ac2e3bc3ced1c231cdca68920f471c398b01c09b08e1f&ssp=92971721541798531596179854378044363&ssq=85894127527533552605475275289939993559923&ssr=MTcyLjE4NS40Ni4yMTQ=&sst=Mozilla/5.0%20(Macintosh;%20Intel%20Mac%20OS%20X%2010_15_7)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/128.0%20Safari/537.36&ssu=&ssv=&ssw=&ssx=eyJyZCI6InJhZHdhcmUuY29tIiwiX191em1mIjoiN2Y5MDAwYzk3ZWVmNWYtZDlkMS00ZTNhLWE2YmQtNGQ0YWMyZTNiYzNjMS0xNzk4NTc1Mjc1ODI5MC0wMDY5N2NmMjIxZDlkYTI3YTE3MTAiLCJ1em14IjoiN2ZjMDAwNTA5NDNlMmItNTlmZi00YWIyLTgyMmMtMGY1YTU2YTQ3N2E3MS0xNzk4NTc1Mjc1ODI5MC0wMTRhNTU2YTExODIyNDI2ZjQ0MTAifQ==",
+   "crawledAt": 1798575276094
+  },
+  {
    "title": "Production Operator Line Lead",
    "url": "https://www.usbevpack.com/careers#production-operator-line-lead",
    "datePosted": null,
@@ -297941,6 +298809,62 @@
    "website": "usbevpack.com",
    "src": "h1b",
    "crawledAt": 1798550879641
+  },
+  {
+   "title": "BUSINESS DEVELOPMENT & SALES",
+   "url": "https://careers.fitch.group/go/Business-Development-&amp;-Sales/8884601/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "FITCH RATINGS INC",
+   "website": "fitchratings.com",
+   "src": "h1b",
+   "page": "https://www.fitchratings.com/redirect/?q=/jobs",
+   "crawledAt": 1798575276034
+  },
+  {
+   "title": "CUSTOMER SUCCESS",
+   "url": "https://careers.fitch.group/go/Customer-Success/8883801/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "FITCH RATINGS INC",
+   "website": "fitchratings.com",
+   "src": "h1b",
+   "page": "https://www.fitchratings.com/redirect/?q=/jobs",
+   "crawledAt": 1798575276034
+  },
+  {
+   "title": "MARKETING & COMMUNICATIONS",
+   "url": "https://careers.fitch.group/go/Marketing-&amp;-Communications/8884701/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "FITCH RATINGS INC",
+   "website": "fitchratings.com",
+   "src": "h1b",
+   "page": "https://www.fitchratings.com/redirect/?q=/jobs",
+   "crawledAt": 1798575276034
+  },
+  {
+   "title": "OPERATIONS",
+   "url": "https://careers.fitch.group/go/Operations/8884101/",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "link",
+   "company": "FITCH RATINGS INC",
+   "website": "fitchratings.com",
+   "src": "h1b",
+   "page": "https://www.fitchratings.com/redirect/?q=/jobs",
+   "crawledAt": 1798575276034
   },
   {
    "title": "REHAB COORDINATOR | Prime Health Care USA",
