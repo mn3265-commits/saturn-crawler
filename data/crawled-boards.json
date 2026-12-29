@@ -1,17 +1,17 @@
 {
- "generated": "2026-12-29T21:03:49.376Z",
+ "generated": "2026-12-29T21:13:47.318Z",
  "companies": 22940,
  "status": {
-  "found": 3082,
-  "down": 1458,
-  "site": 3829,
-  "no-ats": 14571
+  "found": 3080,
+  "down": 1492,
+  "site": 3830,
+  "no-ats": 14538
  },
  "byType": {
   "dover": 7,
-  "ashby": 686,
-  "workday": 582,
-  "gh": 820,
+  "ashby": 685,
+  "workday": 579,
+  "gh": 819,
   "lever": 262,
   "gem": 61,
   "workable": 171,
@@ -7370,37 +7370,12 @@
   },
   {
    "type": "workday",
-   "token": "huntington.wd12.myworkdayjobs.com",
-   "url": "huntington.wd12.myworkdayjobs.com/HNBcareers",
-   "site": "HNBcareers",
-   "label": "Huntington Bank",
-   "website": "huntington.com",
-   "src": "seed"
-  },
-  {
-   "type": "workday",
-   "token": "huntington.wd5.myworkdayjobs.com",
-   "url": "huntington.wd5.myworkdayjobs.com",
-   "label": "Huntington Bank",
-   "website": "huntington.com",
-   "src": "seed"
-  },
-  {
-   "type": "workday",
    "token": "baincapital.wd1.myworkdayjobs.com",
    "url": "baincapital.wd1.myworkdayjobs.com/External_Public",
    "site": "External_Public",
    "label": "Bain Capital",
    "website": "baincapital.com",
    "page": "https://www.baincapital.com/careers",
-   "src": "seed"
-  },
-  {
-   "type": "gh",
-   "token": "edelmanfinancialenginesllc",
-   "url": "job-boards.greenhouse.io/edelmanfinancialenginesllc",
-   "label": "Edelman Financial Engines",
-   "website": "edelmanfinancialengines.com",
    "src": "seed"
   },
   {
@@ -15153,23 +15128,6 @@
    "src": "chrome-only"
   },
   {
-   "type": "workday",
-   "token": "vrtx.wd501.myworkdayjobs.com",
-   "url": "vrtx.wd501.myworkdayjobs.com/vertex_careers",
-   "site": "vertex_careers",
-   "label": "VERTEX PHARMACEUTICALS INC",
-   "website": "vrtx.com",
-   "src": "h1b"
-  },
-  {
-   "type": "workday",
-   "token": "vrtx.wd5.myworkdayjobs.com",
-   "url": "vrtx.wd5.myworkdayjobs.com",
-   "label": "VERTEX PHARMACEUTICALS INC",
-   "website": "vrtx.com",
-   "src": "h1b"
-  },
-  {
    "type": "icims",
    "token": "waters",
    "url": "careers-waters.icims.com",
@@ -15330,14 +15288,6 @@
    "src": "seed"
   },
   {
-   "type": "ashby",
-   "token": "sema4.ai",
-   "url": "jobs.ashbyhq.com/sema4.ai",
-   "label": "Sema4.ai",
-   "website": "sema4.ai",
-   "src": "seed"
-  },
-  {
    "type": "gh",
    "token": "inflectionai",
    "url": "boards.greenhouse.io/embed/job_board/js?for=inflectionai",
@@ -15428,6 +15378,16 @@
    "label": "BROOKHAVEN NATIONAL LABORATORY",
    "website": "bnl.gov",
    "page": "https://www.bnl.gov/careers/",
+   "src": "h1b"
+  },
+  {
+   "type": "workday",
+   "token": "lseg.wd3.myworkdayjobs.com",
+   "url": "lseg.wd3.myworkdayjobs.com/Careers",
+   "site": "Careers",
+   "label": "REFINITIV US LLC",
+   "website": "refinitiv.cn",
+   "page": "https://www.lseg.com/en/careers",
    "src": "h1b"
   },
   {
@@ -75941,6 +75901,38 @@
    "crawledAt": 1798538257269
   },
   {
+   "title": "German Freelance AI Data Annotator (Alignment)",
+   "url": "https://perit.ai/careers/german-freelance-alignment",
+   "datePosted": "2026-12-17",
+   "locations": [
+    "Remote"
+   ],
+   "employmentType": "CONTRACTOR",
+   "startDate": null,
+   "via": "jsonld",
+   "company": "Perit.AI",
+   "website": "perit.ai",
+   "src": "yc",
+   "page": "https://perit.ai/careers",
+   "crawledAt": 1798578288510
+  },
+  {
+   "title": "German Freelance AI Data Annotator (Transcription)",
+   "url": "https://perit.ai/careers/german-freelance-transcription",
+   "datePosted": "2026-09-24",
+   "locations": [
+    "Remote"
+   ],
+   "employmentType": "CONTRACTOR",
+   "startDate": null,
+   "via": "jsonld",
+   "company": "Perit.AI",
+   "website": "perit.ai",
+   "src": "yc",
+   "page": "https://perit.ai/careers",
+   "crawledAt": 1798578288510
+  },
+  {
    "title": "Senior Applied ML Engineer, CV Evaluation & Production Quality",
    "url": "https://verdun.ai/careers/evals-engineer",
    "datePosted": null,
@@ -127683,6 +127675,216 @@
    "crawledAt": 1798540844095
   },
   {
+   "title": "Computer Systems Analyst",
+   "url": "https://www.visionet.com/job#computer-systems-analyst",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "VISIONET SYSTEMS INC",
+   "website": "visionet.com",
+   "src": "h1b",
+   "page": "https://www.visionet.com/de-DE/careers",
+   "crawledAt": 1798578288044
+  },
+  {
+   "title": "Business Analyst",
+   "url": "https://www.visionet.com/job#business-analyst",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "VISIONET SYSTEMS INC",
+   "website": "visionet.com",
+   "src": "h1b",
+   "page": "https://www.visionet.com/de-DE/careers",
+   "crawledAt": 1798578288044
+  },
+  {
+   "title": "Software Engineer",
+   "url": "https://www.visionet.com/job#software-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "VISIONET SYSTEMS INC",
+   "website": "visionet.com",
+   "src": "h1b",
+   "page": "https://www.visionet.com/de-DE/careers",
+   "crawledAt": 1798578288044
+  },
+  {
+   "title": "Project Management Specialist",
+   "url": "https://www.visionet.com/job#project-management-specialist",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "VISIONET SYSTEMS INC",
+   "website": "visionet.com",
+   "src": "h1b",
+   "page": "https://www.visionet.com/de-DE/careers",
+   "crawledAt": 1798578288044
+  },
+  {
+   "title": "Chief Information Security Officer (CISO)",
+   "url": "https://www.visionet.com/job#chief-information-security-officer-ciso-",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "VISIONET SYSTEMS INC",
+   "website": "visionet.com",
+   "src": "h1b",
+   "page": "https://www.visionet.com/de-DE/careers",
+   "crawledAt": 1798578288044
+  },
+  {
+   "title": "Senior Architect",
+   "url": "https://www.visionet.com/job#senior-architect",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "VISIONET SYSTEMS INC",
+   "website": "visionet.com",
+   "src": "h1b",
+   "page": "https://www.visionet.com/de-DE/careers",
+   "crawledAt": 1798578288044
+  },
+  {
+   "title": "Advisory Software Engineer",
+   "url": "https://www.visionet.com/job#advisory-software-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "VISIONET SYSTEMS INC",
+   "website": "visionet.com",
+   "src": "h1b",
+   "page": "https://www.visionet.com/de-DE/careers",
+   "crawledAt": 1798578288044
+  },
+  {
+   "title": "Software Developer",
+   "url": "https://www.visionet.com/job#software-developer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "VISIONET SYSTEMS INC",
+   "website": "visionet.com",
+   "src": "h1b",
+   "page": "https://www.visionet.com/de-DE/careers",
+   "crawledAt": 1798578288044
+  },
+  {
+   "title": "Functional Consultant",
+   "url": "https://www.visionet.com/job#functional-consultant",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "VISIONET SYSTEMS INC",
+   "website": "visionet.com",
+   "src": "h1b",
+   "page": "https://www.visionet.com/de-DE/careers",
+   "crawledAt": 1798578288044
+  },
+  {
+   "title": "Technical Architect / Technical Lead",
+   "url": "https://www.visionet.com/job#technical-architect-technical-lead",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "VISIONET SYSTEMS INC",
+   "website": "visionet.com",
+   "src": "h1b",
+   "page": "https://www.visionet.com/de-DE/careers",
+   "crawledAt": 1798578288044
+  },
+  {
+   "title": "Solution Architect",
+   "url": "https://www.visionet.com/job#solution-architect",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "VISIONET SYSTEMS INC",
+   "website": "visionet.com",
+   "src": "h1b",
+   "page": "https://www.visionet.com/de-DE/careers",
+   "crawledAt": 1798578288044
+  },
+  {
+   "title": "Principal Consultant",
+   "url": "https://www.visionet.com/job#principal-consultant",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "VISIONET SYSTEMS INC",
+   "website": "visionet.com",
+   "src": "h1b",
+   "page": "https://www.visionet.com/de-DE/careers",
+   "crawledAt": 1798578288044
+  },
+  {
+   "title": "Project Manager",
+   "url": "https://www.visionet.com/job#project-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "VISIONET SYSTEMS INC",
+   "website": "visionet.com",
+   "src": "h1b",
+   "page": "https://www.visionet.com/de-DE/careers",
+   "crawledAt": 1798578288044
+  },
+  {
+   "title": "Senior Director",
+   "url": "https://www.visionet.com/job#senior-director",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "VISIONET SYSTEMS INC",
+   "website": "visionet.com",
+   "src": "h1b",
+   "page": "https://www.visionet.com/de-DE/careers",
+   "crawledAt": 1798578288044
+  },
+  {
+   "title": "BPO Post Closing Associate",
+   "url": "https://www.visionet.com/job#bpo-post-closing-associate",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "VISIONET SYSTEMS INC",
+   "website": "visionet.com",
+   "src": "h1b",
+   "page": "https://www.visionet.com/de-DE/careers",
+   "crawledAt": 1798578288044
+  },
+  {
    "title": "Full Stack Developer – Java 17/21 & React",
    "url": "https://technumen.com/careers#full-stack-developer-java-17-21-react",
    "datePosted": null,
@@ -127720,6 +127922,216 @@
    "website": "technumen.com",
    "src": "h1b",
    "crawledAt": 1798540841310
+  },
+  {
+   "title": "Software Developer",
+   "url": "https://tanishasystems.com/currentopenings.html#software-developer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "TANISHA SYSTEMS INC",
+   "website": "tanishasystems.com",
+   "src": "h1b",
+   "page": "https://tanishasystems.com/joinus.html",
+   "crawledAt": 1798578287525
+  },
+  {
+   "title": "Job Opening for Software Developer (6 Openings)",
+   "url": "https://tanishasystems.com/currentopenings.html#job-opening-for-software-developer-6-openings-",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "TANISHA SYSTEMS INC",
+   "website": "tanishasystems.com",
+   "src": "h1b",
+   "page": "https://tanishasystems.com/joinus.html",
+   "crawledAt": 1798578287525
+  },
+  {
+   "title": "Project Manager",
+   "url": "https://tanishasystems.com/currentopenings.html#project-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "TANISHA SYSTEMS INC",
+   "website": "tanishasystems.com",
+   "src": "h1b",
+   "page": "https://tanishasystems.com/joinus.html",
+   "crawledAt": 1798578287525
+  },
+  {
+   "title": "Job Opening for Project Manager (1 Openings)",
+   "url": "https://tanishasystems.com/currentopenings.html#job-opening-for-project-manager-1-openings-",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "TANISHA SYSTEMS INC",
+   "website": "tanishasystems.com",
+   "src": "h1b",
+   "page": "https://tanishasystems.com/joinus.html",
+   "crawledAt": 1798578287525
+  },
+  {
+   "title": "Business Analyst",
+   "url": "https://tanishasystems.com/currentopenings.html#business-analyst",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "TANISHA SYSTEMS INC",
+   "website": "tanishasystems.com",
+   "src": "h1b",
+   "page": "https://tanishasystems.com/joinus.html",
+   "crawledAt": 1798578287525
+  },
+  {
+   "title": "Business Analyst (1 Openings)",
+   "url": "https://tanishasystems.com/currentopenings.html#business-analyst-1-openings-",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "TANISHA SYSTEMS INC",
+   "website": "tanishasystems.com",
+   "src": "h1b",
+   "page": "https://tanishasystems.com/joinus.html",
+   "crawledAt": 1798578287525
+  },
+  {
+   "title": "Software Engineer",
+   "url": "https://tanishasystems.com/currentopenings.html#software-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "TANISHA SYSTEMS INC",
+   "website": "tanishasystems.com",
+   "src": "h1b",
+   "page": "https://tanishasystems.com/joinus.html",
+   "crawledAt": 1798578287525
+  },
+  {
+   "title": "Industrial Cybersecurity Engineer",
+   "url": "https://tanishasystems.com/currentopenings.html#industrial-cybersecurity-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "TANISHA SYSTEMS INC",
+   "website": "tanishasystems.com",
+   "src": "h1b",
+   "page": "https://tanishasystems.com/joinus.html",
+   "crawledAt": 1798578287525
+  },
+  {
+   "title": "Industrial Engineer",
+   "url": "https://tanishasystems.com/currentopenings.html#industrial-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "TANISHA SYSTEMS INC",
+   "website": "tanishasystems.com",
+   "src": "h1b",
+   "page": "https://tanishasystems.com/joinus.html",
+   "crawledAt": 1798578287525
+  },
+  {
+   "title": "Application Architect",
+   "url": "https://tanishasystems.com/currentopenings.html#application-architect",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "TANISHA SYSTEMS INC",
+   "website": "tanishasystems.com",
+   "src": "h1b",
+   "page": "https://tanishasystems.com/joinus.html",
+   "crawledAt": 1798578287525
+  },
+  {
+   "title": "Azure Data Engineer",
+   "url": "https://tanishasystems.com/currentopenings.html#azure-data-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "TANISHA SYSTEMS INC",
+   "website": "tanishasystems.com",
+   "src": "h1b",
+   "page": "https://tanishasystems.com/joinus.html",
+   "crawledAt": 1798578287525
+  },
+  {
+   "title": "Functional Project Manager",
+   "url": "https://tanishasystems.com/currentopenings.html#functional-project-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "TANISHA SYSTEMS INC",
+   "website": "tanishasystems.com",
+   "src": "h1b",
+   "page": "https://tanishasystems.com/joinus.html",
+   "crawledAt": 1798578287525
+  },
+  {
+   "title": "Job Opening for Business Analyst(6 Openings)",
+   "url": "https://tanishasystems.com/currentopenings.html#job-opening-for-business-analyst-6-openings-",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "TANISHA SYSTEMS INC",
+   "website": "tanishasystems.com",
+   "src": "h1b",
+   "page": "https://tanishasystems.com/joinus.html",
+   "crawledAt": 1798578287525
+  },
+  {
+   "title": "Job Opening for Software Engineer (1 Openings)",
+   "url": "https://tanishasystems.com/currentopenings.html#job-opening-for-software-engineer-1-openings-",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "TANISHA SYSTEMS INC",
+   "website": "tanishasystems.com",
+   "src": "h1b",
+   "page": "https://tanishasystems.com/joinus.html",
+   "crawledAt": 1798578287525
+  },
+  {
+   "title": "Software Architect",
+   "url": "https://tanishasystems.com/currentopenings.html#software-architect",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "TANISHA SYSTEMS INC",
+   "website": "tanishasystems.com",
+   "src": "h1b",
+   "page": "https://tanishasystems.com/joinus.html",
+   "crawledAt": 1798578287525
   },
   {
    "title": "Junior Data Analyst",
@@ -127788,6 +128200,90 @@
    "src": "h1b",
    "page": "https://cymasys.com/jobs",
    "crawledAt": 1798575851723
+  },
+  {
+   "title": "Lead MS D365 Technical Consultant",
+   "url": "https://www.neurealm.com/about-us/openings/#lead-ms-d365-technical-consultant",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "GAVS TECHNOLOGIES NA INC",
+   "website": "gavstech.com",
+   "src": "h1b",
+   "page": "https://www.neurealm.com/about-us/openings/",
+   "crawledAt": 1798578290438
+  },
+  {
+   "title": "Dev Ops - Build & Release Engineer",
+   "url": "https://www.neurealm.com/about-us/openings/#dev-ops-build-release-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "GAVS TECHNOLOGIES NA INC",
+   "website": "gavstech.com",
+   "src": "h1b",
+   "page": "https://www.neurealm.com/about-us/openings/",
+   "crawledAt": 1798578290438
+  },
+  {
+   "title": "Lead - Dotnet Developer",
+   "url": "https://www.neurealm.com/about-us/openings/#lead-dotnet-developer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "GAVS TECHNOLOGIES NA INC",
+   "website": "gavstech.com",
+   "src": "h1b",
+   "page": "https://www.neurealm.com/about-us/openings/",
+   "crawledAt": 1798578290438
+  },
+  {
+   "title": "Program Manager",
+   "url": "https://www.neurealm.com/about-us/openings/#program-manager",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "GAVS TECHNOLOGIES NA INC",
+   "website": "gavstech.com",
+   "src": "h1b",
+   "page": "https://www.neurealm.com/about-us/openings/",
+   "crawledAt": 1798578290438
+  },
+  {
+   "title": "Lead Databricks Engineer",
+   "url": "https://www.neurealm.com/about-us/openings/#lead-databricks-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "GAVS TECHNOLOGIES NA INC",
+   "website": "gavstech.com",
+   "src": "h1b",
+   "page": "https://www.neurealm.com/about-us/openings/",
+   "crawledAt": 1798578290438
+  },
+  {
+   "title": "Lead GCP Devops Engineer",
+   "url": "https://www.neurealm.com/about-us/openings/#lead-gcp-devops-engineer",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "GAVS TECHNOLOGIES NA INC",
+   "website": "gavstech.com",
+   "src": "h1b",
+   "page": "https://www.neurealm.com/about-us/openings/",
+   "crawledAt": 1798578290438
   },
   {
    "title": "Business Analyst",
@@ -288498,7 +288994,7 @@
    "company": "IGNITHO TECHNOLOGIES INC",
    "website": "ignitho.com",
    "src": "h1b",
-   "crawledAt": 1798477140242
+   "crawledAt": 1798578300697
   },
   {
    "title": "Team Lead",
@@ -288525,7 +289021,7 @@
    "company": "INIMMUNE CORPORATION",
    "website": "inimmune.com",
    "src": "h1b",
-   "crawledAt": 1798477140053
+   "crawledAt": 1798578297975
   },
   {
    "title": "IT Recruiter",
@@ -288612,19 +289108,6 @@
    "crawledAt": 1798540531652
   },
   {
-   "title": "Relationship Manager",
-   "url": "https://www.itrustcapital.com/careers#relationship-manager",
-   "datePosted": null,
-   "locations": [],
-   "employmentType": null,
-   "startDate": null,
-   "via": "text",
-   "company": "ITRUSTCAPITAL INC",
-   "website": "itrustcapital.com",
-   "src": "h1b",
-   "crawledAt": 1798477148469
-  },
-  {
    "title": "Naviam Planner",
    "url": "https://www.naviam.io/company/careers#naviam-planner",
    "datePosted": null,
@@ -288635,7 +289118,7 @@
    "company": "INTERPRO SOLUTIONS LLC",
    "website": "interprosoft.com",
    "src": "h1b",
-   "crawledAt": 1798477149280
+   "crawledAt": 1798578310210
   },
   {
    "title": "Websphere Administrator",
@@ -288648,7 +289131,7 @@
    "company": "IPLUS GLOBAL USA LLC",
    "website": "iplusglobal.com",
    "src": "h1b",
-   "crawledAt": 1798477160304
+   "crawledAt": 1798578317532
   },
   {
    "title": "Business Analyst",
@@ -288661,7 +289144,7 @@
    "company": "IPLUS GLOBAL USA LLC",
    "website": "iplusglobal.com",
    "src": "h1b",
-   "crawledAt": 1798477160304
+   "crawledAt": 1798578317532
   },
   {
    "title": "Senior Consultant (Approx. 3-4 years)",
@@ -288674,7 +289157,7 @@
    "company": "KAIZEN INSTITUTE CONSULTING GROUP AMERICA LLC",
    "website": "kaizen.com",
    "src": "h1b",
-   "crawledAt": 1798477155945
+   "crawledAt": 1798578318241
   },
   {
    "title": "Senior Designer",
@@ -288687,7 +289170,7 @@
    "company": "KIMBERLEY HARRISON INTERIORS LLC",
    "website": "kimberleyharrison.com",
    "src": "h1b",
-   "crawledAt": 1798477161507
+   "crawledAt": 1798578324015
   },
   {
    "title": "Associate Designer",
@@ -288700,7 +289183,7 @@
    "company": "KIMBERLEY HARRISON INTERIORS LLC",
    "website": "kimberleyharrison.com",
    "src": "h1b",
-   "crawledAt": 1798477161507
+   "crawledAt": 1798578324015
   },
   {
    "title": "Junior Designer",
@@ -288713,7 +289196,7 @@
    "company": "KIMBERLEY HARRISON INTERIORS LLC",
    "website": "kimberleyharrison.com",
    "src": "h1b",
-   "crawledAt": 1798477161507
+   "crawledAt": 1798578324015
   },
   {
    "title": "Use SSH and a text editor",
@@ -288768,7 +289251,7 @@
    "company": "KINETECH CLOUD LLC",
    "website": "kinetechcloud.com",
    "src": "h1b",
-   "crawledAt": 1798477166074
+   "crawledAt": 1798578324100
   },
   {
    "title": "Qualitative & Quantitative Research Intern",
@@ -288781,7 +289264,7 @@
    "company": "KNOWCLICK LLC",
    "website": "knowclick.com",
    "src": "h1b",
-   "crawledAt": 1798477170303
+   "crawledAt": 1798578333658
   },
   {
    "title": "Senior Site Development Engineer",
@@ -288794,7 +289277,7 @@
    "company": "LANDIS EVANS PARTNERS INC",
    "website": "landisevans.com",
    "src": "h1b",
-   "crawledAt": 1798477169466
+   "crawledAt": 1798578327755
   },
   {
    "title": "Project Site Development Engineer",
@@ -288807,7 +289290,7 @@
    "company": "LANDIS EVANS PARTNERS INC",
    "website": "landisevans.com",
    "src": "h1b",
-   "crawledAt": 1798477169466
+   "crawledAt": 1798578327755
   },
   {
    "title": "Roadway Design Engineer",
@@ -288820,7 +289303,7 @@
    "company": "LANDIS EVANS PARTNERS INC",
    "website": "landisevans.com",
    "src": "h1b",
-   "crawledAt": 1798477169466
+   "crawledAt": 1798578327755
   },
   {
    "title": "Roadway/Traffic Design Engineer",
@@ -288833,7 +289316,7 @@
    "company": "LANDIS EVANS PARTNERS INC",
    "website": "landisevans.com",
    "src": "h1b",
-   "crawledAt": 1798477169466
+   "crawledAt": 1798578327755
   },
   {
    "title": "Transportation Planner",
@@ -288846,7 +289329,7 @@
    "company": "LANDIS EVANS PARTNERS INC",
    "website": "landisevans.com",
    "src": "h1b",
-   "crawledAt": 1798477169466
+   "crawledAt": 1798578327755
   },
   {
    "title": "Staff Civil Engineer",
@@ -288859,7 +289342,7 @@
    "company": "LANDIS EVANS PARTNERS INC",
    "website": "landisevans.com",
    "src": "h1b",
-   "crawledAt": 1798477169466
+   "crawledAt": 1798578327755
   },
   {
    "title": "Land Development Project Manager",
@@ -288872,7 +289355,7 @@
    "company": "LANDIS EVANS PARTNERS INC",
    "website": "landisevans.com",
    "src": "h1b",
-   "crawledAt": 1798477169466
+   "crawledAt": 1798578327755
   },
   {
    "title": "Junior Staff Engineer",
@@ -288885,7 +289368,7 @@
    "company": "LANDIS EVANS PARTNERS INC",
    "website": "landisevans.com",
    "src": "h1b",
-   "crawledAt": 1798477169466
+   "crawledAt": 1798578327755
   },
   {
    "title": "Software Engineer",
@@ -288898,7 +289381,7 @@
    "company": "LINODE LLC",
    "website": "linode.com",
    "src": "h1b",
-   "crawledAt": 1798477176200
+   "crawledAt": 1798578336139
   },
   {
    "title": "Network Architect",
@@ -288911,7 +289394,7 @@
    "company": "LINODE LLC",
    "website": "linode.com",
    "src": "h1b",
-   "crawledAt": 1798477176200
+   "crawledAt": 1798578336139
   },
   {
    "title": "Technical Project Manager",
@@ -288924,7 +289407,7 @@
    "company": "LINODE LLC",
    "website": "linode.com",
    "src": "h1b",
-   "crawledAt": 1798477176200
+   "crawledAt": 1798578336139
   },
   {
    "title": "Senior Solutions Architect",
@@ -288937,7 +289420,7 @@
    "company": "LINODE LLC",
    "website": "linode.com",
    "src": "h1b",
-   "crawledAt": 1798477176200
+   "crawledAt": 1798578336139
   },
   {
    "title": "Senior Software Engineer",
@@ -288950,7 +289433,7 @@
    "company": "LINODE LLC",
    "website": "linode.com",
    "src": "h1b",
-   "crawledAt": 1798477176200
+   "crawledAt": 1798578336139
   },
   {
    "title": "Major Account Executive",
@@ -288963,7 +289446,7 @@
    "company": "LINODE LLC",
    "website": "linode.com",
    "src": "h1b",
-   "crawledAt": 1798477176200
+   "crawledAt": 1798578336139
   },
   {
    "title": "Security Sales Specialist",
@@ -288976,7 +289459,7 @@
    "company": "LINODE LLC",
    "website": "linode.com",
    "src": "h1b",
-   "crawledAt": 1798477176200
+   "crawledAt": 1798578336139
   },
   {
    "title": "Estimating Associate",
@@ -288989,7 +289472,7 @@
    "company": "KRAUS-MANNING INC DBA KMI INTL",
    "website": "kmiintl.com",
    "src": "h1b",
-   "crawledAt": 1798477182522
+   "crawledAt": 1798578344955
   },
   {
    "title": "Facilities Design Manager",
@@ -289002,7 +289485,7 @@
    "company": "KRAUS-MANNING INC DBA KMI INTL",
    "website": "kmiintl.com",
    "src": "h1b",
-   "crawledAt": 1798477182522
+   "crawledAt": 1798578344955
   },
   {
    "title": "Project Coordinator",
@@ -289015,7 +289498,7 @@
    "company": "KRAUS-MANNING INC DBA KMI INTL",
    "website": "kmiintl.com",
    "src": "h1b",
-   "crawledAt": 1798477182522
+   "crawledAt": 1798578344955
   },
   {
    "title": "Senior Project Manager",
@@ -289028,7 +289511,7 @@
    "company": "KRAUS-MANNING INC DBA KMI INTL",
    "website": "kmiintl.com",
    "src": "h1b",
-   "crawledAt": 1798477182522
+   "crawledAt": 1798578344955
   },
   {
    "title": "Project Manager",
@@ -289041,7 +289524,7 @@
    "company": "KRAUS-MANNING INC DBA KMI INTL",
    "website": "kmiintl.com",
    "src": "h1b",
-   "crawledAt": 1798477182522
+   "crawledAt": 1798578344955
   },
   {
    "title": "Senior Construction Manager",
@@ -289054,7 +289537,7 @@
    "company": "KRAUS-MANNING INC DBA KMI INTL",
    "website": "kmiintl.com",
    "src": "h1b",
-   "crawledAt": 1798477182522
+   "crawledAt": 1798578344955
   },
   {
    "title": "Construction Manager",
@@ -289067,7 +289550,7 @@
    "company": "KRAUS-MANNING INC DBA KMI INTL",
    "website": "kmiintl.com",
    "src": "h1b",
-   "crawledAt": 1798477182522
+   "crawledAt": 1798578344955
   },
   {
    "title": "Staff / Lead Data Engineer",
@@ -289080,7 +289563,7 @@
    "company": "MACROXSTUDIO INC",
    "website": "macrox.ai",
    "src": "h1b",
-   "crawledAt": 1798477179292
+   "crawledAt": 1798578339613
   },
   {
    "title": "Senior Strategist",
@@ -289093,7 +289576,7 @@
    "company": "MACROXSTUDIO INC",
    "website": "macrox.ai",
    "src": "h1b",
-   "crawledAt": 1798477179292
+   "crawledAt": 1798578339613
   },
   {
    "title": "Graphic Designer",
@@ -289106,7 +289589,7 @@
    "company": "LUDLOW KINGSLEY LLC",
    "website": "ludlowkingsley.com",
    "src": "h1b",
-   "crawledAt": 1798477182990
+   "crawledAt": 1798578342653
   },
   {
    "title": "Visual Merchandising Lead- (CA) Melrose",
@@ -289119,7 +289602,7 @@
    "company": "LOS ANGELES APPAREL INC",
    "website": "losangelesapparel.net",
    "src": "h1b",
-   "crawledAt": 1798477195620
+   "crawledAt": 1798578355867
   },
   {
    "title": "Retail Operations Coordinator",
@@ -289132,7 +289615,7 @@
    "company": "LOS ANGELES APPAREL INC",
    "website": "losangelesapparel.net",
    "src": "h1b",
-   "crawledAt": 1798477195620
+   "crawledAt": 1798578355867
   },
   {
    "title": "Customer Service Associate",
@@ -289145,7 +289628,7 @@
    "company": "LOS ANGELES APPAREL INC",
    "website": "losangelesapparel.net",
    "src": "h1b",
-   "crawledAt": 1798477195620
+   "crawledAt": 1798578355867
   },
   {
    "title": "Junior Backend Developer",
@@ -289158,7 +289641,7 @@
    "company": "LOS ANGELES APPAREL INC",
    "website": "losangelesapparel.net",
    "src": "h1b",
-   "crawledAt": 1798477195620
+   "crawledAt": 1798578355867
   },
   {
    "title": "Junior Project Manager",
@@ -289171,7 +289654,7 @@
    "company": "LOS ANGELES APPAREL INC",
    "website": "losangelesapparel.net",
    "src": "h1b",
-   "crawledAt": 1798477195620
+   "crawledAt": 1798578355867
   },
   {
    "title": "Junior Business Analyst",
@@ -289184,7 +289667,7 @@
    "company": "LOS ANGELES APPAREL INC",
    "website": "losangelesapparel.net",
    "src": "h1b",
-   "crawledAt": 1798477195620
+   "crawledAt": 1798578355867
   },
   {
    "title": "Junior Recruiter",
@@ -289197,7 +289680,7 @@
    "company": "LOS ANGELES APPAREL INC",
    "website": "losangelesapparel.net",
    "src": "h1b",
-   "crawledAt": 1798477195620
+   "crawledAt": 1798578355867
   },
   {
    "title": "Accounts Payable Specialist",
@@ -289210,7 +289693,7 @@
    "company": "LOS ANGELES APPAREL INC",
    "website": "losangelesapparel.net",
    "src": "h1b",
-   "crawledAt": 1798477195620
+   "crawledAt": 1798578355867
   },
   {
    "title": "Warehouse Associate",
@@ -289223,7 +289706,7 @@
    "company": "LOS ANGELES APPAREL INC",
    "website": "losangelesapparel.net",
    "src": "h1b",
-   "crawledAt": 1798477195620
+   "crawledAt": 1798578355867
   },
   {
    "title": "Inventory Associate - Raw Materials (Bi-lingual)",
@@ -289236,11 +289719,11 @@
    "company": "LOS ANGELES APPAREL INC",
    "website": "losangelesapparel.net",
    "src": "h1b",
-   "crawledAt": 1798477195620
+   "crawledAt": 1798578355867
   },
   {
    "title": "Graphic Web Designer",
-   "url": "https://lyncistech.com/career/job-details/eyJpdiI6Ikp5VjR3bW5zMTVtNVdsa2x2RmR2U0E9PSIsInZhbHVlIjoidGZENUlSdEY0VlBWRjFqUXpIaHFkdz09IiwibWFjIjoiYzM4YmFlZmQ1N2EyNDY1ZWFkN2Y0NDA5ZTNlMDQwZjc1ZWFlNTFkNjUyNTY2NGExMjU2NjZhZjBiMWRjZWQ3OCIsInRhZyI6IiJ9",
+   "url": "https://lyncistech.com/career/job-details/eyJpdiI6IlJtYUNIRnYzKzFkWWZ5ZkNwUmhUQVE9PSIsInZhbHVlIjoiSWNCZ2oyVThBblVZTTgrTlRMUG5lUT09IiwibWFjIjoiMWFkZDBmZjI2YTVlZjUwNmM0NzkxMDE2NDdlYzE2ODY3MGUyY2ZkMTcxMGE0MzI0Y2Q5ODQ1NDc3Y2E1ZTg0NiIsInRhZyI6IiJ9",
    "datePosted": null,
    "locations": [],
    "employmentType": null,
@@ -289249,11 +289732,11 @@
    "company": "LYNCIS TECHNOLOGIES INC",
    "website": "lyncistech.com",
    "src": "h1b",
-   "crawledAt": 1798477185614
+   "crawledAt": 1798578347231
   },
   {
    "title": "HTML Developer (1 - 2 Yrs Exp.)",
-   "url": "https://lyncistech.com/career/job-details/eyJpdiI6InZDb1NrM1ozMGN5aWswLzBzc09HL2c9PSIsInZhbHVlIjoiQTFFUUJBcWJkZzZIQlVKWGpPMlJWZz09IiwibWFjIjoiYjNiZGUwMGFjODE2MGJiOTkwMzVkYmQzMzY5ZjE2NGRmMDY0YjI2MWI5YzM1ZGIzODE1ZmE1NzYyNzA1NDQwMSIsInRhZyI6IiJ9",
+   "url": "https://lyncistech.com/career/job-details/eyJpdiI6Ikhncm1yVDFmaGwxaFdxQmlCUW9zcUE9PSIsInZhbHVlIjoiUVNSOFlKcVNTZ2JrRHJLOEFBalJNQT09IiwibWFjIjoiYmNjMDI0MTgyY2Y2YjU0NTcyY2QyZGZjYTFkYTU1OTM5NTU1ZmM1YWFlMWE3YTA2MjU4ODhiOTNhOTBjYzQxYSIsInRhZyI6IiJ9",
    "datePosted": null,
    "locations": [],
    "employmentType": null,
@@ -289262,11 +289745,11 @@
    "company": "LYNCIS TECHNOLOGIES INC",
    "website": "lyncistech.com",
    "src": "h1b",
-   "crawledAt": 1798477185614
+   "crawledAt": 1798578347231
   },
   {
    "title": "Sr. Shopify Developer",
-   "url": "https://lyncistech.com/career/job-details/eyJpdiI6IkE4Nit5VzRPRUlwSTZuM0lxVFdxdEE9PSIsInZhbHVlIjoib3VmcUNZZU5oWjZVaHZhVkpuR2p5UT09IiwibWFjIjoiZTg1OGIxYmVmN2FlYTk0ODU1NTc0YjM2YmY1NWZmYjFiZGNiYTkyYjgxODM0Yjk0OGY2ODJiYmUwNDUxZDZhNCIsInRhZyI6IiJ9",
+   "url": "https://lyncistech.com/career/job-details/eyJpdiI6Ik9GK0FTeTQxb3FvTnhmNDdFVFdiV1E9PSIsInZhbHVlIjoiTmVGWU9FMnkvSUpibkNlaVJkMjRxdz09IiwibWFjIjoiYTIwM2QwODdhMDBkMDRhNTY0NWJhNzY5NjQ1MzBhMWMzM2RhYTAxNzU0NDAwM2IwNmY3YTY5NTYwYTM0MWRlOCIsInRhZyI6IiJ9",
    "datePosted": null,
    "locations": [],
    "employmentType": null,
@@ -289275,7 +289758,7 @@
    "company": "LYNCIS TECHNOLOGIES INC",
    "website": "lyncistech.com",
    "src": "h1b",
-   "crawledAt": 1798477185614
+   "crawledAt": 1798578347231
   },
   {
    "title": "User Acquisition Manager",
@@ -289288,7 +289771,7 @@
    "company": "MAINFRAME GROUP INC D/B/A HIFI FIN",
    "website": "mainframemr.com",
    "src": "h1b",
-   "crawledAt": 1798477192810
+   "crawledAt": 1798578355455
   },
   {
    "title": "Junior Operations Manager (not available anymore)",
@@ -289301,7 +289784,7 @@
    "company": "MAINFRAME GROUP INC D/B/A HIFI FIN",
    "website": "mainframemr.com",
    "src": "h1b",
-   "crawledAt": 1798477192810
+   "crawledAt": 1798578355455
   },
   {
    "title": "Operations Manager (not available anymore)",
@@ -289314,7 +289797,7 @@
    "company": "MAINFRAME GROUP INC D/B/A HIFI FIN",
    "website": "mainframemr.com",
    "src": "h1b",
-   "crawledAt": 1798477192810
+   "crawledAt": 1798578355455
   },
   {
    "title": "Senior Marketing Manager",
@@ -289327,7 +289810,7 @@
    "company": "MANAGEMENT INSIGHT TECHNOLOGIES INC",
    "website": "mgtinsight.com",
    "src": "h1b",
-   "crawledAt": 1798477200442
+   "crawledAt": 1798578363213
   },
   {
    "title": "Senior Manager, Marketing Research",
@@ -289340,7 +289823,7 @@
    "company": "MANAGEMENT INSIGHT TECHNOLOGIES INC",
    "website": "mgtinsight.com",
    "src": "h1b",
-   "crawledAt": 1798477200442
+   "crawledAt": 1798578363213
   },
   {
    "title": "Global Marketing Manager",
@@ -289353,7 +289836,7 @@
    "company": "MANAGEMENT INSIGHT TECHNOLOGIES INC",
    "website": "mgtinsight.com",
    "src": "h1b",
-   "crawledAt": 1798477200442
+   "crawledAt": 1798578363213
   },
   {
    "title": "Audit Intern",
@@ -289366,7 +289849,7 @@
    "company": "MCNAIR MCLEMORE MIDDLEBROOKS & CO",
    "website": "mmmcpa.com",
    "src": "h1b",
-   "crawledAt": 1798477200524
+   "crawledAt": 1798578360459
   },
   {
    "title": "Tax Intern",
@@ -289379,7 +289862,7 @@
    "company": "MCNAIR MCLEMORE MIDDLEBROOKS & CO",
    "website": "mmmcpa.com",
    "src": "h1b",
-   "crawledAt": 1798477200524
+   "crawledAt": 1798578360459
   },
   {
    "title": "Marketing & Communications Coordinator",
@@ -289392,7 +289875,7 @@
    "company": "MARKETING MAVEN PUBLIC RELATIONS I",
    "website": "marketingmavenconsulting.com",
    "src": "h1b",
-   "crawledAt": 1798477207789
+   "crawledAt": 1798578368773
   },
   {
    "title": "Big Data / Hadoop Developer - Texas",
@@ -289405,7 +289888,7 @@
    "company": "MARVEL TECH GROUPS INC",
    "website": "marveltechgroups.com",
    "src": "h1b",
-   "crawledAt": 1798477213360
+   "crawledAt": 1798578375538
   },
   {
    "title": "Senior Java Developer - North Carolina",
@@ -289418,7 +289901,7 @@
    "company": "MARVEL TECH GROUPS INC",
    "website": "marveltechgroups.com",
    "src": "h1b",
-   "crawledAt": 1798477213360
+   "crawledAt": 1798578375538
   },
   {
    "title": "Master Data Management Developer - Minneapolis",
@@ -289431,7 +289914,7 @@
    "company": "MARVEL TECH GROUPS INC",
    "website": "marveltechgroups.com",
    "src": "h1b",
-   "crawledAt": 1798477213360
+   "crawledAt": 1798578375538
   },
   {
    "title": "Oracle Identity and Access Management Developer - North Carolina",
@@ -289444,7 +289927,7 @@
    "company": "MARVEL TECH GROUPS INC",
    "website": "marveltechgroups.com",
    "src": "h1b",
-   "crawledAt": 1798477213360
+   "crawledAt": 1798578375538
   },
   {
    "title": "Oracle Applications Developer - Oklahoma",
@@ -289457,7 +289940,7 @@
    "company": "MARVEL TECH GROUPS INC",
    "website": "marveltechgroups.com",
    "src": "h1b",
-   "crawledAt": 1798477213360
+   "crawledAt": 1798578375538
   },
   {
    "title": "Oracle OBIEE and PL/SQL Developer - Oklahoma",
@@ -289470,7 +289953,7 @@
    "company": "MARVEL TECH GROUPS INC",
    "website": "marveltechgroups.com",
    "src": "h1b",
-   "crawledAt": 1798477213360
+   "crawledAt": 1798578375538
   },
   {
    "title": "iOS Mobile Developer - Remote",
@@ -289483,7 +289966,7 @@
    "company": "MARVEL TECH GROUPS INC",
    "website": "marveltechgroups.com",
    "src": "h1b",
-   "crawledAt": 1798477213360
+   "crawledAt": 1798578375538
   },
   {
    "title": "Oracle PL/SQL Developer - Oklahoma",
@@ -289496,7 +289979,7 @@
    "company": "MARVEL TECH GROUPS INC",
    "website": "marveltechgroups.com",
    "src": "h1b",
-   "crawledAt": 1798477213360
+   "crawledAt": 1798578375538
   },
   {
    "title": "Azure Cloud Developer - Remote",
@@ -289509,7 +289992,7 @@
    "company": "MARVEL TECH GROUPS INC",
    "website": "marveltechgroups.com",
    "src": "h1b",
-   "crawledAt": 1798477213360
+   "crawledAt": 1798578375538
   },
   {
    "title": "AWS Data Engineer - Remote",
@@ -289522,7 +290005,7 @@
    "company": "MARVEL TECH GROUPS INC",
    "website": "marveltechgroups.com",
    "src": "h1b",
-   "crawledAt": 1798477213360
+   "crawledAt": 1798578375538
   },
   {
    "title": "ELECTRICAL ENGINEER",
@@ -289535,7 +290018,7 @@
    "company": "MEYERS PLUS ENGINEERS",
    "website": "meyersplus.com",
    "src": "h1b",
-   "crawledAt": 1798477211001
+   "crawledAt": 1798578372438
   },
   {
    "title": "SENIOR ELECTRICAL ENGINEER",
@@ -289548,7 +290031,7 @@
    "company": "MEYERS PLUS ENGINEERS",
    "website": "meyersplus.com",
    "src": "h1b",
-   "crawledAt": 1798477211001
+   "crawledAt": 1798578372438
   },
   {
    "title": "ELECTRICAL ASSOCIATE",
@@ -289561,7 +290044,7 @@
    "company": "MEYERS PLUS ENGINEERS",
    "website": "meyersplus.com",
    "src": "h1b",
-   "crawledAt": 1798477211001
+   "crawledAt": 1798578372438
   },
   {
    "title": "ELECTRICAL SENIOR ASSOCIATE",
@@ -289574,7 +290057,7 @@
    "company": "MEYERS PLUS ENGINEERS",
    "website": "meyersplus.com",
    "src": "h1b",
-   "crawledAt": 1798477211001
+   "crawledAt": 1798578372438
   },
   {
    "title": "Project Architect",
@@ -289587,7 +290070,7 @@
    "company": "MGA PARTNERS LLC",
    "website": "mgapartners.com",
    "src": "h1b",
-   "crawledAt": 1798477219537
+   "crawledAt": 1798578381116
   },
   {
    "title": "Engineering Manager",
@@ -289600,7 +290083,7 @@
    "company": "MMS ANALYTICS INC DBA TALON",
    "website": "talon.one",
    "src": "h1b",
-   "crawledAt": 1798477219672
+   "crawledAt": 1798578381314
   },
   {
    "title": "Product Lead",
@@ -289613,7 +290096,7 @@
    "company": "MMS ANALYTICS INC DBA TALON",
    "website": "talon.one",
    "src": "h1b",
-   "crawledAt": 1798477219672
+   "crawledAt": 1798578381314
   },
   {
    "title": "Senior Electrical Engineer",
@@ -289626,7 +290109,7 @@
    "company": "MPO SOLUTIONS LLC",
    "website": "mposolutions.net",
    "src": "h1b",
-   "crawledAt": 1798477222382
+   "crawledAt": 1798578383683
   },
   {
    "title": "Civil Engineering Lead, PE",
@@ -289639,7 +290122,7 @@
    "company": "MPO SOLUTIONS LLC",
    "website": "mposolutions.net",
    "src": "h1b",
-   "crawledAt": 1798477222382
+   "crawledAt": 1798578383683
   },
   {
    "title": "Engineering Director, Automotive · Teledyne FLIR",
@@ -289736,7 +290219,7 @@
    "company": "NEO TAX INC DBA NEO TAX",
    "website": "neotax.eu",
    "src": "h1b",
-   "crawledAt": 1798477392932
+   "crawledAt": 1798578728075
   },
   {
    "title": "Brand Strategist",
@@ -289749,7 +290232,7 @@
    "company": "NASCENT TECHNOLOGY LLC",
    "website": "nascent.com",
    "src": "h1b",
-   "crawledAt": 1798477225875
+   "crawledAt": 1798578387748
   },
   {
    "title": "Digital Marketing Manager",
@@ -289762,7 +290245,7 @@
    "company": "NASCENT TECHNOLOGY LLC",
    "website": "nascent.com",
    "src": "h1b",
-   "crawledAt": 1798477225875
+   "crawledAt": 1798578387748
   },
   {
    "title": "Web Developer",
@@ -289775,7 +290258,7 @@
    "company": "NASCENT TECHNOLOGY LLC",
    "website": "nascent.com",
    "src": "h1b",
-   "crawledAt": 1798477225875
+   "crawledAt": 1798578387748
   },
   {
    "title": "Marketing Specialist",
@@ -289788,7 +290271,7 @@
    "company": "NASCENT TECHNOLOGY LLC",
    "website": "nascent.com",
    "src": "h1b",
-   "crawledAt": 1798477225875
+   "crawledAt": 1798578387748
   },
   {
    "title": "Google Adwords Specialist",
@@ -289801,7 +290284,7 @@
    "company": "NASCENT TECHNOLOGY LLC",
    "website": "nascent.com",
    "src": "h1b",
-   "crawledAt": 1798477225875
+   "crawledAt": 1798578387748
   },
   {
    "title": "Community Manager",
@@ -289814,7 +290297,7 @@
    "company": "NASCENT TECHNOLOGY LLC",
    "website": "nascent.com",
    "src": "h1b",
-   "crawledAt": 1798477225875
+   "crawledAt": 1798578387748
   },
   {
    "title": "Engineering Manager",
@@ -289901,175 +290384,6 @@
    "crawledAt": 1798575679429
   },
   {
-   "title": "Process Scientist",
-   "url": "https://www.nextgeneration.ie/job/process-scientist-6120263",
-   "datePosted": null,
-   "locations": [],
-   "employmentType": null,
-   "startDate": null,
-   "via": "link",
-   "company": "NEXT GENERATION APPLICATIONS LLC",
-   "website": "nextgeneration.ie",
-   "src": "h1b",
-   "crawledAt": 1798477401640
-  },
-  {
-   "title": "QC Systems Specialist",
-   "url": "https://www.nextgeneration.ie/job/qc-systems-specialist-6120262",
-   "datePosted": null,
-   "locations": [],
-   "employmentType": null,
-   "startDate": null,
-   "via": "link",
-   "company": "NEXT GENERATION APPLICATIONS LLC",
-   "website": "nextgeneration.ie",
-   "src": "h1b",
-   "crawledAt": 1798477401640
-  },
-  {
-   "title": "Quality Assurance Specialist",
-   "url": "https://www.nextgeneration.ie/job/quality-assurance-specialist-6120256",
-   "datePosted": null,
-   "locations": [],
-   "employmentType": null,
-   "startDate": null,
-   "via": "link",
-   "company": "NEXT GENERATION APPLICATIONS LLC",
-   "website": "nextgeneration.ie",
-   "src": "h1b",
-   "crawledAt": 1798477401640
-  },
-  {
-   "title": "Manufacturing Bioprocess Associate",
-   "url": "https://www.nextgeneration.ie/job/manufacturing-bioprocess-associate-6120254",
-   "datePosted": null,
-   "locations": [],
-   "employmentType": null,
-   "startDate": null,
-   "via": "link",
-   "company": "NEXT GENERATION APPLICATIONS LLC",
-   "website": "nextgeneration.ie",
-   "src": "h1b",
-   "crawledAt": 1798477401640
-  },
-  {
-   "title": "Manufacturing Projects Scientist Engineer",
-   "url": "https://www.nextgeneration.ie/job/manufacturing-projects-scientist-engineer-6114227",
-   "datePosted": null,
-   "locations": [],
-   "employmentType": null,
-   "startDate": null,
-   "via": "link",
-   "company": "NEXT GENERATION APPLICATIONS LLC",
-   "website": "nextgeneration.ie",
-   "src": "h1b",
-   "crawledAt": 1798477401640
-  },
-  {
-   "title": "Quality Assurance Systems Specialist",
-   "url": "https://www.nextgeneration.ie/job/quality-assurance-systems-specialist-6114084",
-   "datePosted": null,
-   "locations": [],
-   "employmentType": null,
-   "startDate": null,
-   "via": "link",
-   "company": "NEXT GENERATION APPLICATIONS LLC",
-   "website": "nextgeneration.ie",
-   "src": "h1b",
-   "crawledAt": 1798477401640
-  },
-  {
-   "title": "Supply Chain Administrator",
-   "url": "https://www.nextgeneration.ie/job/supply-chain-administrator-6113486",
-   "datePosted": null,
-   "locations": [],
-   "employmentType": null,
-   "startDate": null,
-   "via": "link",
-   "company": "NEXT GENERATION APPLICATIONS LLC",
-   "website": "nextgeneration.ie",
-   "src": "h1b",
-   "crawledAt": 1798477401640
-  },
-  {
-   "title": "Manufacturing Lead Investigator",
-   "url": "https://www.nextgeneration.ie/job/manufacturing-lead-investigator-6109864",
-   "datePosted": null,
-   "locations": [],
-   "employmentType": null,
-   "startDate": null,
-   "via": "link",
-   "company": "NEXT GENERATION APPLICATIONS LLC",
-   "website": "nextgeneration.ie",
-   "src": "h1b",
-   "crawledAt": 1798477401640
-  },
-  {
-   "title": "Process Engineer - NPI & Tech Transfer",
-   "url": "https://www.nextgeneration.ie/job/process-engineer-npi-and-tech-transfer-6109854",
-   "datePosted": null,
-   "locations": [],
-   "employmentType": null,
-   "startDate": null,
-   "via": "link",
-   "company": "NEXT GENERATION APPLICATIONS LLC",
-   "website": "nextgeneration.ie",
-   "src": "h1b",
-   "crawledAt": 1798477401640
-  },
-  {
-   "title": "QA Validation Specialist",
-   "url": "https://www.nextgeneration.ie/job/qa-validation-specialist-6109056",
-   "datePosted": null,
-   "locations": [],
-   "employmentType": null,
-   "startDate": null,
-   "via": "link",
-   "company": "NEXT GENERATION APPLICATIONS LLC",
-   "website": "nextgeneration.ie",
-   "src": "h1b",
-   "crawledAt": 1798477401640
-  },
-  {
-   "title": "Associate Scientist - Microbiology",
-   "url": "https://www.nextgeneration.ie/job/associate-scientist-microbiology-6109043",
-   "datePosted": null,
-   "locations": [],
-   "employmentType": null,
-   "startDate": null,
-   "via": "link",
-   "company": "NEXT GENERATION APPLICATIONS LLC",
-   "website": "nextgeneration.ie",
-   "src": "h1b",
-   "crawledAt": 1798477401640
-  },
-  {
-   "title": "Director, Supply Network Planning & S&OP",
-   "url": "https://www.nextgeneration.ie/job/director-supply-network-planning-and-s-and-op-6103994",
-   "datePosted": null,
-   "locations": [],
-   "employmentType": null,
-   "startDate": null,
-   "via": "link",
-   "company": "NEXT GENERATION APPLICATIONS LLC",
-   "website": "nextgeneration.ie",
-   "src": "h1b",
-   "crawledAt": 1798477401640
-  },
-  {
-   "title": "External Manufacturing Master Planner",
-   "url": "https://www.nextgeneration.ie/job/external-manufacturing-master-planner-6103203",
-   "datePosted": null,
-   "locations": [],
-   "employmentType": null,
-   "startDate": null,
-   "via": "link",
-   "company": "NEXT GENERATION APPLICATIONS LLC",
-   "website": "nextgeneration.ie",
-   "src": "h1b",
-   "crawledAt": 1798477401640
-  },
-  {
    "title": "Project Manager",
    "url": "https://www.pagematics.com/content-collection/820934/1/jobs#project-manager",
    "datePosted": null,
@@ -290122,7 +290436,7 @@
    "company": "OMNI STRATEGY LLC",
    "website": "omni-strategy.com",
    "src": "h1b",
-   "crawledAt": 1798477398733
+   "crawledAt": 1798578732614
   },
   {
    "title": "Civil Structural Engineer",
@@ -290135,7 +290449,7 @@
    "company": "OMNI STRATEGY LLC",
    "website": "omni-strategy.com",
    "src": "h1b",
-   "crawledAt": 1798477398733
+   "crawledAt": 1798578732614
   },
   {
    "title": "Mechanical Engineer",
@@ -290148,7 +290462,7 @@
    "company": "OMNI STRATEGY LLC",
    "website": "omni-strategy.com",
    "src": "h1b",
-   "crawledAt": 1798477398733
+   "crawledAt": 1798578732614
   },
   {
    "title": "Finance Manager",
@@ -290343,7 +290657,7 @@
    "company": "PMBA ARCHITECTS LLC",
    "website": "pmbaarchitects.com",
    "src": "h1b",
-   "crawledAt": 1798477401998
+   "crawledAt": 1798578733740
   },
   {
    "title": "Senior Healthcare Architect",
@@ -290356,7 +290670,7 @@
    "company": "PMBA ARCHITECTS LLC",
    "website": "pmbaarchitects.com",
    "src": "h1b",
-   "crawledAt": 1798477401998
+   "crawledAt": 1798578733740
   },
   {
    "title": "Project Designer",
@@ -290369,7 +290683,7 @@
    "company": "PMBA ARCHITECTS LLC",
    "website": "pmbaarchitects.com",
    "src": "h1b",
-   "crawledAt": 1798477401998
+   "crawledAt": 1798578733740
   },
   {
    "title": "Interior Designer",
@@ -290382,7 +290696,7 @@
    "company": "PMBA ARCHITECTS LLC",
    "website": "pmbaarchitects.com",
    "src": "h1b",
-   "crawledAt": 1798477401998
+   "crawledAt": 1798578733740
   },
   {
    "title": "Junior Software Engineer",
@@ -290689,7 +291003,7 @@
    "company": "PRINCIPAL TECHNOLOGY INC",
    "website": "principaltechnology.com",
    "src": "h1b",
-   "crawledAt": 1798477409576
+   "crawledAt": 1798578740224
   },
   {
    "title": "Senior Project Manager",
@@ -290702,7 +291016,7 @@
    "company": "PRINCIPAL TECHNOLOGY INC",
    "website": "principaltechnology.com",
    "src": "h1b",
-   "crawledAt": 1798477409576
+   "crawledAt": 1798578740224
   },
   {
    "title": "Instrument and Electrical Systems Engineer",
@@ -290715,7 +291029,7 @@
    "company": "PRINCIPAL TECHNOLOGY INC",
    "website": "principaltechnology.com",
    "src": "h1b",
-   "crawledAt": 1798477409576
+   "crawledAt": 1798578740224
   },
   {
    "title": "AI Product & Program Manager",
@@ -290812,7 +291126,7 @@
    "company": "SAGE CONSULTING GROUP LLC",
    "website": "sageconsulting.com",
    "src": "h1b",
-   "crawledAt": 1798477405597
+   "crawledAt": 1798578738188
   },
   {
    "title": "Construction Consultant/Cost Analyst",
@@ -290825,7 +291139,7 @@
    "company": "SAGE CONSULTING GROUP LLC",
    "website": "sageconsulting.com",
    "src": "h1b",
-   "crawledAt": 1798477405597
+   "crawledAt": 1798578738188
   },
   {
    "title": "Software Development Engineer",
@@ -290838,7 +291152,7 @@
    "company": "SALIENT GLOBAL TECHNOLOGIES CORP",
    "website": "salientglobaltech.com",
    "src": "h1b",
-   "crawledAt": 1798477409939
+   "crawledAt": 1798578742511
   },
   {
    "title": "RAN Software Development Engineer",
@@ -290851,7 +291165,7 @@
    "company": "SALIENT GLOBAL TECHNOLOGIES CORP",
    "website": "salientglobaltech.com",
    "src": "h1b",
-   "crawledAt": 1798477409939
+   "crawledAt": 1798578742511
   },
   {
    "title": "ARCHITECTURAL DESIGNER (MID-LEVEL)",
@@ -290864,7 +291178,7 @@
    "company": "SENGA ARCHITECTS INC",
    "website": "sengaarch.com",
    "src": "h1b",
-   "crawledAt": 1798477414581
+   "crawledAt": 1798578745612
   },
   {
    "title": "LIGHTING DESIGNER",
@@ -290877,7 +291191,7 @@
    "company": "SEAN O CONNOR LIGHTING INC",
    "website": "seanoconnorlighting.com",
    "src": "h1b",
-   "crawledAt": 1798477412606
+   "crawledAt": 1798578745693
   },
   {
    "title": "STUDIO COORDINATOR",
@@ -290890,20 +291204,7 @@
    "company": "SEAN O CONNOR LIGHTING INC",
    "website": "seanoconnorlighting.com",
    "src": "h1b",
-   "crawledAt": 1798477412606
-  },
-  {
-   "title": "Architectural Associate",
-   "url": "https://www.rlps.com/careers/life-at-rlps/#architectural-associate",
-   "datePosted": null,
-   "locations": [],
-   "employmentType": null,
-   "startDate": null,
-   "via": "text",
-   "company": "RLPS, LLP DBA RLPS ARCHITECTS",
-   "website": "rlps.com",
-   "src": "h1b",
-   "crawledAt": 1798477421777
+   "crawledAt": 1798578745693
   },
   {
    "title": "Senior Marketing Coordinator",
@@ -290916,7 +291217,20 @@
    "company": "RLPS, LLP DBA RLPS ARCHITECTS",
    "website": "rlps.com",
    "src": "h1b",
-   "crawledAt": 1798477421777
+   "crawledAt": 1798578758045
+  },
+  {
+   "title": "Architectural Associate",
+   "url": "https://www.rlps.com/careers/life-at-rlps/#architectural-associate",
+   "datePosted": null,
+   "locations": [],
+   "employmentType": null,
+   "startDate": null,
+   "via": "text",
+   "company": "RLPS, LLP DBA RLPS ARCHITECTS",
+   "website": "rlps.com",
+   "src": "h1b",
+   "crawledAt": 1798578758045
   },
   {
    "title": "Client Side Developer (C++ / TypeScript)",
@@ -290929,7 +291243,7 @@
    "company": "SIBER SYSTEMS INC",
    "website": "siber.com",
    "src": "h1b",
-   "crawledAt": 1798477417538
+   "crawledAt": 1798578749559
   },
   {
    "title": "RoboForm Password Manager",
@@ -290942,7 +291256,7 @@
    "company": "SIBER SYSTEMS INC",
    "website": "siber.com",
    "src": "h1b",
-   "crawledAt": 1798477417538
+   "crawledAt": 1798578749559
   },
   {
    "title": "Marketing Specialist",
@@ -290955,7 +291269,7 @@
    "company": "SIGHTHOUND INC",
    "website": "sighthound.com",
    "src": "h1b",
-   "crawledAt": 1798477424054
+   "crawledAt": 1798578756478
   },
   {
    "title": "CAD Engineer",
@@ -290968,7 +291282,7 @@
    "company": "SINGH AUTOMATION LLC",
    "website": "singhautomation.com",
    "src": "h1b",
-   "crawledAt": 1798477426924
+   "crawledAt": 1798578760087
   },
   {
    "title": "Senior Computer Vision Scientist",
@@ -290981,33 +291295,7 @@
    "company": "SIMBIOSYS INC",
    "website": "simbiosys.com",
    "src": "h1b",
-   "crawledAt": 1798477428849
-  },
-  {
-   "title": "Sales Development Representative (SDR)",
-   "url": "https://spearhead.global/jobs#sales-development-representative-sdr-",
-   "datePosted": null,
-   "locations": [],
-   "employmentType": null,
-   "startDate": null,
-   "via": "text",
-   "company": "SPEARHEAD INTERNATIONAL INC",
-   "website": "spearhead.global",
-   "src": "h1b",
-   "crawledAt": 1798477433497
-  },
-  {
-   "title": "Odoo Developer (OD)",
-   "url": "https://spearhead.global/jobs#odoo-developer-od-",
-   "datePosted": null,
-   "locations": [],
-   "employmentType": null,
-   "startDate": null,
-   "via": "text",
-   "company": "SPEARHEAD INTERNATIONAL INC",
-   "website": "spearhead.global",
-   "src": "h1b",
-   "crawledAt": 1798477433497
+   "crawledAt": 1798578764054
   },
   {
    "title": "Electrical Engineer",
@@ -291034,7 +291322,7 @@
    "company": "SMARTUQ LLC",
    "website": "smartuq.com",
    "src": "h1b",
-   "crawledAt": 1798477435466
+   "crawledAt": 1798578768499
   },
   {
    "title": "Front-End Software Engineer",
@@ -291047,7 +291335,7 @@
    "company": "SMARTUQ LLC",
    "website": "smartuq.com",
    "src": "h1b",
-   "crawledAt": 1798477435466
+   "crawledAt": 1798578768499
   },
   {
    "title": "UI Designer",
@@ -291060,7 +291348,7 @@
    "company": "SPARK DSG LLC",
    "website": "sparkdsg.com",
    "src": "h1b",
-   "crawledAt": 1798477440825
+   "crawledAt": 1798578768371
   },
   {
    "title": "Front-End Developer",
@@ -291073,7 +291361,7 @@
    "company": "SPARK DSG LLC",
    "website": "sparkdsg.com",
    "src": "h1b",
-   "crawledAt": 1798477440825
+   "crawledAt": 1798578768371
   },
   {
    "title": "Appellate Litigation & Counsel",
@@ -291086,7 +291374,7 @@
    "company": "STRUCK LOVE BOJANOWSKI & ACEDO PLC",
    "website": "strucklove.com",
    "src": "h1b",
-   "crawledAt": 1798477438291
+   "crawledAt": 1798578771110
   },
   {
    "title": "Employment Litigation & Counsel",
@@ -291099,7 +291387,7 @@
    "company": "STRUCK LOVE BOJANOWSKI & ACEDO PLC",
    "website": "strucklove.com",
    "src": "h1b",
-   "crawledAt": 1798477438291
+   "crawledAt": 1798578771110
   },
   {
    "title": "Salesforce Developer",
@@ -291112,7 +291400,7 @@
    "company": "SUCCESS IN CLOUD INC",
    "website": "successincloud.com",
    "src": "h1b",
-   "crawledAt": 1798477441322
+   "crawledAt": 1798578771139
   },
   {
    "title": "AI Ops Engineer",
@@ -291125,7 +291413,7 @@
    "company": "SUCCESS IN CLOUD INC",
    "website": "successincloud.com",
    "src": "h1b",
-   "crawledAt": 1798477441322
+   "crawledAt": 1798578771139
   },
   {
    "title": "Site Reliability Engineer (SRE) (Onsite)",
@@ -291138,7 +291426,7 @@
    "company": "SUCCESS IN CLOUD INC",
    "website": "successincloud.com",
    "src": "h1b",
-   "crawledAt": 1798477441322
+   "crawledAt": 1798578771139
   },
   {
    "title": "Data Engineer",
@@ -291151,7 +291439,7 @@
    "company": "SUCCESS IN CLOUD INC",
    "website": "successincloud.com",
    "src": "h1b",
-   "crawledAt": 1798477441322
+   "crawledAt": 1798578771139
   },
   {
    "title": "Software Developer",
@@ -291164,7 +291452,7 @@
    "company": "SUCCESS IN CLOUD INC",
    "website": "successincloud.com",
    "src": "h1b",
-   "crawledAt": 1798477441322
+   "crawledAt": 1798578771139
   },
   {
    "title": "Data Scientist",
@@ -291177,7 +291465,7 @@
    "company": "SUCCESS IN CLOUD INC",
    "website": "successincloud.com",
    "src": "h1b",
-   "crawledAt": 1798477441322
+   "crawledAt": 1798578771139
   },
   {
    "title": "UX Designer - Remote",
@@ -291190,7 +291478,7 @@
    "company": "SUCCESS IN CLOUD INC",
    "website": "successincloud.com",
    "src": "h1b",
-   "crawledAt": 1798477441322
+   "crawledAt": 1798578771139
   },
   {
    "title": "Project Manager",
@@ -291203,7 +291491,7 @@
    "company": "SUCCESS IN CLOUD INC",
    "website": "successincloud.com",
    "src": "h1b",
-   "crawledAt": 1798477441322
+   "crawledAt": 1798578771139
   },
   {
    "title": "Data Analyst (Remote)",
@@ -291216,7 +291504,7 @@
    "company": "SUCCESS IN CLOUD INC",
    "website": "successincloud.com",
    "src": "h1b",
-   "crawledAt": 1798477441322
+   "crawledAt": 1798578771139
   },
   {
    "title": "Senior Data Analyst – Salesforce & SQL",
@@ -291514,7 +291802,7 @@
   },
   {
    "title": "Bioinformatics Analyst / Data Analyst",
-   "url": "https://www.sterrofox.com/career/#bioinformatics-analyst-data-analyst",
+   "url": "http://www.sterrofox.com/career/#bioinformatics-analyst-data-analyst",
    "datePosted": null,
    "locations": [],
    "employmentType": null,
@@ -291523,7 +291811,7 @@
    "company": "STERROFOX INC",
    "website": "sterrofox.com",
    "src": "h1b",
-   "crawledAt": 1798477447798
+   "crawledAt": 1798578777758
   },
   {
    "title": "Lead Designer",
@@ -291536,7 +291824,7 @@
    "company": "STEEPCONSULT INC DBA ARRAYO",
    "website": "steepconsult.com",
    "src": "h1b",
-   "crawledAt": 1798477455131
+   "crawledAt": 1798578785159
   },
   {
    "title": "Cyber Cecurity Specialist",
@@ -291549,7 +291837,7 @@
    "company": "STEEPCONSULT INC DBA ARRAYO",
    "website": "steepconsult.com",
    "src": "h1b",
-   "crawledAt": 1798477455131
+   "crawledAt": 1798578785159
   },
   {
    "title": "UX Designer",
@@ -291562,7 +291850,7 @@
    "company": "STEEPCONSULT INC DBA ARRAYO",
    "website": "steepconsult.com",
    "src": "h1b",
-   "crawledAt": 1798477455131
+   "crawledAt": 1798578785159
   },
   {
    "title": "Growth Marketer",
@@ -291575,7 +291863,7 @@
    "company": "STEEPCONSULT INC DBA ARRAYO",
    "website": "steepconsult.com",
    "src": "h1b",
-   "crawledAt": 1798477455131
+   "crawledAt": 1798578785159
   },
   {
    "title": "Data Scientist",
@@ -291588,7 +291876,7 @@
    "company": "STEEPCONSULT INC DBA ARRAYO",
    "website": "steepconsult.com",
    "src": "h1b",
-   "crawledAt": 1798477455131
+   "crawledAt": 1798578785159
   },
   {
    "title": "Cloud automation Engineer",
@@ -291601,7 +291889,7 @@
    "company": "STEEPCONSULT INC DBA ARRAYO",
    "website": "steepconsult.com",
    "src": "h1b",
-   "crawledAt": 1798477455131
+   "crawledAt": 1798578785159
   },
   {
    "title": "Business Analyst",
@@ -291614,7 +291902,7 @@
    "company": "STEEPCONSULT INC DBA ARRAYO",
    "website": "steepconsult.com",
    "src": "h1b",
-   "crawledAt": 1798477455131
+   "crawledAt": 1798578785159
   },
   {
    "title": "Cloud Solution Architect",
@@ -291627,7 +291915,7 @@
    "company": "STEEPCONSULT INC DBA ARRAYO",
    "website": "steepconsult.com",
    "src": "h1b",
-   "crawledAt": 1798477455131
+   "crawledAt": 1798578785159
   },
   {
    "title": "AI Writer",
@@ -291696,7 +291984,7 @@
    "company": "TECHLOGIC SOLUTIONS LLC",
    "website": "techlogicusa.com",
    "src": "h1b",
-   "crawledAt": 1798477452682
+   "crawledAt": 1798578782056
   },
   {
    "title": "PHP Web Developer",
@@ -291709,7 +291997,7 @@
    "company": "TECHLOGIC SOLUTIONS LLC",
    "website": "techlogicusa.com",
    "src": "h1b",
-   "crawledAt": 1798477452682
+   "crawledAt": 1798578782056
   },
   {
    "title": "Market Development Manager",
@@ -291750,7 +292038,7 @@
    "company": "TARGETBAY INC",
    "website": "targetbay.com",
    "src": "h1b",
-   "crawledAt": 1798477457309
+   "crawledAt": 1798578786311
   },
   {
    "title": "AI Engineer",
@@ -291763,7 +292051,7 @@
    "company": "TARGETBAY INC",
    "website": "targetbay.com",
    "src": "h1b",
-   "crawledAt": 1798477457309
+   "crawledAt": 1798578786311
   },
   {
    "title": "Technical Architect",
@@ -291776,7 +292064,7 @@
    "company": "TARGETBAY INC",
    "website": "targetbay.com",
    "src": "h1b",
-   "crawledAt": 1798477457309
+   "crawledAt": 1798578786311
   },
   {
    "title": "Marketing Operations Manager (Ref job code: MOM 01-25)￼",
@@ -291817,7 +292105,7 @@
    "company": "THESSALONIAN R LEBLANC DBA TRILOGY ENGINEERING SERVICES LLC",
    "website": "trilogyengineers.com",
    "src": "h1b",
-   "crawledAt": 1798477470718
+   "crawledAt": 1798578799626
   },
   {
    "title": "Senior Level Engineer - Houston, TX",
@@ -291830,7 +292118,7 @@
    "company": "THESSALONIAN R LEBLANC DBA TRILOGY ENGINEERING SERVICES LLC",
    "website": "trilogyengineers.com",
    "src": "h1b",
-   "crawledAt": 1798477470718
+   "crawledAt": 1798578799626
   },
   {
    "title": "Data Analyst - Houston, TX",
@@ -291843,7 +292131,7 @@
    "company": "THESSALONIAN R LEBLANC DBA TRILOGY ENGINEERING SERVICES LLC",
    "website": "trilogyengineers.com",
    "src": "h1b",
-   "crawledAt": 1798477470718
+   "crawledAt": 1798578799626
   },
   {
    "title": "Systems Analyst, Fremont, CA",
@@ -291856,7 +292144,7 @@
    "company": "VINCE SOLUTIONS",
    "website": "vincesolutions.com",
    "src": "h1b",
-   "crawledAt": 1798477459587
+   "crawledAt": 1798578788561
   },
   {
    "title": "Live-Ops Game Designer - Mobile F2P",
@@ -292001,7 +292289,7 @@
   {
    "title": "OTR Truck Driving Job | Dallas, TX | $2,150.00 per week",
    "url": "https://www.swifttrans.com/careers/drivers/search-driving-jobs/search-results/125551",
-   "datePosted": "2026-12-27T22:02:00.564Z",
+   "datePosted": "2026-12-29T17:02:27.886Z",
    "locations": [
     "TX, US",
     "DALLAS, TX, US"
@@ -292012,7 +292300,7 @@
    "company": "SWIFT LOGISTICS LLC",
    "website": "swiftlogistics.com",
    "src": "h1b",
-   "crawledAt": 1798477471769
+   "crawledAt": 1798578798213
   },
   {
    "title": "Warehouse Engineer",
@@ -292081,7 +292369,7 @@
    "company": "YOUNG CONAWAY STARGATT  TAYLOR LLP",
    "website": "youngconaway.com",
    "src": "h1b",
-   "crawledAt": 1798477474532
+   "crawledAt": 1798578802199
   },
   {
    "title": "Of Counsel",
@@ -292094,7 +292382,7 @@
    "company": "YOUNG CONAWAY STARGATT  TAYLOR LLP",
    "website": "youngconaway.com",
    "src": "h1b",
-   "crawledAt": 1798477474532
+   "crawledAt": 1798578802199
   },
   {
    "title": "Senior Counsel",
@@ -292107,7 +292395,7 @@
    "company": "YOUNG CONAWAY STARGATT  TAYLOR LLP",
    "website": "youngconaway.com",
    "src": "h1b",
-   "crawledAt": 1798477474532
+   "crawledAt": 1798578802199
   },
   {
    "title": "Machine Learning Engineer | Hybrid | Pakistan",
@@ -292120,7 +292408,7 @@
    "company": "ZEE TECH SOLUTIONS INC",
    "website": "zeetechsolution.com",
    "src": "h1b",
-   "crawledAt": 1798477476298
+   "crawledAt": 1798578804262
   },
   {
    "title": "Java Backend Developer | Location: Pakistan | WFH",
@@ -292133,7 +292421,7 @@
    "company": "ZEE TECH SOLUTIONS INC",
    "website": "zeetechsolution.com",
    "src": "h1b",
-   "crawledAt": 1798477476298
+   "crawledAt": 1798578804262
   },
   {
    "title": "Node JS developer | Location: KHI/LHR/ISB",
@@ -292146,7 +292434,7 @@
    "company": "ZEE TECH SOLUTIONS INC",
    "website": "zeetechsolution.com",
    "src": "h1b",
-   "crawledAt": 1798477476298
+   "crawledAt": 1798578804262
   },
   {
    "title": "Opportunity For DotNet Developer",
@@ -292159,7 +292447,7 @@
    "company": "ZEE TECH SOLUTIONS INC",
    "website": "zeetechsolution.com",
    "src": "h1b",
-   "crawledAt": 1798477476298
+   "crawledAt": 1798578804262
   },
   {
    "title": "Python Developer | USA | Remote",
@@ -292172,7 +292460,7 @@
    "company": "ZEE TECH SOLUTIONS INC",
    "website": "zeetechsolution.com",
    "src": "h1b",
-   "crawledAt": 1798477476298
+   "crawledAt": 1798578804262
   },
   {
    "title": "Data Engineer | Redshift (Working USA)",
@@ -292185,7 +292473,7 @@
    "company": "ZEE TECH SOLUTIONS INC",
    "website": "zeetechsolution.com",
    "src": "h1b",
-   "crawledAt": 1798477476298
+   "crawledAt": 1798578804262
   },
   {
    "title": "DevOps Engineer | Remote | Pakistan",
@@ -292198,7 +292486,7 @@
    "company": "ZEE TECH SOLUTIONS INC",
    "website": "zeetechsolution.com",
    "src": "h1b",
-   "crawledAt": 1798477476298
+   "crawledAt": 1798578804262
   },
   {
    "title": "Production & Operations",
@@ -292225,7 +292513,7 @@
    "company": "BAKER INGRAM & ASSOCIATES INC",
    "website": "bakeringram.com",
    "src": "h1b",
-   "crawledAt": 1798477480303
+   "crawledAt": 1798578809090
   },
   {
    "title": "Project Manager / Structural Engineer",
@@ -292238,7 +292526,7 @@
    "company": "BAKER INGRAM & ASSOCIATES INC",
    "website": "bakeringram.com",
    "src": "h1b",
-   "crawledAt": 1798477480303
+   "crawledAt": 1798578809090
   },
   {
    "title": "Professional Engineer (P.E.)",
@@ -292251,7 +292539,7 @@
    "company": "BAKER INGRAM & ASSOCIATES INC",
    "website": "bakeringram.com",
    "src": "h1b",
-   "crawledAt": 1798477480303
+   "crawledAt": 1798578809090
   },
   {
    "title": "Technical visual designer / Spare Parts Specialist",
@@ -292348,7 +292636,7 @@
    "company": "ADHIKARI LAW PLLC",
    "website": "adhikarilaw.com",
    "src": "h1b",
-   "crawledAt": 1798477481511
+   "crawledAt": 1798578809511
   },
   {
    "title": "Business Development and Sales Consultant",
@@ -292361,7 +292649,7 @@
    "company": "ADHIKARI LAW PLLC",
    "website": "adhikarilaw.com",
    "src": "h1b",
-   "crawledAt": 1798477481511
+   "crawledAt": 1798578809511
   },
   {
    "title": "Legal Writer",
@@ -292374,7 +292662,7 @@
    "company": "ADHIKARI LAW PLLC",
    "website": "adhikarilaw.com",
    "src": "h1b",
-   "crawledAt": 1798477481511
+   "crawledAt": 1798578809511
   },
   {
    "title": "Accounting and Bookkeeping Specialist or Consultant",
@@ -292387,7 +292675,7 @@
    "company": "ADHIKARI LAW PLLC",
    "website": "adhikarilaw.com",
    "src": "h1b",
-   "crawledAt": 1798477481511
+   "crawledAt": 1798578809511
   },
   {
    "title": "HR Director",
@@ -292442,7 +292730,7 @@
    "company": "INTELLIOZ LLC",
    "website": "intellioz.ai",
    "src": "h1b",
-   "crawledAt": 1798477554337
+   "crawledAt": 1798578823034
   },
   {
    "title": "Senior Consultant",
@@ -292469,7 +292757,7 @@
    "company": "KYNDI INC",
    "website": "kyndi.com",
    "src": "h1b",
-   "crawledAt": 1798477551586
+   "crawledAt": 1798578819747
   },
   {
    "title": "Senior Manager, Total Rewards, USA",
@@ -292482,7 +292770,7 @@
    "company": "KYNDI INC",
    "website": "kyndi.com",
    "src": "h1b",
-   "crawledAt": 1798477551586
+   "crawledAt": 1798578819747
   },
   {
    "title": "Partner Account Manager, Italy",
@@ -292495,7 +292783,7 @@
    "company": "KYNDI INC",
    "website": "kyndi.com",
    "src": "h1b",
-   "crawledAt": 1798477551586
+   "crawledAt": 1798578819747
   },
   {
    "title": "Senior Software Engineer, Canada",
@@ -292508,7 +292796,7 @@
    "company": "KYNDI INC",
    "website": "kyndi.com",
    "src": "h1b",
-   "crawledAt": 1798477551586
+   "crawledAt": 1798578819747
   },
   {
    "title": "UI/UX DESIGNER",
@@ -292521,7 +292809,7 @@
    "company": "MAHIGAMING LLC",
    "website": "mahigaming.com",
    "src": "h1b",
-   "crawledAt": 1798477554458
+   "crawledAt": 1798578823240
   },
   {
    "title": "UI/UX Designer – Online Gaming",
@@ -292534,7 +292822,7 @@
    "company": "MAHIGAMING LLC",
    "website": "mahigaming.com",
    "src": "h1b",
-   "crawledAt": 1798477554458
+   "crawledAt": 1798578823240
   },
   {
    "title": "SERVICE DEVELOPER",
@@ -292547,7 +292835,7 @@
    "company": "MAHIGAMING LLC",
    "website": "mahigaming.com",
    "src": "h1b",
-   "crawledAt": 1798477554458
+   "crawledAt": 1798578823240
   },
   {
    "title": "GAME DEVELOPER",
@@ -292560,7 +292848,7 @@
    "company": "MAHIGAMING LLC",
    "website": "mahigaming.com",
    "src": "h1b",
-   "crawledAt": 1798477554458
+   "crawledAt": 1798578823240
   },
   {
    "title": "FULL STACK DEVELOPER",
@@ -292573,7 +292861,7 @@
    "company": "MAHIGAMING LLC",
    "website": "mahigaming.com",
    "src": "h1b",
-   "crawledAt": 1798477554458
+   "crawledAt": 1798578823240
   },
   {
    "title": "TECH DESIGNER",
@@ -292586,7 +292874,7 @@
    "company": "MAHIGAMING LLC",
    "website": "mahigaming.com",
    "src": "h1b",
-   "crawledAt": 1798477554458
+   "crawledAt": 1798578823240
   },
   {
    "title": "GAME DESIGNER",
@@ -292599,7 +292887,7 @@
    "company": "MAHIGAMING LLC",
    "website": "mahigaming.com",
    "src": "h1b",
-   "crawledAt": 1798477554458
+   "crawledAt": 1798578823240
   },
   {
    "title": "CREATIVE DESIGNER",
@@ -292612,7 +292900,7 @@
    "company": "MAHIGAMING LLC",
    "website": "mahigaming.com",
    "src": "h1b",
-   "crawledAt": 1798477554458
+   "crawledAt": 1798578823240
   },
   {
    "title": "Senior Java Developer",
@@ -292667,7 +292955,7 @@
    "company": "MY TECHNOLOGY GEEKS",
    "website": "my-technology.com",
    "src": "h1b",
-   "crawledAt": 1798477558735
+   "crawledAt": 1798578826954
   },
   {
    "title": "Sales Executive",
@@ -292680,7 +292968,7 @@
    "company": "MY TECHNOLOGY GEEKS",
    "website": "my-technology.com",
    "src": "h1b",
-   "crawledAt": 1798477558735
+   "crawledAt": 1798578826954
   },
   {
    "title": "FOIA Scientific Program Manager",
