@@ -1,22 +1,22 @@
 {
- "generated": "2026-12-29T11:02:06.259Z",
+ "generated": "2026-12-29T11:23:29.756Z",
  "companies": 22940,
  "status": {
-  "found": 3165,
-  "down": 1153,
-  "site": 3779,
-  "no-ats": 14843
+  "found": 3161,
+  "down": 1157,
+  "site": 3782,
+  "no-ats": 14840
  },
  "byType": {
   "dover": 7,
   "ashby": 689,
-  "workday": 596,
-  "gh": 837,
-  "lever": 278,
+  "workday": 595,
+  "gh": 836,
+  "lever": 277,
   "gem": 64,
   "workable": 176,
   "rippling": 136,
-  "bamboohr": 180,
+  "bamboohr": 179,
   "smartrecruiters": 55,
   "recruitee": 29,
   "eightfold": 37,
@@ -22524,15 +22524,6 @@
   },
   {
    "type": "gh",
-   "token": "emplifi",
-   "url": "boards-api.greenhouse.io/v1/boards/emplifi",
-   "label": "EMPLIFI INC",
-   "website": "emplifi.io",
-   "page": "https://emplifi.io/careers/",
-   "src": "h1b"
-  },
-  {
-   "type": "gh",
    "token": "kodiak",
    "url": "job-boards.greenhouse.io/kodiak",
    "label": "KODIAK ROBOTICS INC",
@@ -29998,15 +29989,6 @@
    "src": "h1b"
   },
   {
-   "type": "smartrecruiters",
-   "token": "Winsupply1",
-   "url": "careers.smartrecruiters.com/Winsupply1",
-   "label": "WINSUPPLY INC",
-   "website": "winsupplyinc.com",
-   "page": "https://company.winsupply.com/careers",
-   "src": "h1b"
-  },
-  {
    "type": "workday",
    "token": "vfc.wd5.myworkdayjobs.com",
    "url": "vfc.wd5.myworkdayjobs.com/vfc_careers",
@@ -30029,10 +30011,10 @@
   {
    "type": "gh",
    "token": "weissassetmanagement",
-   "url": "boards.greenhouse.io/embed/job_board/js?for=weissassetmanagement",
+   "url": "boards.greenhouse.io/weissassetmanagement",
    "label": "WEISS ASSET MANAGEMENT LP",
    "website": "weissasset.com",
-   "page": "https://www.weissasset.com/careers",
+   "page": "https://www.weissasset.com/",
    "src": "h1b"
   },
   {
@@ -49137,7 +49119,7 @@
    "website": "aurelian.com",
    "src": "yc",
    "page": "https://www.ycombinator.com/companies/aurelian/jobs",
-   "crawledAt": 1798543306276
+   "crawledAt": 1798543371557
   },
   {
    "title": "Forward Deployed Engineer",
@@ -49151,7 +49133,7 @@
    "website": "aurelian.com",
    "src": "yc",
    "page": "https://www.ycombinator.com/companies/aurelian/jobs",
-   "crawledAt": 1798543306276
+   "crawledAt": 1798543371557
   },
   {
    "title": "Software Engineer (New Grad)",
@@ -49165,7 +49147,7 @@
    "website": "aurelian.com",
    "src": "yc",
    "page": "https://www.ycombinator.com/companies/aurelian/jobs",
-   "crawledAt": 1798543306276
+   "crawledAt": 1798543371557
   },
   {
    "title": "Engineering Manager",
@@ -49179,7 +49161,7 @@
    "website": "aurelian.com",
    "src": "yc",
    "page": "https://www.ycombinator.com/companies/aurelian/jobs",
-   "crawledAt": 1798543306276
+   "crawledAt": 1798543371557
   },
   {
    "title": "Product Engineer (Senior to Staff Level)",
@@ -49193,7 +49175,7 @@
    "website": "aurelian.com",
    "src": "yc",
    "page": "https://www.ycombinator.com/companies/aurelian/jobs",
-   "crawledAt": 1798543306276
+   "crawledAt": 1798543371557
   },
   {
    "title": "Founding Product Manager",
@@ -49207,7 +49189,7 @@
    "website": "aurelian.com",
    "src": "yc",
    "page": "https://www.ycombinator.com/companies/aurelian/jobs",
-   "crawledAt": 1798543306276
+   "crawledAt": 1798543371557
   },
   {
    "title": "Founding Product Operations",
@@ -59023,7 +59005,7 @@
    "website": "autumnlabs.io",
    "src": "yc",
    "page": "https://autumnlabs.io/careers",
-   "crawledAt": 1798543306158
+   "crawledAt": 1798543370587
   },
   {
    "title": "Software Engineer",
@@ -59037,7 +59019,7 @@
    "website": "autumnlabs.io",
    "src": "yc",
    "page": "https://autumnlabs.io/careers",
-   "crawledAt": 1798543306158
+   "crawledAt": 1798543370587
   },
   {
    "title": "Senior Software Engineer, Product",
@@ -61006,7 +60988,7 @@
    "website": "innate.bot",
    "src": "yc",
    "page": "https://www.ycombinator.com/companies/innate/jobs",
-   "crawledAt": 1798543306762
+   "crawledAt": 1798543371544
   },
   {
    "title": "Content & Marketing Intern",
@@ -61020,7 +61002,7 @@
    "website": "innate.bot",
    "src": "yc",
    "page": "https://www.ycombinator.com/companies/innate/jobs",
-   "crawledAt": 1798543306762
+   "crawledAt": 1798543371544
   },
   {
    "title": "Founding MEP Software Engineer",
@@ -206956,20 +206938,6 @@
    "crawledAt": 1798536611075
   },
   {
-   "title": "Warehouse Maintenance Associate",
-   "url": "https://www.linkedin.com/jobs/search?trk=organization_guest_guest_nav_menu_jobs#warehouse-maintenance-associate",
-   "datePosted": null,
-   "locations": [],
-   "employmentType": null,
-   "startDate": null,
-   "via": "text",
-   "company": "PRIMASOLV LLC",
-   "website": "primasolv.com",
-   "src": "h1b",
-   "page": "https://www.linkedin.com/company/primasolv-ai",
-   "crawledAt": 1798543067625
-  },
-  {
    "title": "Associate General Counsel",
    "url": "https://www.picarro.com/company/careers/job-openings/apply",
    "datePosted": null,
@@ -207487,22 +207455,6 @@
    "src": "h1b",
    "page": "https://www.itvision.com.pk/careers/",
    "crawledAt": 1798539172831
-  },
-  {
-   "title": "Service Advisor",
-   "url": "https://coregroup-careers.simplify.hr/vacancy/hehyqz",
-   "datePosted": "2026-12-29",
-   "locations": [
-    "South Africa, Western Cape, South Africa"
-   ],
-   "employmentType": "Associate",
-   "startDate": null,
-   "via": "jsonld",
-   "company": "MOST GROUP INC D B A SIMPLIFY",
-   "website": "simplify.hr",
-   "src": "h1b",
-   "page": "https://jobs.simplify.hr/",
-   "crawledAt": 1798543179650
   },
   {
    "title": "Computer Network Architect (has multiple openings)",
@@ -221141,160 +221093,6 @@
    "src": "h1b",
    "page": "https://jobs.dayforcehcm.com/en-US/facllc/AEI",
    "crawledAt": 1798539414254
-  },
-  {
-   "title": "Instrumentation and Controls Project Engineer - Madison",
-   "url": "https://aeieng.com/careers/#instrumentation-and-controls-project-engineer-madison",
-   "datePosted": null,
-   "locations": [],
-   "employmentType": null,
-   "startDate": null,
-   "via": "text",
-   "company": "AFFILIATED ENGINEERS INC",
-   "website": "aeieng.com",
-   "src": "h1b",
-   "page": "https://jobs.dayforcehcm.com/en-US/facllc/AEI",
-   "crawledAt": 1798543214357
-  },
-  {
-   "title": "Electrical Project Engineer - Seattle",
-   "url": "https://aeieng.com/careers/#electrical-project-engineer-seattle",
-   "datePosted": null,
-   "locations": [],
-   "employmentType": null,
-   "startDate": null,
-   "via": "text",
-   "company": "AFFILIATED ENGINEERS INC",
-   "website": "aeieng.com",
-   "src": "h1b",
-   "page": "https://jobs.dayforcehcm.com/en-US/facllc/AEI",
-   "crawledAt": 1798543214357
-  },
-  {
-   "title": "Mechanical Project Engineer - Atlanta",
-   "url": "https://aeieng.com/careers/#mechanical-project-engineer-atlanta",
-   "datePosted": null,
-   "locations": [],
-   "employmentType": null,
-   "startDate": null,
-   "via": "text",
-   "company": "AFFILIATED ENGINEERS INC",
-   "website": "aeieng.com",
-   "src": "h1b",
-   "page": "https://jobs.dayforcehcm.com/en-US/facllc/AEI",
-   "crawledAt": 1798543214357
-  },
-  {
-   "title": "Talent Acquisition Specialist, East Region",
-   "url": "https://aeieng.com/careers/#talent-acquisition-specialist-east-region",
-   "datePosted": null,
-   "locations": [],
-   "employmentType": null,
-   "startDate": null,
-   "via": "text",
-   "company": "AFFILIATED ENGINEERS INC",
-   "website": "aeieng.com",
-   "src": "h1b",
-   "page": "https://jobs.dayforcehcm.com/en-US/facllc/AEI",
-   "crawledAt": 1798543214357
-  },
-  {
-   "title": "Talent Acquisition Specialist, Central Region",
-   "url": "https://aeieng.com/careers/#talent-acquisition-specialist-central-region",
-   "datePosted": null,
-   "locations": [],
-   "employmentType": null,
-   "startDate": null,
-   "via": "text",
-   "company": "AFFILIATED ENGINEERS INC",
-   "website": "aeieng.com",
-   "src": "h1b",
-   "page": "https://jobs.dayforcehcm.com/en-US/facllc/AEI",
-   "crawledAt": 1798543214357
-  },
-  {
-   "title": "Talent Acquisition Specialist, West Region",
-   "url": "https://aeieng.com/careers/#talent-acquisition-specialist-west-region",
-   "datePosted": null,
-   "locations": [],
-   "employmentType": null,
-   "startDate": null,
-   "via": "text",
-   "company": "AFFILIATED ENGINEERS INC",
-   "website": "aeieng.com",
-   "src": "h1b",
-   "page": "https://jobs.dayforcehcm.com/en-US/facllc/AEI",
-   "crawledAt": 1798543214357
-  },
-  {
-   "title": "Electrical Engineer",
-   "url": "https://aeieng.com/careers/life-at-aei/#electrical-engineer",
-   "datePosted": null,
-   "locations": [],
-   "employmentType": null,
-   "startDate": null,
-   "via": "text",
-   "company": "AFFILIATED ENGINEERS INC",
-   "website": "aeieng.com",
-   "src": "h1b",
-   "page": "https://jobs.dayforcehcm.com/en-US/facllc/AEI",
-   "crawledAt": 1798543214357
-  },
-  {
-   "title": "Piping Engineer",
-   "url": "https://aeieng.com/careers/life-at-aei/#piping-engineer",
-   "datePosted": null,
-   "locations": [],
-   "employmentType": null,
-   "startDate": null,
-   "via": "text",
-   "company": "AFFILIATED ENGINEERS INC",
-   "website": "aeieng.com",
-   "src": "h1b",
-   "page": "https://jobs.dayforcehcm.com/en-US/facllc/AEI",
-   "crawledAt": 1798543214357
-  },
-  {
-   "title": "Talent Acquisition Specialist, East Region",
-   "url": "https://aeieng.com/careers/life-at-aei/#talent-acquisition-specialist-east-region",
-   "datePosted": null,
-   "locations": [],
-   "employmentType": null,
-   "startDate": null,
-   "via": "text",
-   "company": "AFFILIATED ENGINEERS INC",
-   "website": "aeieng.com",
-   "src": "h1b",
-   "page": "https://jobs.dayforcehcm.com/en-US/facllc/AEI",
-   "crawledAt": 1798543214357
-  },
-  {
-   "title": "Talent Acquisition Specialist, Central Region",
-   "url": "https://aeieng.com/careers/life-at-aei/#talent-acquisition-specialist-central-region",
-   "datePosted": null,
-   "locations": [],
-   "employmentType": null,
-   "startDate": null,
-   "via": "text",
-   "company": "AFFILIATED ENGINEERS INC",
-   "website": "aeieng.com",
-   "src": "h1b",
-   "page": "https://jobs.dayforcehcm.com/en-US/facllc/AEI",
-   "crawledAt": 1798543214357
-  },
-  {
-   "title": "Talent Acquisition Specialist, West Region",
-   "url": "https://aeieng.com/careers/life-at-aei/#talent-acquisition-specialist-west-region",
-   "datePosted": null,
-   "locations": [],
-   "employmentType": null,
-   "startDate": null,
-   "via": "text",
-   "company": "AFFILIATED ENGINEERS INC",
-   "website": "aeieng.com",
-   "src": "h1b",
-   "page": "https://jobs.dayforcehcm.com/en-US/facllc/AEI",
-   "crawledAt": 1798543214357
   },
   {
    "title": "Lead Application Dev - Workday",
@@ -241571,7 +241369,7 @@
    "website": "napaanalytics.com",
    "src": "h1b",
    "page": "https://napaanalytics.com/careers/",
-   "crawledAt": 1798543180065
+   "crawledAt": 1798543409594
   },
   {
    "title": "Staff Scientist",
@@ -242462,7 +242260,7 @@
    "website": "msc-it.com",
    "src": "h1b",
    "page": "https://msc-it.com/career",
-   "crawledAt": 1798543292598
+   "crawledAt": 1798543353216
   },
   {
    "title": "GCP Engineer",
@@ -242476,7 +242274,7 @@
    "website": "msc-it.com",
    "src": "h1b",
    "page": "https://msc-it.com/career",
-   "crawledAt": 1798543292598
+   "crawledAt": 1798543353216
   },
   {
    "title": "Microsoft Cloud Engineer (Azure) (#779849E)l",
@@ -242490,7 +242288,7 @@
    "website": "msc-it.com",
    "src": "h1b",
    "page": "https://msc-it.com/career",
-   "crawledAt": 1798543292598
+   "crawledAt": 1798543353216
   },
   {
    "title": "Software Engineer (PEGA) (#668881E)",
@@ -242504,7 +242302,7 @@
    "website": "msc-it.com",
    "src": "h1b",
    "page": "https://msc-it.com/career",
-   "crawledAt": 1798543292598
+   "crawledAt": 1798543353216
   },
   {
    "title": "Bigdata Engineer (#668881E)",
@@ -242518,7 +242316,7 @@
    "website": "msc-it.com",
    "src": "h1b",
    "page": "https://msc-it.com/career",
-   "crawledAt": 1798543292598
+   "crawledAt": 1798543353216
   },
   {
    "title": "Pre-Sales Solution Engineer",
@@ -243022,7 +242820,7 @@
    "website": "redbock.com",
    "src": "h1b",
    "page": "https://www.linkedin.com/company/redbock",
-   "crawledAt": 1798543303265
+   "crawledAt": 1798543360611
   },
   {
    "title": "Senior Mechanical Engineer/Project Manager (Fairfax, VA)",
@@ -309341,7 +309139,7 @@
    "website": "clorox.com",
    "src": "h1b",
    "page": "https://www.thecloroxcompany.com/careers/",
-   "crawledAt": 1798543139869
+   "crawledAt": 1797832781423
   },
   {
    "title": "Account",
@@ -309355,7 +309153,7 @@
    "website": "utahtech.edu",
    "src": "h1b",
    "page": "https://www.schooljobs.com/careers/utahtech",
-   "crawledAt": 1798543167074
+   "crawledAt": 1797832788095
   },
   {
    "title": "Account",
@@ -309369,7 +309167,7 @@
    "website": "utahtech.edu",
    "src": "h1b",
    "page": "https://www.schooljobs.com/careers/utahtech",
-   "crawledAt": 1798543167074
+   "crawledAt": 1797832788095
   },
   {
    "title": "Experiential Learning Coordinator",
@@ -309383,7 +309181,7 @@
    "website": "worcester.edu",
    "src": "h1b",
    "page": "https://news.worcester.edu/new-career-center-program-gives-worcester-state-students-a-leep-into-professional-workplaces/",
-   "crawledAt": 1798543178190
+   "crawledAt": 1797832788105
   },
   {
    "title": "Strategic Product & Portfolio Analyst",
@@ -309397,7 +309195,7 @@
    "website": "thig.com",
    "src": "h1b",
    "page": "https://www.thig.com/about-us/careers/",
-   "crawledAt": 1798543165385
+   "crawledAt": 1797832785371
   },
   {
    "title": "Chief Underwriting Officer, Personal Lines",
@@ -309411,7 +309209,7 @@
    "website": "thig.com",
    "src": "h1b",
    "page": "https://www.thig.com/about-us/careers/",
-   "crawledAt": 1798543165385
+   "crawledAt": 1797832785371
   }
  ]
 }
