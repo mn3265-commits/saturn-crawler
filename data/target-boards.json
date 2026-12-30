@@ -1,6 +1,6 @@
 {
  "_doc": "Employer ATS boards today.mjs polls directly (scripts/board-poll.mjs). Built and verified by scripts/discover-boards.mjs; tier 1 = core target (consumer fintech, telco/media/streaming, banks/cards, marketplaces/travel, MBB/Big4), 2 = other target.",
- "generated": "2026-12-28T06:02:13.300Z",
+ "generated": "2026-12-30T06:01:45.159Z",
  "counts": {
   "workday": 353,
   "ashby": 740,
@@ -26035,6 +26035,18 @@
    "site": "CCUSA",
    "verified": "Workday CXS crowncastle/CCUSA answers (5 jobs); linked from the company's own careers page",
    "jobs": 5
+  },
+  {
+   "company": "Dreach",
+   "tier": 2,
+   "industry": "crawl yc",
+   "source": "cloud-crawl crawl",
+   "ats": "workday",
+   "tenant": "maksegroup",
+   "wd": "wd12",
+   "site": "openings",
+   "verified": "Workday CXS maksegroup/openings answers (28 jobs); linked from the company's own careers page",
+   "jobs": 28
   }
  ]
 }

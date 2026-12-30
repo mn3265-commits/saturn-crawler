@@ -1,11 +1,11 @@
 {
  "_doc": "Enterprise career portals src-portals.mjs polls (built by scripts/discover-portals.mjs; types phenom, jibe, successfactors, avature, oracle, eightfold, tiktok, tencent). Companies here are NOT in chrome-only-sites.json.",
- "generated": "2026-12-28T06:05:28.635Z",
+ "generated": "2026-12-30T06:04:55.918Z",
  "counts": {
   "successfactors": 66,
   "phenom": 28,
   "jibe": 54,
-  "oracle": 126,
+  "oracle": 127,
   "avature": 3,
   "tiktok": 1,
   "tencent": 1,
@@ -4626,6 +4626,18 @@
    "site": "CX_2001",
    "jobs": 1312,
    "verified": "oracle portal answers (1312 jobs)"
+  },
+  {
+   "_was": "RANKER INC",
+   "company": "RANKER INC",
+   "group": "crawl",
+   "tier": 2,
+   "industry": "crawl h1b",
+   "type": "oracle",
+   "host": "edyy.fa.us2.oraclecloud.com",
+   "site": "CX_2002",
+   "jobs": 368,
+   "verified": "oracle portal answers (368 jobs)"
   }
  ]
 }
