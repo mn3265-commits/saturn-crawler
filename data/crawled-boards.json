@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-30T10:05:25.069Z",
+ "generated": "2026-12-30T10:06:33.030Z",
  "companies": 22940,
  "status": {
-  "found": 2991,
-  "down": 4279,
+  "found": 2989,
+  "down": 4330,
   "site": 4007,
-  "no-ats": 11663
+  "no-ats": 11614
  },
  "byType": {
   "dover": 7,
@@ -14,9 +14,9 @@
   "gh": 806,
   "lever": 253,
   "gem": 61,
-  "workable": 168,
+  "workable": 167,
   "rippling": 124,
-  "bamboohr": 147,
+  "bamboohr": 146,
   "smartrecruiters": 50,
   "recruitee": 27,
   "eightfold": 35,
@@ -25205,18 +25205,11 @@
   },
   {
    "type": "bamboohr",
-   "token": "stormagic",
-   "url": "stormagic.bamboohr.com/careers",
-   "label": "STORMAGIC INC",
-   "website": "stormagic.com",
-   "src": "h1b"
-  },
-  {
-   "type": "bamboohr",
    "token": "stonebranch",
    "url": "stonebranch.bamboohr.com/careers",
    "label": "STONEBRANCH INC",
    "website": "stonebranch.com",
+   "page": "https://www.stonebranch.com/careers",
    "src": "h1b"
   },
   {
@@ -25226,6 +25219,16 @@
    "label": "SUBDUHI CONSULTING GROUP INC DBA WIRESIDE COMMUNICATIONS",
    "website": "wireside.com",
    "page": "https://www.wireside.com/copy-of-careers",
+   "src": "h1b"
+  },
+  {
+   "type": "workday",
+   "token": "comcast.wd115.myworkdayjobs.com",
+   "url": "comcast.wd115.myworkdayjobs.com/en-US/Comcast_Careers",
+   "site": "Comcast_Careers",
+   "label": "STRATA INC",
+   "website": "gotostrata.com",
+   "page": "https://jobs.comcast.com/search-jobs?acm=ALL&",
    "src": "h1b"
   },
   {
@@ -25277,15 +25280,6 @@
    "src": "h1b"
   },
   {
-   "type": "workday",
-   "token": "vhr-unither.wd5.myworkdayjobs.com",
-   "url": "vhr-unither.wd5.myworkdayjobs.com/External",
-   "site": "External",
-   "label": "THYMMUNE THERAPEUTICS INC",
-   "website": "thymmune.com",
-   "src": "h1b"
-  },
-  {
    "type": "gh",
    "token": "toposware",
    "url": "boards.greenhouse.io/toposware",
@@ -25329,14 +25323,6 @@
    "label": "TUMULT LABS INC",
    "website": "tmlt.io",
    "page": "https://www.tmlt.io/",
-   "src": "h1b"
-  },
-  {
-   "type": "workable",
-   "token": "j",
-   "url": "apply.workable.com/j",
-   "label": "UNIMACTS GLOBAL LLC",
-   "website": "unimacts.com",
    "src": "h1b"
   },
   {
