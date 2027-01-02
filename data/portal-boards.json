@@ -1,11 +1,11 @@
 {
  "_doc": "Enterprise career portals src-portals.mjs polls (built by scripts/discover-portals.mjs; types phenom, jibe, successfactors, avature, oracle, eightfold, tiktok, tencent). Companies here are NOT in chrome-only-sites.json.",
- "generated": "2026-12-30T06:04:55.918Z",
+ "generated": "2027-01-02T02:48:37.340Z",
  "counts": {
   "successfactors": 66,
   "phenom": 28,
   "jibe": 54,
-  "oracle": 127,
+  "oracle": 129,
   "avature": 3,
   "tiktok": 1,
   "tencent": 1,
@@ -4638,6 +4638,30 @@
    "site": "CX_2002",
    "jobs": 368,
    "verified": "oracle portal answers (368 jobs)"
+  },
+  {
+   "_was": "Fastenal",
+   "company": "Fastenal",
+   "group": "sp500",
+   "tier": 2,
+   "industry": "S&P 500",
+   "type": "oracle",
+   "host": "fastenal-icifjb.fa.ocs.oraclecloud.com",
+   "site": "CX_1",
+   "jobs": 16,
+   "verified": "oracle portal answers (16 jobs)"
+  },
+  {
+   "_was": "SKYBRIDGE GLOBAL INC",
+   "company": "SKYBRIDGE GLOBAL INC",
+   "group": "crawl",
+   "tier": 2,
+   "industry": "crawl h1b",
+   "type": "oracle",
+   "host": "eifn.fa.us6.oraclecloud.com",
+   "site": "ExternalCareerSite",
+   "jobs": 35,
+   "verified": "oracle portal answers (35 jobs)"
   }
  ]
 }
